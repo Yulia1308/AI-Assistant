@@ -34,3 +34,5 @@ Desktop.ini
 *.log
 *.zip
 .pytest_cache/
+
+.env
