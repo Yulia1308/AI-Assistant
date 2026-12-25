@@ -61,3 +61,111 @@ BM25 учитывает частоту терминов, их распростр
 ## Состояние публикации
 
 Документация предварительная, составлена по техническому руководству и материалам разработки. Актуальный ZIP и исходный код пока не размещены в репозитории и не проверены. Полный перечень зависимостей, файлов и параметры текущих моделей подлежат сверке после получения исходников. Планируется публикация единого проверенного ZIP в Releases и исходного кода в основной ветке.
+
+
+## Подробная подготовка программного окружения
+
+Рекомендуемая версия Python: 3.12. Команды ниже предназначены для Windows PowerShell, включая терминал PyCharm. Выполнять их необходимо из каталога с run.py.
+
+### 1. Проверка Python и создание окружения
+
+```powershell
+py -3.12 --version
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip --version
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install -r requirements.txt
+python -m pip check
+```
+
+Если PowerShell блокирует активацию, используйте интерпретатор напрямую:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+### 2. Установка библиотек по функциональным группам
+
+Альтернативный диагностический способ установки, если общая команда завершается ошибкой. Это не дополнительные обязательные зависимости.
+
+```powershell
+python -m pip install Flask==3.0.3 python-dotenv requests
+python -m pip install numpy scipy pandas matplotlib
+python -m pip install sqlalchemy pydantic
+python -m pip install chromadb sentence-transformers
+python -m pip install PyPDF2 pymupdf pillow chardet
+python -m pip install python-docx odfpy openpyxl
+python -m pip install pytest
+python -m pip check
+```
+
+| Зависимость | Назначение |
+|---|---|
+| Flask 3.0.3 | HTTP-маршруты и веб-интерфейс |
+| numpy | Массивы и численные операции |
+| scipy | Научные вычисления |
+| pandas | Табличные данные |
+| matplotlib | Графики |
+| sqlalchemy | Работа с реляционными БД |
+| pydantic | Валидация структур данных |
+| python-dotenv | Переменные окружения |
+| chromadb | Векторное хранилище |
+| sentence-transformers | Эмбеддинги |
+| PyPDF2 | Обработка PDF |
+| pymupdf | Текст, таблицы и изображения PDF |
+| pillow | Изображения |
+| chardet | Определение кодировки |
+| python-docx | Экспорт Word |
+| odfpy | OpenDocument |
+| requests | HTTP API |
+| openpyxl | Excel |
+| pytest | Тестирование |
+
+### 3. Загрузка модели поиска
+
+При первом запуске требуется интернет. Для предварительной загрузки модели, указанной в инструкции проекта:
+
+```powershell
+python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('paraphrase-multilingual-MiniLM-L12-v2')"
+```
+
+При ошибках SOCKS, TLS или загрузки пакетов проверьте настройки прокси, доступ к серверам пакетов и сертификаты. Не отключайте проверку TLS.
+
+### 4. Конфигурация и запуск
+
+```powershell
+Copy-Item .env.example .env
+python run.py
+```
+
+Команду копирования выполнять только при отсутствии собственного .env. Указать собственный ключ в GIGACHAT_AUTHORIZATION_KEY или воспользоваться полем ключа в интерфейсе. В обновлении AI Studio предусмотрены Bearer-ключи формата aisk_, проверка доступных моделей и обработка ошибок авторизации, лимитов и сети. Не передавайте ключ третьим лицам.
+
+Альтернативный запуск:
+
+```powershell
+python -m flask --app run:app run --host 127.0.0.1 --port 5000
+```
+
+### 5. Дополнительные команды
+
+```powershell
+python -m pip list
+python -m pip check
+python -m pytest
+```
+
+Служебные команды из предоставленной инструкции (при наличии соответствующих файлов):
+
+```powershell
+python scripts/index_folder.py
+python scripts/index_folder.py --run
+python scripts/reindex_failed.py
+python scripts/reindex_failed.py --run
+python scripts/rebuild_figures.py --dry-run
+python scripts/rebuild_figures.py
+```
+
+Команды с --run изменяют индекс и могут расходовать токены. Перед изменением базы сохраните резервную копию. Служебные скрипты не обязательны для обычного запуска.
+
+Примечание: перечень из 19 зависимостей сверён с предоставленным requirements.txt. Команды раздельной установки и диагностики являются дополнением к исходной инструкции, а не восстановленной историей команд автора. Установка на чистой системе пока не проверена.
