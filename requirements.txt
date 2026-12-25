@@ -15,5 +15,6 @@ chardet
 python-docx
 odfpy
 requests
+
 openpyxl
 pytest
