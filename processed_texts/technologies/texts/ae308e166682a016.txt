@@ -1,0 +1,733 @@
+This article appeared in a journal published by Elsevier. The attached
+copy is furnished to the author for internal non-commercial research
+and education use, including for instruction at the authors institution
+and sharing with colleagues.
+Other uses, including reproduction and distribution, or selling or
+licensing copies, or posting to personal, institutional or third party
+websites are prohibited.
+In most cases authors are permitted to post their version of the
+article (e.g. in Word or Tex form) to their personal website or
+institutional repository. Authors requiring further information
+regarding Elsevier’s archiving and manuscript policies are
+encouraged to visit:
+http://www.elsevier.com/copyright
+
+
+Author's personal copy
+Review
+Gas turbine coatings – An overview
+R. Rajendran⇑
+Gas Turbine Research Establishment, CV Raman Nagar, Bangalore 560 093, India
+article info
+Article history:
+Received 10 January 2012
+Received in revised form 20 July 2012
+Accepted 23 July 2012
+Available online 31 August 2012
+Keywords:
+Coatings
+Properties
+Characterizationabstract
+The components of a gas turbine operate in an aggressive environment where the temper-
+ature of service varies from ambient to near melting point of materials which introduce a
+variety of degradation on the components. Some components that lose their dimensional
+tolerance during use require repair and refurbishment when high cost replacement is
+avoidable. Erosion of ﬂy ash and sand particles damages compressor blades which cause
+engine failure at an early stage. Dovetail roots of the compressor blades are subjected to
+fretting fatigue due to the oscillatory motion caused by vibration. Casing of the compressor
+comes in contact with rotating blades due to shaft misalignment, ovality of the casing and
+or inadequate clearance which cause blade and casing damage. Close clearance control that
+has bearing on the efﬁciency of the engine is therefore required in addition to preventing
+ﬁre where titanium to titanium rubbing might occur. Wear out of the several contact sur-
+faces which undergo rotating and reciprocating motion occur during the running of the
+engine need protection. Hot gases that are produced by burning the contaminated fuel
+in the combustion chamber will cause oxidation and corrosion on their passage. In the
+hot section rotating and stationary components need thermal insulation from higher oper-
+ating temperature leading to enhanced thermodynamic efﬁciency of the engine. This wide
+range of functional requirements of the engine is met by applying an array of coatings that
+protect the components from failures. Current overview, while not aiming at deeper insight
+into the ﬁeld of gas turbine coatings, brings out a summary of details of these coatings at
+one place, methods of application and characterization, degradation mechanisms and
+indicative future directions which are of use to a practicing industrial engineer.
+/C2112012 Elsevier Ltd. All rights reserved.
+Contents
+1. Introduction . . . ......................................................................................... 3 5 6
+2. Build up and repair coatings . . . . . . . . . ...................................................................... 3 5 6
+3. Erosion resistant coatings . . . . . . . . . . . ...................................................................... 3 5 8
+4. Anti-fretting coatings . . . . . . . . . . . . . . . ...................................................................... 3 5 9
+5. Abradable coatings. . . . . . . . . . . . . . . . . ...................................................................... 3 5 9
+6. Wear resistant coatings . . . . . . . . . . . . . ...................................................................... 3 6 1
+7. Oxidation and corrosion resistant coatings . . . . . . . . . . . . . . . . ................................................... 3 6 3
+7.1. Diffusion coatings . . . . . . ............................................................................ 3 6 4
+7.2. Overlay coatings . . . . . . . ............................................................................ 3 6 5
+8. Thermal barrier coatings . . . . . . . . . . . . ...................................................................... 3 6 5
+9. Conclusions. . . . ......................................................................................... 3 6 6
+1350-6307/$ - see front matter /C2112012 Elsevier Ltd. All rights reserved.
+http://dx.doi.org/10.1016/j.engfailanal.2012.07.007⇑Tel.: +91 80 25040169; fax: +91 89 25241507.
+E-mail addresses: raju.rajendran@ymail.com ,rajendran@gtre.drdo.inEngineering Failure Analysis 26 (2012) 355–369
+Contents lists available at SciVerse ScienceDirect
+Engineering Failure Analysis
+journal homepage: www.elsevier.com/lo cate/engfailanal
+
+
+Author's personal copy
+Acknowledgements . . . . . . . ............................................................................... 3 6 7
+References . . . . . . . . . . . . . . ............................................................................... 3 6 7
+1. Introduction
+When a substrate material has to be chosen for its bulk design properties that are in contradiction with the requirements
+for its surface design properties, coating is applied to the substrate to meet its engineering requirement. The bulk material
+provides necessary mechanical strength for the component. Coating protects the component effectively from a variety of
+environmental degradation factors such as abrasion, erosion, wear, fretting, oxidation and corrosion. Surface modiﬁcation
+in terms of a coating material and a process for the application of it are chosen taking into account the environment in which
+the component has to perform its intended function. There is no single coating that meets all the environmental degradation
+issues.
+The chemistry and process of the coating have to meet the functional requirements in terms of physical, mechanical,
+chemical and environmental compatibilities. Coating can be applied on the component by either diffusion process or overlay
+process. While diffusion process forms a good metallurgical bond with the substrate in terms of inter diffusion zone, overlay
+thermal spray coating derives its strength from mechanical bonding. Electron Beam Physical Vapour Deposition (EB PVD),
+which is kind of physical vapour deposition process, derives its strength from chemical bonding, whereas conventional phys-
+ical vapour deposition gets its strength from mechanical locking. Diffusion process has advantages like forming thin coating
+of a few microns, bulk processing possibility and hence is economically cheap. The greatest drawback of this process is that
+there is no ﬁne control over the chemistry of the coating. Overlay coatings can be done up to even 3 mm thickness. The
+chemistry of the coating can be ﬁnely controlled by engineering the chemistry of the powder. The drawback is, it is line
+of sight process and ﬁne thickness control is not possible. Overlay coatings are also carried out on worn out component after
+which machining is done on the component to meet the dimensional requirements as part of refurbishment process. Wear
+out of the shaft makes the ﬁt lose at its bearing supports and seals. This is made up by chromium electroplating as it requires
+a build up of a few microns of the material.
+As the gas turbine is working in the most demanding environment [1], it uses a variety of coatings for its different com-
+ponents. Fig. 1 shows the sketch of application of various types of coatings in a gas turbine. Erosion resistant coatings are
+applied to the compressor blades and vanes. Anti-fretting coatings are used on the dovetail root of the compressor blade that
+comes in contact with the disc during running. Abradable coatings are used in casings, tip coatings and seals. Diameter
+adjustment coatings are applied to different parts of the engine. Gas turbine blades and vanes are protected by corrosion
+and oxidation resistant coatings. Blades, vanes, ﬂow path cowl, jet pipe liner and burner of the gas turbine are protected
+by thermal barrier coatings. This overview presents an integrated approach on the selection of the coatings, their materials,
+processes employed, characterization, performance and failure of various coatings.
+2. Build up and repair coatings
+Sometimes it is necessary to build up a worn out, damaged or mismatched component [2]for reuse instead of replacing
+them. The coating thickness may vary anywhere from a few microns to 2.54 mm. The build up coating needs correct dimen-
+Fig. 1. Metallurgical and high temperature coatings in a gas turbine.356 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+sional tolerance and it has to comply with surface smoothness requirements. The rule of thumb is to use a build up material
+similar to that of a base material. If dissimilar materials are to be used, the properties of the coating should be similar to that
+of the substrate in terms of both co-efﬁcient of thermal expansion and resistance to galvanic coupling. Build up coatings have
+a variety of compositions such as iron based and nickel based materials. The preferred deposition processes is air plasma
+spraying (APS) as well as high velocity oxy fuel (HVOF) coating due to their higher bond strength. Fig. 2a shows the micro-
+structure of Amdry 625 (Ni21.5Cr9Mo3.6 (Cb + Ta) 2.5Fe) Sulzer Metco power. The powder particle is produced through gas
+atomization process, has a spheroidal shape with a size of is /C090 + 45 lm[3]. Plasma sprayed Amdry 625 to a thickness of
+948lm on a titanium-64 compressor third stage disc inner diameter for build up to make up the wear is shown in Fig. 2b .
+Porosity of the Amdry 625 coating was less than 1.2%, unmelted particle was less than 0.5%. The HV 0.3average hardness was
+625 and the bond strength was 36 MPa. Fig. 3a shows the feedstock of Metco 450 (Ni5Al) Sulzer Metco powder. The particle
+size is /C090 + 45 lm with clad morphology. The Ni5Al powder that was produced through gas atomized route is shown in
+Fig. 3b . After plasma spraying on titanium-64, the Ni5%Al coating is shown in Fig. 3c . The hardness of the coating was Rb82.
+Thermal spray process provides typically a thickness of near about 10 lm for every pass of the torch. Therefore, it is not
+possible to apply it where the build up of materials is of the order of a few microns. In such cases electroplating is done on
+the component wherein a ﬁne control of the thickness of the coating is possible with good adhesion strength. Fig. 4 shows
+the microstructure of chromium electroplated bearing steel for a thickness of 12 lm.
+Fig. 2a. Microstructure of feedstock of Amdry 625 powder.
+Amdry 
+625coating 
+Substrate 
+Fig. 2b. Microstructure of Amdry 625 plasma sprayed coating.R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 357
+
+Author's personal copy
+3. Erosion resistant coatings
+Erosion is an incremental material loss from a solid surface due to mechanical interaction between that surface and a ﬂuid
+or solid particles [4]. It is caused by impinging solid particles or water droplets. The compressor of gas turbine aero engine
+are prone to performance losses due to erosion of the compressor blades when being operated in regions with dusty and
+sandy atmosphere and when sand, ﬂy ash, salt and ice crystals or volcanic ashes are ingested [5]. Erosion resistant coatings
+prevent compressor blades from premature loss of material. Erosion resistant coatings are built over a bond coat. The multi-
+layered top TiN–Ti coating has a typical layer thickness of 3 lm. The overall thickness of alternate layer of ceramic and mate-
+rials is 25 lm[6]. During impact of a solid particle the brittle ceramic layer cracks but its propagation is arrested by the soft
+metallic layer. Typical Vicker’s hardness of the coating is 2800–3200 and the operating temperature range is /C060/C176Ct o
+Fig. 3a. Microstructure of Metco 450 mechanically clad.
+Fig. 3b. Microstructure of Metco 450 gas atomized powder.
+Ni-5Al 
+coating 
+Ti-64 
+substrate 
+Fig. 3c. Microstructure of Metco 450 (Ni–5Al) plasma sprayed coating.358 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+600/C176C. The inﬂuence of ductile interlayer material on the particle erosion resistance of multilayer magnetron sputtered,
+physical vapour deposited (MS PVD) coating for AM355 steel were investigated [7]to bring out that the hardest coating
+TiN/Zr multilayer exhibited worst ductility and TiN/Nb coating provided the best ductility in most conditions. TiN/Ti coatings
+showed best ductility against the alumina particles [8].
+4. Anti-fretting coatings
+Fretting is an accelerated surface damage that occurs at the interface of contacting materials subjected to small radial
+oscillatory motions combined with centrifugal load [9,10] . The amplitude of the oscillatory motion is of the order of tens
+of microns [11]. Compressor blades of gas turbine undergo centrifugal forces during running. These centrifugal forces in
+combination with vibratory load cause fretting motion between the dovetail joint of the compressor blade and the disc.
+As the material is removed from the contacting areas pits and grooves (galling) are left on them [12]. The debris that is
+trapped between the contact areas gets oxidized to become harder than the contact material. This in turn introduces micro-
+cracks on the fretting surfaces which form the locations for fatigue crack initiation. The factors that affect the severity of fret-
+ting are atmosphere, temperature, load, amplitude, fretting cycles, frequency of oscillations and hardness. In inert
+atmosphere, metals that are less prone to oxidation the fretting rate is slow. As humidity can act as lubricant between
+the parts that come in contact, it retards the fretting damage. At higher temperature, the rate of oxidation with oxygen be-
+comes higher that accelerates fretting damage. Increasing load, fretting cycle and amplitude increase the fretting rate. Fret-
+ting wear comes down as the hardness of the material is increased. At higher fretting frequencies, fretting life is less [9].
+Shot peening, which is the process of the material surface with special steel shot, glass or ceramic beads, has been used for
+the purpose of producing plastic yielding and residual stress at the surface which improves fretting fatigue resistance. Sev-
+eral authors have worked on the effect of shot peening on the fretting fatigue life [13,14] .
+A typical compressor blade root has copper nickel indium (Cu 38Ni or Cu 36Ni 5 In) anti-fretting coating on its contact
+surfaces of the dovetail root [15] that had undergone shot peening. Over and above that, a polymer bonded molybdenum
+disulphide (commercially known as Molydag) thin ﬁlm of near about 15 lm thickness having a co-efﬁcient of friction
+0.07 is provided for additional lubrication [16]. The thickness of anti-fretting copper nickel indium coating varies from 13
+to 100 lm[17,18] . Typical bond strength of the coating is 20 MPa with a hardness of 48 Rb. The manufacturing routes for
+the anti-fretting coating are atmospheric plasma spray, combustion powder spray and arc spray. Attainable porosity level
+is 0.5% and surface roughness for as sprayed coating is 5–10 lmRaand after grinding/lapping is 2–3 lm.
+5. Abradable coatings
+Abradable coatings are applied to the rubbing surface of the casing of the rotating components of the gas turbine to min-
+imize the clearance between casing and the rotating part to have enhanced gas turbine efﬁciency [19]. At rotating speeds of
+the order of 10,000 rpm, rotating blade tip may rub against the stationary casing, due to either thermal expansion, misalign-
+ment or rotation induces strains [20,21] . Abradable seals act as sacriﬁcial layers between the blades and the casing and are
+soft enough to avoid signiﬁcant wear to blade tips, thus allowing much smaller clearances. In case of compressor bearings,
+the inner race is coated with abradables for reducing friction [22]. High temperature abradable seals are used in high pres-
+sure gas turbine of jet engines [23]. In the absence of abradable seals, the cold clearance between the blade tips and shrouds
+become large enough to prevent signiﬁcant contact during operation [20]. When the blade impacts over the surface of an
+abradable coating, its tip strikes the coating particles which are protruding over the surface of the coating. The force of im-
+pact drives the individual particle into the coating. As the stored elastic energy of the abradable coating is more than its
+adhesion strength, it rebounds and debonds. The ejected debris, that is higher in volume because of the newly created free
+Steel 
+substrate 
+100 µmChromium 
+Plating
+Fig. 4. Build up of bearing housing and seal by chromium plating.R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 359
+
+Author's personal copy
+surface is typically of the size less than 100 lm and has to escape through the rough blade tips. In changing thermal envi-
+ronment of the compressor with titanium material systems, rubbing of blade must release particulate matter without endan-
+gering a ﬁre or debris impacting down stream components [24]. Surface speed of a blade tip is given as the angular velocity
+x(2ptimes the number of rotations of the blade per second) multiplied by the radial distance from the axis of rotation to the
+tip of the blade. For surface speeds of the blades less than 100 m/s, the blades expel the chips forward, for surface speeds
+above 100 m/s expelled particles are released backward. As thicker blade tips trap materials and destroy interface, the blade
+tip needs to be within 1–3 mm. For enhanced abradability, the energy for particle detachment must be reduced. Abradable
+coating will therefore have small matrix particles, a polymer or a fugitive phase to generate porosity and solid lubricants or
+release agents to act as dislocators within the coating. During thermal spray deposition, the polymer phase lowers the coat-
+ing stresses, thereby allowing the deposition of thick coatings. When the polymer phase is burnt-out in a subsequent heat
+treatment of the coating, porosity is introduced in places where polymer phase was present which further improves the
+abradability of the coatings.
+As abradable coatings must inherently porosity for their desired abradability and low bond strength, the base material of
+the gas turbine component has to be protected from corrosion and high temperature oxidation [25,26] . In addition to that,
+the abradable coatings are not self bonding. Dimensional restoration of the casings is at times required before going for
+abradable coating. In order to overcome these shortcomings, a dense bond coat, typically Ni–5Al intermetallic is provided
+on the substrate over which the required functional abradable coating is sprayed. Ni–5Al bond coat is sprayed with a poros-
+ity that is less than 2%, bond strength of typically 20 MPa, service temperature limit of 800 /C176C and a surface roughness of
+3.6lm after grinding. The recommended coating processes are APS, combustion plasma spray and HVOF [27].
+The selection of a particular type of abradable coating primarily depends on the application temperature of the coating
+[23]. Aluminium silicon polyester abradables are used at the titanium compressor casings of the engine for temperatures up
+to 325 /C176C (due to the temperature limitation of polymer in the abradable) [28]. The porosity level desired is 2% with a cor-
+responding superﬁcial Rockwell Hardness HR15Y of 40–50. Al–Si–BN is used for titanium alloys up to a temperature of
+480/C176C (due to the temperature limitation of aluminium in the abradable) [28]. The porosity level desired is 15–20% with
+a corresponding superﬁcial Rockwell Hardness HR15Y of 40–50. Combustion spray of abradable coating can produce very
+high porosity that gets compacted during machining. APS and HVOF give coating of desired porosity through process control
+parameters [29].
+For temperature applications up to 760 /C176C, Ni or Co based alloy powders are commonly used as the basis of the abradable
+coating matrix [30]. Polymeric materials which generate porosity in the coating act as release agents are added to the base
+material to make it abradable. Ceramic abradables are used for temperatures above 760 /C176C. The most widely used material is
+yttria stablized zirconia (YSZ) which is usually mixed with a fugitive polymer phase. The blade is reinforced with abrasive
+grits such as cubic boron nitride (cBN). Abradable that can operate at temperatures above 900 /C176C and be used without abra-
+sive blade tip treatments was invented by GE as Alstom GT54 coating [31]. Typically, the thickness of the bond coat goes up
+to 125 lm and the abradable coat each go up to 1000 lm.
+The bond strength of the coating is obtained as per ASTM C633 (01)-2008 [32]. The erosion resistance of the coating is
+obtained in accordance with GE E50TF121CL-A speciﬁcation [23]. In this test, a weight quantity of 600 g of alumina particles
+of 50 lm impinges on a coated surface at a 20 /C176angle at a stand off of 100 mm. The deepest point of erosion is measured with
+a ball point micrometer and the GE erosion number is calculated as
+Erosion number ¼Test time ðsÞ
+Depth of Erosion ðin:Þ/C21000ð1Þ
+The GE erosion number is expressed in s/mil and represents the time in seconds necessary to erode 25.4 lm of the coating
+thickness. A higher GE erosion number means better erosion resistance. A study on the correlation between coating hardness
+and GE erosion brought out that erosion limit of 2 s/mil is the lower acceptable limit for abradables [33]. An abradable coat-
+ing that has a hardness of 30–40 at HR 15Y scale gives a GE erosion number of 4 which is a compromise between abradability
+and strength of the coating for titanium based alloys. An inverse correlation between hardness and porosity was observed
+[34] for abradable coatings from which it can be said that hardness, porosity, and GE erosion number are interrelated.
+The rate at which the rotating blade penetrates into the abradable coating is called incursion speed. While the blade tip
+speed can be determined with certainty, the incursion speeds are difﬁcult to determine. Wear maps that validate the correct
+abradability under a range of blade tip speed, incursion rate and temperature are generated for the abradable coating with
+Sulzer Metco high temperature abradability test rig [35]. These wear maps give great insight into the blade wear mechanism
+at the speciﬁed blade tip speed and percentage porosity of the abradable at a given temperature [35]. Wear map results
+when examined along with the coating microstructures help in determining the ideal abradability to meet the speciﬁc design
+requirements. However, for reasons like time and economy, abradability tests are not routinely carried out at laboratory
+level.
+Elastic modulus and Poisson’s ratio are the basic properties that are required for numerical modeling of the elastic re-
+sponse of the abradable coating. The elastic modulus of the coating is obtained by two layer beam method [20,36] . The elas-
+tic modulus of the commonly used bond coat Ni–5Al for the abradable coating is much higher (typically 256 GPa [20]) than
+that of the abradable itself. The elastic modulus for Metco 601 (5% porosity) is 2.1 GPa, Metco 308 is 3.95 GPa (15% porosity),
+Metco 313 is 3.1 GPa (8% porosity) [14]. The corresponding HR 15 Yvalues are 60–70, 65–70 and 65–75 respectively. The
+calculated Poisson’s ratio using ﬁnite element analysis varies from 0.23 to 0.3 [37].360 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+6. Wear resistant coatings
+Wear and corrosion resistant coatings are most frequently based on transition metal carbides (WC, TiC, Mo 2C, TaC, NbC,
+Cr3C2) and their alloys (NiCoCrAlY) and some hard oxides (Al 2O3, TiO 2,C r 2O3)[32–34,38–40] . They are usually applied by
+APS, detonation process and HVOF. Pure carbide powders cannot be melted at high temperatures and deposited even at high
+enthalpy plasma jets. This is due to the reason that at such high temperatures, oxidation, decarburization and thermal
+decomposition generally occur. Therefore carbide particles are embedded into easily melted binder materials with high duc-
+tility such as Ni, Co, Cr and their mixtures and alloys respectively. Such composite coatings are usually known as cermets.
+Tungsten carbides are used at temperatures below 540 /C176C and chromium carbides are applied up to 815 /C176C[41]. Thermally
+sprayed WC–Co coatings having high hardness and good adhesion with substrate exhibit satisfactory wear resistance [34].
+Al2O3–TiO 2coatings are composed of TiO 2as reinforcement in the Al 2O3matrix [42]. The Al 2O3matrix distributes the stres-
+ses in the composite material homogeneously whereas TiO 2mechanically reinforces the material. This type of coating is pre-
+pared by blending the matrix with the reinforcement during powder production and by plasma spraying [36] and can take
+temperatures up to 1100 /C176C[16]. The microstructure of the WC–17Co powder (commercially known as Sulzer Metco Diam-
+alloy 2005 NS) is shown in Fig. 5a . The powder is spray dried and sintered to a particle size of /C053 + 11 lm.
+A WC–17Co coating on the Amdry 625 build up coating on the Ti-64 substrate is shown in Fig. 5b . The Amdry 625 coating
+was ﬁrst applied on the component to build up the worn out dimension to 948 lm. The WC–17Co coating is in general dense
+Fig. 5a. Microstructure of feedstock of diamalloy 2005 (WC–17Co).
+Amdry 625 Ti-64 substrate
+948 µm 
+Diamalloy 
+2005 
+462 µm 
+Fig. 5b. The two layer coat of Amdry 625 and diamalloy 2005 (WC–17Co) on Ti-64.R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 361
+
+Author's personal copy
+with porosity less than 1.3% and unmelted particles less that 0.2%. The thickness of the coating was 462 lm and its bond
+strength was 36 MPa with a microhardness of 1187 H v0.3. A magniﬁed view of the WC–17 Co coating is shown in Fig. 5c
+where oxide inclusion is seen. The XRD patterns of diamalloy 2005 powder and coating are shown in Fig. 5d . As it is evidently
+observed from [17], the WC and Co phases present in the powder were preserved in the coating.
+Nanostructured wear resistant coatings provide superior hardness, toughness and wear resistance [43]. This is because
+the fracture toughness and hardness have inverse relation with the square root of the grain size (Hall–Petch effect) [44].
+A grain size below which (typically of the order of 10 nm) the material becomes amorphous by loosing its crystalline nature
+is the limiting point beyond material softening takes place due to inverse Hall–Petch effect. The Hall–Petch effect breaks
+down at a critical grain size below which the grains are not able to support dislocation pile ups [45]. The Hall–Petch slope
+becomes negative below this critical grain size. Nanoparticles cannot be successfully thermal sprayed because of their low
+mass and their inability to be carried (momentum which is mass multiplied by the velocity of the powder particle is less) in a
+moving gas stream and deposited on a substrate. In order to make use of conventional thermal spray units that are commer-
+cially available, nanosized particles are agglomerated with a binder followed by certain degree of sintering for making feed-
+Oxide 
+inclusion 
+Fig. 5c. Microstructure of diamalloy 2005 coating substrate.
+Fig. 5d. XRD of diamalloy 2005 powder and coating.362 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+stock. Typically, conventionally HVOF sprayed feed WC–17Co powder has a particle size of /C053 + 11 lm whereas agglom-
+erated nanopowder /C045 + 5 lm. The grain size of the nanopowder is 100–500 nm [46]. While using conventional plasma
+spray systems, critical plasma spray parameters such as torch temperature, particle temperature and particle loading effect
+(which are essentially voltage and current of the torch and ﬂow rate of the argon gas) are obtained through robust process
+control, optimization of properties and quality control [47].
+7. Oxidation and corrosion resistant coatings
+High temperature components of gas turbine are exposed to a wide range of thermal and mechanical loads in addition to
+an oxidizing and corrosive environment that may contain contaminant such as chlorides, sulphates and erosive particles.
+Aluminium and chromium contents are kept at a reduced level (5–12% and 3.4–5% respectively [48–50] ) in superalloys in
+order to obtain their desired high temperature strength and microstructural stability. This situation leads to a fall in oxida-
+tion and corrosion resistance of the material. Therefore appropriate coatings are applied to protect the surface of the com-
+ponent from oxidation and corrosion.
+Before going into the details of the various coatings, a brief introduction to the operating mechanism of oxidation and
+corrosion is appropriate. When the gas turbine materials are exposed to oxygen and oxygen containing gases at elevated
+temperatures, they convert some or all of the metallic elements into oxides [51]. The oxides create a protective phase that
+remains adherent and form Thermally Grown Oxides (TGOs) on the metallic coatings by reacting with hot gases. TGO serves
+as a diffusion barrier to the next oxide. Some of the coatings such as Cr 2O3protects up to 871 /C176C while Al 2O3protects at all
+temperatures up to the melting point of the blade alloy [52]. In order to form adequate thickness of Al 2O3in a reasonable
+time, sufﬁciently high temperatures are required. Without the protective oxide, the coating is exposed to rapid environmen-
+tal degradation of its microstructure. A protective scale can be maintained when aluminium, silicon or chromium does not
+fall below a critical level of 4–5% weight [53]. The TGO can be removed by the erosion of the particles from the hot gases. A
+rapid spallation of the TGO can also be caused by diffusion of oxygen into the coating. Presence of impurities in the hot gas
+like sulphur can cause the disruption and spallation of the TGO. Yttrium or hafnium is added to the coating to improve the
+adherence of aluminium or chromium oxides to the coating.
+Hot corrosion takes place in a gas turbine due to the presence of contaminants such as Na 2SO4, NaCl and V 2O5in the gases
+that combine to form molten deposits which damage the protection surface oxides. Hot corrosion is divided into two types:
+Type I which is High Temperature Hot Corrosion (HTHC) and Type II which is Low temperature Hot Corrosion (LTHC). LTHC is
+observed mainly within the temperature range of 650–800 /C176C[54]. It forms typical pitting, resulting from the formation of
+mixture of Na 2SO4–CoSO 4with low melting temperatures (the melting temperature of Na 2SO4–CoSO 4eutectic is 540 /C176C).
+Similarly, the formation of Na 2SO4–NiSO 4eutectics from the nickel takes place at a temperature of 670 /C176C[55]. A high partial
+pressure of SO 3in the gas phase is required for LTHC reaction to occur in contrast to HTHC. The localized nature of attack is
+related to the localized failure of scale as a result of local chloride attack, thermal cycle or erosion. As opposed to Type I cor-
+rosion, Type II corrosion has neither incubation period nor microscopic sulphidation, only chromium depletions are in gen-
+eral observed [56,57] .
+HTHC or Type I corrosion is observed within the temperature range of 850–950 /C176C[56,57] . HTHC starts with the conden-
+sation of fused alkali metal salts on the surface of the component which attacks the protective oxide ﬁlm and progresses to
+deplete the chromium element from the coating. With chromium depletion, oxidation of the coating accelerates and porous
+scale begins to form. The presence of sodium chloride removes the incubation period which is otherwise typical of HTHC.
+K2SO4behaves in the same way as Na 2SO4with regard to HTHC. When Vanadium, which is an unavoidable contaminant
+in certain liquid fuels, comes in contact with components exposed to high temperature, accelerated hot corrosion occurs
+[56]. Extremely aggressive liquid phase of vanadium forms at temperatures as low as 535 /C176C, depending on the ratio between
+Na and V [56]. In addition to their own relative low melting, the vanadium compounds markedly increase the solubility of
+oxide when mixed with Na 2SO4[58]. The macroscopic appearance of HTHC is characterized by severe peeling of the coating
+and by signiﬁcant colour changes (green tone resulting from the formation of NiO) in the area of accelerated attack [51,58] .
+Oxidation and corrosion resistant coatings are applied to the gas turbine engine components through two broad methods
+[59,60] : They are: (1) diffusion coating and (2) overlay coatings [60]. For diffusion coating, an inter diffusion zone is formed
+between the substrate and the coating whereas for overlay coating no such zone is formed. Diffusion coating is formed by
+diffusion of one or more elements into the surface of the metal to be protected. Typical diffusion coatings are simple alumi-
+nide and platinum or chromium modiﬁed aluminide. Overlay coatings are coatings of speciﬁc composition applied as ‘add
+on’ to the surface to be protected by plasma spray or physical vapour deposition. Typical overlay coatings are MCrAlX type
+where M is usually nickel or cobalt; X is Y, Si, Ta, Hf, etc. which is mostly less than 1% by weight.
+The selection of appropriate coating composition depends on the environment of the coating and the substrate they are
+applied on. Because of the complex interaction between the environment, coating and substrate, compromises between the
+mechanical strength, oxidation/corrosion resistance and adhesion are inevitable. It is relevant here to take a look at the role
+of each element of the high temperature oxidation and corrosion resistant coatings [61]. Nickel is the base element for over-
+lay coatings on Ni base substrates to minimize the interdiffusion. Nickel minimizes the chemical activity of aluminium. Co-
+balt is the base element for overlay coatings on Co base substrates to minimize the interdiffusion. Cobalt raises the chemical
+activity of aluminium. Aluminium forms Al 2O3in coatings and Ni and Co based superalloys which protects against oxidationR. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 363
+
+Author's personal copy
+up to 1200 /C176C and also is a c0former in c/c0Ni based superalloys. Chromium forms Cr 2O3that protects against hot corrosion
+and oxidation up to 900 /C176C. It also reduces the critical level of Al needed to form protective Al 2O3. Silicon forms SiO 2and is
+effective against Low Temperature Hot Corrosion. Silicon promotes the formation of Al 2O3in Ni–Al alloys. Silicon signiﬁ-
+cantly improves cyclic oxidation resistance, however it also decreases the melting point of the coating [62]. A wt% of 5 of
+Si is adequate to lower the melting temperature to about 1140 /C176C. There is also evidence that it affects phase stability.
+For cyclic oxidation at 1000 /C176C, 2.5 wt.% Si was found to be the optimum content. Further additions were observed to be det-
+rimental. Yttrium improves adherence of Al 2O3and Cr 2O3scales on Ni and Co base alloys. It changes the oxide growth from
+cation to anion diffusion and reduces the oxidation rate of Cr 2O3. Hafnium improves adherence of in situ grown Al 2O3and
+Cr2O3scales. Platinum delays transformation of b-NiAl into c0-Ni 3Al in aluminides, which improves the high temperature
+oxidation resistance. Tantalum strengthens the solid solution of candc0phases, reduces interdiffusion of Ni, improves oxi-
+dation and hot corrosion resistance and reduces thermal expansion coefﬁcient. Titanium accelerates formation of Cr 2O3at
+metal/oxide interface and reduces thermal expansion coefﬁcient in Ni base alloys [63].
+The degradation mechanism for both diffusion and overlay coatings is the transformation of b-NiAl at the coating-sub-
+strate interface to c0-Ni 3Al and its outward growth to the top surface. The coating is said to have lived its life once the trans-
+formation of the b-NiAl to c0-Ni 3Al is complete across the thickness of the coating.
+7.1. Diffusion coatings
+Diffusion coatings produce a corrosion/oxidation resistant thermally grown oxide by enriching the surface either with Al,
+Cr or Si through diffusion. They have homogeneous microstructure with good thermomechanical properties and they are ap-
+plied using chemical vapour deposition (CVD) process which includes pack cementation, slurry cementation and various
+forms of gas phase coating. Diffusion coatings are based on intermetallic compound b-NiAl. In diffusion coating, the super-
+alloy components to be coated is cleaned, masked and placed in a retort reaction chamber. They are then – immersed in a
+pack containing aluminium or pre-alloyed powder known as donor alloy, a halide energizer (NH 4Cl) that transport the alu-
+minium from the pack to the components to be coated and an inert oxide dilutant (Al 2O3) to prevent pack sintering. The
+retort is heated to the required temperature under an inert gas or hydrogen atmosphere to prevent subsequent oxidation
+[50,64] .
+Diffusion aluminide coatings are classiﬁed as ‘inward’ or high activity and ‘outward’ or low activity. In low activity/out-
+ward process where the aluminium content is low, formation of coating occurs mainly by Ni diffusion and results in the di-
+rect formation of NiAl. The temperature of the process is 1000–1100 /C176C. These coatings are also subjected to a subsequent
+diffusion treatment for 4 h [65]. In service, the interdiffusion with the substrate is very limited and the gradient of alumin-
+ium in b is low [60,62] . In high activity/inward process, where the aluminium content is high, the formation of the coating
+occurs mainly by the inward diffusion of aluminium and results in the formation of d-Ni 2Al3and possibly b-NiAl at temper-
+ature range of 700–950 /C176C. There is high aluminium concentration in the coating and also signiﬁcant interdiffusion in the
+substrate during service. The d-Ni 2Al3coating that is formed during inward process is then further transformed into a b-NiAl
+coating by a subsequent diffusion treatment at 1080 /C176C for 4 h [65]. Aluminide coatings lack ductility below 750 /C176C. In high
+activity coatings, aluminium ingress into the alloy is more rapid and the coating thus formed incorporates other phases and
+elements from the alloy. This inhomogeneity tends to adversely affect oxidation resistance properties when compared with
+low activity coatings, where substantial outward diffusion of nickel is also involved in the reaction [66].
+Nickel aluminide coatings suffer from strong interdiffusion with the substrate that forms c0at the expense of b-NiAl.
+Introduction of diffusion barrier is done through platinum aluminide coatings. The blades and vanes of the turbine are elec-
+troplated with platinum for a thickness of 5–10 mm [67] and given diffusion heat treatment at about 1000 /C176C for 5 h in an
+argon atmosphere [68] after which they are pack aluminized. Because platinum modiﬁed aluminide coatings can increase
+the life of blades up to three times [69], the cost of platinum electroplating is easily compensated. A platinum aluminide
+coating without prior platinum diffusion process contains PtAl 2which is rich in aluminium reservoir with trace of Ni 2Al3
+[70]. The phases present in the platinum aluminide coating on CM247LC DS blade without prior Pt diffusion is shown in
+Fig. 6a [71] . The diffusion treatment of platinum electroplating allows enriching the superalloy surface with platinum, which
+form a b-NiAl phase with platinum in substitution, that is, b-(Ni, Pt) Al phase during aluminizing. Electroplated platinum
+after heat treatment goes down in its weight percentage to as low as 47% with an increase in thickness of nearly up to ﬁve
+times and the diffusion of Ni, Co, Cr and Al [72]. However, during aluminizing treatment, the intermetallic compound PtAl 2is
+also observed which modiﬁes the mechanical properties of the coating [73]. Aluminizing temperature in platinum aluminide
+coating should be controlled so as to avoid precipitation of secondary harmful phases such as land R. Furthermore, the ini-
+tial platinum electroplating thickness inﬂuences the percentage of platinum and nickel in the aluminized coating.
+Platinum promotes selective oxidation [74–77] . It acts as a catalyst promoting the reaction between O and Al to form a-
+Al2O3possibly by increasing the dissociation rate of O 2, thus decreasing the rate for continuous a-Al2O3to form [76]. It im-
+proves the adhesion between the coating and the substrate [73,75] by suppressing the formation of coating-Al 2O3interface
+[78–80] and aids the retention of Al within the interdiffusion zone, suppressing the deleterious spinal formation, preventing
+both nucleation of oxides and the reaction transformed spinals and the nucleation of spinals itself [66], delays b–ctransfor-
+mation [81],c–d,h–aAl2O3phase transformation [82], lowers the scale growth [81,83] , remains most concentrated at the
+coating gas interface thereby retarding the diffusion of certain refractory elements to the coating-Al 2O3interface which leads
+to improved isothermal (and cyclic) oxidation resistance, improves oxidation resistance when compared with conventional364 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+oxidation resistant coatings due to increase scale adherence and cracking resistance [84,85] . The microstructure of platinum
+aluminide coating that has degraded and cracked to a major extent after aluminium depletion is shown in Fig. 6b [71] .
+Chromium aluminide coatings are developed by ﬁrst pack chromizing at 1060 /C176C for 40 min followed by a high activity
+pack aluminizing at 750 /C176C for 3 h followed by usual diffusion heat treatment for high activity process [65].
+7.2. Overlay coatings
+For protection against Type II hot corrosion about 25–40% of chromium is required whereas for Type I hot corrosion pro-
+tection usually 12–20% of chromium is recommended [86]. Overlay coatings with 18–22% Cr and 8–12% Al are designed to
+withstand corrosion above 900 /C176C[87]. CoCrAlY alloy coatings with 17–22% Cr and 10–12% Al have the resistance to attack at
+high temperature, but not with most severe salt environment. For low temperature corrosion protection, CoCrAlY alloy with
+25–35% chromium level is required for maximum protection [88]. The application of MCrAlY coatings is limited to 1100 /C176C
+because of relatively thick oxide scales which are formed, followed by enhanced local spallation particularly when thermal
+cycling is encountered [89,90] . Greater amount of cobalt controls Type I hot corrosion while greater amount of nickel gives
+higher ductility [88,91] . Overlay coatings are applied through various processes like APS, HVOF, Low Pressure Plasma Spray
+(LPPS) and Electron Beam Physical Vapour Deposition (EB PVD). HVOF coating gives denser microstructure than APS. LPPS
+gives superior microstructure and mechanical properties but is expensive.
+8. Thermal barrier coatings
+Thermal barrier coatings (TBCs) are two layer (duplex) coating systems which comprise of an oxidation and corrosion
+resistant inner layer caller ‘bond coat’ and an insulating ceramic outer layer called ‘top coat’ [92–95] . The bond coat serves
+two purposes: (1) it protects the metallic substrate from the ingression of hot gases and their attack on the substrate; (2) it
+serves as an intermittent layer that gives better adhesion between the substrate and the top coat. As a detailed discussion
+was made on the oxidation and corrosion resistant coating in the preceding section, focus in this section is made only on the
+insulating ceramic coat with barest minimum reference to the bond coat. The TBC system will have a Thermally Grown Oxide40 50 60 70 80unts
+01000020000 AAU19-P1-3
+γ-Al2O3δ-Al2O3
+PtAl2 PtAl
+Ni2Al3
+PtAl2
+PtAl2
+PtAl2
+PtAl2
+PtAl2
+PtAl2
+2θ
+Fig. 6a. The phases present in the platinum aluminide coating on DS CM247 LC blade without prior platinum diffusion [71].
+Intact 
+coating 
+Cracked 
+coating 
+IDZ 
+DS CM247LC substrate 
+Fig. 6b. Degradation of platinum aluminide coating in service [71].R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 365
+
+Author's personal copy
+(TGO) that forms between the bond coat and the top coat. This TGO is the a-Al2O3that forms a protective layer on the bond
+coat to prevent the inner surface of it from further oxidation. The TGO is grown to 2–3 lm on the bond coat before the appli-
+cation of the ceramic top coat by a suitable heat treatment process to enhance the adhesion of the latter on the former [96].
+The TGO in some cases is grown during the ceramic coat deposition [97]. The growth of the TGO to a thickness of 8–10 lm
+during the service condition leads to spallation of the TBC [98]. The growth of TGO is controlled mainly by the inward ingres-
+sion of oxygen anions, rather than the outward diffusion of cations [94]. Ingression of oxygen towards the top coat/bond coat
+interface can occur by two mechanisms, namely oxygen gaseous permeation through the network or interconnected cracks
+and voids of the top coat or oxygen diffusion thorough the lattice. Over the range of operating temperatures of TBCs, oxygen
+transport through the top coat by permeation is expected to dominate. However, the rate of TGO thickening is cubic with
+respect to time and is largely controlled by the oxygen diffusion through the TGO itself. The TGO with its very high elastic
+modulus (360 GPa) undergoes thermal stress cycle during every run of the gas turbine due to the large mismatch of its co-
+efﬁcient of thermal expansion (8 /C210/C06K/C01) with the bond coat (typically 17 /C210/C06K/C01) which contributes to its cracking
+as its thickness grows [99]. With TBC, the operation temperature of the turbine blade can be increased to beyond its sub-
+strate melting temperature [94]. By the application of TBC the operating temperature goes up by 70–150 /C176C without any in-
+crease in metal temperature. Conversely, TBCs have the ability to reduce the mass ﬂow of the coolant while maintaining the
+operating temperature of the turbine [99]. TBC systems typically consist of yttria stablized zirconia (YSZ) top layer, which has
+low thermal conductivity that is almost constant with increasing temperature, is chemically inert in combustion atmo-
+spheres and has a co-efﬁcient of thermal expansion which is reasonably compatible with nickel based superalloys [100] . Se-
+ven percent partially YSZ is used as the TBC material because it retains its metastable tetragonal phase up to 1200 /C176C without
+any phase transformation. TBCs are sprayed either by APS or by Electron Beam Physical Vapour Deposition (EB PVD) [101] .A t
+25/C176C, the thermal conductivity of APS coatings varies from 0.8 to 1.0 W/m K whereas EB PVD coatings vary from 1.5 to
+1.9 W/m K. Therefore APS coatings provide superior thermal insulation. But the spallation resistance of EB PVD coatings is
+8–10 times more than that of APS coatings due to the superior in plane compliance of EB PVD coating [102,103] .L a 2Zr2O7
+has a co-efﬁcient of thermal conductivity that is close to APS 7%YSZ. But La 2Zr2O7has a co-efﬁcient of thermal expansion
+(9/C210/C06K/C01) that is less than that of 7%YSZ (10–11 /C210/C06K/C01) which leads to higher thermal stresses from thermal expan-
+sion mismatch [104–109] .
+The powders that are used for 7%YSZ consist of mostly spherical particles, but with some slightly distorted spheres [94].A
+spherical geometry is beneﬁcial for good ﬂow in the powder feed line, which in turn can lead to high feed and deposition
+rate. The mean particles sizes of the powder are 30–70 lm. Narrow particle size distribution and low population of micro-
+particles are preferred to avoid nozzle build up [102] . The presence of many ﬁne microcracks and pores in the APS micro-
+structure results in low stiffness that prevents large stress from being generated on the top coat. As APS is cheaper than
+EB-PVD, and has reasonable strain tolerance due to the microcracks and pores, it is applied for many gas turbine components
+such as combustion chambers, nozzle guides and abradable seals. Columnar growth microstructure of EB PVD TBC is applied
+on rotating components such as blades due to its higher strain tolerance [110,111] .
+Columnar coating morphology of EB PVD has higher thermal conductivity than the splat morphology of APS which leads
+to greater radiation of heat transport of the former than the latter. The characteristic columnar structure of EB-PVD coatings
+does not hinder thermal transport in the through-thickness direction, since most of the porosity in the form of voids and
+interspaces is aligned parallel to the direction of heat ﬂux. Modiﬁcation of this pore architecture, however, might lead to
+thermal conductivities comparable to that of APS YSZ TBCs [102] .
+Young’s modulus of as-sprayed APS TBC between 8 and 12 GPa when measured by cantilever bending whereas by nan-
+oindentation it was 146 GPa [94]. This is because, nanoindentation gives the hardness of the individual splat whereas can-
+tilever beam bending gives the aggregate of the splates, microcracks and pores. Young’s modulus of EB PVD TBC that was
+measured through nanoindentation was reported to be was between 230 and 250 GPa [112] . The temperature of the sub-
+strate that is desired for good adhesion of EB PVD coating is 0.47 times the melting temperature of the coating material
+[113] . Substrate rotation is required during EB-PVD to obtain sufﬁcient inter- and intracolumnar porosity. The porosity range
+of APS 7%YSZ is 10–20% [114] . This pore volume fraction is desirable from the point of view that strain tolerance is achieved
+with minimum thermal conductivity as lower pore percentage leads to higher thermal conductivity [102] and less strain tol-
+erance. The Poisson’s ratio for the TGO is 0.22, bond coat is 0.3 and the TBC is 0.22 [115] .
+Nano-TBC is obtained by synthesizing nanostructured 7%YSZ powders to microagglomerates so as to make feedstock that
+is suitable for being fed and thermally sprayed using conventional powder feeders or through solution precursor technique
+[116] . Nano-TBC through agglomerated powder route showed low elastic modulus, high thermal diffusivity and low sinter-
+ing effects. Solution precursor plasma spray TBCs were deposited up to 3 mm thickness and showed lower thermal diffusiv-
+ity, improved thermomechanical durability, higher in plane fracture toughness and low cooling requirements.
+9. Conclusions
+This overview presented the details of various gas turbine coatings, their methods of application and characterization,
+degradation mechanisms and possible future directions. Build up of several components that have lost their dimensions dur-
+ing service through coating route is essential for economic use of the engine. Erosion resistant coatings protect the compres-
+sor blade from sand particles and ﬂy ash thereby improving their performance and life. Alternate layers of soft and hard366 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+coatings are applied to the compressor blades and vanes for enhanced erosion resistance. Anti-fretting coating protects the
+contact area of the dovetail part of the compressor blade root from fretting fatigue failure. Abradable coatings offer close
+clearance control thereby increasing the engine efﬁciency. A fugitive phase with the solid lubricant and a brittle cermet form
+the desirable composition of the abradable coating. As abradable coatings are not self bonding a bond coating is applied as a
+bottom layer before the application of it. Wear resistant coatings give extended life of the parts that undergo rotary and
+reciprocating rubbing motion. Agglomerated nano-WC–17Co coating is gaining currency with superior hardness and tough-
+ness over conventional microsized powder coating. Oxidation and corrosion resistant coatings are applied through either dif-
+fusion or overlay process. While diffusion process is economical for bulk processing, there is less scope in it for altering the
+chemistry of the coating. High temperature low activity coating is preferred to low temperature high activity coating as the
+latter forms several undesirable compounds during the process which are detrimental to the coating life. Overlay coatings
+has the advantage of provision for engineering the chemistry of the coating but it is a line of sight process. 7% yttria stabilized
+zirconia thermal barrier coatings offer increased component life with a decrease in operating temperature of the metal. Solu-
+tion precursor plasma spray is gaining momentum for higher thickness application and agglomerated nanopowder of yttria
+stabilized zirconia provides lower thermal diffusivity, improved thermomechanical durability, higher in plane fracture
+toughness in comparison with conventional plasma spray powders.
+Acknowledgements
+The author expresses his sincere gratitude to the Director GTRE for his permission to publish this article. Support and
+encouragement provided by Additional Director S.P. Sureshkumar is acknowledged. Thanks are due to Dr. Vijaya Kumar Var-
+ma, Group Director, CEMILAC, Bangalore for useful discussions and suggestions during the preparation of the manuscript.
+Acknowledgements are also due to Mr M D Ganeshachar for the microstrure and hardness measurement for abradable bond
+coating and Mrs. Shweta Verma for the microstructure on chromium plating. Mr D.Chandru Fernando is acknowledged for
+his support in the preparation of the manuscript.
+References
+[1] Smarsly W. Coatings for advanced aero engine materials. In: 8th High power impulse magnetron sputtering (HIPIMS) conference, University of
+Shefﬁeld, UK; 1–2 July, 2009.
+[2] Davis JR. Handbook of thermal spray technologies, thermal spray society training committee. Ohio, US: ASM International; 2004.
+[3] Sulzer metco. Braze material guide; 2011.
+[4] Erosion. < http://www.praxair.com/na/us/pst/pst.nsf/0/0B8DDF7ED3B6DDEE852576A50054DA1A?OpenDocument >.
+[5] Helm D, Roder O. Recent titanium research and development in Germany. < http://www.mtu.de/en/technologies/engineering_news/others/
+Helm_Recent_titanium_research.pdf >.
+[6] Simpson G. Foreign comparative test program on ‘‘Russian erosion resistant coatings for US Navy GTE compressors; 2001. < http://
+www.jdmag.wpafb.af.mil/russian%20coating.pdf >.
+[7] Borawski B, Todd JA, Singh J, Wolfe DE. The inﬂuence of ductile interlayer material on the particle erosion resistance of multilayer TiN based coatings.
+Wear 2011. http://dx.doi.org/10.1016/j.wear.2011.06.004 .
+[8] Brendel T, Heutling F, Eichmann F, Ucker M, Uihlein T. MTU solutions against erosive attack and loss of EGT margin in turbo engines-ER coat. MTU
+technical publication; 2008.
+[9] Park YW, Narayanan TSNS, Lee KY. Effect of fretting amplitude and frequency on the fretting corrosion behaviour of tin plated contacts. Surf Coat
+Technol 2006;201:2181–92.
+[10] Cortez R, Mall S, Calcaterra JR. Investigation of variable amplitude loading on fretting fatigue behavior of Ti–6Al–4V. Int J Fatigue 1999;21:709–17.
+[11] Kermanpur A, Amin HS, Ziaei-Rad S, Nourbakhshnia N, Mosaddeghfar M. Failure analysis of Ti6Al4V gas turbine compressor blades. Eng Fail Anal
+2008;15:1052–64.
+[12] Thomson. State of art report elimination of fretting. Erika Bellhouse, 000922815, MME419; 2002.
+[13] Namjoshi SA, Jain VK, Mall S. Effect of shot peening on fretting fatigue behaviour of Ti–6Al–4V. Trans ASME J Eng Mater Technol 2002;124:222–8.
+[14] Shepard M, Prevey PS, Jayaraman N. Effect of surface treatment on fretting fatigue performance of Ti–6Al–4V. In: Proceedings of 8th turbine engine
+high cycle fatigue conference, Monterey, CA; 2003.
+[15] Hager Jr CH, Sanders J, Sharma S, Voevodin AA. The use of nickel graphite composite coatings for the mitigation of gross slip fretting wear on Ti6Al4V
+interfaces. Wear 2009;267:1470–81.
+[16] Zhou ZR, Vincent L. Lubrication in fretting – a review. Wear 1999;225–229:962–7.
+[17] Sulzer Metco. Copper nickel and copper nickel indium thermal spray powders. Techn Bullet 2010:1–4.
+[18] Praxair surface technologies. Praxair and TAFA arc spray copper–nickel–indium wire-58T. Technical bulletin; 2000. p. 1–4.
+[19] Lugscheider E, Zwick J, Hertter M, Sporer D. Control of coating properties of abradable seals by on-line process diagnostics. < http://www.mtu.de/en/
+technologies/engineering_news/development/Hertter_Control_of_coating_en.pdf >.
+[20] Ma X, Mathews A. Investigation of abradable seal coating performance using scratch testing. Surf Coat Technol 2007;202:1214–20.
+[21] Azom.com. Abradable coatings increase gas turbine efﬁciency; 2011. < http://www.azom.com/article.aspx?articleid=739 >.
+[22] Sulzer Metco. Thermal spray guide; 2006.
+[23] Sporer D, Xie MDL, Refke A, Giovannetti I, Giannozzi M. Processing and properties of advanced ceramic abradable coatings. < http://
+www.asm.confex.com/data/.../asm/.../Paper_15282_manuscript_962_0.pdf >.
+[24] Hendricks RC, Chupp RE, Lattime SB. Turbomachine interface sealing. NASA/TM-2005-213633; 2005.
+[25] Mahesh RA, Jayaganthan R, Prakash S. Oxidation behavior of HVOF sprayed Ni–5Al coatings deposited on Ni- and Fe-based superalloys under cyclic
+condition. Mater Sci Eng A 2008;475:327–35.
+[26] Mahesh RA, Jayaganthan R, Prakash S. A study on hot corrosion behaviour of Ni–5Al coatings on Ni- and Fe-based superalloys in an aggressive
+environment at 900 /C176C. J Alloys Compo 2008;460:220–31.
+[27] Sulzer Metco. Nickel–5% aluminum thermal spray powders. Techn Bullet 2010:1–8.
+[28] Chandler P. Abradable seal coatings and claddings for compressor applications, FP5GRD1-2001-40124. CA Technologies limited; 2001.
+[29] http://www.gordonengland.co.uk/pmg13.htm .
+[30] Chupp RE, Hendricks RC, Lattime SB, Steinetz BM, Aksit MF. Turbomachinary clearance control; 2011. < http://koreadefence.net/data/board_notice/
+1298604178-95.pdf >.R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 367
+
+Author's personal copy
+[31] Chupp RE. Development of high temperature abradable seals for industrial gas turbines, NASA seal/secondary air system workshop, November 5–
+6. Cleveland, Ohio: Ohio Aerospace Institute; 2003.
+[32] ASTM C633 (01)-2008. Standard test method for adhesion and cohesion strength of thermal spray coatings.
+[33] Fiala P, Hajmrle K, Chilkowich AP, Shiembob L. New high temperature titanium compatible abradable seals. In: Proceedings of 22nd heat treatment
+society conference and second international surface engineering conference, Seo15-17, Indianapolis, Indiana, USA, ASM international, Materials park,
+Ohio; 2003.
+[34] Steinke T, Mauer G, Vaßen R, Stover D, Roth-Fagaraseanu D, Hancock M. Process design and monitoring for plasma sprayed abradable coatings. J
+Therm Spray Technol 2010;19(4):756–64.
+[35] Sulzer Metco. Improve efﬁciency and reduce emissions with high pressure turbine abradable coatings for industrial gas turbines. Solution ﬂash,
+SF0015.0; 2009. p. 1–8.
+[36] Ma X, Matthews A. Evaluation of abradable seal coating mechanical properties. Wear 2009;267:1501–10.
+[37] Faraoun HI, Seichepine JL, Coddet C, Aourag H, Zwick J, Hopkins N, et al. Modelling route for abradable coatings. Surf Coat Technol 2006;200:6578–82.
+[38] Koiprasat H, Dumrongrattana S, Niranatlumpong P. Thermally sprayed coating for protection of fretting wear in land based gas turbine. Wear
+2004;257:1–7.
+[39] Koutsomichalis A, Vaxevanidis N, Petropoulos G, Xatzaki E, Antoniou Mourlas A. Tribological coatings for aerospace applications and the case of WC–
+Co plasma spray coatings. Tribol Indust 2009;31(1&2):37–42.
+[40] Heimann RB, Lehmann HD. Recently patented work on thermally sprayed coatings for protection against wear and corrosion of engineered structures.
+Rec Patent Mater Sci 2008;1:41–55.
+[41] Zorawski W, Skrzypek S, Trpcevska J. Tribological properties of hypersonically sprayed carbide coatings. Facult Mech Eng Trans Belgrade
+2008;36(2):81–6.
+[42] Sahu A, Das R, Sen S, Mishra SC, Satapathy A, Ananthapadmanabhan PV, et al. Al 2O3–TiO 2wear resistant coatings: a neural computation. In:
+International conference on advanced materials and, composites (ICAMC-2007); October 24–26, 2007.
+[43] Guilemany JM, Dosta S, Nin J, Miguel JR. Study of the property of WC–Co nanostructured coatings sprayed by high velocity oxyfuel. J Therm Spray
+Technol 2005;14(3):405–13.
+[44] Ma CH. Innovations of nano-structured coatings and their industrial applications. NSF educationa program at UO; 2007. < http://www.jsums.edu/nue-
+jsu/modules/0901-Nanocoating_for_Infrastructures.pdf >.
+[45] Carlton CE, Ferrica PJ. What is behind the inverse Hall-Petch effect in nanocrystalline materials? Acta Mater 2007;55:3749–56.
+[46] Intramat nanomaterials; 2011. < http://www.inframat.com/products/S2603.htm >.
+[47] Gell M, Jordan EH, Sohn YH, Goberman D, Shaw L, Xiao TD. Development and implementation of plasma sprayed nanostructured ceramics. Surf Coat
+Technol 2001;146–147:48–54.
+[48] Erikson HK, Sikkenga SL, Brentall WD, Aurrecoechea JM, Kubarych KG. Development of rhenium containing CMSX-4 and CM 186 LC for single crystal
+blade and directionally solidiﬁed vane applications in advanced turbine engines. In: Antolowich SD, Stusrud RW, MacKay RA, Anton DL, Khan T,
+Kissinger RL, et al., editors. Superalloys. The Minerals, Metals & Materials Society; 1992. p. 297–306.
+[49] Rhys-Jones TN. Coatings for blade and vane applications in gas turbines’. Corros Sci 1989;29(6):623–46.
+[50] Nicholls JR, Stephenson DJ. High temperature coatings for gas turbines, intermetallic compounds. In: Westbrook JH, Fleischer RL, editors. Practice, vol.
+2. John Wiley and Sons; 2000. p. 489–500.
+[51] Pakluda J, Kianikova M. Damage and performance assessment of protective coatings on turbine blades. < http://www.intechopen.com/source/pdfs/
+12092/InTech-Damage_and_performance_assessment_of_protective_coatings_on_turbine_blades.pdf >.
+[52] Lai GY. High temperature corrosion and materials applications. Metals Park, Ohio, USA: ASM, The materials and information society; 2007.
+[53] Committee on coatings for high-temperature structural materials. Coatings for high temperature structural materials; trends and opportunities.
+Washington: National Academy Press; 1996 [ISBN 978-0-309-08683-7].
+[54] Eliaz N, Shemesh G, Latanision RM. Hot corrosion in gas turbine components. Eng Fail Anal 2002;9:31–43.
+[55] Coutsouradis D, Davin A, Lamberights ML. Protective coatig formulation and application techniques – cobalt-based superalloys for applications in gas
+turbines. Mater Sci Eng 1987;58:11–9.
+[56] Hancock P. Vanadic and chloride attack of superalloys. Mater Sci Technol 1987;3(4):536–44.
+[57] Meier GH. A review of advanced high temperature corrosion. Mater Sci Eng A 1986;120:1–11.
+[58] Rapp RA, Zhang YS. Hot corrosion of materials – fundamental studies. J Mater 1994;46(12):47–55.
+[59] Streiff R. Protection of materials by advanced high temperature coatings. J Phys IV 1993;3:17–41.
+[60] Roberts T. The structure and stability of high temperature intermetallic phases for application within coating systems. PhD thesis. School of applied
+sciences. UK: Cranﬁeld University; 2009
+[61] Eskner M. Mechanical behaviour of gas turbine coatings. PhD thesis. Stockholm, Sweden: Royal institute of technology; 2004 [ISBN91-7283-786-1].
+[62] Sourmail T. Coatings for gas turbines. University of Cambridge; 2003. < http://www.thomas-sourmail.org/coatings/single-page.html >.
+[63] Schütze M. Optimum coating composition in relation to oxidation and hot-corrosion resistance, after, corrosion and environmental degradation, vol.
+2. Wiley-VCH; 2000.
+[64] Fairbanks JW, Hecht RJ. The durability and performance of coatings in gas turbine and diesel engines. Mater Sci Eng 1987;88:321–30.
+[65] N’gandu-Muamba M, Streiff R. The reactive element effect (REE): a tentative classiﬁcation. J Physiq IV Colloque C9 Suppl J Physiq III 1993;3:281–90.
+[66] Evans HE, Taylor MP. Oxidation of high temperature coatings. Proc Inst Eng Part E J Aerosp Eng 2006:1–10.
+[67] US patent. Platinum modiﬁed aluminide diffusion coating and method. Patent no. 6,136,451; 2000 [24.10.00].
+[68] Das DK, Roy M, Singh V, Joshi SV. Microstructural degradation of platinum aluminide coatings on superalloy CM247 during isothermal oxidation.
+Mater Sci Technol 1999;15:1199–208.
+[69] Sivakumar R, Mordike BL. High temperature coatings for gas turbine blades: a review. Surf Coat Technol 1989;37(2):139–60.
+[70] Beonist J, Badawi KF, Malie A, Ramade C. Microstructure of platinum modiﬁed aluminide coating on Ni-based superalloy without prior platinum
+diffusion. Surf Coat Technol 2005;194:48–57.
+[71] Rajendran R, Ganeshachar MD, Jivankumar, Mohana Rao T. Condition assessment of gas turbine blades and coatings. Eng Fail Anal 2011;18:2104–10.
+[72] Pedraza F, Kennedy AD, Kopecek J, Moretto P. Investigation of the microstructure of platinum-modiﬁed aluminide coatings. Surf Coat Technol
+2006;200:4032–9.
+[73] Zagula-Yavorska M, Sieniawski J, Gancarczyk T. Some properties of platinum and palladium modiﬁed aluminide coatings deposited by CVD method
+on nickel-base superalloys. Metall Mater 2012;57(2):503–9.
+[74] Angenete J, Stiller K, Balkchinova E. Microstructural and microchemical development of simple and Pt modiﬁed aluminide diffusion coatings during
+long term oxidation at 1050 /C176C. Surf Coat Technol 2004;176:272–83.
+[75] Birks N, Meier GH, Pettit FS. High temperature oxidation of metals, 2nd ed. Cambridge; 2006.
+[76] Taylor TA, Bettridge DF. Development of alloyed and dispersion strengthened MCrAlY coating. Surf Coat Technol 1996;86–87:9–14.
+[77] Zhang YH, Knowles DM, Whiters PJ. Microstructural development of Pt-aluminide coating on CMX-4 superalloy during TMF. Surf Coat Technol
+1998;107:76–83.
+[78] Angenete J, Stiller K, Langer V. Oxidation of simple and Pt modiﬁed aluminide diffusion coatings on a Ni base superalloys-I, oxide scale microstructure.
+Oxidat Met 2003;60(1/2):47–82.
+[79] Pomeroy MJ. Identiﬁcation of hot corrosion resistant MCrAlY abased bond coating for gas turbine engine applications. Surf Coat Technol
+2005;139:272–83.368 R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369
+
+Author's personal copy
+[80] Angenete J, Stiller K. Comparison of inward and downward grown Pt modiﬁed aluminide diffusion coatings on a Ni base single crystal superalloy. Surf
+Coat Technol 2002;139:273–82.
+[81] Angenete J. Aluminide diffusion coatings for Ni based superalloys. PhD thesis. Goteborg, Sweden: Chalmers University of technology, Goteborg
+University; 2002.
+[82] Vialas N, Monceau D. Effect of Pt and Al content on the long-term high temperature oxidation behaviour and interdiffusion of Pt-modiﬁed aluminide
+coating deposited on Ni-base superalloys. Surf Coat Technol 2006;201:3846–51.
+[83] Meier GH, Pettit FS. High-temperature corrosion of alumina-forming coatings for superalloy. Surf Coat Technol 1989;39(40):1–17.
+[84] Levens C, Pint BA, Wright IG. Effect of composition on the oxidation and hot corrosion resistance of NiAl doped with precious metals. Surf Coat
+Technol 2000;133–134:15–22.
+[85] Nalin L. Degradation of environmental protection coatings for gas turbine materials. Master of philosophy thesis. School of applied science. UK:
+Cranﬁeld University; 2008.
+[86] Mevrel R. State of art on high temperature corrosion resistant coatings. Mater Sci Eng 1989;A120:13–24.
+[87] Nicholls R, Simms NJ, Chan WY, Evans HE. Smart overlay coatings-concept and practice. Surf Coat Technol 2002;149:233–44.
+[88] Donachie MJ, Donachie SJ. Superalloys. A technical guide. 2nd ed. ASM International; 2002.
+[89] Chan WY, Evans HE, Ponton CB, Nicholls JR, Simms NJ. The inﬂuence of NiAl 3on the high temperature oxidation of a plasma-sprayed overlay coating,
+microscopy of oxidation. In: Proceedings of fourth international conference on the microscopy of oxidation, Trinity Hall, Cambridge; 20–22
+September, 1999.
+[90] Strawbridge A, Evans HE, Ponton CB. Spallation of oxide scales from NiCrAlY overlay coatings. Mater Sci Forum 1997;251–254:365–72.
+[91] Pomeroy MJ. Coatings for gas turbine materials and long term stability issues. Mater Des 2005;26:223–31.
+[92] Cao X. Development of new thermal barrier coating material for gas turbines. Berichte des forschungszentrums julich. PhD thesis. ISSN 0944-2942,
+Denmark; 2004.
+[93] Paul S. Pore architecture in ceramic thermal barrier coatings. PhD thesis. UK: Cambridge University; 2007.
+[94] Tsipas SA. Thermophysical properties of plasma sprayed thermal barrier coatings. PhD thesis. UK: Cambridge University; 2005.
+[95] Rajendran R, Raja VS, Sivakumar R, Srinivasa RS. Reduction of interconnected porosity in zirconia-based thermal barrier coating. Surf Coat Technol
+1995;73:198–200.
+[96] Leyens C, Schulz’ U, Pint BA, Wright IW. Inﬂuence of EB-PVD TBC microstructure on thermal barrier coating system performance under cyclic
+oxidation conditions. < http://www.ornl.gov/~webworks/cpr/pres/103223.pdf >.
+[97] Yanar NM, Kim GM, Petit FS, Meier GH. Degradation of EB PVD YSZ thermal barrier coatings on platinum aluminide and NiCoCrAlY bond coats during
+high temperature exposure. < http://www.materials.ucsb.edu/MURI/papers/Nicepaper.PDF >.
+[98] SwadŸba L, Moskal G, Mendala B, Gancarczyk T. Characterisation of APS TBC system during isothermal oxidation at 1100 /C176C. Archiv Mater Sci Eng
+2007;28(12):757–64.
+[99] Padture N, Gell M, Jordan EH. Thermal barrier coatings for gas turbine engine applications. Science 2002;296:280–4.
+[100] Morrell P, Rickerby DS. Advantages/disadvantages of various TBC systems as perceived by the engine manufacturer. In: Paper presented an AGARD
+SMP meeting on ‘‘thermal barrier coatings’’, held in Aalborg, Denmark; 15–16 October, 1997. [Published in R-823].
+[101] Bose S, Marcin JDM. Thermal barrier coating experience on gas turbine engines at Pratt&Whitney. < http://www.ntrs.nasa.gov/archive/nasa/
+casi.ntrs.nasa.gov/19960020878_1996039559.pdf >.
+[102] Hass DD, Slifka AJ, Wadley HNG. Low thermal conductivity vapor deposited zirconia microstructures. Acta Mater 2001;49(6):973–83.
+[103] Clarke DR, Phillpot SR. Thermal barrier coating materials. Mater Today 2005:22–9.
+[104] Vaßen R, Jarligo MO, Steinke T, Mack DM, Stöver D. Overview on advanced thermal barrier coatings. Surf Coat Technol 2010;205:938–42.
+[105] Cao X. Application of rare earths in thermal barrier coating materials. J Mater Sci Technol 2007;23(1):15–35.
+[106] Cao XQ, Vassen R, Stoever D. Ceramic materials for thermal barrier coatings. J Eur Ceram Soc 2004;24:1–10.
+[107] Zhanga J, Caoa X. Double-ceramic-layer thermal barrier coatings of La 2Zr2O7/YSZ deposited by electron beam-physical vapor deposition. J Alloy
+Compd 2009;473:509–15.
+[108] Patnaik PC, Huang X, Singh J. State of the art and future trends in the development of thermal barrier coating systems. In: Innovative missile systems,
+meeting proceedings RTO-MP-AVT-135, paper 38. Neuilly-sur-Seine, France, RTO; 2006. p. 38–1, 38–20.
+[109] Chen H, Gao H, Tao S, Liu Y, Luo H. Thermophysical properties of lanthanum zirconate coating prepared by plasma spraying and the inﬂuence of post-
+annealing. J Alloy Compd 2009;486:391–9.
+[110] Winstone MR, Partige A, Brooks JW. The contribution of advanced high-temperature materials to future aero engines. J Mater Des Appl Proc Inst Eng
+Part L 2001;125:63–73.
+[111] Jang B-K, Matsubara H. Hardness and Young’s modulus of nanoporous EB-PVD YSZ coatings by nanoindentation. J Alloy Compd 2005;402:237–41.
+[112] Hass DD. Direct vapour deposition of thermal barrier coatings. PhD thesis. US: University of Virginia; 2000.
+[113] Jian G, Liu C, Lin F. Overview on the development of nanostructured thermal barrier coatings. J Mater Sci Technol 2007;23(4):449–56.
+[114] Vaßen R, Kerkhoff G, Stöver D. Development of a micromechanical life prediction model for plasma sprayed thermal barrier coatings. Mater Sci Eng
+2001;A303:100–9.
+[115] Lima RS, Marple BR. Nanostructured YSZ thermal barrier coatings engineered to counteract sintering effects. Mater Sci Eng 2008;A485:182–93.
+[116] Jordan E, Padture NP. Superior thermal barrier coatings for industrial gas turbine engines using a novel precursor plasma spray process. DOE SCIES
+project 03-01-SR107; 2006.R. Rajendran / Engineering Failure Analysis 26 (2012) 355–369 369

@@ -1,0 +1,1213 @@
+Influence of microstructural parameters on thermal cycling behavior of 
+DVC-TBC systems☆
+Giulia Pedrizzettia,*, Erica Scrinzib, Elvira Giubbolinib, Rita Bottacchiaria, Laura Pagliaa,  
+Francesco Marraa, Giovanni Pulcia
+aDepartment of Chemical Engineering, Materials, Environment, Sapienza University of Rome, INSTM Reference Laboratory for Engineering of Surface Treatments via 
+Eudossiana 18, 00184 Rome, Italy
+bNuovo Pignone Tecnologie srl, Baker Hughes, Via Felice Matteucci 2, 50127 Florence, Italy
+ARTICLE INFO
+Keywords:
+Thermal barrier coating (TBC)
+Thermal cycling
+Dense vertically-cracked (DVC)
+CoNiCrAlY
+Roughness
+Failure mechanismsABSTRACT
+This study presents a novel approach to characterizing crack distribution and bond coat roughness in Thermal 
+Barrier Coatings (TBCs) with dense vertically cracked (DVC) top coats and MCrAlY bond coats, aiming to 
+correlate microstructural features with durability and failure mechanisms. A MATLAB ®-based image analysis 
+routine was developed to extract microstructural and morphological features from BSE-SEM micrographs. A 
+novel parameter, the equivalent through-the-thickness crack density (ρ*ttc), was introduced to provide a more 
+accurate representation of crack distribution compared to conventional crack density. Additionally, standard (Ra, 
+Rsm) and advanced (Rdq, Rdr) surface descriptors were calculated directly from SEM micrographs. TBCs with 
+CoNiCrAlY bond coats were deposited on single-crystal and polycrystalline nickel-based superalloys and thermal 
+cycling resistance was investigated with furnace cycle tests (FCT) at 1150 •C and 1100 •C. FCT at 1150 •C 
+revealed that higher ρ*ttc correlated with improved thermal cycling resistance due to enhanced strain tolerance, 
+while conventional crack density showed no clear link to durability. Similarly, bond coat roughness analysis 
+demonstrated that higher surface tortuosity, quantified by Rdr, associates with extended TBC lifespan by 
+improving mechanical interlocking and stress dissipation. Additionally, a new non-destructive technique for real- 
+time damage assessment using automatic thermographic image analysis was introduced. FCT at 1100 •C 
+confirmed that coatings with higher ρ*ttc and Rdr exhibit superior resistance to delamination cracks propagation, 
+whereas lower values result in less effective strain tolerance and stress dissipation mechanisms.
+1.Introduction
+Thermal Barrier Coating (TBC) systems are widely employed to 
+protect Ni-based superalloy components from high temperature degra -
+dation phenomena in the hot sections of gas turbine engines [1,2]. TBCs 
+are advanced materials based on a multilayer system that usually con-
+sists of a metallic bond coat (BC), opportunely designed to provide 
+protection from high temperature oxidation, and a low-thermal- 
+conductivity ceramic top coat (TC), which reduces the temperature 
+experienced by the metallic underlying layers, improving their dura-
+bility [3–5]. The top coat also provides resistance against erosion and 
+foreign object damage.
+The oxidation-resistant bond coat is placed between the superalloy substrate and the top coat. It can essentially be of two types: diffusion 
+aluminides or MCrAlY overlays, where M stands for Ni, Co or a combi -
+nation of the two. Diffusion aluminide coatings are formed by exposing 
+the Ni-based superalloy substrate to a gaseous or solid Al source at high 
+temperature, by pack cementation or slurry aluminizing processes. Al 
+atoms diffuse into the substrate and react with it to form an Al-rich 
+intermetallic layer made of β-NiAl phase, which provides oxidation 
+and corrosion protection [6]. In contrast, MCrAlY coatings are formed 
+from pre-alloyed powders typically consisting of 18–22%Cr, 8–12%Al 
+and 0.2–0.5%Y [7–9], which are usually deposited onto the substrate by 
+thermal spray methods. Both aluminide coatings and MCrAlY overlays 
+are rich in aluminum, to allow the formation of a slow-growing pro-
+tective Al2O3 scale (known as thermally grown oxide, TGO). Despite 
+☆This article is part of a special issue entitled: 11RIPT published in Surface & Coatings Technology.
+*Corresponding author.
+E-mail addresses: giulia.pedrizzetti@uniroma1.it (G. Pedrizzetti), elvira.giubbolini2@bakerhughes.com (E. Giubbolini), rita.bottacchiari@uniroma1.it
+(R. Bottacchiari), laura.paglia@uniroma1.it (L. Paglia), francesco.marra@uniroma1.it (F. Marra), giovanni.pulci@uniroma1.it (G. Pulci). 
+Contents lists available at ScienceDirect
+Surface & Coatings Technology
+u{�~zkw! s{yo|kro>! ÐÐÐ1ow�o �to~1m{y2w{m k�o2��~qm{k�
+https://doi.org/10.1016/j.surfcoat.2025.131881
+Received 31 October 2024; Received in revised form 17 January 2025; Accepted 4 February 2025  Surface  & Coatings  Technology  499 (2025)  131881  
+Available  online  5 February  2025  
+0257-8972/©  2025  The Authors.  Published  by Elsevier  B.V. This is an open access  article  under  the CC BY license  ( http://creativecommons.org/licenses/by/4.0/  ). 
+
+thermal spray processes are usually more expensive than pack cemen -
+tation and slurry, they allow a precise control over coating composition 
+and microstructure, which can be easily varied according to specific 
+requirements [10]. MCrAlY coatings consist of a β-NiAl phase in a γ-Ni 
+matrix, but the introduction of additional elements provides higher 
+oxidation and corrosion properties while maintaining high ductility and 
+toughness [11]; therefore, MCrAlY are often preferred to diffusion alu-
+minides for applications that require the withstanding of thermal cycling 
+and high mechanical stresses in a highly oxidizing environment [12].
+The top coat of a TBC system is usually made of yttria-partially sta-
+bilized zirconia (YSZ or Y-PSZ), which has low thermal conductivity, 
+high chemical stability, high coefficient of thermal expansion (CTE) and 
+excellent resistance to thermal shocks, thanks to its high fracture 
+toughness [13–16]. The deposition of YSZ is typically carried out using 
+two techniques: electron beam physical vapor deposition (EB-PVD) or 
+air plasma spray (APS). Top coats obtained via EB-PVD consist of a fine 
+columnar microstructure, which provides superior tolerance of the 
+strain originating from the CTE mismatch between the metallic and the 
+ceramic layer upon thermal cycling [17,18]. APS applied top coats are 
+relatively cheaper and can be deposited at much higher rates than EB- 
+PVD, so that thicker coatings can be produced. They exhibit a lamellar 
+microstructure with higher porosity (≪5–20 %) and lower thermal 
+conductivity; however, APS top coats are generally less durable than EB- 
+PVD ones, which have superior resistance to thermomechanical fatigue 
+thanks to their strain tolerant microstructure [19–21]. Advances in APS 
+technology led to the development of a new class of top coats with a 
+dense vertically-cracked (DVC) microstructure, designed to improve 
+strain accommodation by mimicking the intercolumnar gaps of EB-PVD 
+[22–24].
+Taylor et al. [22] were the first to systematically investigate DVC 
+coatings: the formation of vertical cracks is primarily driven by the 
+presence of a temperature gradient across thickness during 
+manufacturing, with the top surface experiencing a higher temperature. 
+This gradient causes the upper splats to contract more during cooling, 
+generating in-plane stresses that relax through the formation of vertical 
+microcracks. Tensile stresses in splats from subsequent passages are 
+relieved by the propagation of pre-existing microcracks, eventually 
+forming the macroscopic vertical cracks [25]. Spray parameters signif -
+icantly influence the thermal environment and, consequently, crack 
+density. High substrate temperature and short standoff distances pro-
+mote partial remelting and strong bonding between splats, leading to 
+higher crack density [26,27]. Similarly, low gun speed increases heat 
+transfer to the substrate, enhancing crack density, whereas high powder 
+feed rates reduce it [24]. However, spray parameters also affect other 
+microstructural properties, such as porosity [28], requiring careful 
+tuning to achieve optimal DVC characteristics. DVC coatings are quali -
+fied according to the crack density parameter, defined as the ratio be-
+tween the number of cracks running perpendicular to the coating surface 
+and penetrating for at least half of the coating thickness and the total 
+horizontal length of analysis. Coatings with high vertical crack density 
+(3.5–8 cracks/mm) have been proved to provide higher in-plane 
+compliance and better thermal cycling resistance than standard porous 
+APS YSZ top coats [24,29–31].
+Failure of TBC systems subjected to thermal cycling usually occurs as 
+the result of the combination of thermomechanical fatigue and oxidation 
+phenomena. Given the complex stress evolution during thermal cycles, 
+in most cases failure is reached prior to the critical threshold of Al- 
+depletion and prior to the formation of large amounts of non- 
+protective Ni,Cr-rich oxides [32]. For loading conditions where sur-
+face temperature does not exceed 1250 •C, so that sintering and 
+monoclinic phase formation of TC are excluded, it is generally observed 
+that cracks determining the failure of the system mainly develop close to 
+the interface between top coat and bond coat. They nucleate due to CTE 
+mismatch and their growth is enhanced by the stress field induced by 
+TGO growth [33], so that failure is generally an interface-driven 
+mechanism [34,35].Together with TC microstructure, morphology and geometrical fea-
+tures of the BC also influence system durability, since they play a key 
+role in the generation of compressive and tensile stresses normal to the 
+surface plane. Several authors demonstrated that increasing the surface 
+roughness, with Ra values larger than 6 μm and often larger than 10 μm, 
+gives an interlocking effect between the BC and the TC, increasing 
+adhesion and coating performances [34,36–38]. However, quantifica -
+tion of Ra only appears to be an inadequate approach to fully describe 
+the surface morphology of the bond coat and its influence on both 
+adhesion and stress compliance, especially when considering that as-
+perities induce stress intensification and promote the formation of 
+cracks that eventually lead to failure [39,40]. Weeks et al. [41] 
+demonstrated that advanced surface parameters, such as surface slope 
+and summit density, have an effect on TBC thermomechanical lifetime, 
+suggesting their influence on top coat compliance near the interface.
+In this panorama, it is evident that accommodation of interfacial 
+strain is crucial for TBC failure, and lifetime depends on both distribu -
+tion of vertical cracks in the top coat and surface parameters of the bond 
+coat. Most of the studies on coating failure mechanisms and life pre-
+diction involve finite elements (FE) studies and analysis of stress dis-
+tribution. FE models require the evaluation of coatings' 
+thermomechanical properties, which are difficult to assess for the 
+complex and inhomogeneous microstructures obtained by thermal spray 
+processes. Moreover, they hardly account for microstructural evolution 
+along the undulating TGO interface and stress dissipation by cracking 
+[42–44], so that the development of reliable and representative models 
+is still a challenge. Failure of TBC systems involves a complex interplay 
+between microstructure, residual stresses and thermomechanical loads. 
+Given their influence on stress development, correlation between 
+different microstructural features is essential to understand failure 
+mechanisms and several recent researches are focusing on the charac -
+terization of the microstructural parameters that maximize service life of 
+coatings [42].
+This works provides a comprehensive characterization of cracks 
+distribution in YSZ DVC TC and roughness of CoNiCrAlY BC through 
+new methods for quantitative image analysis. The aim is to define novel 
+parameters that can be correlated to thermal cycle resistance and failure 
+mechanisms. First, the method for crack analysis allows the definition of 
+a novel crack parameter that is expected to be more representative of TC 
+strain tolerance properties compared with the most-used crack density. 
+Second, the innovative method for roughness analysis allows the 
+calculation of interface parameters directly from SEM micrographs after 
+TC deposition: both standard and less common roughness parameters 
+are calculated to properly describe bond coat morphology and 
+comprehensively understand the effect of morphological features on 
+local compliance and failure mechanisms. Results were validated using 
+two different sets of Ni-based superalloys (a single crystal one and a 
+polycrystalline one) as substrate materials. Eventually, a new simple 
+method for the on-line monitoring of coating damage was developed, 
+based on the analysis of thermographic images acquired by a video 
+camera. Through this method, the new parameters were related to 
+coating expected lifetime with a statistical approach and their influence 
+on failure mechanisms was evaluated.
+2.Materials and methods
+2.1. Specimen design and furnace cycle tests
+Two sets of disc-shaped specimens made of single crystal Ni-based 
+superalloys (SC from now on) and polycrystalline Ni based superalloy 
+(PC from now on) were used as substrates. Nominal composition of the 
+two superalloys, is reported in Table 1. The dimensions of the specimens 
+were 25.4 mm (1 in.) in diameter and 3 mm in thickness. The specimens 
+were designed with beveled edges to minimize the effect of stresses 
+originating at the circumferential edge [34,45].
+The BC material was a CoNiCrAlY alloy with composition, calculated G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+2 
+
+by energy dispersive X-ray spectroscopy (EDS), reported in Table 2. 
+Bond coats were thermally sprayed in two steps to create a primary bond 
+coat (inner layer) with minimized porosity and a thinner secondary 
+bond coat (outer layer) that determines the BC roughness. All the pri-
+mary bond coats were sprayed with high velocity oxygen fuel (HVOF) 
+technique, to minimize porosity and maintain minimal differences in BC 
+chemistry. Secondary bond coats were sprayed by HVOF with varied 
+spray parameters (standoff distance, spray angle, spray velocity) or APS 
+techniques, to create the different BC morphologies. All BC coated 
+samples underwent a post-deposition diffusion heat treatment at 
+1100 •C for 4 h under vacuum, prior to TC deposition, to provide all 
+samples with nominally the same β-to-γ phase ratio.
+Specimens where then coated with 8Y-PSZ APS-DVC top coat. Again, 
+spray parameters were varied to create coatings with different seg-
+mentation cracks density. An example of the produced coatings with 
+different BC morphology and DVC microstructure is provided in Fig. 1
+(a) and (b). Fig. 1(c) shows the X-ray diffraction (XRD) of a specimen 
+after deposition, confirming that it is entirely made of tetragonal 8Y-PSZ 
+with no impurities. The EDS map of as-sprayed coating is reported in 
+Fig. 2: it shows a small degree of BC oxidation; the detected Si 
+contamination probably originates from the polishing procedure.
+Six categories of TBC with different Ra and crack density were pro-
+duced for each substrate. Ra was varied in the range 8–23 μm and crack 
+density was varied in the range 1.5–6 cracks/mm. Different families 
+were named with letters from A to F for coatings deposited onto PC 
+superalloy and from G to L for coatings deposited onto SC superalloy; the 
+two substrates were treated as independent from each other during both 
+manufacturing and experimental activity.
+Thermal cycling resistance of the coatings was studied performing 
+furnace cycle tests (FCT) at 1150 •C and 1100 •C in air. FCT consisted of 
+heating to test temperature in the furnace at average rate of 110 •C/min, 
+45 min dwell time at test temperature inside the furnace and cooling 
+down to room temperature outside the furnace at average rate of 
+220 •C/min. While at the isothermal temperature, the samples undergo 
+oxidation of the bond coat and sintering of the top coat. During the dwell 
+state, the coating can be considered stress free; at the end of the cycle, 
+the samples are removed from the furnace and are cooled down to 
+induce thermal stress due to thermal gradients and CTE mismatch be-
+tween layers. The process is repeated until the failure criterium is met.
+After both types of FCT, failure of coatings occurred with the com-
+plete detachment of the TC, without any fragmentation or partial 
+spallation. To assess thermal cycling resistance as a function of TBC 
+microstructural parameters, FCT at 1150 •C were performed until 
+complete spallation, in agreement with literature works showing a 
+similar type of failure [21,41,47–49]. To investigate failure mecha -
+nisms, FCT at 1100 •C, which are less severe in terms of both thermo -
+mechanical fatigue and oxidation, were performed until 30 % of top coat 
+spallation was reached. Since partial spallation cannot be clearly iden-
+tified by visual inspection, the area fraction of damage was calculated by 
+a new procedure of image acquisition and analysis described in detail in 
+Section 2.3. Reproducibility of results was guaranteed by testing five samples per category and reporting results as average ±standard de-
+viation or reporting the entire range of values.
+Results of coatings on two substrates were considered separately 
+since high temperature cyclic oxidation resistance of specimens does not 
+only depend on coating properties, but also on the substrate character -
+istics (e.g. chemical composition and microstructure) [50].
+2.2. Characterization
+TBC microstructure, coating parameters and modifications induced 
+by FCT were evaluated with a Field Emission Gun-Scanning Electron 
+Microscope (FEG-SEM) Tescan Mira3 (Tescan, Brno, Czech Republic) 
+equipped with an Edax Octane Elect Energy Dispersive X-Ray Spec-
+troscopy (EDS) system (Edax/Ametek Inc., Berwyn, PA, USA). Edax 
+Team v.5 software was used for elementary analysis. Cross-sectional 
+observation in the as-deposited condition and after FCT tests were per-
+formed by mounting samples in epoxy resin (EpoThin 2, Buehler Ltd., 
+Lake Bluff, IL, USA) and subsequently polishing them with SiC papers 
+(P400 grit to P1200 grit) and water-based diamond suspension (up to 1 
+μm finishing).
+X-ray diffraction analysis (XRD) was performed on as coated TBC 
+systems using a Philips X'Pert diffractometer (PANalytical BV, The 
+Netherlands) operated at 40 kV and 40 mA, with CuKα1 radiation, 2θ 
+scan range 20–80•, feed step 0.02•and 2 s acquisition time.
+2.3. Image processing and analysis methods for as-sprayed 
+characterization
+Crack analysis was performed on cross-sectioned specimen by means 
+of an original routine of image processing and analysis developed in 
+MATLAB (v. 2023a, MathWorks, Natick, MA, USA). The routine was 
+adapted to the specific application from a process first described in a 
+previous work by the same group [51]. The procedure includes the 
+following steps, described in Fig. 3. 
+1.Image acquisition by SEM back-scattered electrons (BSE) and defi-
+nition of the region of interest (ROI) (Fig. 3(a));
+2. Thresholding of the obtained greyscale image to obtain a binary 
+image. This step allows the identification of cracks and porosities, 
+which turn black due to the lower compositional contrast in the BSE 
+micrograph. The ceramic layer, in turn, becomes white (Fig. 3(b));
+3. Filtering according to the aspect ratio of black areas, to differentiate 
+between cracks and porosities. Round areas, identified as porosities, 
+turn white and become part of the background, so that only cracks 
+are left in black for analysis (Fig. 3(c));
+4. Automatic identification of cracks and calculation cracks path (Fig. 3
+(d), cracks are reported in red).
+5. Filtering on cracks that develop for more than half of TC thickness 
+(only longer cracks are considered) and calculation of crack 
+parameters.
+Fig. 3(e) shows the cracks identified by the MATLAB routine super -
+imposed on the original SEM-BSE micrograph, to prove the good 
+matching. The crack density parameter (ρ) is calculated as the ratio 
+between the number of cracks (N) and the horizontal sampling length 
+(Eq. (1)): 
+ρN
+sampling lengthB (1) 
+A new parameter is also calculated, named the equivalent through- 
+the-thickness crack density (ρ*ttc). It is defined as the sum of the 
+length (L) of all cracks divided by the top coat area (Eq. (2)): 
+ρ*
+ttc⋃N
+i1Li
+TCthickness⋅1
+sampling length⋃N
+i1Li
+TopcoatareaB (2) Table 1 
+Composition of the two Ni-based superalloys employed as substrates [46].
+Ni Cr Co Ti W Al Ta Mo Hf
+SC superalloy (wt. 
+%)Bal. 10 7.5 3.5 6.0 4.2 4.8 1.5 0.2
+PC superalloy (wt. 
+%)Bal. 8.4 9.5 0.7 9.5 5.5 3.0 0.5 1.5
+Table 2 
+Composition of CoNiCrAlY alloy employed as bond coat material.
+Co Ni Cr Al Y
+wt.% Bal. 30–34 21–24 6–8 0.20 –0.50G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+3 
+
+As the name suggests, the new parameter is the crack density 
+calculated considering the crack number as the equivalent number of 
+cracks that extend through the TC thickness (given by the first fraction in 
+Eq. (2)). This new parameter contains information about crack lengths 
+and how they develop toward the BC, therefore it is expected to be more 
+representative of the strain tolerance of the system than the most used 
+crack density.
+Surface roughness measurements were also performed on samples 
+cross-sections by means of a second original image analysis routine 
+implemented in MATLAB. The routine allows the identification of the 
+TC/BC interface profile directly from SEM-BSE micrographs (after TC 
+deposition). Resolution of SEM micrographs was in the range 0.5–0.8 
+μm/pixel. The image analysis procedure was validated comparing the 
+results on reference samples with those obtained by profilometer. 
+Acceptable agreement (defined as error D5 %) was obtained with results 
+provided by a 3-D optical non-contact profilometer with 0.5 μm reso-
+lution. The procedure for the interface profile extraction and roughness 
+calculation is described in the steps below and visually represented in 
+Fig. 4: 
+1.Acquisition of SEM-BSE micrograph and definition of the ROI con-
+taining BC/TC interface (Fig. 4(a));
+2. Application of a 3 ×3 median filter assuming constant continuation 
+at borders, to remove spike noise and enhance contrast between TC 
+and BC (Fig. 4(b));
+3.Thresholding of the grayscale micrograph and binarization to iden-
+tify the ceramic TC, which turns white, and the metallic bond coat, 
+which turns black (Fig. 4(c)). In this step, black areas (mainly cracks 
+and porosities) are present in the white TC and white impurities can 
+appear in the black BC and the next cleaning process is required.
+4. Automatic labeling of black areas in the TC layer and white areas in 
+the BC layer. These labeled areas are then converted to the color of the surrounding layer to effectively differentiate between TC and BC 
+(Fig. 4(d));
+5. Automatic identification of the BC/TC interface as a discontinuity in 
+the color gradient (Fig. 4(e));
+6.Extraction of the interface profile (Fig. 4(f)). Calculation of rough -
+ness profile and roughness parameters according to ISO 21920- 
+2:2021 [52].
+The Ra parameter was calculated for each investigated family of 
+samples. However, Ra only gives information on the average deviation 
+of a profile from the mean line, and often results in measures that do not 
+describe the actual surface morphology in terms of profile development, 
+slope or spacing between peaks. For this reason, this study couples Ra 
+analysis with the calculation of advanced surface descriptors, as dis-
+cussed below.
+The mean width of the profile element, Rsm, is defined as the 
+arithmetic mean value of the length X of profile elements (peaks/val -
+leys) along the sampling length (Eq. (3)): 
+Rsm1
+m̂m
+i1XiC (3) 
+where m is the total number of profile elements. Rsm is a spacing 
+parameter and can be considered representative of the mean spacing 
+between peaks.
+The root mean square slope, Rdq, is calculated as the root mean 
+square of the local slope dz./dx along the sampling length (Eq. (4)): 
+Rdq⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪
+1
+n 1̂n
+i2(zi zi 1
+Δx)2̅
+C (4) 
+where n represents the number of data points in the x direction. Rdq 
+provides a numerical representation of surface steepness.
+Fig. 1.Example of TBC architectures with (a) low crack density, (b) high crack density and (c) XRD spectrum of a sample after TBC deposition.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+4 
+
+Eventually, the roughness ratio Rdr parameter was calculated as (Eq. 
+(5)): 
+Rdr1 Lprojected
+LC (5) 
+where L is the actual length of the profile (i.e. the developed length) and 
+Lprojected is the projected length. To the authors' knowledge, this 
+parameter was never investigated before for the description of BC 
+morphology and gives important information about the tortuosity of the 
+profile. Indeed, being comprised between 0 and 1, it can give an intuitive 
+understanding of data and provide a quantitative and intuitive rela-
+tionship between BC morphology and TBC resistance.
+For both crack analysis and roughness analysis, a total of 75 mm of 
+interface were studied for each sample, divided in 41 sampling lengths.
+2.4. Method for the online monitoring of coating spallation
+All samples tested in this study exhibited failure by complete spall-
+ation of the TC layer near the BC/TC interface, as shown in Fig. 5for one 
+representative sample.
+Nonetheless, TC detachment occurs through a progressive lifting 
+(without fragmentation nor spalling off) that can be visually identified 
+by the nucleation and growth of dark regions during the cooling phase of 
+samples. Indeed, partially detached regions of the coating, which are 
+thin and not in contact with the underlying layers, cool significantly 
+faster than undamaged areas and appear darker from visual inspection. 
+As proposed by Jonnalagadda et al. [53], the progressive damage can be 
+monitored by video-recording samples during the cooling phase and by comparing the damaged area of the coating (manually identified) with 
+the total coating area in terms of pixels. In this study, the authors pro-
+pose an automatic and operator-independent method for the estimation 
+of the damaged area based on the following image acquisition and 
+analysis procedure.
+A commercial-grade camera was placed outside of the furnace exit, 
+perpendicularly to the surface of samples exiting the furnace for cooling. 
+After 10 s of cooling, a photograph is acquired (resolution 3840 ×2160 
+pixels). The damage estimation procedure is based on the following 
+steps: 
+1. Isolation of the desired sample from the picture acquired during the 
+cooling phase (Fig. 6(a));
+2. Definition of the ROI comprising the sample only (Fig. 6(b));
+3. Remodeling of the pixel colors according to a cosine correction 
+transform, conversion in the grayscale and normalization (Fig. 6(c));
+4. Thresholding, to determine damaged area fraction (Fig. 6(d)).
+Fig. 6(e) shows an example of the progression of damage as it appears 
+by visual inspection of the pictures acquired during cooling and the 
+progression of the calculated damaged of area fraction until complete 
+failure is reached.
+Calibration and validation of the thresholding procedure was per-
+formed comparing the results obtained by the image analysis routine 
+with the damage calculated from SEM cross-sections micrographs. Good 
+agreement was obtained, with error ≪1 %, as shown in Fig. 7.
+Fig. 2.EDS map of as-sprayed coating.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+5 
+
+3.Results and discussion
+3.1. As-sprayed samples
+All coatings exhibited a DVC top coat microstructure, with porosity 
+D6 % and average top coat thickness of 700 μm ±50 μm. Vertical crack 
+density (ρ) and the new equivalent through-the-thickness crack density 
+parameter (ρ*ttc) were calculated and summarized in Fig. 8. It can be 
+noted that higher ρ does not necessarily correspond to higher ρ*ttc and 
+TC with comparable crack density can have very different ρ*ttc (e.g. 
+sample SC_H and SC_K). Indeed, the standard crack density parameter is 
+calculated considering all cracks that extend for more than half of 
+coating thickness [25], but it does not account for actual crack length. 
+Many studies on numerical simulation demonstrated that the stresses 
+that arise from thermal cycling are not only dependent on vertical crack 
+density, but also on the length of vertical cracks [54,55]. Therefore, a 
+parameter that also accounts for crack length can be expected to provide 
+a more representative description of TBC lifetime.
+All as-sprayed BCs exhibited thickness comprised between 240 μm 
+and 330 μm. An example of the different BC surface morphologies 
+produced is shown in Fig. 9, with progressively rougher interfacial 
+profile from (a) to (c). A summary of the calculated roughness param -
+eters is reported in Table 3. Despite the different BC morphology, initial 
+BC composition and microstructures exhibit comparable features in 
+terms of grain size and β-to-γ phase ratio (as demonstrated by the bulk 
+micrographs in Fig. 9(d), (e), (f), which belong to the coatings reported 
+in Fig. 9(a), (b), (c), respectively). A small variability in terms of BC 
+porosity is recorded, with values comprised between 3 % and 9 %. This 
+was expected due to the combination of thermal spray techniques and 
+parameters used to create the different morphologies. To exclude any 
+influence of thickness and porosity on TBC thermal cycling resistance, 
+the relation between these parameters and coating lifetime was also 
+investigated.
+3.2. FCT at 1150 •C
+TBC resistance in FCT at 1150 •C (expressed as number of cycles 
+before failure) against standard TC and BC microstructural parameters is 
+reported in Fig. 10. The different categories of coatings show some 
+variability in terms of thickness and porosity of TC and BC: in general, 
+lower TC thickness results in higher adhesion with the underlying layers 
+and better strain tolerance [56,57], but a thicker TC can provide better 
+thermal insulation [58]; thicker BC can provide a better reservoir of 
+β-NiAl phase, with associated better oxidation resistance, but increasing 
+its thickness negatively might affect adhesion [56]. Moreover, 
+manufacturing of TC with different thickness can also have an influence 
+in vertical crack density, but no direct relation between these two pa-
+rameters was found in the present activity (as presented in S.1). Simi-
+larly, the degree of porosity in the TC is also expected to influence 
+coating resistance, since it influences both mechanical (e.g., elastic 
+modulus and stress at failure) and physical properties (e.g. thermal 
+conductivity) [59]. Higher porosity can increase strain tolerance of 
+coatings, but in can also induce stress concentration which is likely to 
+cause crack initiation within the TC [39,60]; nonetheless, porosity of the 
+manufacture coatings can be considered low compared to standard 
+porous APS ones (which is usually between 5 and 15 % [61–63]) and all 
+samples exhibited failure at the TC/BC interface. Despite the variability 
+in the above microstructural parameters, it is difficult to define a cor-
+respondence with cyclic oxidation resistance and no obvious correlation 
+with TBC lifetime is observed in both cases of SC and PC substrates.
+The type of failure reported in Fig. 5demonstrates that the mecha -
+nisms leading to TC spallation take place near the BC/TC interface. It 
+indicates that failure is an interface-driven mechanism, occurring as a 
+result of interfacial stresses arising from both oxidation (i.e. TGO growth 
+and thickening) and thermomechanical fatigue due to thermal cycling 
+[48]. Distribution of vertical cracks in the TC and interfacial 
+Fig. 3.Visual representation of the crack analysis routine steps: (a) selection of 
+the ROI in the original SEM-BSE microhgraph; (b) micrograph made binary to 
+identify cracks and porosities from the ceramic TC; (c) filtering on aspect ratio, 
+to isolate and identify cracks; (d) identification of cracks and their paths, re-
+ported in red; (e) cracks identified by the MATLAB routine superimposed on the 
+original SEM-BSE micrograph. (For interpretation of the references to color in 
+this figure legend, the reader is referred to the web version of this article.)G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+6 
+
+morphology plays a key role in the growth rate of interfacial cracks, 
+since they affect stress distribution [64]. Therefore, it is important to 
+determine the set of microstructural parameters that can be effective in 
+describing the strain tolerance of the system.
+The plot of TBC lifetime as a function of ρ is shown in Fig. 11(a). 
+Results confirm that coating having crack density higher than 3 cracks/ 
+mm demonstrate improved FCT behavior, in agreement with literature 
+data [25,31,65]. Nonetheless, an obvious trend of increased lifetime for 
+increasing crack density is not observed and coatings with a marked 
+difference in the cycles completed before failure do not exhibit a sig-
+nificant difference in the ρ parameter. This can be explained since failure 
+of TBC occurs through the formation of horizontal cracks near the BC/ 
+TC interface. The development of such delamination cracks depends on 
+the stress level and distribution, which is strongly affected by TC 
+microstructure and vertical crack geometry. In some cases, regions with 
+nearly no vertical cracks can be present near BC/TC interface even when 
+ρ is high, creating a zone with higher density and higher Young's 
+Modulus. Here, the cracks originating from thermal cycling and oxide 
+thickening can grow faster [25,66], leading to accelerated failure. 
+Therefore, not only the crack density but also the crack geometry can 
+influence the capability of decreasing residual stresses, thus reducing the growth rate of interfacial cracks. The influence of vertical cracking in the 
+coating behavior can therefore be better described considering both the 
+crack number and the crack lengths by means of the equivalent through- 
+the-thickness crack density. Fig. 11(b) shows the TBC resistance as a 
+function of ρ*ttc: an almost linear correlation is observed for coatings 
+deposited on both PC and SC substrates. To demonstrate such trend, 
+experimental data about cycles to failure as a function of ρ*ttc were fitted 
+according to the ordinary least squares (OLS) method. The linear fitting 
+equation and the correlation coefficient (Rcorr) for both substrates are 
+reported in Table 4. The high value of Rcorr, F0.9 for both substrates, 
+indicates good fitting. This result demonstrates that the only crack 
+density is not sufficient to describe how vertical cracking affects coating 
+behavior when subjected to FCT, and a new parameter considering crack 
+geometry is required.
+Fig. 11(c) and (d) provides a visual representation of the difference 
+between ρ and ρ*ttc in describing TC microstructure. The two coatings in 
+the micrographs have similar ρ (3.07 mm 1 and 3.29 mm 1, respec -
+tively) but very different ρ*ttc (1.15 mm 1 and 2.81 mm 1): from visual 
+inspection, it is clear that the TC in Fig. 11(c) is characterized by rela-
+tively shorter cracks and large regions with higher density can be 
+identified close to the TC/BC interface; conversely, Fig. 11(d) shows a 
+coating with branched cracks that extend for almost the entire coating 
+thickness. Remarkable difference is also observed in the number of cy-
+cles completed before failure, confirming the microstructure depen -
+dance of TBC thermal cycling resistance and its better representation by 
+ρ*ttc.
+TBC resistance to thermal cycling and oxidation does not depend on 
+TC microstructure only, since BC morphology is also known to strongly 
+influence stress development near the interface. The number of cycles 
+before failure plotted against roughness parameters is reported in 
+Fig. 12. Fig. 12(a) shows that coating lifespan strongly reduces for 
+increasing values of Ra. It should be pointed out that all samples in this 
+study are manufactured to have Ra higher than the threshold limit to 
+guarantee interlocking and increased adhesion between TC and BC 
+(reported to be around 6–10 μm [34,37,67]). However, excessive height 
+of surface asperities (both peaks and valleys) can generate stress con-
+centration that potentially leads to accelerated failure [68,69]. Ra pro-
+vides information about the mean height of asperities, but it does not 
+Fig. 4.Visual representation of the roughness analysis routine steps: (a) selection of the ROI comprising TC/BC interface in the original SEM-BSE micrograph; (b) 
+application of the median filter remove noise and enhance contrast between TC and BC; (c) binarization of the micrographs to identify BC and TC layers; (d) cleaning 
+of impurities from each layer; (e) identification of the BC/TC interface; (f) extracted interface profile.
+Fig. 5.Example of the typical failure exhibited by all the samples tested in 
+the study.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+7 
+
+give any information on the distribution and shape of peaks and valleys. 
+In Fig. 12(b) and (c), TBC cycles to failure are plotted against Rsm and 
+Rdq parameters. They demonstrate that increased lifespan is achieved 
+for coatings with low Rsm (i.e. low spacing between peaks) and high 
+surface slope. This suggests that a functional BC morphology should 
+have a high number of well-defined surface summits, whereas rolling 
+and smooth dune-like peaks are not thermomechanically relevant for 
+stress dissipation and adhesion.
+A more intuitive understanding of surface morphology data can be 
+represented by plotting coating lifespan as a function of Rdr. Fig. 12(d) 
+shows that increased TBC resistance associates with higher Rdr, which 
+means higher “tortuosity ” of the interfacial profile. In contrast to the 
+other roughness parameters, which have theoretical maximum equal to 
+infinity, Rdr can range between 0 and 1.
+Displaying the profile data in terms of Rdr can be useful for giving an 
+intuitive idea of surface morphology: Rdr close to 0 represent an almost 
+flat surface profile, as shown in Fig. 13(a), whereas Rdr approaching 1 
+associates with a profile characterized by a high frequency of well- 
+defined protrusions (Fig. 13(b)). These protrusions are capable of 
+providing mechanical interlocking and influencing the stress state at the 
+interface: Weeks et al. [41] reported that relatively large flat areas at the 
+TC/BC interface promote the formation of horizontal cracks between 
+roughness peaks, since isolated and smooth surface asperities induce relatively large stress intensity factors for cracks developing along TC 
+splats.
+This is particularly true when considering the modification of the 
+stress state at the interface due to the TGO thickening with increasing 
+number of FCT cycles. It was demonstrated that a TBC system without 
+TGO shows a compressive stress state at valleys and a tensile stress field 
+above peaks in the out-of-plane direction (perpendicular to the BC sur-
+face) [34,35]. This interfacial stress state originates from CTE mismatch 
+between TC and BC, since BC exhibits a greater thermal contraction than 
+TC during the cooling phase of thermal cycles. Conversely, the TGO has 
+lower CTE than the TC and when it starts to grow, the stress state at 
+valleys turns from compressive to tensile (since the TC contracts more 
+than TGO) and compression develops at peaks [34,44,70,71]. Intensity 
+of such stress state is expected to increase with progression of thermal 
+cycles due to TGO thickening, and having higher stresses close to the 
+interface gives higher probability of crack nucleation. The formation of 
+small horizontal delamination cracks can release a certain level of stress 
+parallel to crack surface, but at the same time stress concentration at 
+crack tip may result in high driving force for crack growth and eventual 
+spallation.
+In this panorama, BC morphology plays a key role in crack propa -
+gation behavior: a horizontal crack above the valley propagates under 
+tensile stresses, with tensile fracture mode; as the crack approaches the 
+Fig. 6.Main steps of the non-destructive damage estimation procedure: (a) unprocessed picture of the sample during the cooling phase; (b) definition of the ROI to 
+isolate the sample; (c) color processing and normalization; (d) thresholding to determine the damaged area fraction; (e) progression of damage by visual inspection 
+and calculated damaged area fraction.
+Fig. 7.Calibration and validation of the thresholding procedure: (a) definition of the cross-section for results comparison; (b) percentage of linear detachment 
+determined by the image analysis routine; (c) percentage of linear detachment determined by analysis of the SEM micrograph.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+8 
+
+peak it enters a compressive region that decreases the energy for crack 
+advancement, which is minimized when the crack tip is above the peak 
+(in other words, when the crack tip is above the peak compressive 
+stresses are maximized and crack propagation is hindered). If the crack 
+overcomes the compressive region, it will continue to extend [44]. 
+Therefore, a highly tortuous BC interface with high density of neigh -
+boring peaks can hamper the propagation of horizontal cracks, resulting 
+in lower probability of reaching the critical crack length for spallation. 
+Moreover, the presence of a high number of steep peaks can also in-
+crease the tortuosity of crack path and the fracture toughness near the 
+interface [9]. Nonetheless, the above considerations need to be inter-
+preted in light of the whole characteristics of the roughness profile: as 
+demonstrated in Fig. 12(a), excessive roughness (in terms of height of 
+peaks and valleys) associates with higher stress intensity factors [37], 
+which can generate strong out-of-plane stresses that promote crack 
+opening and accelerated failure [35,68,69].
+It is worth mentioning that the simultaneous beneficial effects of TC 
+cracking and BC tortuosity should not be considered as separated. 
+Interaction between TC vertical cracks and BC morphology affects 
+coating resistance through two factors: (i) impact on the interfacial 
+stress state magnitude; (ii) interaction between vertical TC cracks and 
+horizontal delamination cracks near interface. The tip of a vertical crack 
+that extends toward the BC can intensify the stress field at the interface 
+[44]: if the vertical crack is located above a roughness peak, out-of-plane compressive stresses are intensified and propagation of horizontal 
+cracks can be further slowed down. For this mechanism to be effective, it 
+is important that TC vertical cracks are sufficiently long to reach the 
+proximity of BC/TC interface and that BC has enough well-defined 
+peaks: once a vertical crack is close to the interface, its propagation 
+toward peaks (where compressive stress intensification occurs) is more 
+likely to happen compared to its propagation toward a valley, since 
+interfacial in-plane tensile stresses necessary for vertical crack propa -
+gation develop at summits [44]. In addition, several numerical studies 
+[30,65,72–74] demonstrated that when spacing between vertical cracks 
+is small and they are sufficiently long (i.e. high ρ*ttc), propagation of 
+horizontal crack near interface can be effectively slowed down by the 
+interaction with the many vertical cracks, resulting in retarded time to 
+delamination and higher TBC lifespan. Wei et al. [72] demonstrated that 
+vertical cracks that do not extend close to the interface can hardly affect 
+the stress magnitude near the BC/TC interface, further explaining why 
+ρ*ttc better correlates with TBC resistance than ρ, which does not ac-
+count for crack length.
+Pictures of coatings after failure, defined as the complete spallation 
+of the TC, are reported in Fig. 14. Fig. 14(a) and (b) shows BC and TC, 
+respectively, of sample PC_B, characterized by low ρ*ttc and low Rdr, 
+that failed after 130 cycles of FCT. Fig. 14(c) and (d) shows BC and TC of 
+sample PC_E, which has high ρ*ttc and high Rdr, and failed at cycle 183. 
+In both cases, failure occurred at the TC/BC interface. TC fragments can 
+be observed on the BC side, whereas nearly no traces of BC or TGO are 
+present at the TC fracture surface. This failure pattern is similar in all 
+tested samples, irrespective of the substrate material and the micro -
+structural parameters, and is reported to be typical of TBC systems tested 
+in the temperature region in which TC material is still stable [25]. 
+Failure of the coating is caused by the simultaneous effect of TGO 
+growth and thermomechanical stresses from thermal cycles, which 
+cause the nucleation and growth of large horizontal delamination 
+cracks. It can also be observed that the network of vertical cracks is still 
+present in the failed TCs, but high temperature exposure seems to have 
+densified the coatings. However, densification is very small and analysis 
+after FCT demonstrated that porosity reduction was lower than 1.5 % for 
+all coating. The highest sintering was observed for coatings character -
+ized by the lower ρ*ttc, as in sample PC_B (Fig. 14(a)). This result agrees 
+with what reported by Rajabi et al. [75], who showed that TBCs with a 
+higher degree of vertical cracking and enhanced FCT lifetime also 
+exhibit higher resistance to sintering.
+In both coatings, Al depletion also causes the formation of spinels 
+and non-protective mixed oxides, whose composition is revealed by the 
+EDS map in Fig. 15. Delamination cracks also penetrate the TGO, 
+propagating though the fragile mixed oxides, but the main crack path 
+responsible for failure runs within the TC close to the interface.
+3.3. FCT at 1150 •C - developing of damaged area
+Results presented above demonstrate that microstructural charac -
+teristics strongly influence TBCs expected lifetime when subjected to 
+FCT. However, observation of the coatings after complete TC spallation 
+does not provide any information on how microstructure influences the 
+failure mechanism, since all coatings exhibited the typical delamination 
+pattern of systems cycled at relatively high temperature. To uncover the 
+differences in failure mechanisms, the development of damage was 
+monitored using the non-destructive method described in Section 2.3, 
+which involves the quantification of TC detachment through the analysis 
+of images acquired during the cooling phase of samples. Experimental 
+data were recorded every 5 cycles and numerically interpolated with a 
+simple linear interpolation method to obtain the curves in Fig. 16(a) and 
+(b), which show the development of damaged area as a function of FCT 
+cycles. Focusing Fig. 16(a), the blue dashed curves plot the damage 
+progression for each sample of family SC_H, which are representative of 
+a family with low ρ*ttc and low Rdr. Similarly, red solid lines represent 
+each sample of family SC_L, with high ρ*ttc and high Rdr. It can be noted 
+Fig. 8.Vertical crack density (ρ) and equivalent through-the-thickness crack 
+density (ρ*ttc) calculated for coatings deposited on PC substrate (a) and SC 
+substrate (b).G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+9 
+
+that the development of damage differs significantly between the two 
+families. Samples with low ρ*ttc and low Rdr exhibit lower cycles to 
+failure and damage proceeds relatively slowly and progressively, with 
+detachment starting at the beveled edge (where additional tensile 
+stresses are present) and advancing by lifting the TC on one side, simi-
+larly to the edge spallation observed in [53] for porous TCs. Conversely, 
+samples with high ρ*ttc and high Rdr demonstrate higher thermal cycling 
+resistance and failure occurs more abruptly: signs of partial detachment 
+are only detectable shortly before spallation, damage quickly develops 
+radially and its progression to complete detachment of the top coat 
+occurs within very few cycles. The same considerations can be done 
+observing Fig. 16(b), which shows families PC_B in dashed blue line and 
+PC_E in red solid line. Data of samples with low ρ*ttc and low Rdr are 
+characterized by some scatter, despite their belonging to the same 
+family; however, the trend of damaged area with progressive cycles is 
+consistent for all samples and for both SC and PC substrates.
+Data on the damaged area as a function of FCT cycles can also be 
+interpreted statistically to create the design curves reported in Fig. 16(c) 
+and (d). The central dash-stich curve represents the mean lifespan of the 
+sample family, characterized by specific microstructural characteristics, and the colored area extends plus or minus one standard deviation (σ) to 
+predict the expected damage at given number of FCT cycles and the 
+related statistical uncertainty. Once the microstructural features are 
+selected and the failure criterion is determined, the presented experi -
+mental curves can be useful for TBCs design since they give an idea of the 
+expected lifetime within a certain confidence interval. In the case of 
+coatings with low ρ*ttc and low Rdr, the large scatter of data between 
+samples belonging to the same family results in higher standard devia -
+tion, but the progressive characteristics of failure make it easy to define 
+a failure criterion in terms of percentage of damaged area; conversely, 
+spallation of coatings with high ρ*ttc and high Rdr is more difficult to 
+control due to the brutal aspect of failure, but the extremely low stan-
+dard deviation suggests high reliability of the expected lifetime data.
+3.4. FCT test at 1100 •C – investigation of failure mechanism
+Given the different progression of damaged area observed in FCT at 
+1150 •C, the influence of microstructural parameters on failure mech -
+anism was investigated performing FCT at 1100 •C: less severe testing, 
+with slower oxidation kinetics and higher expected cycles to failure, 
+allows a more precise monitoring over damage evolution. To study the 
+fracture mechanism in terms of crack initiation, propagation and coa-
+lescence, failure criterion was set to 30 % of TC spallation [50,76,77].
+To confirm the effect of microstructural parameters on TBC resis-
+tance, test at 1100 •C were performed on selected representative spec-
+imens, with five samples per family. Results in Fig. 17shows coating 
+lifespan as a function of ρ*ttc (Fig. 17(a)) and Rdr (Fig. 17(b)), con-
+firming the same trend observed for FCT at 1150 •C (to compare with 
+Figs. 11(b) and 12(d), respectively: the higher ρ*ttc and Rdr parameters, 
+the higher the number of cycles to failure).
+Fig. 18shows overall cross section micrographs of TBCs deposited on 
+SC superalloy after thermal cycling. Fig. 18(a) depicts failure of the 
+coating characterized by low ρ*ttc and low Rdr, which failed at cycle 
+390, whereas Fig. 18(b) shows the coating with high ρ*ttc and high Rdr, 
+which failed at cycle 550. In both cases, a large area of the TC has 
+spalled, in agreement with the 30 % failure criterion and damage occurs 
+Fig. 9.Example of the different BC interface morphologies manufactured (a, b, c) and micrographs showing that all coatings share the same microstructure in terms 
+of grain size and γ-to-β phase ratio (d, e, f).
+Table 3 
+Roughness parameters of BC/TC interface.
+Coating ID Ra (μm) Rsm (μm) Rdq Rdr
+PC_A 18.16 ±0.36 361 ±21 61.90 ±0.62 0.275 ±0.008
+PC_B 15.50 ±0.30 297 ±19 62.50 ±0.71 0.296 ±0.008
+PC_C 13.74 ±0.36 227 ±16 62.80 ±0.69 0.324 ±0.004
+PC_D 12.29 ±0.39 253 ±14 65.75 ±0.78 0.336 ±0.005
+PC_E 11.25 ±0.29 157 ±18 67.83 ±0.69 0.356 ±0.006
+PC_F 10.96 ±0.34 161 ±14 75.84 ±0.80 0.370 ±0.009
+SC_G 22.74 ±0.41 301 ±16 56.81 ±0.96 0.276 ±0.005
+SC_H 15.86 ±0.29 294 ±15 64.51 ±0.74 0.296 ±0.007
+SC_I 13.09 ±0.29 211 ±18 68.81 ±0.81 0.319 ±0.004
+SC_J 10.25 ±0.31 181 ±12 74.50 ±0.89 0.347 ±0.007
+SC_K 11.04 ±0.30 177 ±14 77.74 ±0.75 0.371 ±0.008
+SC_L 10.10 ±0.36 168 ±11 78.44 ±0.76 0.380 ±0.006G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+10 
+
+within the TC near BC/TC interface. This failure pattern is similar to the 
+one observed after thermal cycling at 1150 •C, confirming that damage 
+of the coating is caused by the combined effect of thermomechanical 
+fatigue and oxide growth. For both coatings, failure cracks develop parallel to the BC/TC interface and they mainly develop within the 
+ceramic. TC fragments can be observed at the BC surface, whereas nearly 
+no TGO remains attached to the ceramic, in agreement with what 
+observed after FCT at 1150 •C. In some regions, cracks in the ceramic 
+Fig. 10.Lifetime of TBC coatings in furnace cycle tests at 1150 •C, expressed as number of cycles before failure, as a function of top coat thickness (a), bond coat 
+thickness (b), top coat porosity (c) and bond coat porosity (d).
+Fig. 11.Lifetime of TBC coatings in FCT at 1150 •C, expressed as number of cycles before failure, as a function of ρ (a) and ρ*ttc (b). (c) and (d) show an example of 
+coatings with similar ρ, but very different ρ*ttc and resistance before failure.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+11 
+
+can propagate through the TGO, but shortly after they kink in the 
+ceramic again. This can be ascribed by the formation of mixed oxides, 
+which are of the same nature as those observed after FCT at 1150 •C, as a 
+consequence of Al depletion below the interface: being fragile and non- 
+protective, mixed oxides are known to have a deteriorative effect on the 
+interface integrity; moreover, their higher growth rate induces high 
+magnitude stresses and creates preferential paths for accelerated crack 
+propagation [78].Despite the similarities described above, the two coatings exhibit a 
+very different development of the horizontal crack that determines 
+failure. Fig. 18(a) shows that TC spallation occurs through the propa -
+gation of a single crack that nucleates at the coating edge and increases 
+in length and width with progressive cycles. The horizontal crack tip can 
+be easily identified and BC and TC are still adherent beyond it. 
+Conversely, a network of horizontal microcracks is present at the BC/TC 
+interface of the coating in Fig. 18(b). Delamination only occurs after 
+growth and coalescence of such small cracks; horizontal crack width is 
+considerably lower than the case of coatings with low ρ*ttc and low Rdr 
+and a proper crack advancement front cannot be recognized.
+The segmentation crack microstructure is preserved after failure and 
+longer evenly spaced vertical cracks can still be observed in the coating 
+with initial higher ρ*ttc. It was sometimes reported [30,79] that the 
+presence of cracks extending through the thickness could represent a 
+preferential path for oxygen penetration during high temperature Table 4 
+Fitting equation and correlation coefficient (Rcorr) for the OLS fitting of exper -
+imental data about cycles to failure as a function of ρ*ttc.
+Linear fitting equation Rcorr
+SC y 50.5x 78.6 0.91
+PC y 44.4x 64.9 0.99
+Fig. 12.Lifetime of TBC coatings in FCT at 1150 •C, expressed as number of cycles before failure, as a function of Ra (a), Rdr (b), Rsm (c) and Rdq (d).
+Fig. 13.Example of BC morphologies characterized by low Rdr (0.296) (a) and high Rdr (0.371) (b). Red arrow in (b) point on the well-defined surface summits. (For 
+interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.)G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+12 
+
+exposure, leading to accelerated oxidation at crack tip and negative 
+effects on high temperature performances. However, faster oxide growth 
+below segmentation cracks was not observed in this study.
+Higher magnification of the TC/BC interfaces is presented in Fig. 19. 
+Fig. 19(a) shows the crack advancement front of the coating with low 
+ρ*ttc and low Rdr. Before the crack tip the coating is damaged and TC and 
+BC are separated, whereas beyond the crack tip no cracks are detected 
+and the TGO is still adherent to the TC. Given the lower lifespan, the 
+microstructure-related strain tolerance seems to be less effective and 
+stresses in the ceramic layer are dissipated through the propagation of 
+the delamination crack. Fig. 19(b), in turn, shows BC/TC interface of the 
+coating with high ρ*ttc and high Rdr, characterized by a network of branching microcracks and ceramic fragmentation. No region where the 
+layers are still perfectly adherent is present, but most of the cracks 
+extend below the critical size for linkage. Interfacial stress dissipation 
+seems to occur with the nucleation of these smaller cracks in the ceramic 
+and delamination only takes place after coalescence of the microcrack 
+network, resulting in higher thermal cycling resistance.
+It should be pointed out that coatings with higher thermal cycling 
+resistance are characterized by a more severe oxidation state that plays a 
+role in the failure mechanisms. Indeed, thickness of the TGO layer 
+strongly depends on exposure time and higher interfacial stresses 
+develop with increasing thermal cycles. The micro-cracking mecha -
+nisms, therefore, can also be an oxidation-driven mechanism. 
+Fig. 14.SEM-BSE cross-sectional micrograph of samples after failure in FCT at 1150 •C: bond coat (a) and top coat (b) of a sample belonging to PC_B, which failed 
+cycle 130; bond coat (c) and top coat (d) of a sample belonging to PC_E family, which failed at cycle 183.
+Fig. 15.EDS map showing composition of a typical non-protective mixed oxide that forms as a consequence of high temperature exposure and Al depletion.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+13 
+
+Nonetheless, this further confirms that microstructural characteristics of 
+higher ρ*ttc and Rdr provide increased strain tolerance and higher 
+thermal cycling resistance, so that failure only occurs after the critical 
+thickness of TGO is reached.
+The observed failure mechanisms can also explain the different progression of damaged area in FCT at 1150 •C discussed in Section 3.3
+(Fig. 16): the slow and progressive delamination observed for samples 
+with low ρ*ttc and low Rdr associates with the advancement of the single 
+long horizontal crack; conversely, in the case of samples with high ρ*ttc 
+and high Rdr, the formation of microcracks cannot be observed by the 
+Fig. 16.Curves of damages areas (a, b) and statistical interpretation of experimental data as a function of thermal cycles at 1150 •C for two families of TBCs 
+deposited on SC base superalloy (a, c) and PC base superalloy (b, d). Blue dashed lines represent samples with low ρ*ttc and low Rdr (SC_H in (a, c) and PC_B in (b, d)), 
+red solid lines represent samples with high ρ*ttc and high Rdr (SC_L in (a, c) and PC_E in (b, d)). (For interpretation of the references to color in this figure legend, the 
+reader is referred to the web version of this article.)
+Fig. 17.Lifetime of TBC coatings in FCT at 1100 •C, expressed as number of cycles before failure, as a function of ρ*ttc (a) and Rdr (b).G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+14 
+
+analysis of cooling phase images since they do not cause TC lifting. 
+Damage is recorded only after microcracks start to coalesce and an the 
+abrupt failure occurs as consequence of the microcrack network linkage.
+4.Conclusions
+This study presents a comprehensive evaluation of TBCs with varying 
+microstructural characteristics, focusing on how bond coat roughness 
+and top coat crack distribution influence thermal cycling resistance and 
+failure mechanisms. Advanced image analysis techniques were imple -
+mented to define new microstructural parameters: the equivalent 
+through-the-thickness crack density (ρ*ttc) and roughness ratio (Rdr), 
+which offer a more detailed and intuitive description of microstructure 
+and its influence on strain tolerance and interface behavior under 
+thermal cycling conditions.
+The newly introduced crack parameter ρ*ttc exhibited a stronger 
+correlation with TBC lifespan compared to traditional crack density. 
+ρ*ttc better describes the impact of crack length and distribution on 
+stress accommodation, revealing that longer, well-distributed cracks are better at dissipating stress and improving coating durability. Similarly, 
+Rdr emerged as a significant descriptor of BC morphology. Higher Rdr 
+values indicate a more tortuous surface profile, which enhances me-
+chanical interlocking and improves stress distribution, ultimately lead-
+ing to extended TBC lifetimes. TBCs with higher ρ*ttc and Rdr 
+demonstrated superior thermal cycling resistance in both FCT at 1150 •C 
+and 1100•, demonstrating improved resistance to delamination crack 
+propagation. Test at 1100 •C revealed that higher ρ*ttc and Rdr lead to 
+failure through the propagation of a microcrack network rather than the 
+formation of a single dominant delamination crack, providing a more 
+effective stress dissipation mechanism. Optimization of microstructural 
+parameters can therefore be a promising strategy to improve the dura-
+bility and performance of TBCs in high-temperature applications. 
+Eventually, a novel, non-destructive method for monitoring TBC dam-
+age using thermographic imaging was validated, providing a reliable 
+way to assess coating integrity and to real-time evaluate damage 
+evolution.
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.surfcoat.2025.131881 .
+Fig. 18.Overall cross-sectional micrographs of coating after failure in FCT at 1100 •C: (a) TBC system with low ρ*ttc and low Rdr; (b) TBC system with high ρ*ttc and 
+high Rdr. Dashed squares indicate the regions analyzed in Fig. 19.
+Fig. 19.High magnification micrographs of BC/TC interface of coatings after failure in FCT at 1100 •C (from dashed squares in Fig. 18): (a) TBC system with low 
+ρ*ttc and low Rdr; (b) TBC system with high ρ*ttc and high Rdr.G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+15 
+
+CRediT authorship contribution statement
+Giulia Pedrizzetti: Writing – review & editing, Writing – original 
+draft, Validation, Software, Methodology, Investigation, Formal anal-
+ysis, Data curation, Conceptualization. Erica Scrinzi: Supervision, 
+Project administration, Funding acquisition. Elvira Giubbolini: Super -
+vision, Resources, Project administration. Rita Bottacchiari: Writing – 
+review & editing, Software, Investigation, Data curation. Laura Paglia: 
+Validation, Data curation. Francesco Marra: Validation, Supervision, 
+Project administration, Funding acquisition. Giovanni Pulci: Writing – 
+review & editing, Supervision, Project administration, Methodology, 
+Funding acquisition.
+Declaration of competing interest
+The authors declare the following financial interests/personal re-
+lationships which may be considered as potential competing interests: 
+Giovanni Pulci and Francesco Marra reports financial support was pro-
+vided by Baker Hughes (Nuovo Pignone International, Florence, Italy). If 
+there are other authors, they declare that they have no known 
+competing financial interests or personal relationships that could have 
+appeared to influence the work reported in this paper.
+Acknowledgements
+This research has received funding from the Italian Government 
+through the instrument "Accordi Innovazione" DM 31/12/2021.
+Data availability
+Data will be made available on request.
+References
+[1]P.K. Das, P. Acharya, Thermal barrier coatings application and development, 
+International Journal of Research in Engineering and Science 6 (2018) 100–103. 
+www.ijres.org .
+[2]C.U. Hardwicke, Y.C. Lau, Advances in thermal spray coatings for gas turbines and 
+energy generation: a review, J. Therm. Spray Technol. 22 (2013) 564–576, https:// 
+doi.org/10.1007/s11666-013-9904-0 .
+[3]N.P. Padture, M. Gell, E.H. Jordan, Thermal barrier coatings for gas-turbine engine 
+applications, Science 296 (2002) (1979) 280–284, https://doi.org/10.1126/ 
+science.1068609 .
+[4]M.J. Pomeroy, Coatings for gas turbine materials and long term stability issues, 
+Mater. Des. 26 (2005) 223–231, https://doi.org/10.1016/j.matdes.2004.02.005 .
+[5]Z. Shen, G. Liu, Y. Luo, S. Chen, L. He, R. Mu, Thermal property and failure 
+behaviour of Pr doped Gd2Zr2O7 thermal barrier coatings, Corros. Sci. 226 (2024) 
+111641, https://doi.org/10.1016/j.corsci.2023.111641 .
+[6]V. Genova, G. Pedrizzetti, L. Paglia, F. Marra, C. Bartuli, G. Pulci, Diffusion 
+aluminide coating modified via electroless nickel plating for Ni-based superalloy 
+protection, Surf. Coat. Technol. 439 (2022), https://doi.org/10.1016/j. 
+surfcoat.2022.128452 .
+[7]S. Ajdari, F. Shahriari Nogorani, P. Zamani Moghadam, The effect of the MCrAlY 
+composition and aluminizing cycle upon the microstructure and hot corrosion 
+resistance of the over-aluminized MCrAlY coating on IN738LC alloy substrate, 
+Mater. Corros. 74 (2023) 846–858, https://doi.org/10.1002/maco.202213496 .
+[8]W.G. Sloof, T.J. Nijdam, On the high-temperature oxidation of MCrAlY coatings, 
+Int. J. Mater. Res. 100 (2009) 1318 –1330, https://doi.org/10.3139/146.110201 .
+[9]J.P. Martins, H. Yu, Y. Chen, G. Brewster, R. McIntyre, P. Xiao, Effect of bond coat 
+topography on the fracture mechanics and lifetime of air-plasma sprayed thermal 
+barrier coatings, Surf. Coat. Technol. 421 (2021) 127447, https://doi.org/ 
+10.1016/j.surfcoat.2021.127447 .
+[10] R. Darolia, Thermal barrier coatings technology: critical review, progress update, 
+remaining challenges and prospects, Int. Mater. Rev. 58 (2013) 315–348, https:// 
+doi.org/10.1179/1743280413Y.0000000019 .
+[11] G. Pulci, J. Tirill ˇo, F. Marra, F. Sarasini, A. Bellucci, T. Valente, C. Bartuli, High 
+temperature oxidation and microstructural evolution of modified MCrAly coatings, 
+Metall. Mater. Trans. A Phys. Metall. Mater. Sci. 45 (2014) 1401 –1408, https://doi. 
+org/10.1007/s11661-013-2086-z .
+[12] B. Gleeson, High-temperature corrosion of metallic alloys and coatings, in: 
+M. Schutze (Ed.), Materials Science and Technology: Corrosion and Environmental 
+Degradation Vol. I, Wiley-VCH, 2000, pp. 194–196.
+[13] S. Alperine, L. Lelait, Microstructural investigations of plasma-sprayed yttria 
+partially stabilized zirconia TBC (in relation to thermomeohanioal resistance and 
+high-temperature oxidation mechanisms), J. Eng. Gas Turbines Power 116 (1994) 258–265. http://gasturbinespower.asmedigitalcollection.asme.org/pdfaccess.ash 
+x?url/data/journals/jetpez/26722/ .
+[14] B. Cheng, N. Yang, Q. Zhang, M. Zhang, Y.M. Zhang, L. Chen, G.J. Yang, C.X. Li, C. 
+J. Li, Sintering induced the failure behavior of dense vertically crack and lamellar 
+structured TBCs with equivalent thermal insulation performance, Ceram. Int. 43 
+(2017) 15459 –15465, https://doi.org/10.1016/j.ceramint.2017.08.092 .
+[15] J.A. Krogstad, S. Kramer, D.M. Lipkin, C.A. Johnson, D.R.G. Mitchell, J.M. Cairney, 
+C.G. Levi, Phase stability of t′-zirconia-based thermal barrier coatings: mechanistic 
+insights, J. Am. Ceram. Soc. 94 (2011) s168 –s177, https://doi.org/10.1111/ 
+j.1551-2916.2011.04531.x .
+[16] R.A. Miller, Thermal barrier coatings for aircraft engines: history and directions, 
+J. Therm. Spray Technol. 6 (1997) 35–42.
+[17] Z. Shen, G. Liu, J. Dai, B. Huang, R. Mu, L. He, Thermal property and failure 
+mechanism of LaDyZrO thermal barrier coatings by electron beam physical vapor 
+deposition, Materials Today Physics 24 (2022) 100696, https://doi.org/10.1016/j. 
+mtphys.2022.100696 .
+[18] Z. Shen, L. He, Z. Xu, R. Mu, G. Huang, LZC/YSZ DCL TBCs by EB-PVD: 
+microstructure, low thermal conductivity and high thermal cycling life, J. Eur. 
+Ceram. Soc. 39 (2019) 1443 –1450, https://doi.org/10.1016/j. 
+jeurceramsoc.2018.12.031 .
+[19] A.G. Evans, M.Y. He, J.W. Hutchinson, Mechanics-based scaling laws for the 
+durability of thermal barrier coatings, Prog. Mater. Sci. 46 (2001) 249–271. www. 
+elsevier.com/locate/pmatsci .
+[20] H. Echsler, V. Shemet, M. Schütze, L. Singheiser, W.J. Quadakkers, Cracking in and 
+around the thermally grown oxide in thermal barrier coatings: a comparison of 
+isothermal and cyclic oxidation, J. Mater. Sci. 41 (2006) 1047 –1058, https://doi. 
+org/10.1007/s10853-005-3639-3 .
+[21] D. Chen, C. Dambra, M. Dorfman, Process and properties of dense and porous 
+vertically-cracked yttria stabilized zirconia thermal barrier coatings, Surf. Coat. 
+Technol. 404 (2020), https://doi.org/10.1016/j.surfcoat.2020.126467 .
+[22] T.A. Taylor, D.L. Appleby, A.E. Weatherill, J. Griffiths, Plasma-sprayed yttria- 
+stabilized zirconia coatings: structure-property relationships, Surf. Coat. Technol. 
+43–44 (1990) 470–480, https://doi.org/10.1016/0257-8972(90)90098-W .
+[23] S. Ahmaniemi, P. Vuoristo, T. Mantyl a, F. Cernuschi, L. Lorenzoni, Modified thick 
+thermal barrier coatings: Thermophysical characterization, J. Eur. Ceram. Soc. 24 
+(2004) 2669 –2679, https://doi.org/10.1016/j.jeurceramsoc.2003.08.016 .
+[24] H.B. Guo, R. Vaßen, D. Stover, Atmospheric plasma sprayed thick thermal barrier 
+coatings with high segmentation crack density, Surf. Coat. Technol. 186 (2004) 
+353–363, https://doi.org/10.1016/j.surfcoat.2004.01.002 .
+[25] M. Karger, R. Vaßen, D. Stover, Atmospheric plasma sprayed thermal barrier 
+coatings with high segmentation crack densities: spraying process, microstructure 
+and thermal cycling behavior, Surf. Coat. Technol. 206 (2011) 16–23, https://doi. 
+org/10.1016/j.surfcoat.2011.06.032 .
+[26] G. Johner, V. Wilms, K.K. Schweitzer, P. Adams, Experimental and theoretical 
+aspects of thick thermal barrier coatings for turbine applications, in: D.L. Houck 
+(Ed.), Advances in Coatings Technology, Proceedings of 1st National Thermal 
+Spray Conference, Orlando, Fl, USA, 1987 .
+[27] D.E. Wroblewski, R. Khare, M. Gevelber, Solidification modeling of plasma sprayed 
+TBC: analysis of remelt and multiple length scales of rough substrates, J. Therm. 
+Spray Technol. 11 (2002) 266–275, https://doi.org/10.1361/ 
+105996302770348934 .
+[28] M. Vardelle, A. Vardelle, P. Fauchais, Spray parameters and particle behavior 
+relationships during plasma spraying, J. Therm. Spray Technol. 2 (1993) 79–91.
+[29] R. Vaßen, D. Stover, in: B.R. Marple, M.M. Hyland, Y.-C. Lau, C.-J. Li, R.S. Lima, 
+G. Montavon (Eds.), Influence of microstructure on the thermal cycling 
+performance of thermal barrier coatings, 2007, pp. 417–422, https://doi.org/ 
+10.31399/asm.cp.itsc2007p0417 .
+[30] L. Wang, X.H. Zhong, F. Shao, J.X. Ni, J.S. Yang, S.Y. Tao, Y. Wang, What is the 
+suitable segmentation crack density for atmospheric plasma sprayed thick thermal 
+barrier coatings with the improved thermal shock resistance? Appl. Surf. Sci. 431 
+(2018) 101–111, https://doi.org/10.1016/j.apsusc.2017.05.030 .
+[31] D. Chen, C. Dambra, M. Dorfman, Deposition, microstructure and thermal cycling 
+performance of strain-tolerant thermal barrier coatings, J. Therm. Spray Technol. 
+32 (2023) 1108 –1114, https://doi.org/10.1007/s11666-022-01516-8 .
+[32] D. Naumenko, V. Shemet, L. Singheiser, W.J. Quadakkers, Failure mechanisms of 
+thermal barrier coatings on MCrAlY-type bondcoats associated with the formation 
+of the thermally grown oxide, J. Mater. Sci. 44 (2009) 1687 –1703, https://doi.org/ 
+10.1007/s10853-009-3284-3 .
+[33] Z.Z. Mutasim, Y.L. Nava, Development and Performance Evaluation of Thick Air 
+Plasma Sprayed Thermal Barrier Coatings, Thermal Spray: Surface Engineering via 
+Applied Research (Proceedings of ITSC 2000), 2000, pp. 1325 –1330 .
+[34] R. Vaßen, G. Kerkhoff, D. Sto, Development of a Micromechanical Life Prediction 
+Model for Plasma Sprayed Thermal Barrier Coatings. www.elsevier.com/lo 
+cate/msea , 2001.
+[35] A.M. Freborg, B.L. Ferguson, W.J. Brindley, G.J. Petrus, Modeling Oxidation 
+Induced Stresses in Thermal Barrier Coatings, 1998 .
+[36] A.N. Khan, J. Lu, H. Liao, Effect of Residual Stresses on Air Plasma Sprayed 
+Thermal Barrier Coatings, 2003 .
+[37] R. Eriksson, S. Sjostrom, H. Brodin, S. Johansson, L. Ostergren, X.H. Li, TBC bond 
+coat-top coat interface roughness: influence on fatigue life and modelling aspects, 
+Surf. Coat. Technol. 236 (2013) 230–238, https://doi.org/10.1016/j. 
+surfcoat.2013.09.051 .
+[38] R. Vaßen, E. Bakan, D.E. Mack, O. Guillon, A perspective on thermally sprayed 
+thermal barrier coatings: current status and trends, J. Therm. Spray Technol. 31 
+(2022) 685–698, https://doi.org/10.1007/s11666-022-01330-2 .G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+16 
+
+[39] F. Montakhabi, E. Poursaeidi, J. Rahimi, M.R.J. Sigaroodi, Investigation of the 
+effect of BC layer surface roughness and TC layer porosity on stress values in 
+plasma sprayed coatings based on SEM images, Mater Today Commun 33 (2022), 
+https://doi.org/10.1016/j.mtcomm.2022.104737 .
+[40] J.A. Haynes, M.K. Ferber, W.D. Porter, Thermal cycling behavior of plasma- 
+sprayed thermal barrier coatings with various MCrAIX bond coats, J. Therm. Spray 
+Technol. 9 (2000) 38–48.
+[41] M.D. Weeks, R. Subramanian, A. Vaidya, D.R. Mumm, Defining optimal 
+morphology of the bond coat-thermal barrier coating interface of air-plasma 
+sprayed thermal barrier coating systems, Surf. Coat. Technol. 273 (2015) 50–59, 
+https://doi.org/10.1016/j.surfcoat.2015.02.012 .
+[42] D. Scotson, A.H. Paksoy, P. Xiao, Characterisation techniques for investigating TBC 
+and EBC failure: a review, Frontiers in Ceramics 1 (2024), https://doi.org/ 
+10.3389/fceic.2023.1307437 .
+[43] Z.Y. Wei, H.N. Cai, G.H. Meng, A. Tahir, W.W. Zhang, An innovative model 
+coupling TGO growth and crack propagation for the failure assessment of lamellar 
+structured thermal barrier coatings, Ceram. Int. 46 (2020) 1532 –1544, https://doi. 
+org/10.1016/j.ceramint.2019.09.120 .
+[44] Z.Y. Wei, H.N. Cai, S.D. Zhao, Comprehensive understanding of horizontal and 
+vertical crack effects on failure mechanism of lamellar structured thermal barrier 
+coatings, Ceram. Int. 48 (2022) 8143 –8154, https://doi.org/10.1016/j. 
+ceramint.2021.12.017 .
+[45] C. Furke, J.C. Mailandb, B. Siebert, R. Vabena, D. St&era, Characterization of ZrO2- 
+7 wt.% Y2O3 thermal barrier coatings with different porosities and FEM analysis of 
+stress redistribution during thermal cycling of TBCs, Surf. Coat. Technol. 94–95 
+(1997) 106–111.
+[46] E.W. Ross, K.S. O’Hara, Superalloys 1996, The Minerals, Metals & Materials 
+Society, Cincinnati, Ohio and Lynn, Mass, 1996 .
+[47] M. Izadinia, R. Soltani, M.H. Sohi, Effect of segmented cracks on TGO growth and 
+life of thick thermal barrier coating under isothermal oxidation conditions, Ceram. 
+Int. 46 (2020) 7475 –7481, https://doi.org/10.1016/j.ceramint.2019.11.245 .
+[48] Z.Y. Wei, H.N. Cai, R.X. Feng, J.Y. Su, Dynamic crack growth mechanism and 
+lifetime assessment in plasma sprayed thermal barrier system upon temperature 
+cycling, Ceram. Int. 45 (2019) 14896 –14907, https://doi.org/10.1016/j. 
+ceramint.2019.04.223 .
+[49] Z. Lu, M.S. Kim, S.W. Myoung, J.H. Lee, Y.G. Jung, I.S. Kim, C.Y. Jo, Thermal 
+stability and mechanical properties of thick thermal barrier coatings with vertical 
+type cracks, Transactions of Nonferrous Metals Society of China (English Edition) 
+24 (2014), https://doi.org/10.1016/S1003-6326(14)63284-2 .
+[50] X. Li, X. Huang, Q. Yang, Z. Tang, Effects of substrate material and TBC structure 
+on the cyclic oxidation resistance of TBC systems, Surf. Coat. Technol. 258 (2014) 
+49–61, https://doi.org/10.1016/j.surfcoat.2014.10.004 .
+[51] G. Di Iorio, L. Paglia, G. Pedrizzetti, V. Genova, F. Marra, C. Bartuli, G. Pulci, 
+Ytterbium disilicate/monosilicate multilayer environmental barrier coatings: 
+influence of atmospheric plasma spray parameters on composition and 
+microstructure, Coatings 13 (2023), https://doi.org/10.3390/coatings13091602 .
+[52] ISO 21920-2 Geometrical Product Specifications (GPS)-Surface Texture: Profile- 
+Part 2: Terms, Definitions and Surface Texture Parameters, (2021). www.iso.org .
+[53] K.P. Jonnalagadda, R. Eriksson, X.H. Li, R.L. Peng, Fatigue life prediction of 
+thermal barrier coatings using a simplified crack growth model, J. Eur. Ceram. Soc. 
+39 (2019) 1869 –1876, https://doi.org/10.1016/j.jeurceramsoc.2018.12.046 .
+[54] S.H. Kim, D.K. Lee, J.M. Koo, C.S. Seok, Evaluation of influence of cracks on DVC 
+coating using finite element analysis, Appl. Mech. Mater. (2014) 24–28, https:// 
+doi.org/10.4028/www.scientific.net/AMM.467.24 .
+[55] Z.Y. Wei, H.N. Cai, S.D. Zhao, Study on spalling mechanism of APS thermal barrier 
+coatings considering surface vertical crack evolution affected by surrounding 
+cracks, Ceram. Int. 48 (2022) 11445 –11455, https://doi.org/10.1016/j. 
+ceramint.2022.01.001 .
+[56] H.R. Abedi, M. Salehi, A. Shafyei, Microstructural, mechanical and thermal shock 
+properties of triple-layer TBCs with different thicknesses of bond coat and ceramic 
+top coat deposited onto polyimide matrix composite, Ceram. Int. 44 (2018) 
+6212 –6222, https://doi.org/10.1016/j.ceramint.2018.01.006 .
+[57] S. Ahmaniemi, P. Vuoristo, T. Mantyl a, C. Gualco, A. Bonadei, R. Di Maggio, 
+Thermal cycling resistance of modified thick thermal barrier coatings, Surf. Coat. 
+Technol. 190 (2005) 378–387, https://doi.org/10.1016/j.surfcoat.2004.02.028 .
+[58] Z. Du, H. Li, R. You, Y. Huang, Effects of thermal barrier coating thickness and 
+surface roughness on cooling performance sensitivity of a turbine blade, Case 
+Studies in Thermal Engineering 52 (2023) 103727, https://doi.org/10.1016/j. 
+csite.2023.103727 .
+[59] C.-J. Li, A. Ohmori, Relationships between the microstructure and properties of 
+thermally sprayed deposits, J. Therm. Spray Technol. 11 (2002) 365–374.[60] O. Agu, R. Diwan, P.F. Mensah, M.B. Silva, S.M. Guo, Porosity and thermal cycling 
+behavior of plasma sprayed and ebpvd thermal barrier coatings, in: Volume 1: 
+Aircraft Engine; Ceramics; Coal, Biomass and Alternative Fuels; Education; Electric 
+Power; Manufacturing Materials and Metallurgy, ASMEDC, 2010, pp. 435–444, 
+https://doi.org/10.1115/GT2010-22433 .
+[61] G. Boissonnet, G. Bonnet, A. Pasquet, N. Bourhila, F. Pedraza, Evolution of thermal 
+insulation of plasma-sprayed thermal barrier coating systems with exposure to high 
+temperature, J. Eur. Ceram. Soc. 39 (2019) 2111 –2121, https://doi.org/10.1016/j. 
+jeurceramsoc.2019.01.026 .
+[62] N. Curry, M. Leitner, K. Korner, High-porosity thermal barrier coatings from high- 
+power plasma spray equipment —processing, performance and economics, 
+Coatings 10 (2020) 957, https://doi.org/10.3390/coatings10100957 .
+[63] R.S. Lima, Porous APS YSZ TBC manufactured at high powder feed rate (100 g/ 
+min) and deposition efficiency (70%): microstructure, bond strength and thermal 
+gradients, J. Therm. Spray Technol. 31 (2022) 396–414, https://doi.org/10.1007/ 
+s11666-021-01302-y .
+[64] S.A. Tsipas, I.O. Golosnoy, Effect of substrate temperature on the microstructure 
+and properties of thick plasma-sprayed YSZ TBCs, J. Eur. Ceram. Soc. 31 (2011) 
+2923 –2929, https://doi.org/10.1016/j.jeurceramsoc.2011.07.022 .
+[65] W. Zhu, L. Yang, J.W. Guo, Y.C. Zhou, C. Lu, Numerical study on interaction of 
+surface cracking and interfacial delamination in thermal barrier coatings under 
+tension, Appl. Surf. Sci. 315 (2014) 292–298, https://doi.org/10.1016/j. 
+apsusc.2014.07.142 .
+[66] H.-D. Steffens, Z. Babiak, M. Gramlich, Some aspects of thick thermal barrier 
+coating lifetime prolongation, J. Therm. Spray Technol. 8 (1999) 517–522, https:// 
+doi.org/10.1361/105996399770350197 .
+[67] M. Ahrens, R. Vaßen, D. Stover forschungszentrum, Stress Distributions in Plasma- 
+sprayed Thermal Barrier Coatings as a Function of Interface Roughness and Oxide 
+Scale Thickness, 2002.
+[68] C.-H. Hsueh, E.R. Fuller, Residual Stresses in Thermal Barrier Coatings: Effects of 
+Interface Asperity Curvature/Height and Oxide Thickness. www.elsevier.com/lo 
+cate/msea , 2000.
+[69] C. Mercer, S. Faulhaber, N. Yao, K. McIlwrath, O. Fabrichnaya, Investigation of the 
+chemical composition of the thermally grown oxide layer in thermal barrier 
+systems with NiCoCrAlY bond coats, Surf. Coat. Technol. 201 (2006) 1495 –1502, 
+https://doi.org/10.1016/j.surfcoat.2006.02.024 .
+[70] A.M. Karlsson, A.G. Evans, A numerical model for the cyclic instability of thermally 
+grown oxides in thermal barrier systems, Acta Mater. 49 (2001) 1793 –1804. www. 
+elsevier.com/locate/actamat .
+[71] T. Xu, M.Y. He, A.G. Evans, A numerical assessment of the durability of thermal 
+barrier systems that fail by ratcheting of the thermally grown oxide, Acta Mater. 51 
+(2003) 3807 –3820, https://doi.org/10.1016/S1359-6454(03)00194-0 .
+[72] Z.Y. Wei, X.X. Dong, H.N. Cai, G.R. Li, S.D. Zhao, Vertical crack distribution effect 
+on the TBC delamination induced by crack growth from the ceramic surface and 
+near the interface, Ceram. Int. 48 (2022) 33028 –33040, https://doi.org/10.1016/j. 
+ceramint.2022.07.235 .
+[73] X.L. Fan, R. Xu, W.X. Zhang, T.J. Wang, Effect of periodic surface cracks on the 
+interfacial fracture of thermal barrier coating system, Appl. Surf. Sci. 258 (2012) 
+9816 –9823, https://doi.org/10.1016/j.apsusc.2012.06.036 .
+[74] B. Lv, R. Mücke, X. Fan, T.J. Wang, O. Guillon, R. Vaßen, Sintering resistance of 
+advanced plasma-sprayed thermal barrier coatings with strain-tolerant 
+microstructures, J. Eur. Ceram. Soc. 38 (2018) 5092 –5100, https://doi.org/ 
+10.1016/j.jeurceramsoc.2018.07.013 .
+[75] M. Rajabi, H. Vafaeenezhad, M.R. Aboutalebi, S.H. Seyedein, Thick thermal barrier 
+coatings with different segmentation crack densities: microstructure analysis and 
+thermal oxidation behavior, Ceram. Int. 49 (2023) 4795 –4806, https://doi.org/ 
+10.1016/j.ceramint.2022.09.369 .
+[76] X. Ma, K. Rivellini, P. Ruggiero, G. Wildridge, Novel thermal barrier coatings with 
+phase composite structures for extreme environment applications: concept, 
+process, evaluation and performance, Coatings 13 (2023) 210, https://doi.org/ 
+10.3390/coatings13010210 .
+[77] N.A. Bohna, Degradation of TBC Systems in Environments Relevant to Advanced 
+Gas Turbines for IGCC Systems (PhD Thesis), University of Pittsburgh, 2017 .
+[78] R. Xu, X.L. Fan, W.X. Zhang, T.J. Wang, Interfacial fracture mechanism associated 
+with mixed oxides growth in thermal barrier coating system, Surf. Coat. Technol. 
+253 (2014) 139–147, https://doi.org/10.1016/j.surfcoat.2014.05.026 .
+[79] I.O. Golosnoy, A. Cipitria, T.W. Clyne, Heat transfer through plasma-sprayed 
+thermal barrier coatings in gas turbines: a review of recent work, J. Therm. Spray 
+Technol. 18 (2009) 809–821, https://doi.org/10.1007/s11666-009-9337-y .G. Pedrizzetti et al.                                                                                                                                                                                                                             Surface  & Coatings  Technology  499 (2025)  131881  
+17 

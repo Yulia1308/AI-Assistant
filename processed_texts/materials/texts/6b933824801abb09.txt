@@ -1,0 +1,540 @@
+Evaluation of hot corrosion behavior of plasma sprayed thermal barrier
+coatings with graded intermediate layer and double ceramic top layer
+A.H. Paksereshta,A . H .J a v a d ib,⁎, E. Ghasalia, A. Shahbazkhanc, S. Shakhesib
+aDepartment of Ceramics, Materials and Energy Research Center, P.O. Box 31787-316, Karaj, Iran
+bEngineering Research Institute, Tehran, Iran
+cDepartment of Materials Science and Engineering, Sharif University of Technology, P.O. Box 11365-94 66, Tehran, Iran
+abstract article info
+Article history:
+Received 20 July 2015
+Revised 15 December 2015
+Accepted in revised form 8 January 2016
+Available online 11 January 2016In the present work, the hot corrosion behavior of two types of multilayer plasma sprayed TBC were inv estigated
+and compared with functionally graded and conventional TBCs. These kinds of multilayer coatings consiste d of
+nano/ μalumina as a top coat on YSZ layer, a metallic bond coat and a functionally graded intermediate layer
+deposited between YSZ and bond coat layers. All the layers were sprayed on the Ni-base super alloy substrate.
+The hot corrosion resistance of the plasma sprayed coatings was examined at 1050 °C for 40 h, using a fused
+mixture of 45 wt% Na 2SO4+ 55wt%V 2O5. Before and after hot corrosion, the microstructure and phase analysis
+of the coating were studied using scanning electron microscope and X-ray diffractometer. The results showed
+that, the Al 2O3top layer acted as a barrier against the in ﬁltration of the molten salt into the YSZ layer during ex-
+posure to the molten salt mixture at the high temperature and the multilayer coatings of zirconi a/alumina with
+the nanostructured alumina as a top coat showed higher hot corrosion resistance. Also, the failure mechanisms of
+the functionally graded coating and duplex TBC were investigated. The spallation occurred between the graded
+layer and the bond coat/top coat in functionally graded TBC and duplex TBC, respectively.
+© 2016 Elsevier B.V. All rights reserved.Keywords:
+Multilayer coating
+Functionally graded coating
+Hot corrosion
+TBCs
+Double-ceramic top layer
+Plasma spraying
+1. Introduction
+Thermal barrier coatings (TBCs) are currently used to provide ther-
+mal insulation against hot gasses in advanced gas turbines and diesel
+engines in order to improve their performance and ef ﬁciency, or to ex-
+tend the life capabilities of these machines [1–3]. Typical TBC system in-
+cludes Y 2O3stabilized ZrO 2(YSZ) top coat as a thermal insulation layer
+and a bond coat layer, which is typically MCrAlY (M = Ni, Co, Fe or a
+combination of these elements) as an oxidation resistant layer. Bond
+coat is often ﬁrst deposited onto a metallic substrate to protect the sub-
+strate from high temperature corrosion and oxidation [4–5]. TBCs are
+usually deposited either by electron beam-physical vapor deposition
+(EB-PVD) or air plasma spraying (APS). However, because of the high
+deposition ef ﬁciency and comparatively cost-effective deposition con-
+ditions, APS is a popular one [6–7].
+There are some important factors affecting TBCs life time, includ-
+ing high temperature oxidation, in ﬁltration of detrimental factors
+such as molten salts, which lead to spalling upon thermal cycling,
+and formation of thermally grown oxide (TGO) [2].B e c a u s eo ft h e
+need to increase the ef ﬁciency of gas turbines, engines and energy
+generating systems, there has been a growing interest in the use of
+novel TBC materials with advanced structures [2,8] .R e c e n t l y ,multilayer TBCs with the double ceramic top coat system have been
+suggested [8–9]. In such coatings, the dense structure of the top
+layer prevents the in ﬁltration of oxygen or other detrimental factors
+such as vanadium salt and also, reta rds the phase transformation of
+zirconia and formations of TGO, thereby increasing resistance to
+hot corrosion and TBCs life time [2,7 –10].S a r e m ie ta l . [2,11] have
+studied YSZ –Al2O3composites and multilayer coatings. In such coat-
+ings, the Al 2O3layer, due to its good physical and chemical proper-
+ties, is regarded as an oxygen barrier structure in comparison with
+ZrO 2, thereby making the coating more resistant in thermal cycles
+[11 –12].T h es t u d yc a r r i e do u tb yW ue ta l . [13] revealed that the
+TBCs, by employing Al 2O3as a top layer, could resist the hot corro-
+sion attack of molten salt for a longer time, as compared to the con-
+ventional TBC. It should also be noted that the spallation of the
+ceramic layer from the bond coat is an important problem for multi-
+layer and conventional TBC systems [11 –13]. To increase spallation
+resistance, the coef ﬁcient of thermal expansion (CTE) mismatch be-
+tween ceramic and metallic layers should be minimized [5].T h eu s e
+of a functionally graded coating is an important attempt toward im-
+proving the spallation resistance and coating properties [3–5].G r a d -
+ed interfaces can be valuable for increasing fracture toughness and
+eliminating stress because of gradual changes in the properties of
+materials [14]. Recent studies have shown that functionally graded
+thermal barrier coatings (FG-TBCs) can exhibit higher properties
+when compared with coatings without the graded structure [14 –15].Surface & Coatings Technology 288 (2016) 36 –45
+⁎Corresponding author Tel.: +989122462697; fax: +982166282065.
+E-mail address: amirhossein.javadi@gmail.com (A.H. Javadi).
+http://dx.doi.org/10.1016/j.surfcoat.2016.01.012
+0257-8972/© 2016 Elsevier B.V. All rights reserved.
+Contents lists available at ScienceDirect
+Surface & Coatings Technology
+journal homepage: www.elsevier.com/locate/surfcoat
+
+Recently, nanostructured coatings fabricated by APS method have
+been widely used due to some superior properties, in comparison
+with conventional TBCs [16]. Sprayed nanostructured coatings exhibit
+improvements in resistance to corrosion, wear, erosion and mechanical
+properties, as compared to their conventional counterparts [7,16] .
+The aim of the present research was to investigate the structure and
+the hot corrosion behavior of conventional TBC and two types of func-
+tionally graded coatings comprising micro Al 2O3and nano Al 2O3as a
+top layer on the YSZ layer. In this regard, the dense alumina top coat
+with high hot corrosion resistance and low Oxygen conductivity was
+sprayed as a top layer to prevent the in ﬁltration of salt into YSZ layer.
+Also, failure mechanism and degradation part of graded and ungraded
+coatings were compared and studied by the observation of microstruc-
+tural and chemical analysis.
+2. Materials and method
+2.1. As-received materials
+Ni-based superalloy (Inconel 738LC, Ni-15Cr-8.5Co) in the shape of
+disks 20 mm in diameter and 20 mm in thickness were grit blasted
+with alumina particles and used as the substrate. Four types of commer-
+cial feedstock powders were used: NiCrAlY (Metco 442, Ni –9Cr –6Al –
+5Mo –2Fe) commercial powders as the bond coat, Metco 204NS trade
+mark YSZ powder, Metco 105 NS Al 2O3, and US 3008 nano Al 2O3as a
+ceramic top layer. Fig. 1 shows the XRD patterns of as-received alumina
+powders. As can be seen, both nano and micro alumina powders identi-
+cally contained pure α-Al2O3phase. It should be noted that before plas-
+ma spraying, nano Al 2O3powders must be granulated to micron-sized
+granules. For this reason, spray drying method was used to granu-
+late the nano Al 2O3. After granulation, granules in the size range of
+30–100μm were used by passing them thro ugh a sieve. In this regard,
+granulated powders could be fed in APS system. The use of granulated
+particles was due to their better ﬂowability, as related to nanostructured
+powders. Fig. 2 a shows the cross-section morphology of the agglomerat-
+ed particles of nanostructured Al 2O3powders after spray drying process
+andFig. 2 b illustrates a high magni ﬁcation view of the granulated powder.
+It is clearly observed that nano Al 2O3particles are the components of
+Al2O3granulated particles. The picture of the granulated powder shows
+a semi- spherical shape suitable for the plasma spray process.
+2.2. Air plasma spraying
+Prior to plasma spray deposition, in order to increase the specimen
+surfaces roughness and coatings adhesion, the substrates were grit
+Fig. 1. XRD patterns from Alumina feedstock (a) micro Al 2O3,and (b) nano Al 2O3.
+Fig. 2. (a) The cross-section morphology of nano Al 2O3granulated powder, and (b) high
+magniﬁcation view of the granulated powder.
+Table 1
+Parameters of air plasma spraying.
+Parameter NiCrAlY YSZ Graded
+layerNano
+Al2O3Micro
+Al2O3
+Current (A) 450 550 550 500 550
+Voltage (V) 75 70 70 70 70
+Primary gas, Ar (l/min) 55 36 36 36 36
+Secondary gas, H 2(l/min) 17 17 17 17 17
+Powder feed rate (g/min) 35 30 30 30 30
+Spray distance (cm) 12 8 8 8 837 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+blasted by alumina particles with the size of 125 μm under the pressure
+of 4.5 bars. The specimens were also cleaned and degreased with methyl
+ethyl ketone cleaner and trichloro ethylene vapor, respectively.
+Then they were preheated with plasma gun before spraying. The
+investigated TBC systems were deposited with a Plasma-Technik
+AG, Switzerland F4-MB gun, in the air, while Argon was the primary
+plasma gas and Hydrogen was the secondary gas. Spraying parametersare summarized in Table 1 . Specimens were plasma sprayed with the
+following coatings:
+(a) Conventional TBC: First, the NiCrAlY bond coat with a thickness
+of 150 μm was plasma sprayed on the specimens and then the YSZ top
+coat with a thickness of 350 μm was formed (named I sample).
+(b) Functionally graded coating: In this kind of coating, an interme-
+diate functionally graded layer (60% YSZ + 40% NiCoCrAlY) with the
+Fig. 3. A schematic diagram showing the cross-section of different kinds of coatings (from left to right I, II , III and IV coatings).
+Fig. 4. SEM image of the polished cross-sectional microstructure of the as sprayed (a) conventional TBC , (b) the multilayer TBC with a map analysis of elements, (c) the YSZ/ μAl2O3TBC,
+and (d) multilayer YSZ/nano Al 2O3TBCs.38 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+thickness of 150 μm was sprayed on the 100 μm bond coat and then
+250μm YSZ as a ceramic top layer was deposited (named II sample).
+(c/d) A multilayer coating with a double layer ceramic top coat
+consisting of 100 μm of the functionally graded layer was deposited on
+the 100 μm bond coat and then 200 μm ceramic YSZ layer was sprayed
+on the graded layer; after that, the Al 2O3(micro/nano) top layer was
+deposited to a thickness of 100 μm (named III and IV for micro and
+nano alumina top layers, respectively). The structure of coatings sche-
+matically is shown in Fig. 3 .
+2.3. Hot corrosion test
+To perform an accelerated high-temperature hot corrosion on the
+specimens, a mixture of 55 weight% V 2O5and 45 weight% Na 2SO4
+powders were selected as a corrosive salt. The corrosive salt was spread
+over the surface of specimens in a concentration of 30 mg/cm2,k e e p i n g
+2 mm from the edge to avoid the edge effect. Then the specimens were
+placed into the electric furnace with ambient atmosphere at 1050 °C for
+4 h cycles and then furnace cooled. The specimens were inspected after
+each cycle and when observing any cracks or spallation in coating edge,
+the test was stopped. For each test, ﬁve specimens were used to check
+reproducibility.2.4. Coating characterization
+The microstructure of the coatings and the degradation part of the
+specimens after hot corrosion test were investigated by a scanning elec-
+tron microscopy (SEM VEGA//TESCAN-XMU, Czech Republic and S360
+Cambridge) equipped with energy dispersive spectrometer (EDS). To
+obtain the cross-section for SEM investigation, the specimens were
+sectioned with a diamond saw, and ﬁne polished. The phases of the
+coatings were identi ﬁed by X-ray diffractometry (XRD: GNR, Explore)
+operating with Cu K αradiation.
+3. Results and discussion
+3.1. Characterization of the as-sprayed coatings
+Fig. 4 a and b shows the polished cross-sectional microstructure of
+the as sprayed conventional and multilayer TBCs with a map analysis
+of elements, from the bond coat to the top coat of different layers. The
+structure of sample II comprised three layers, the top coat is the YSZ
+layer, and the graded layer is between the top coat and the bond coat.
+Some porosity and micro cracks can be observed in different layers.
+The interfaces between the different layers are smooth and almost
+indistinguishable. Additionally, no delaminations appeared at the
+Fig. 5. SEM image of the top surface of the as-sprayed TBCs: (a) YSZ layer; (b) micro Al 2O3layer ;(c) nano Al 2O3layer ,and (d) nano Al 2O3layer with higher magni ﬁcation.39 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+interface in the cross-sections of the specimen. It should be noted
+that polishing process can create some new defects in the polished
+cross-section structure. Fig. 4 c and d shows the SEM image of the
+cross-section of the coatings III and IV, respectively. According to
+Fig. 4 , two kinds of multilayer TBC with double ceramic top coat
+have the same architecture. The Al 2O3layers are seen as dark and
+YSZ layers are seen as a bright area.
+The top surface of the as sprayed YSZ, micro and nano Al 2O3layers
+can be seen in Fig. 5 . As shown, the top surface of the YSZ and micro
+Al2O3coatings (Fig. 5a and b), are very rough because they include
+fragmented splats with different ﬂattening parameters on the deposited
+surface. Splat boundaries, micro-cracks and pores can also be seen on
+the top surface of the coatings. It should be noticed that these defects
+play an important role in the hot corrosion behavior of TBC layers as
+the effective penetration paths of the molten salts [1,17] . Two types of
+microstructure are presented in Fig. 5 c, which are collectively called
+the bimodal structure. The splats regions are solidi ﬁed from the fully
+melted fraction of feedstock particles that make the ﬁrst part, whereas
+non-melted or semi melted regions (which maintain the feedstock
+nano structure) create the second part. The microstructure of the bi-
+modal coating consisting of nano sized particles is retained from the
+un-melted or the semi-melted Al 2O3granules. Fig. 5 (d) illustrates the
+unmelted region in Fig. 5 (c), which shows nanostructured Al 2O3particles
+embedded in the coating microstructure. It should be noticed that coat-
+ings with the bimodal structure have higher toughness, thermal shock re-
+sistance, bond strength and thermal insulation in comparison to their
+conventional counterparts [18]. The surface of the nanostructured Al 2O3c o a t i n gc o n s i s t so fl e s sm i c r o - c r a c k s ,p o r e sa n dv o i d sd u et ot h ec o m p a c t -
+ness of the nanostructure [17–18]. Thus, under this condition, lower cor-
+rosive fused salts and O 2inﬁltration into the TBC layers can be expected at
+high temperatures.
+The XRD patterns of the as-sprayed top layer (YSZ, Micro Al 2O3and
+Nano Al 2O3coatings) are shown in Fig. 6 . According to these data, the
+YSZ layer has a non-transformable tetragonal (t ’) zirconia crystal struc-
+ture which is a common phenomenon after plasma spraying of YSZ
+[17–18]. Also, the Al 2O3top layer includes rhombohedral ( α)a n d
+cubic ( γ) phases. According to XRD results (peak intensity), the forma-
+tion of γ-A l 2O3phase in nano Al 2O3layer is less than micro Al 2O3layer.
+3.2. Characterization of coatings after the hot corrosion test
+Table 2 shows the results of hot corrosion tests in terms of the ap-
+pearance of the ﬁrst visible crack on the surface. As can be observed,
+the type IV of coating shows the most while the type I exhibits the
+least resistance to hot corrosion test, probably due to the existence of
+open pores in the top layer of the conventional TBC, inhomogeneously
+distributed micro cracks and less adhesion of top ceramic layer to the
+metallic bond coat. Keyvani [19]indicated that the porosities have dif-
+ferent sizes and are distributed evenly in the conventional TBC, but in
+the nanostructured layer, the porosities have the same size and their
+distribution is uniform.
+Typical top surface morphologies of TBC with YSZ, micro Al 2O3and
+nano Al 2O3top layer after hot corrosion tests are presented in Fig. 7 ,
+with the apparent formation of new crystals. It is observed that the coat-
+ings are completely porous and beside type IV of coating, some needle
+type crystals are formed inside the matrix, with different shapes in dif-
+ferent coatings. These crystals are the result of the interaction between
+yttria in the YSZ coatings and V 2O5[1,19] .Fig. 8 a shows the EDS analysis
+of hot corrosion products (Rod and Dendritic types) in Fig. 7 . According
+to EDS analysis, irregular shape crystals have V, Y and O elements. Also,
+XRD analysis con ﬁrmed that the compositions of needle type crystals
+are YVO 4.Fig. 8 b shows the EDS analysis of the matrix in Fig. 7 a. The
+lack of yttrium element in matrix shows that this element has been re-
+moved from YSZ coating due to the interaction with vanadium oxide
+during the hot corrosion test.
+Spallation in types I and II of coatings was observed after 12 and 20 h
+of hot corrosion test, respectively. Fig. 7 a and b shows the morphology
+of the surface of TBC and FG-TBC without the second ceramic layer. In
+FG-TBC, hot corrosion products are fewer and smaller than the conven-
+tional TBC in terms of quantity and size. It should be noticed that the av-
+erage length of YVO 4crystals is 80 μm and less than 50 μm for the
+conventional TBC and FG-TBC, respectively. Thus, destructive effect
+can be more severe for the conventional TBC. This is due to the penetra-
+tion of corrosive salts to the graded layer and the possible reaction with
+Al and Cr elements. In FG-TBCs, in addition to YVO 4, other compounds
+such as AlVO 4and CrVO 4phases can be formed during the hot corrosion
+process, so surface loses less Yttria and less hot corrosion product forms
+on the top layer and ﬁnally, failure happens later.
+In coating with type III, ZrO 2particles, Alumina particles, and corro-
+sion products as crystals (Dendritic type) can be observed in Fig. 7 c.
+Similar to the case of coatings with the YSZ top layer, the formation of
+hot corrosion products is initiated at the ZrO 2sites.
+In the coating with type IV, the top layer remained almost un-
+attacked until 40 h of hot corrosion test. The morphology of the nano
+alumina top surface after hot corrosion is changed to acicular-shaped
+crystals and the faceted crystals with a gap between them which can be
+observed in Fig. 7 d. Under the corrosive conditions, the nano-structured
+Fig. 6. XRD patterns from the top surface of coatings: (a) YSZ layer; (b) micro Al 2O3layer ,
+and (c) nano Al 2O3layer.
+Table 2
+Number of hot corrosion cycles to failure for I, II, III and IV TBCs.
+Type of TBC Conventional TBC Functionally graded TBC Graded TBC with micro Al 2O3top coat Graded TBC with nano Al 2O3top coat
+No. of Cycles 12 20 24 Upper 40 h40 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+alumina overlay played a principal role in decreasing the penetration of
+the molten salts into TBC layers.
+The XRD analyses of the coatings after hot corrosion test at 1050 °C
+are shown in Fig. 9 . Based on Fig. 9 a, in the case of TBC with the YSZ
+top layer after hot corrosion test, in addition to the tetragonal zirconia
+phase, new phases comprising monoclinic zirconia and YVO 4could be
+formed. These new phases acted as the hot corrosion products in TBCs,
+causing the degradation of the coating. The amount of hot corrosion
+products and the fraction of the monoclinic Zirconia unstable phase
+are known as very important criteria for TBCs destabilization during
+the hot corrosion process [7].E q . (1)can be used to calculate the
+percentage of the undesirable monoclinic YSZ phase volume fraction
+[2,9 –11].
+%M¼M1þM2 ðÞ =M1þM2þT ðÞ ð 1Þ
+In this equation, T is the intensity of tetragonal ZrO 2(2θ=30.271)
+peak, M 1is the intensity of the monoclinic ZrO 2(2θ=28.218) peak,
+and M 2is the intensity peak of the monoclinic ZrO 2(2θ=31.502) in
+XRD plots after hot corrosion [2,9 –11].
+According to Fig. 6 a, before the hot corrosion, there is no monoclinic
+phase in the TBC. However, after hot corrosion test, the main peak of
+monoclinic phase appears and its relative intensity increases and
+though the relative intensity of the tetragonal mean peak decreases
+(Fig. 9 a).The possible mechanisms during hot corrosion test could be
+explained as [2,20] :
+1) The dissociation reaction of Na 2SO4at a high temperature.
+Na2SO4ðlÞ→Na2OðlÞþSO3ðgÞð 2Þ
+2) The formation of metavanadate of sodium by liquid Na 2O.
+Na2OðlÞþV2O5ðlÞ→2NaVO 3 ð3Þ
+3) Then, NaVO 3can react with yttria from the YSZ to form YVO 4and
+monoclinic ZrO 2.
+ZrO 2ðY2O3ÞðsÞþ2NaVO 3ðlÞ→2YVO 4ðsÞþm/C0ZrO 2ðsÞþNa2OðlÞð 4Þ
+Also V 2O5can directly react with Na 2SO4to form NaVO 3[2,7,20] .
+As can be seen in Eq. (4),Y2O3was withdrawn from YSZ and the tetrag-
+onal zirconia was converted to the monoclinic one by 3 –5% destructive
+volume changing. This kind of transformation could account for the
+spallation of the coating during thermal cycles [2,12] . Also, more stress-
+es can be created on the surface of the coating by the formation of YVO 4
+crystals. Therefore, the results of XRD, EDS patterns and SEM micro-
+graphs, shows that the coating surface consisted of YSZ depleted of
+yttrium, and YVO 4crystals as the hot corrosion product.
+Phase analysis of TBC with the micro Al 2O3top layer after 24 h
+hot corrosion is shown in Fig. 9 b. In this kind of TBC, small part of
+Fig. 7. SEM micrograph of the top surface of TBCs after hot corrosion at 1050 °C: (a) conventional TBC aft er 12 h; (b) FG-TBC after 20 h; (c) TBC with Micro Al 2O3top coat after 24 h ,and
+(d) TBC with nano Al 2O3top coat after 40 h.41 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+the Al 2O3top coat spalled from the interface with the YSZ layer
+after (24 h) hot corrosion test. Al 2O3presents in the rhombohedral
+(α) phase and some of the tetragonal zirconia is changed to the
+monoclinic phase and YVO 4is formed as a major hot corrosion
+product.
+The XRD analysis of the nano Al 2O3top layer after 40 h hot corrosion
+test is shown in Fig. 9 c.
+According to the results, the nano Al 2O3top layer does not have any
+reaction with the corrosive salts and the Al 2O3top layer is only present-
+ed in the α(rhombohedral) phase. As mentioned earlier, as-sprayed
+Al2O3overlays illustrated the αandγphases structure, and the meta-
+stable cubic γ-Al2O3underwent phase transformation to the more sta-
+bleα-Al2O3phase after exposure to the mixed molten salt at elevated
+temperatures [13,21 –22]. It should be noticed that phase transforma-
+tion ( γ-Al2O3→α-Al2O3) could generate additional tensile residual
+stresses within Al 2O3layer. Such a kind of stress causes microcrack for-
+mation, or even crack propagation within the layer, leading to delami-
+nation failure [21]. According to XRD results the as-sprayed nano
+Al2O3layer has lower γ-Al2O3phase, so this kind of stress is more in
+the micro Al 2O3top layer than the nano layer. Nevertheless, no spall-
+ation occurs in TBC with type IV during 40 h hot corrosion tests and
+also, the higher stability of this layer is attributed to the lower amount
+ofγphase.
+According to Eq. (1), the quantities of the monoclinic zirconia for
+different coatings have been compared in Fig. 10 . Thus it is clear that
+the amount of m-phase in the coating with type I is maximum and
+minimum in the TBC with type IV. As a result, it can be concluded thatthe existence of nano Al 2O3top coat on YSZ coating can increase TBC
+life span under service conditions of gas turbines.
+3.3. Comparison of failure mechanism in graded and conventional TBCs
+To compare the failure mechanism of conventional TBC and TBC
+with graded intermediate layer(s), at ﬁrst, XRD analysis from the
+remaining layer on the substrate was carried out after hot corrosion
+test. The results are shown in Fig. 11 . A number of nickel oxide, Nickel
+and spinel (NiCr 2O4) phases are presented for the corroded part of con-
+ventional TBC. According to the previous studies, in TBCs systems, the
+inﬁltration of corrosive salts and oxygen could cause the transformation
+of bond coats elements to spinels such as NiCrO 3, NiCrO 4and NiCr 2O4
+[10,18] . Simultaneously, rapid volume increase could result in cracking
+and/or spallation of the top ceramic coating from the bond layer [10,
+18,21] . In this regard, ﬁrst, the elements of the bond coat were trans-
+formed to Cr 2O3,A l2O3and NiO oxides, and then different kinds of spinel
+such as NiCr 2O4could be formed via solid phase reactions based on
+Eq.(5) [18] :
+NiOþCr2O3→NiCr 2O4ðspinelÞð 5Þ
+zirconium oxide, nickel oxide, chromium oxide/chromium vanadium
+oxide and yttrium vanadium oxide are also detected for TBCs with
+graded intermediate layers. According to XRD results, the destructive
+oxides (Ni –Cr–O) are not detected for FG-TBCs and the nickel oxide
+and chromium oxide in the degradation part of FG-TBC illustrate no
+Fig. 8. (a) EDS analysis of hot corrosion products as shown in Fig. 7 , and (b) EDS analysis of matrix as shown in Fig. 7 a.42 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+rapid volume expansion, so nickel and choromium oxides are not as
+detrimental as spinel [11,20] .
+The surface microstructures of the corroded substrate of conventional
+TBC and TBC with the graded intermediate layer after hot corrosion test in
+the molten salt are shown in Fig. 12 .H i g hm a g n i ﬁcation images of the sur-
+face of the coatings show that the corroded substrate of the conventional
+TBC consists of three areas (named A, B and C in Fig. 12 a), which are iden-
+tiﬁed as nickel oxide in the area A, Nickel in the area B and NiCr 2O4in the
+area C based on EDS analyses and XRD results. The data related to EDS
+analyses is tabulated in Table 3 .
+Fig 12 b shows the type of formed oxide phases in the remaining
+layer of the TBC with the graded intermediate layer. The remaining
+layer consists of 4 areas, which are identi ﬁed as zirconium oxide in
+the area D, yttrium vanadium oxide in the area E, nickel oxide in the
+area A and chromium oxide/chromium vanadium oxide in the area F
+based on EDS analyses and XRD results.Cross-sectional images of coatings after hot corrosion test are shown
+inFig. 13 . According to the results and Fig. 13 , spallation happened from
+the interface of the YSZ/bond coat (TGO layer) and in an intermediate
+graded layer for the conventional TBC and FG-TBC, respectively. In gen-
+eral, spallation occurred in TBCs by the following three mechanisms:
+(i) Because of the difference in the thermal expansion of metal and
+ceramic layers during the cooling cycle to room temperature,
+there are relatively large interface thermal mismatch stresses.
+This large thermal mismatch can lead to a large thermal residual
+stress resulting in the formation of spallation or cracks of the
+coating [19]. Therefore, FG-TBC was used to enhance the service
+life of the coated systems and reduce the interfacial thermal
+stress [5,21] . Graded coatings could prevent the progression of
+cracks. In such coatings, concentrations of thermal stresses are
+reduced due to the absence of a clear boundary between the
+bond coat and the top coat. As a result, the damage to the graded
+TBC by hot corrosion could occur in limited areas [23].
+(ii) on the other hand, detrimental mixed oxides formation and
+growth at the YSZ/Bond coat interface could be considered as
+an another major factor for the separation of the conventional
+TBCs. Spinels formation was attributed to the inward diffusion
+of oxygen and the molten salts and the outward in ﬁltration of
+Cr, Al and Ni. These detrimental mixed oxides were able to pro-
+voke micro-cracks nucleation and propagation in the ceramic
+layer. This was mainly related to the brittleness and the lower
+fracture toughness of these spinels [17].
+(iii) Finally, the failure of the YSZ coating was ascribed to the in ﬁltra-
+tion of the molten salt into the YSZ coating along pores and
+cracks in the YSZ and the subsequent reaction of the molten
+salt with Y 2O3, leading to the destabilization of YSZ coating
+[13]. As mentioned before, this mechanism was one of the main
+failure reasons for conventional TBC and FG-TBCs. Therefore,
+degradation in the FG-TBC was due to the leaching of the stabiliz-
+er from the YSZ, but in the case of conventional TBCs, apart from
+the third reason, spinel forming, TGO growth, and the difference
+Fig. 9. XRD patterns from the top surface of coatings after hot corrosion at 1050 °C: (a) YSZ
+layer after 12 h; (b) micro Al 2O3layer after 24 h ,and (c) nano Al 2O3layer after 24 h.
+Fig. 10. Approximate percentage of m-phase in the coatings after hot corrosion tests.
+Fig. 11. XRD patterns of the degradation part of (a) conventional TBC, and (b) TBC with the
+graded intermediate layer, after the segregation of the top layer.43 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+in thermal expansion coef ﬁcient between metallic and ceramic
+layers were the most important causes of degradation. Thus,
+based on the mentioned mechanisms FG-TBC has a higher life
+span than the conventional one.4. Conclusion
+The feasibility of the functionally graded TBC with a ZrO 2/Al2O3double
+top layer deposited via plasma spray was evaluated. The experimental
+results showed that multilayer coating with the nano alumina top layer
+could increase hot corrosion resistance of conventional TBCs at 1050 °C
+in the presence of the molten salt. After hot corrosion test, for the multi-
+layer TBC with nano alumina top layer, the amount of monoclinic ZrO 2
+was less than others. This was because the dense top layer of nano alumi-
+na signiﬁcantly prevented the in ﬁltration of the molten salt into the
+Y S Zl a y e r .A l s o ,i nt h ec a s eo fF G - T B Ca f t e rt h eh o tc o r r o s i o nt e s t ,t h ec o -
+existence of ZrO 2and bond coat elemental oxides indicated that the spall-
+a t i o no c c u r r e di ng r a d e dl a y e rn o ti nT G Ol a y e r ,w h i c hi sap r e v a l e n tr e -
+gion for spallation in conventional TBC.
+Fig. 12. SEM surface image of degradation part: (a) the conventional TBC, and (b) TBC with
+the graded intermediate layer after exposure to hot corrosion test at 1050 °C.
+Table 3
+Elemental composition obtained from EDX analysis.
+Point O Ni Cr Al Y Zr V AU
+A 4.20 70.12 11.78 - - - - 13.90
+B - 86.34 2.16 - - - - 11.5
+C 5.35 67.62 18.2 - - - - 8.83
+D 4.84 - - - 3.5 70.12 2.74 18.80
+E 12.5 - - - 46 - 31.5 10
+F 8.24 6.74 59.44 3.15 - - 2.15 20.28
+Fig. 13. SEM image of the polished cross-sectional microstructure of (a) the conventional
+TBC, and (b) TBC with the graded intermediate layer after exposure to hot corrosion test at
+1050 °C.44 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45
+
+References
+[1]S.Y. Park, J.H. Kim, M.C. Kim, H.S. Song, C.G. Park, Microscopic observation of degra-
+dation behavior in yttria and ceria stabilized zirconia thermal barrier coatings under
+hot corrosion, Surf. Coat. Technol. 190 (2005) 357 –365.
+[2]A. Keyvani, M. Saremi, M.H. Sohi, Microstructural stability of zirconia –alumina
+composite coatings during hot corrosion test at 1050°C, J. Alloys Compd. 506
+(2010) (2010) 103 –108.
+[3]A.H. Pakseresht, E. Ghasali, M. Nejati, K. Shirvanimoghaddam, A.H. Javadi, R.
+Teimouri, Development empirical-intelligent relationship between plasma spray
+parameters and coating performance of yttria-stabilized zirconia, Int. J. Adv.
+Manuf. Technol. 76 (2015) 1031 –1045.
+[4]S. Widjaja, A.M. Limarga, T.H. Yip, Oxidation behavior of a plasma-sprayed function-
+ally graded ZrO 2/Al2O3thermal barrier coating, Mater. Lett. 57 (2002) 628 –634.
+[5]Z. Negahdari, M. Porda, F. Scherm, Development of novel functionally graded Al 2O3-
+lanthanum hexaaluminate ceramics for thermal barrier coatings, Mater. Sci. Forum
+631-632 (2010) 97 –102.
+[6]D. Wolfe, J. Singh, Functionally gradient ceramic/metallic coatings for gas turbine
+components by high-energy beams for high-temperature applications, J. Mater.
+Sci. 33 (1998) 3677 –3692.
+[7]M. Nejati, M.R. Rahimipour, I. Mobasherpour, Evaluation of hot corrosion behavior of
+CSZ, CSZ/micro Al 2O3and CSZ/nano Al 2O3plasma sprayed thermal barrier coatings,
+Ceram. Int. 40 (2014) 4579 –4590.
+[8]D. Stover, G. Pracht, H. Lehmann, M. Dietrich, R. Vaben, New material concepts for
+the next generation of plasma-sprayed thermal barrier coatings, J. Therm. Spray
+Technol. 13 (2004) 76 –83.
+[9]M.H. Habibi, L. Wang, S.M. Guo, Evolutio no fh o tc o r r o s i o nr e s i s t a n c eo fY S Z ,G d 2Zr2O7,
+and Gd 2Zr2O7+ YSZ composite thermal barrier coatings in Na 2SO4+V 2O5at 1050 °C,
+J. Am. Ceram. Soc. 32 (2012) 1635 –1642.
+[10] X.I.E. Xiaoyun, G.U.O. Hongbo, G. Shengkai, X.U. Huibin, Hot corrosion behavior of
+double-ceramic-layer LaTi 2Al9O19/YSZ thermal barrier coatings, Chin. J. Aeronaut.
+25 (2012) 137 –142.
+[11] M. Saremi, A. Afrasiabi, A. Kobayashi, Microstructural analysis of YSZ and YSZ/Al 2O3
+plasma sprayed thermal barrier coatings after high temperature oxidation, Surf.
+Coat. Technol. 202 (2008) 3233 –3238.
+[12] A. Keyvani, M. Saremi, M. Heydarzadeh, Z. Vale ﬁ, M. Yeganeh, A. Kobayashi, Micro-
+structural stability of nanostructured YSZ –alumina composite TBC compared toconventional YSZ coatings by means of oxidation and hot corrosion tests, J. Alloys
+Compd. 600 (2014) 151 –158.
+[13] N. Wu, Z. Chen, S.X. Mao, Hot corrosion mechanism of composite alumina/
+yttria-stabilized zirconia coating in molten sulfate –vanadate salt, J. Am.
+Ceram. Soc. 682 (2005) 10540.
+[14] S.C. Joshi, H.W. Ng, Optimizing functionally graded nickel –zirconia coating pro ﬁles
+for thermal stress relaxation, Simul. Model. Pract. Theory 19 (2011) 586 –598.
+[15] H. Xiong, A. Kawasaki, Y. Kang, R. Watanabe, Experimental study on heat insulation
+performance of functionally graded metal/ceramic coatings and their fracture be-
+havior at high surface temperatures, Surf. Coat. Technol. 194 (2005) 203 –214.
+[16] C.H. Zhou, Z.Y. Zhang, Q.M. Zhang, Y. Li, Comparison of the hot corrosion of nano-
+structured and microstructured thermal barrier coatings, Mater. Corros. 65 (2014)
+613 –618.
+[17] M. Daroonparvar, M. Azizi, N.M. Yusof, H.R. Bakhsheshi-Rad, E. Hamzah, M.
+Nazoktabar, Investigation of three steps of hot corrosion process in Y 2O3stabilized
+ZrO 2coatings including Nano zones, J. Rare Earths 32 (2014) 989 –1002.
+[18] M.R. Loghman-estarki, M. Nejati, H. Edris, R. Shoja-Razavi, A.H. Pakseresht, Evalua-
+tion of hot corrosion behavior of plasma sprayed scandia and yttria co-stabilized
+nanostructured thermal barrier coatings in the presence of molten sulfate and van-
+adate salt, J. Eur. Ceram. Soc. 35 (2015) 693 –702.
+[19] A. Keyvani, Microstructural stability oxidation and hot corrosion resistance of nano-
+structured Al 2O3/YSZ composite compared to conventional YSZ TBC coatings, J. Al-
+loys Compd. 623 (2015) 229 –237.
+[20] H. Habibi, S. Guo, Evolution of hot corrosion behavior of YSZ-Ta 2O5composites with
+different YSZ/Ta 2O5ratios, Int. J. Appl. Ceram. Technol. 12 (2014) 542 –550.
+[21] A.M. Limarga, S. Widjaja, T. Hon, Mechanical properties and oxidation resistance
+of plasma-sprayed multilayered Al 2O3/ZrO 2thermal barrier coatings, Surf. Coat.
+Technol. 197 (2005) 93 –102.
+[22] M. Nejati, M.R. Rahimipour, I. Mobasherpour, A.H. Pakseresht, Microstructural anal-
+ysis and thermal shock behavior of plasma sprayed ceria-stabilized zirconia thermal
+barrier coatings with micro and Nano Al 2O3as a third layer Surf, Coat. Technol. 282
+(2015) 129 –138, http://dx.doi.org/10.1016/j.surfcoat.2015.10.030 .
+[23] N. Mifune, Y. Harada, T. Doi, R. Yamasaki, Hot-corrosion behavior of graded thermal
+barrier coatings formed by plasma-spraying process, J. Therm. Spray Technol. 13
+(2004) 561 –569.45 A.H. Pakseresht et al. / Surface & Coatings Technology 288 (2016) 36 –45

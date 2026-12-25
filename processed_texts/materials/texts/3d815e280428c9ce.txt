@@ -1,0 +1,405 @@
+Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings
+Kirti Teja Pasupuletia,⇑, Gireesh Vishnu Prasada, M. Prabhu Akhila, Parvati Ramaswamya,
+S.V.S Narayana Murtyb
+aDepartment of Mechanical & Automobile Engineering, CHRIST (Deemed to be University), Bangalore 560074, India
+bMaterials Characterization Division ,Vikram Sarabhai Space Center, Trivandrum 695022, India
+article info
+Article history:
+Received 10 July 2019
+Accepted 23 July 2019
+Available online xxxx
+Keywords:
+Thermal barrier coating
+Zirconia based pyrochlore
+Functionally gradient
+Air plasma spray
+Adhesion strengthabstract
+Thermal Barrier Coating (TBC) plays a major role in the improvement of gas turbine and engine compo-
+nents in terms of their service life and performance. Generally, all coatings must possess certain primary
+properties to perform in the intended applications. However, regardless of applications, suitable adhesion
+strength is one major characteristic they must have to adequately protect the basic components on which
+they are applied upon. In TBCs, adhesion (or Bond) strength is a parameter that helps to illustrate the
+resistance of the ceramic top coat against spallation either from the bond coat (and component) or within
+the TBC layers itself. The performance of TBCs are reliant upon the adhesion between the coating and the
+metal substrate and also adhesion (or cohesion) between the bond coat and the overlying ceramic top
+coat layer. The de-bonding of the top coat layer or the inter-metallic bond coat layers are the main rea-
+sons of the failure of the overall TBC system. Some of the prominent problems associated with coatings
+applications are residual stresses, micro-cracks and pores etc. These and many other factors inﬂuence the
+adhesion of the coatings in addition to service environment conditions and pre coating substrate prepa-
+rations such as substrate cleaning, grit blasting and very importantly plasma spray parameters. In the
+present work, results obtained from adhesion strength measurements carried out by following the
+ASTM C 633 standard test method, on various types of TBCs are being shared. Thermal barrier coatings
+(TBCs) were synthesized with NiCrAlY bond coat deposited on SS 304L substrate by using air plasma
+spray and different ceramic top coats (a) commercial 8%Yttria Stabilized Zirconia (8YSZ) (b) lab synthe-
+sized plasma spray powders of (i) Lanthanum Zirconate (La 2Zr2O7) (ii) Lanthanum Ceria Zirconate (La 2
+(Zr0.7Ce0.3)2O7) and (iii) Lanthanum cerate (La 2Ce2O7). The coating depositions were carried out in differ-
+ent conﬁgurations i.e. two layers, three layers and gradient layers (Functionally gradient materials). The
+evaluation of properties includes the studies of morphology of the strength (adhesive/cohesive failure
+mode) tested specimen as well. General conclusions drawn from the studies on several specimen in var-
+ious conﬁgurations are that cohesive failures (between the ceramic top coat layers) is the predominant
+mechanisms followed by few adhesive failures in bond coat coat/ceramic interface.
+/C2112019 Elsevier Ltd. All rights reserved.
+Selection and peer-review under responsibility of the scientiﬁc committee of the 1st International
+Conference on Manufacturing, Material Science and Engineering.
+1. Introduction
+Since the 1950’s, 8% Yttria (Y 2O3) Stabilized Zirconia (ZrO 2),
+popularly known as 8YSZ has found wide application in aerospace
+components (gas turbines) as the standard top coat Thermal bar-
+rier Coating (TBC) material (protective over layer). This is due toits ability to withstand temperatures of up to 1200 /C176C without spal-
+lation in service: which involves thermal shock and possibly
+mechanical damage such as wear and abrasion. 8YSZ can success-
+fully reduce the surface temperature of the substrate material to a
+more tolerable range which is attributable to its thermal barrier
+effect due to low thermal conductivity properties [1]. However,
+due to the continuous thermal cyclic stresses generated during ser-
+vice the TBC system undergoes failure. One of the key reasons for
+this is the coefﬁcient of thermal expansion (CTE) mismatch at
+https://doi.org/10.1016/j.matpr.2019.07.735
+2214-7853/ /C2112019 Elsevier Ltd. All rights reserved.
+Selection and peer-review under responsibility of the scientiﬁc committee of the 1st International Conference on Manufacturing, Material Science and Engineering.⇑Corresponding author.
+E-mail address: kirti.pasupuleti@gmail.com (K.T. Pasupuleti).Materials Today: Proceedings xxx (xxxx) xxx
+Contents lists available at ScienceDirect
+Materials Today: Proceedings
+journal homepage: www.else vier.com/locate/matpr
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735
+
+higher temperatures (1000–1200 /C176C)[2]. In order to overcome this
+problem the concept of Functionally Graded Materials (FGM) has
+been introduced [3]. FGM materials are a mixture of the bond coat
+(BC) and top coat (TC) in varying ratios [4]. This FGM layer is placed
+in between the bond coat (NiCrAlY) and top coat (8YSZ) playing the
+role of an intermediate layer that minimizes the CTE mismatch at
+elevated temperatures. Generally Atmospheric Plasma Spray (APS)
+coating is a popular method to apply the coatings.
+To increase the in-service performance temperature of this
+metal, thermally insulating materials (in the form of coatings) hav-
+ing very low thermal conductivity are required [5]. Currently, the
+most commonly used TBC material is 8YSZ which not only pos-
+sesses low thermal conductivity ( /C242.2 W/mK) but performs well
+(withstands thermo-mechanical stresses) efﬁciently [6]. In order
+to attain increased efﬁciency and durability, the present day need
+is to increase the service temperatures >1200 /C176C by newer materi-
+als and conﬁgurations. This technological requirement warrants
+development of newer TBC materials with thermal conductivities
+lower than 8YSZ but without compromising on other materials
+characteristics such as thermal shock resistance, adhesion,
+microstructure etc [7]. Zirconia based materials/coatings with pyr-
+ochlore structures (a derivative of ﬂuorite) have shown high poten-
+tial as a TBC to serve at /C241400 /C176C, due to their favourable thermal
+insulating characteristics [8,9] . In addition to thermal and struc-
+tural characteristics, adhesion strength of the TBC with the sub-
+strate/component also is an important property to be studied to
+ﬁnd a suitable replacement to 8YSZ. Therefore, many conﬁgura-
+tions involving suitable combinations of different ceramic layers
+(8YSZ and pyrochlore composites) are also being widely
+researched [10].
+1.1. Adhesion strength test
+Adhesive bonding may involve different mechanisms that occur
+simultaneously during the coating process, with varying intensi-
+ties. The most important one in the process of APS is the joint
+formed due to substrate surface roughness [11,12] . The adhesion
+of the coating is dependent on surface cleaning of the substrate,
+grit blasting methodologies, coating parameters and surrounding
+[13]. A generally accepted adhesion strength test in the case of
+APS coatings is the tensile adhesion strength test according to
+the ASTM-C633 standard [14,15] . The specimen preparation
+involves coating the pull rods and to test the load at which both
+the parts in the pull rods get separated under tensile loading. The
+test mechanism brieﬂy is: the delamination or separation of the
+pull rods during tensile test may be at the (a) substrate-bond
+coat-top coat interface or (b) within the top coat layers themselves.
+2. Scope of the present work
+Commercial NiCrAlY (AMDRY 962) bond coat (BC), 6–8% Yttria
+stabilized zirconia (8YSZ) (METCO 204NS) and lab synthesized
+ceramic top coat pyrochlore plasma spray powders of (i) Lan-
+thanum Zirconate (La 2Zr2O7): abbreviated as LZ (ii) Lanthanum
+Cerium Zirconate (La 2(Zr0.7Ce0.3)2O7: abbreviated as LCZ and (iii)
+Lanthanum Cerate (La 2Ce2O7): abbreviated as LC, were used as
+the starting materials. The ceramic top coats (TC) were plasma
+sprayed on the bond coat and functionally gradient layer (FGM)
+of wt% (50BC-50TC). The coating depositions were carried out on
+stainless steel (SS 304L) pull rods (dimensions and thickness as
+per the ASTM C-633 standard) by using air plasma spray (APS)
+method. The coated and grit blasted surface were glued by using
+suitable adhesive and the tensile test was carried out by using
+Universal testing Machine (UTM). Evaluation of other properties
+included studies of adhesion strength tested surface morphology,microstructure and determination if the failure pertained to adhe-
+sive and/or cohesive mechanism.
+2.1. Experimental procedure
+Lab synthesized LZ, LCZ and LC spray powder compositions
+were prepared via solid state mixing, calcination and manual
+plasma spray powder synthesis method. The bond coats (AMDRY
+962-Sulzer METCO) and ceramic top coats were deposited by APS
+method. Spray Parameters for metallic and ceramic materials are
+presented in Table 1 . The plasma spray powders were spray coated
+on SS (304L) substrate of dimensions ( £25.4 mm/C2150 mm) for
+the tensile adhesion strength tests. The surface to be coated were
+degreased using acetone and grit blasted at 45 /C176incidence angle
+with a blasting distance of 100 mm. The samples were placed in
+a ﬁxture sample holder and sprayed on substrate surface. SEM
+and XRD was employed to reveal phase content of the lab synthe-
+sised plasma spray powder and deposits. Adhesion of the coating
+systems was measured using ASTM-C633 standard method.
+The adhesive used in the adhesion strength test was the HTK
+Ultra bond cured for 50 min at 180 /C176C and the contact pressure
+used for bonding should not fall below 20 N/cm2. The conﬁgura-
+tions of the specimen of TBC’s system designations used in this
+work are shown in Table 2 .
+The coating and substrate-coating interface morphology after
+the adhesion strength test was inspected on each tested specimen
+by using a low power (10X) microscope. Scanning Electron
+Microscope (SEM) associated with Energy Dispersive X-Ray
+spectroscopy (EDS) was employed to study the spray powder
+morphologies and spray coatings microstructure (prepared on
+25 mm/C210 mm/C25 mm (thickness) coupons, simultaneously
+along with the pull rods during coatings process).
+Fig. 1 Various stages involved in the adhesion strength test pro-
+cedure left to right (a) pull rod surfaces before and after grit blast-
+ing (b) ceramic coated surfaces (c) specimen ready for application
+of adhesive (d) mounting of the glued specimen in the ﬁxture (e)
+ﬁxture placed inside the high temperature oven (f) specimen after
+Table 1
+Plasma Spray Coating Parameters.
+Plasma Spray Parameters (P) NiCrAlY
+(Bond Coat)8YSZ
+(Top Coat)LZ/LCZ/LC
+(Top Coat)
+Voltage (V) 75 70 60
+Current (A) 400 550 400
+Power (kW) 24 35 24
+Primary gas, Ar (SLPM) 57 38 14
+Secondary gas, H 2(SLPM) 17 19 5
+Power feed rate (g/min) 45 35 10
+Spray distance (mm) 100 100 100
+Table 2
+Specimen Designation.
+Sl .No TBC’s System Specimen Designation
+1. Conventional (BC/8YSZ) C
+2. Duplex Layers (BC/LZ) D1
+3. Duplex Layers (BC/LCZ) D2
+4. Duplex Layer (BC/LC) D3
+5. Multi-Layer (BC/YSZ/LZ) M1
+6. Multi-Layer (BC/YSZ/LCZ) M2
+7. Multi-Layer (BC/YSZ/LC) M3
+8. FGM (BC/wt% (50BC-508YSZ)/LZ) FGM1
+9. FGM (BC/wt% (50BC-508YSZ)/LCZ) FGM2
+10. FGM (BC/wt% (50BC-508YSZ)/LC) FGM3
+11. FGM (BC/wt% (50BC-50LZ)/LZ) FGM4
+12. FGM (BC/wt% (50BC-50LCZ)/LCZ) FGM5
+13. FGM (BC/wt% (50BC-50LC)/LC) FGM62 K.T. Pasupuleti et al. / Materials Today: Proceedings xxx (xxxx) xxx
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735
+
+delamination after adhesion strength testing (arrow in ﬁgure
+shows pull rods separation).
+3. Results
+3.1. Chemical compositional analysis
+As already informed in the previous sections, three pyrochlore
+powder compositions were synthesized and were converted into
+ﬂowing plasma sprayable powders in the laboratory. Details of
+the plasma sprayable powders synthesis is published elsewhere
+[16]. Chemical compositional analysis of as-sprayed coatings pre-
+pared from these lab synthesized plasma sprayable pyrochlore
+powders were carried out by performing EDS analysis associated
+with SEM.
+Fig. 2 shows the micrographs, EDS patterns and chemical com-
+position of the three types of pyrochlore studied in this work
+which are detailed as the following (a) LZ (b) LCZ and (c) LC.
+3.2. Microstructural analysis of pyrochlore plasma spray coated
+surfaces
+SEM micrographs obtained from plasma spray coated pyro-
+chlore surfaces were similar in all the three materials i.e. LZ, LCZ
+and LC. Typical micrograph is shown in Fig. 3 – at (a) 3000 /C2and
+(b) 5000/C2magniﬁcations. Spherical molten grains of dimensions
+varying between sub-micron and up to nearly 80 mm were the sali-ent features. Fine micro cracks in isolated areas over the grains
+were also observed, that likely were not signiﬁcant.
+3.3. Crystallographic structural phase analysis of As-sprayed coating
+XRD patterns obtained from plasma spray coated pyrochlore
+surfaces were analysed to study the crystal structural phases pre-
+sent and to assess if the reactions were complete after the process
+of plasma spray coating in all the three materials i.e. LZ, LCZ and LC.
+Fig. 4 shows the XRD pattern obtained from Lanthanum Zirconate
+Pyrochlore plasma spray coated surface, which as expected,
+depicted a single phase formation of La 2Zr2O7. No unreacted zirco-
+nia or lanthanum oxide peaks were found to be present in the
+pattern.
+XRD patterns obtained from plasma spray coated surfaces of
+LCZ and LC pyrochlore exhibited the desired patterns which were
+single phased, and comprised of (La 2(Zr0.7Ce0.3)2O7) and La 2Ce2O7
+respectively. XRD patterns for these two pyrochlore are not shown.
+3.4. Adhesion strength test results
+Table 3 shows the adhesion strength results obtained from the
+plasma spray coatings prepared from all the compositions studied
+in this work.
+The surfaces of the pull rods, after the completion of the adhe-
+sion strength tests are shown in Fig. 5 .The adhesive is of high
+strength and in all cases the mode of failure was either due to the
+failure of one of the bond coat-top coat interface or top coat layers.
+Fig. 1. Various stages involved in the adhesion strength test procedure left to right (a) pull rod surfaces before and after grit blasting (b) ceramic coated surfaces (c) specimen
+ready for application of adhesive (d) mounting of the glued specimen in the ﬁxture (e) ﬁxture inside high temperature oven and (f) specimen after delamination after
+adhesion strength testing. (arrow in ﬁgure shows pull rods separation).K.T. Pasupuleti et al. / Materials Today: Proceedings xxx (xxxx) xxx 3
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735
+
+In addition to the load at which the pull rods detached, i.e. coat-
+ings failed, Table 3 also shows the most likely modes of failure, i.e
+adhesive or cohesive, or mixed mode. Preliminary investigation of
+the data obtained reveals the following salient ﬁndings.
+(a) Conventional 8YSZ (commercial) coatings, which has been
+used as reference values in the present work, exhibited a
+maximum adhesive strength values of 18.0 MPa (serial num-
+ber 1 in Table 3 ). When absolute values are considered, this
+appears to be only half of the adhesion strength obtained forcommercial plasma sprayed 8YSZ TBCs ( /C2436.0 MPa) [17].A t
+this stage it must be pointed out that, in addition to powder
+quality, plasma spray coating qualities are highly dependent
+upon the spray coating parameters and pre coating speci-
+men preparation. Further the adhesion strength measure-
+ment practices also highly inﬂuence the characteristics.
+Considering that (a) all the spray coated specimen were pre-
+pared by using the same APS equipment under identical con-
+ditions of specimen pretreatment, and (b) adhesion strength
+tested under identical condition: rather than focussing on
+Fig. 2. Micrograph, EDS pattern and chemical composition of pyrochlore as – spray coated surfaces. The chemical compositions of the three pyrochlore (a) LZ (b) LCZ and (c)
+LC were found to be as per the desired and synthesized composition.
+Fig. 3. SEM Micrograph of LZ plasma as-sprayed coated surface: a) 3000 /C2b) 5000/C2.4 K.T. Pasupuleti et al. / Materials Today: Proceedings xxx (xxxx) xxx
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735
+
+Position [°2θ] (Copper (Cu))30 40 50 60 70 80Counts
+0200400600
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2
+La2 O7 Zr2 20-90-13
+Fig. 4. XRD pattern of LZ plasma as-sprayed coated surface.
+Table 3
+Adhesion Strength Test Results.
+Serial Number Sample details Desig-nation Specimen Ultimate
+Tensile LoadFailure Mode
+Cohesive/AdhesiveAdhesion Strength, MPa
+(average of 2 best values)
+kN MPa
+1 Conventional YSZ C i. 9.2 18.1 Cohesive 16.75
+ii. 4.8 9.4 Cohesive
+iii. 7.8 15.4 Cohesive
+2 Duplex LZ D1 i. 4.4 8.6 Cohesive 13.90
+ii. 6.4 12.6 Cohesive
+iii. 7.7 15.2 Cohesive
+3 Duplex LCZ D2 i. 2.8 5.5 Mixed mode 7.25
+ii. 3.3 6.5 Mixed mode
+iii. 4.1 8.0 Mixed mode
+4 Duplex LC D3 i. 2.3 4.5 Mixed mode 6.80
+ii. 3.1 6.1 Mixed mode
+iii. 3.8 7.5 Mixed mode
+5 Multilayer BC-8YSZ-LZ M1 i. 4.4 8.6 Mixed mode 7.95
+ii. 3.7 7.3 Mixed mode
+iii. 2.1 4.1 Mixed mode
+6 Multilayer BC-8YSZ-LCZ M2 i. 3.7 7.3 Cohesive 6.40
+ii. 2.8 5.5 Cohesive
+iii. 1.4 2.7 Cohesive
+7 Multilayer BC-8YSZ-LC M3 i. 2.1 4.1 Cohesive 5.50
+ii. 2.5 4.9 Cohesive
+iii. 3.1 6.1 Cohesive
+8 FGM BC-FGM(50BC + 50 8YSZ)-LZ FGM1 i. 12.6 24.8 Adhesive 26.41
+ii. 14.2 28.02 Adhesive
+iii. 3.8 7.5 Adhesive
+9 FGM BC-FGM(50BC + 50 8YSZ)-LCZ FGM2 i. 12.1 23.90 Mixed mode 23.20
+ii. 11.4 22.51 Mixed mode
+iii. 10.2 20.1 Mixed mode
+10 FGM BC-FGM(50BC + 50 8YSZ)-LC FGM3 i. 7.4 14.6 Cohesive 15.79
+ii. 8.6 16.98 Cohesive
+iii. 5.8 11.45 Cohesive
+11 FGM BC-FGM(50BC + 50 LZ) -LZ FGM4 i. 11.4 22.51 Adhesive 19.94
+ii. 7.2 14.20 Adhesive
+iii. 8.8 17.38 Adhesive
+12 FGM BC-FGM(50BC + 50 LCZ)-LCZ FGM5 i. 7.5 14.81 Adhesive 12.50
+ii. 4.4 8.6 Adhesive
+iii. 5.2 10.2 Adhesive
+13 FGM BC-FGM (50BC + 50 LC)-LC FGM6 i. 2.4 4.7 Mixed mode 7.95
+ii. 3.8 7.5 Mixed mode
+iii. 4.3 8.4 Mixed modeK.T. Pasupuleti et al. / Materials Today: Proceedings xxx (xxxx) xxx 5
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735
+
+the absolute adhesion strength values, the relative values of
+strength obtained are being considered here with an aim to
+grade the various coatings studied in this work.
+(b) Duplex layer Lanthanum Zirconate (bond coat and LZ top
+coat) appears to exhibit higher adhesion strength (double)
+when compared to Duplex layer Lanthanum Cerium zir-
+conate (LCZ) and Lantahnum Cerate (LC) among the pyro-
+chlores studied in duplex (only two layers: i.e. bond coat
+and top coat) mode (serial number 2 viz 3 and 4 in Table 3 ).
+(c) In the multi layered conﬁguration (BC – 8YSZ – Pyrochlore),
+none of the strength values were encouraging (serial num-
+bers 5, 6 and 7 in Table 3 ).
+(d) Remarkable improvements in adhesion strength values were
+observed in the coatings in FGM conﬁgurations, with blends
+of 8YSZ with the bond coat as intermediate layer before the
+pyrochlore as the top layer (serial numbers 8, 9 and 10 in
+Table 3 ). Here again the best result (maximum of
+28.0 MPa) was obtained for the top coat layer of LZ (serial
+number 8 in Table 3 ).
+(e) Finally, in the FGM conﬁguration involving only bond coat
+and respective pyrochlores (without any 8YSZ), the FGM
+conﬁguration with Lanthanm zirconate (LZ) exhibited a
+maximum strength value of 22 MPa (FGM 4), when
+compared a maximum values exhibited by the other two
+pyrochlores (FGM 5 and FGM 6).4. Conclusions
+Adhesion strength determination of coatings synthesized from
+commercial 8YSZ, lab synthesized pyrochlores (zirconates with
+Lanthanum and Cerium oxides) in duplex and functionally graded
+conﬁgurations (FGM) revealed a general pattern of favourable
+characeristics by some coating materials and conﬁguration. Lan-
+thanum zirconate (La 2Zr2O7) coatings in duplex layers and in func-
+tional graded conﬁgurations as well, exhibit favourable adhesion
+strength values in spray-coated conditions. Adhesion strength is
+one of the basic qualities a TBC must possess and the results
+obtained in this exercise point towards the development of a high
+quality coating by considering lanthanum zirconate in functionally
+graded coating conﬁguration. This is because pyrochlore coatings
+are also likely to be suitable for other improved characteristics to
+serve as TBCs due to their superior thermal stability at
+temperatures > 1200 /C176C.
+Acknowledgments
+The authors gratefully acknowledge the Management of the
+Christ (Deemed to be University). Director (ISRO) is also thanked
+for his support in this technical endeavour.
+Fig. 5. Surfaces of the pull rods, after the completion of the adhesion strength tests.6 K.T. Pasupuleti et al. / Materials Today: Proceedings xxx (xxxx) xxx
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735
+
+References
+[1]James L. Smialek, Robert A. Miller, Coatings 8 (2018) 255 .
+[2]X. Guo, Z. Lu, Y.-G. Jung, L. Li, J. Knapp, J. Zhang, Metall. Mater. Trans. E. 3 (2016)
+64–70 .
+[3] Das D. Saini A. K. Pathak M. K. Kumar S. 2 (2012) 966–974.
+[4]A. Ashofteh, M.M. Mashhadi, A. Amadeh, Ceram. Int. 44 (2018) 1951–1963 .
+[5]W. Pan, S.R. Phillpot, W. Chunlei, Chernatynskiy A. Qu, Z. MRS Bull. 37 (2012)
+917–921 .
+[6]L.B. Chen, Surface Rev. Lett. 13 (2006) 535–544 .
+[7]H. Guo, Y. Wang, L. Wang, S. Gong, J. Thermal Spray Technol. 18 (2009) 665–
+671.
+[8]R. Vassen, X. Cao, F. Tietz, D. Basu, D. Stöver, J. Am. Ceram. Soc. 83 (2004) 2023–
+2028 .[9]J.W. Fergus, Metall. Mater. Trans. E 1 (2014) 118–131 .
+[10] R. Vaßen, F. Traeger, D. Stöver, J. Am. Ceram. Soc. 1 (2004) 351–361 .
+[11] E. Altuncu, F. Ustel, Metal 5 (2012) 23–25 .
+[12] Limin He, Xu. Zhenhua, Xueqiang Cao, Xinghua Zhong, Mu. Rende, Shimei He,
+Vacuum 83 (2009) 1388–1392 .
+[13] C.R.C. Lima, J.M. Guilemany, Surface Coatings Technol. 201 (2007) 4694–4701 .
+[14] Standard test method for adhesion or cohesion strength of thermal spray
+coatings, ASTM Standard C 633-01, ASTM, West Conshocken, PA, USA, 2001.
+[15] C.K. Lin, C.C. Berndt, J. Thermal Spray Technol. (1994) 75–105 .
+[16] Kirti Teja Pasupuleti, Souvik Ghosh, Parvati Ramaswamy, S.V.S. Narayana
+Murty, IOP Mater. Sci. Eng. J. (2018) (Accepted- In Print) .
+[17] Y.S. Song, I. Lee, D.Y. Lee, D. Kim, S. Kim, D. Lee, Struct. Mater.: Prop.
+Microstruct. Process. 332 (2002) 129 .K.T. Pasupuleti et al. / Materials Today: Proceedings xxx (xxxx) xxx 7
+Please cite this article as: K. T. Pasupuleti, G. V. Prasad, M. Prabhu Akhil et al., Adhesion strength studies on zirconia based pyrochlore and functionally
+gradient thermal barrier coatings, Materials Today: Proceedings, https://doi.org/10.1016/j.matpr.2019.07.735

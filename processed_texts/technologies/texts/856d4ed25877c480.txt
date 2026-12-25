@@ -1,0 +1,676 @@
+INVESTIGATION OF THE BENEFITS OF PLASMA
+DEPOSITION FOR THE ADDITIVE LAYER MANUFACTURE
+OF Ti{6Al{4V
+F. Martinaa;, J. Mehnenb, S.W. Williamsa, P. Colegrovea, F. Wanga
+aWelding Engineering and Laser Processing Centre (WELPC), Building
+46, Craneld University, MK43 0AL, United Kingdom
+bManufacturing Department, Building 50, Craneld University, MK43 0AL,
+United Kingdom
+Corresponding author. Tel.: +44 (0) 1234 750111 ext 5055; Fax: +44 (0)
+1234 754717; Email address: f.martina@craneld.ac.uk
+Abstract
+With increasing emphasis on sustainability, Additive Layer Manufacturing
+(ALM) oers signicant advantages in terms of reduced buy-to-y ratios
+and improved design exibility. Plasma Wire Deposition is a novel ALM
+technique in which plasma welding and wire feeding are combined. In the
+present work, a working envelope for the process using Ti{6Al{4V was
+developed, and regression models were calculated for Total Wall Width,
+Eective Wall Width and Layer Height. The Plasma Wire Deposition
+process is able to produce straight walls of widths up to 17.4 mm giving a
+maximum eective wall width after machining of 15.9 mm, which is
+considerably wider than competing processes. In addition, forTi{6Al{4V
+the deposition eciency averages 93% and the maximum deposition rate is
+1.8 kg/h. Coarse columnar grains of phase grew from the base during
+deposition, which transformed into a Widmanst atten structure of 
+
+lamellae on cooling. Bands were identied inthedeposits, which hada
+repetitive basket-weave microstructure that varied insize. The strength
+measured by micro-indentation hardness of387HVonaverage is as much
+as 12% higher than the substrate. These preliminary results indicate that
+Plasma Wire Deposition is likely to be a suitable process for the ALM of
+large aerospace components.
+Keywords
+Ti{6Al{4V, Additive layer manufacturing, shaped metal deposition,
+plasma welding, plasma wire deposition, D-optimal design
+Nomenclature
+ALM Additive Layer Manufacturing
+CMT Cold Metal Transfer
+DE Deposition Eciency
+EWW Eective Wall Width
+I Current
+GMAW Gas Metal Arc Welding
+GTAW Gas Tungsten Arc Welding
+LH Layer Height
+PWD Plasma Wire Deposition
+SW Surface Waviness
+TS Travel Speed
+TWW Total Wall Width
+WFS Wire Feed Speed
+1. Introduction
+According to Baufeld et al. (2010), Additive Layer Manufacturing (ALM)
+is a technology that enables the fabrication of complex, near net shape
+components by deposition of many consecutive layers of a specic material.
+The rst applications of ALM, such as those described in Akula and
+2
+
+Karunakaran (2006), involved rapid prototyping of plastic components and
+facilitated shorter product development times and product life cycles.
+Gradually, research eorts moved towards metal deposition, especially for
+materials which are either dicult to machine or are expensive to buy,
+where waste needs to be minimised. Metal ALM techniques dier
+depending upon the heat source and the form of the fed material. Kruth et
+al.(2007) provided anextensive review ofSelective Laser Melting, in
+which apowder bedisscanned byalaser. Wang etal.(2006) investigated
+theDirect Laser Fabrication ofTi{6Al{4V supplying both blown powder
+andfedwire, intheattempt toproduce wellbonded composites. An
+alternative toSelect Laser Melting isElectron Beam Melting: Murr etal.
+(2010) used thisprocess toadditive layer manufacture Ti{6Al{4V cellular
+foams. Aiming at increased deposition rates, arc-based welding techniques
+have been used for ALM purposes. Baufeld et al. (2010) succeeded in
+producing Ti{6Al{4V tubular components in high purity argon
+atmosphere by using Gas Tungsten Arc Welding (GTAW). In Sequeira
+Almeida and Williams (2010) the Cold Metal Transfer (CMT) Gas Metal
+Arc Welding (GMAW) was used to deposit Ti{6Al{4V out-of-chamber.
+This work included the development of a process model which enabled the
+selection of the most appropriate process parameters for a given wall
+geometry. Although some work on the combination of plasma welding
+process and powder feeding is available (Xiong, 2008; Zhang et al., 2003),
+to the best knowledge of the authors nothing has been published on the
+combination of plasma welding and wire feeding.
+All the powder-bed based techniques require support structures when
+non-vertical parts are built. While laser-based techniques produce a higher
+dimensional accuracy, there are some specic issues. First, the deposition
+3
+
+rates are relatively low, with values typically being 9{120 g/h as reported
+in Zhang et al. (2003). Second, during its scanning path the laser spot
+could inuence an area which is larger than the laser bead itself, thus
+generating a phenomenon called balling, which is described in Tolochko et
+al. (2004). Finally, with the currently available equipment, parts greater
+than 300 350300 mm3are dicult to build with powder bed technology.
+Wire-based techniques overcome many of the problems of powder-based
+techniques for large structures. Their deposition rates can be more than
+ten times higher, and there is almost no limitation regarding the size of the
+part which can be built, provided the manipulator is suciently large and
+gas shielding local to the torch can be implemented. There are fewer
+contamination issues during the process, as all the fed wire goes in the
+molten pool. Many of the powder based techniques use powder recycling
+which can introduce contamination.
+While previous work in Sequeira Almeida and Williams (2010) has
+demonstrated the production of 1000 2004 mm3titanium walls using
+the GMAW processes, the subject of the present paper is the investigation
+and characterisation of Plasma Wire Deposition (PWD). Asdescribed in
+Messler (1999), non-transferred plasma arcwelding isaprocess inwhich
+anarciscreated between between anon-consumable tungsten electrode
+(cathode) andacopper anode within thetorch. Aninert gas(usually
+argon) isforced through theorice formed between thecathode and
+anode, thus constricting thearc.This leads tohigher energy density,
+increased arcstability andreduced contamination when compared with
+competing processes such asGTAW deposition. Weman (2003) reported
+that higher travel speeds and quality can be achieved when welding with
+this process, so it stands to reason that similar advantages can be achieved
+4
+
+with ALM. Moreover, the production of a model capable of predicting the
+main geometric features of the deposit is attempted.
+2. Methodology
+2.1. Experimental setup
+Substrate Wall 
+Deposition direction Plasma torch 3-axes manipulator 
+Trailing shield Wire feeder Travel Speed (TS) 
+Gas inlet 
+Wire Feed Speed (WFS) Aluminiumcurtains 
+Clamps Z
+X Y
+Figure 1: Schematic representation ofPlasma Wire Deposition
+experimental equipment.
+The equipment used for PWD is shown in Fig. 1 and consists of: Liburdi
+Engineering PW-400C Plasma Torch, equipped with a 100 mm long
+trailing shield; and a Liburdi Pulseweld LP4000-VC Power Source.
+Pureshield Argon Gas was used for both the plasma and the shielding gas.
+The torch stando was 7 mm (enough to ensure no crash could occur) and
+the electrode set back was 5 mm (suggested by torch manufacturer). These
+were not adjusted during the experiments. The wire diameter was 1.2 mm
+and the wire was fed from the front of the welding pool, as shown in Fig.
+1. The wire chemical composition is shown in Table 1. The phases of the
+deposition operation and the corresponding gas ow-rates for the plasma
+gas, shield gas and trailing shield are shown in Table 2.
+5
+
+2.2. Preliminary experiments for determining process window
+Due to the novelty of using PWD for ALM, a set of 34 preliminary single
+layer (bead on plate) experiments provided the necessary information for
+understanding the general behaviour of the process and determining the
+limitations of the process parameters. Deposition may be unfeasible due to
+physical limits or impractical parameters combinations. The experimental
+set up was the same as that described in Section 2.1. While two
+parameters were kept constant, the other was varied in xed steps till an
+unfeasible combination was found on the basis of visual assessment of the
+deposited layer.
+2.3. Experiments for developing the process model
+The walls were made of 14 layers and were 140 mm long. Layer deposition
+always started from the same end. Before starting each wall, the plates
+were cleaned with a stainless steel wire brush and acetone, to eliminate
+surface contamination. Three ALM straight walls were built by PWD on
+Ti{6Al{4V plates measuring 200 1007 mm3.Thepart wasallowed to
+cooldown to100Cbefore depositing anewlayer forconsistent part
+geometry. Subsequent work hasshown that thetemperature ofthe
+substrate aects thedroplet surface tension, which in-turn eects the
+deposit geometry.
+Having established theprocess constraints, aD-Optimal design method
+(Montgomery, 2005) waschosen fortheexperiment. Optimal designs are
+computer-generated andareparticularly suitable when theexperimental
+Table 1: Chemical composition of 1.2 mm Ti{6Al{4V wire.
+Ti Al V Fe O C N H TOE Y Others
+89.397 6.14 3.96 0.18 0.14 0.02 0.011 0.001 <0.1 <0.001 <0.05
+6
+
+Table 2: Gas ow rates used for the dierent deposition stages.
+Pre Purge Ignition Deposition Slope Down Post Purge
+Plasma orice gas ow rate [l/min] 1.5 1.5 1.5 1.5 1.5
+Shield gas ow rate [l/min] 20 20 25 20 20
+Trailing shroud gas ow rate [l/min] 12 - 30 30 30
+Duration [s] 5 - 14 - 70a5 20
+aDuration depended on travel speed
+region isirregular, themodel isnonstandard (i.e. theexperimenter knows
+beforehand some interactions willnotbesignicant), and/or there are
+certain sample sizerequirements (i.e. areduced number ofruns must be
+done). Adesign isD-Optimal ifit\minimises thevolume ofthejoint
+condence region onthevector ofregression coecients" (Montgomery,
+2005). Inpractice, theexperimenter inputs theconstraint equations and
+species anyconditions related tounnecessary model terms andsample
+size. Thesoftware then runs analgorithm andreturns thesetof
+experiments that have thehighest D-Optimal eciency.
+After thepreliminary experiment andfactors reduction, Wire Feed Speed
+(WFS) [X1],Travel Speed (TS) [X2]andCurrent (I)[X3]were selected as
+thefactors forthemodel. WFS isthespeed [mm/s] atwhich wire isfed
+intothemolten pool (Fig. 1);TSisthetravel speed [mm/s] ofthe
+manipulator (and consequently ofthetorch) along theYaxis; andI[A]
+inuences theheat input.
+The three responses used in the model were Total Wall Width, Eective
+Wall Width and Layer Height, which are described in the next section. As
+cubic behaviour was expected, three-factor third-order polynomial
+7
+
+functions were tted:
+Y=0+3X
+i=1ixi+3X
+i=1iix2
+i+3X
+i=1iiix3
+i+3X
+i<jijxixj
++3X
+i6=1iijx2
+ixj+123x1x2x3(1)
+whereYisthepredicted response,0istheconstant process eect,iis
+thethelinear eect ofXi,iiarethequadratic eects ofXi,iiiarethe
+cubic eects ofXi,ijaretheinteractions ofrstorder,iijarethe
+interactions ofsecond order, and123istheinteraction ofthird order.
+Stat-Ease Design-Expert R7.1isastatistical software that creates and
+evaluates general factorial designs, fractional factorial designs, response
+surfaces, optimal designs, anditwasused inthepresent research. The
+software indicated that 28experiments were necessary tocalculate the
+regression coecients forthefullmodel.
+SUBSTRATE 
+ZYArea B Area A TOTAL WALL WIDTH 
+EFFECTIVE WALL WIDTH 
+Area C Area excluded 
+from measurements 
+Figure 2: Schematic representation ofageneric part cross-section. The
+Total Wall Width takes intoaccount theentire width ofthespecimen,
+while theEective Wall Width measures only what remains after having
+machined away theirregular sidesurfaces. Area Aisthecross section
+enclosed bytheEective Wall Width, while areas BandCcorrespond to
+thecross sections that must bemachined.
+8
+
+2.4. Measurements
+The deposited layer height was measured at 50 mm, 80 mm and 110 mm
+from the deposition starting point. The average was used to determine the
+height increment for deposition of the following layer. When calculating
+the average layer height, the rst four layers were excluded because of the
+thermal eect of the base plate (Fig. 2). Transverse sections were taken,
+placed into resin, ground, polished and etched with hydrouoric acid in
+order to take macro and micro images. Thedeposited walls have an
+irregular surface nish which makes amachining operation necessary to
+achieve plane sidesurfaces. Thewidths before andafter machining are
+named theTotal Wall Width (TWW) andtheEective Wall Width
+(EWW), respectively, thelatter representing thewidth which iseectively
+usable. Both areshown inFig. 2.Area Aisthecross sectional area
+enclosed bytheEWW; andareas BandCarethecross sectional areas of
+thematerial that would need toberemoved bythemachining operation.
+Adobe PhotoshopRCS4 wasused tomeasure both thewidths andareas.
+InAdobe Photoshop, chromatic-based selection wasused tohighlight the
+various regions (A,BorC).After dening thescale ontheimage, the
+software calculated their areas.
+Surface waviness was calculated as
+SW= (TWW  EWW )=2 (2)
+and deposition eciency as
+DE=A=(A+B+C) (3)
+Both surface waviness and deposition eciency indicate the amount of
+9
+
+material that must be machined to achieve dimensional accuracy.
+3. Results and discussion
+3.1. Working envelope
+The preliminary investigation on Ti{6Al{4V deposition showed that the
+constraints on the parameters could be represented by the following
+equations:
+20Wire Feed Speed 100 (4)
+2Travel Speed 10 (5)
+120Current 300 (6)
+160  5Wire Feed Speed + 3Current (7)
+ 520  8Wire Feed Speed +Current (8)
+10
+
+ 200Wire Feed Speed  Current (9)
+0  Wire Feed Speed + 20Travel Speed (10)
+0Wire Feed Speed  5Travel Speed (11)
+ 58  Wire Feed Speed + 6Travel Speed (12)
+These are represented graphically in Fig. 3 in which they are related to the
+defects that can occur outside the working envelope. The low WFS and TS
+limits are due to the need for high deposition rates and therefore lower
+values were not considered. The WFS upper limit was due to a hardware
+limitation. The Current upper limit is related to the WFS upper limit, as
+300 A is the current necessary to melt the amount of the WFS upper limit
+(100 mm/s). On the one hand, when the heat input was insucient,
+incomplete melting occurred (eq. (6), (7), (8); Fig. 3, images B3 and B4);
+on the other hand if the heat input was too high, the bead shape
+uniformity was badly aected (eq. (9); Fig. 3, images B1 and B2).
+Very high TS produced an exacerbated form of humping (eq. (5), (11);
+Fig. 3, images A1 to A3); the high surface tension made the droplet
+solidify as soon as it touched the cold substrate; and the higher the WFS
+11
+
+Figure 3: Working envelope for (a) WFS - TS and (b) WFS - Current
+plans. The numbers indicate the constraint each line refers to. (c) shows a
+3D representation of the working envelope shaped by the constraints; the
+dots correspond to the 28 experiments necessary to calculate the regression
+coecients for the models.
+12
+
+Figure 4: Examples of Ti{6Al{4V walls build by Plasma Wire Deposition
+(main ruler unit is cm).
+the larger the humps. This was the reason for the upper TS limit.
+3.2. Process capability
+A typical deposit is shown in Fig. 4, and a comparison against competing
+processes is shown in Fig. 5. The comparison data, for the GMAW and
+Figure 5: Comparison between PWD andother ALM processes interms of
+Total Wall Width, Eective Wall Width andLayer Height. Eective Wall
+Width data arenotavailable forHigh Frequency GTAW, Direct Current
+GTAW, Selective Laser Melting andDirect Laser Fabrication.
+13
+
+GTAW processes considers only out-of-chamber manufacturing methods,
+and is taken from the work of Sequeira Almeida and Williams (2010), Eze
+(2009), Milewski et al. (1999) and Tolochko et al. (2004). Note that it was
+assumed that the wall width equalled the spot size for laser-based
+processes. The main advantage of the powder-bed laser deposition process
+is the small feature size capability. Finally it is interesting how the
+capabilities of PWD complement those of the GMAW-CMT process, with
+the latter producing thinner walls with a much greater layer height.
+Therefore, a combination of the two dierent processes could provide the
+capability to meet any geometric requirement.
+The maximum deposition rate achieved using PWD was 1.8 kg/h; however,
+it was constrained by the 100 mm/s limit of the wire feeder. The process
+showed the potential for further increasing the deposition rate, provided
+both the power and the WFS could be increased. The surface waviness
+ranged from 0.35 mm to 1.51 mm, averaging 0.70 mm. The average
+deposition eciency was 93%, and ranged from 85% to 98%. These values
+were much higher than those from the GMAW-CMT process, whose
+average was around 80% (Sequeira Almeida and Williams, 2010). Thetime
+todeposit the14layers, considering deposition time only, ranged from 3
+min16sto16min20sanddepended onthetravel speed. Thewidth of
+therstfour layers wasapproximately 77% oftheTotal Wall Width, and
+88% oftheEective Wall Width ofthesubsequent layers. Inpractice,
+dierent parameters which produce alarger Eective Wall Width would be
+required fortherstfour layers. This wasnotstudied within thescope of
+thiswork.
+3.3. Macrostructure
+Transverse cross sections ofallthespecimens revealed acommon
+14
+
+macrostructure, inwhich priorcolumnar grains grew from thebase plate
+(Fig. 7a)throughout thedeposition process. IntheALM context, Baufeld
+etal.(2010), etc.described howTi{6Al{4V solidies inthebody centred
+cubicphase, andthen oncooling below 1000Cpartially transforms to
+thehexagonal closed packedphase, surrounded byamatrix ofphase.
+Thegrains were much larger than those inthebase plate andarea
+consequence ofepitaxial grain growth (that occurred during thedeposition
+process) inwhich thefavourably oriented grains grew instead ofthose
+what were not. Thepreferred direction istheoneoftheheat ow.
+In addition there were a series of bands in the microstructure which were
+convex at the bottom of the wall and were perpendicular to the wall
+toward the top. This feature willbediscussed inthenext section.
+3.4. Microstructure and Hardness
+Analysis ofthedeposited microstructure hasshown anumber ofkey
+features. Firstly, there istheupper region which consists ofane
+microstructure asshown inFig. 6.Themicrostructure within thisregion
+isrelatively uniform andconsists ofvery neWidmanst atten andsome
+needle-like lamellae. TheWidmanst atten microstructure consists of
+smallcolonies that nucleate intoformergrains, which nowappear asa
+matrix surrounding thelamellae.nucleation starts atthegrain
+boundaries; when thenucleatedlamellae collide with each other and
+cannot grow further, additional nucleation occurs onthelamellae
+boundaries, causing newlamellae togrow perpendicular totheoriginal
+ones, tominimise theelastic strain (L utjering andWilliams, 2007). While
+some authors (Giletal.,2001; L utjering andWilliams, 2007) have
+interpreted thegrid-looking microstructure such astheonefound inthe
+topregion asmartensite, others (Baufeld etal.,2009) have claimed that
+15
+
+Figure 6: Fine lamellar structure typical ofthetopregion ofthedeposits.
+Note some needle-like lamellae which suggests thepresence ofmartensite.
+such amicrostructure isnebasket-weave. Irrespective ofthe
+interpretation, such amicrostructure istypically produced byrapid cooling
+thematerial from above thetransus temperature toroom temperature,
+asdescribed byL utjering andWilliams (2007), Giletal.(2001), Filip et
+al.(2003), andAhmed andRack (1998). Underneath thisregion aseries of
+bands isobserved with oneband being produced with each deposited layer.
+Ageneric band isindicated bytheletter FinFig. 7a.Analysis ofthe
+microstructure between twobands inFig. 7,shows that there isan
+increase inlamellae size(which wasassessed visually) with increasing
+distance intheZdirection, i.e.within twobands thesizeofthe
+microstructure increases gradually towards thetorch (seeFig. 7btoFig.
+7f).This kind ofmicrostructure hasalsobeen observed byKelly and
+Kampe (2004a), who claimed that thevariation inmicrostructure sizewas
+duetocompositional gradients orthermal eects.
+Analternative explanation ofthenal microstructure istheconsequence of
+multiple thermal cycles including: theonewhere thematerial was
+16
+
+Figure 7: (a)macrostructure ofadeposit; (B-F) microstructure oflocations
+indicated in(a).Theincrease inWidmanst atten features sizecanbeseen.
+17
+
+[°C]
+Tβ=1000 
+Tdiss=748 tB
+tFLocation B 
+Location F TB
+TF
+[s]Figure 8: Suggested cooling curves forlocations BandFinFig. 7.TBand
+TFarethepeak temperature achieved inthese twopoints, whiletBandtF
+arethetimes they areexposed tothem for.
+deposited, andthesubsequent ones duetothesucceeding layers. Analysis
+ofthethermal history during ALM byKelly andKampe (2004b) andby
+anin-house thermal model oftheprocess demonstrated little dierence in
+thecooling rateinthetop4to5mmofthedeposit. Therefore provided
+that thetemperature exceeds thetransus temperature, there isunlikely
+tobeanysignicant dierences inthemicrostructure, andindeed ahigh
+cooling ratewillproduce auniform martensitic (orneWidmanst atten)
+microstructure.
+Just below thisregion, i.e.theregion identied bypoint BininFig. 7a,
+thepeak temperature willbejustbelow thetransus temperature, sothe
+microstructure willnotfully transform tothephase. Atypical thermal
+cycle isshown inFig. 8,with peak temperature TB.When held atthis
+temperature foratimetB,thephase transformation isavoided andthere
+issucient temperature andtime toinduce coarsening ofthe-laths, a
+phenomenon alsoreported byBaufeld etal.(2009), thetemperature being
+18
+
+higher than thedissolution temperature (Tdiss=748C),which isthe
+one\above which theequilibrium volume fraction ofbegins todecrease"
+(Kelly andKampe, 2004b). Atapoint further from thetorch, i.e.atthe
+point represented bypoint FinFig. 7athepeak temperature isnot
+known, however itwillbesignicantly lower than that obtained atpoint
+B.This isrepresented bythesecond thermal prole inFig. 8which hasa
+peak temperature TFwhich isretained foraperiod oftimetF.This lower
+temperature isinsucient toinduce coarsening, sotheprevious
+microstructure islargely retained, i.e.there isvery little dierence with
+themartensitic microstructure contained inthetopregion. Therefore the
+dierent microstructures that areobserved within thebands areprimarily
+afunction ofthepeak temperature that thematerial achieves ontherst
+thermal cycle where thepeak temperature islessthan thetransus
+temperature; andarenotduetodierences incooling rateasclaimed by
+some authors. Note that thepeak temperature inthesubsequent thermal
+cycles isinsucient tocause signicant microstructural changes.
+Hardness measurements were done every 1.5 mm on four specimens along
+the centreline. While the average base plate hardness is 347 HV, the
+hardness of the four analysed specimens ranged from 342 HV to 430 HV,
+averaging 387 HV. There was no particular trend in hardness values along
+the deposit. The standard deviation of the samples (20 HV) was similar to
+the base plate (19 HV). The values indicated that some hardening of the
+material has occurred in the deposition process.
+3.5. Process Issues
+As stated in the methodology, it was necessary to wait until the material
+cooled down to 100C, before depositing the next layer. The thermal
+conductivity of Ti{6Al{4V is relatively poor (7.2 W/mK), so the waiting
+19
+
+time can be substantially larger than the actual deposition time. This
+problem was particularly acute with the small specimens investigated in
+this study. It is intended that the process will be implemented on large
+structures, where the time between successive layers will be long due to the
+size of the component, hence it is unlikely to be an issue in practice. Other
+solution strategies may involve depositing multiple components at once or
+in-process cooling.
+The wall height was inconsistent; there was a distinct hump at the
+beginning and a depression towards the end, which is shown in Fig. 4. The
+depression at the end is likely to be due to the build-up of heat caused by
+the lack of heat sink in front of the torch. This could be addressed by
+reducing the current at the end of the travel. The likely cause of the hump
+at the beginning may be the thermal eect associated with the deposition
+on the cold base material. Both problems can be solved by changing the
+deposition strategy: instead of starting each layer form the same point,
+each layer could be started where the previous one nished. In this way,
+humping and sloping would be equally distributed at the two ends,
+compensating each other. This solution, which does not require any
+modication to the process parameters, has been successfully tested.
+In only 4 specimens (out of a total 32) a cavity in the longitudinal
+direction was observed (Fig. 9a and b). In these specimens, the cooling
+rate was suciently high to prevent the molten metal lling the cavity
+created by the plasma jet. In two of the specimens the cavity was only
+observed in the base material while in the other two the cavity extended
+through the deposit. These twospecimens hadthesame deposition
+parameters, thesecond being areplication oftherst, inthedesign ofthe
+experiment. Therefore theoccurrence ofthedefect wastobeexpected in
+20
+
+both ofthem. Cavity formation isundesirable inanindustrial application,
+therefore parameters combinations that cause cavity formation should be
+excluded from theworking envelope.
+Oxidation represents a major issue in this phase of the process
+development. A number of samples showed surface discolouration after
+deposition (Fig. 9c). The colour may vary from yellowish to dark grey and
+was more prevalent as the deposit height increased due to the diculty in
+adequately shielding the component. More eective shielding devices need
+to be developed for out-of-chamber deposition. Finally distortion was
+evident even on these small samples indicating that residual stresses in the
+deposited layers are likely to be signicant and will need to be addressed.
+3.6. Statistical Analysis
+To determine the relationship between the measured response and the
+statistically signicant variables, analysis of variance (ANOVA) was
+performed. This produced the following response models for the Total
+Wall Width (TWW in [mm]), Eective Wall Width (EWW in [mm]) and
+Figure 9: Issues include cavities and surface oxidation (c). Cavities were
+observed in 4 specimens: (a) cavity in the baseplate only and (b) extended
+through the deposit.
+21
+
+the Layer Height (LH in [mm]):
+TWW = 6:88239  0:044619 WFS  2:24209 TS+ 0:11751
+I+ 0:00111 WFS I 0:00332 TSI 0:00132
+WFS2+ 0:14513 TS2 0:000316 I2(13)
+EWW = 8:5012 2:27791 TS+ 0:073942 I+ 0:000906
+WFS I 0:00329 TSI 0:00144
+WFS2+ 0:15051 TS2 0:000179 I2(14)
+LH= 2:13394  0:075481 WFS  0:257TS 0:022745
+I 0:00027 WFS I 0:000763 TS
+I 0:0000725 I2(15)
+Even though cubic models were used, the analysis of variance indicated
+that none of the cubic terms were signicant. Surprisingly, the linear term
+of WFS has statistical relevance in the TWW model but not in the EWW.
+Table 3 presents the coecients of determination ( R2) and adjusted- R2for
+the three models. Both R2coecients, which according to Montgomery
+(2005) measure the proportion of the variability in the data that can be
+explained by the model, indicate that over 95% of the variability can be
+explained by the models, except for the LH response. The poorer value of
+R2for the LH could have been a consequence of the large variability in the
+wall height, which was observed along the sample. This could have aected
+the reliability of the regression analysis. In fact, in the case of the LH
+22
+
+model the p-value for Lack of Fit is signicant (0.0154). Montgomery
+(2005) explains that the p-value helps the decision maker to determine the
+signicance of the data, and its threshold is usually 0.05; and Lack of Fit is
+the sum of squares of dropped factors. Provided that all and only the
+non-signicant terms were excluded from the model, one can assume that
+the signicant Lack of Fit is given by random errors in the data. Further
+experiments are necessary using longer walls, in which the steady state
+deposition is extended providing more accurate measurements.
+Pred-R2values, which predict the variability explained by the model for
+new data, are in reasonable agreement with the Adjusted- R2values and in
+all three cases the Adeq. Precision tests, which measure the signal-to-noise
+ratio, are greater than 4, which is the minimum value typically accepted
+for this term.
+To evaluate model reliability further, four additional walls were built; their
+responses were then compared with those predicted by Stat-Ease
+Design-Expert R7.1. TWW and EWW values were always within the 95%
+condence interval; however two of the four measured LH values fell
+outside the 95% condence interval. This conrms what has been
+discussed previously regarding the low reliability of the regression analysis
+for the LH response.
+Contour plots were generated to represent graphically the regression
+equations. The EWW (Fig. 10) is maximised when the TS is minimised;
+Table 3: Statistical tests performed on the nal models.
+Statistical Test TWW model EWW model LH model
+R20:9675 0 :9540 0 :9108
+Adjusted-R20:9552 0 :9393 0 :8885
+Pred-R20:9310 0 :9228 0 :8093
+Adeq. Precision 32 :026 29 :052 22 :471
+P-values <0:0001 <0:0001 <0:0001
+23
+
+Figure 10: Eective Wall Width contour plots. (a) TS=2 mm/s; (b) TS=6
+mm/s; (c) TS=10 mm/s.
+24
+
+Figure 11: Layer Height contour plots. (a) TS=2 mm/s; (b) TS=6 mm/s;
+(c) TS=10 mm/s.
+25
+
+thewalls getthinner when theTSincreases. The process has a behaviour
+similar to GMAW, in which Sequeira Almeida and Williams (2010)
+reported that the wall width depends on the WFS/TS ratio. In fact, the
+higher the ratio, the thicker the walls, as the amount of fed material per
+unit length increases. The Current also aects the EWW (Fig. 10), with
+larger values causing wider walls.
+Note that the maximum TWW is achieved at virtually the same conditions
+as the maximum EWW (WFS=42 mm/s, TS=2 mm/s and Current=237
+A for the TWW vs. WFS=41 mm/s, TS=2.1 mm/s and Current=240 A
+for the EWW) showing the strong correlation between the two responses.
+The LH results are shown in Fig. 11 which demonstrates a behaviour
+which is in contrast to the one described for TWW and EWW: LH
+increases as WFS increases and Current decreases. As noted previously,
+high currents cause spreading of the deposit, so lower currents which
+reduce the heat input enable the deposit to solidify earlier. Maximum LH
+is obtained with an intermediate travel speed at the following conditions:
+WFS=68 mm/s, TS=3.4 mm/s and Current=167 A.
+An attempt to optimise the process could present the typical problems of
+multi-objective optimisation, which according to Trautmann and Mehnen
+(2009) aims at optimising concurrent objectives which are contradictory
+but depend on the same set of variables. Therefore, as reported by Ehrgott
+(2005), there is no unique optimal solution, but often a set of dierent
+solutions calculated by using desirability functions. In PWD, EWW is the
+rst parameter that must be specied, as it represents the main design
+specication; WFS, to which the deposition rate depends on, should be
+maximised to build the walls as fast as possible, whenever productivity is a
+key factor. Most of the optimal solutions have a Desirability Index above
+26
+
+0.90. TheDesirability Index, which istheoutput ofadesirability function,
+isequal to1when theresponse isatitstarget, orto0when theresponse
+isnotacceptable (Montgomery, 2005). In some cases, it is possible to
+calculate solutions with Desirability Index=1, as when, given EWW=12
+mm, it follows WFS=100 mm/s, Current=294 A and TS=7 mm/s.
+4. Conclusions
+In this paper it has been demonstrated:
+The feasibility of using Plasma Wire Deposition for ALM of large
+aerospace structural components;
+The process window for Plasma Wire Deposition, including a
+description of the parameters combination where deposition becomes
+unfeasible and the defects that are likely to occur outside those
+parameters ranges;
+Compared to competing Additive Layer Manufacturing processes,
+the Eective Wall Width and deposition rates are much higher.
+Nevertheless, the layer height was lower than with the GMAW-CMT
+process;
+The metallography shows a Widmanst atten microstructure within
+large columnar grains;
+Oxidation and distortion can be issues, particularly when the
+deposition occurs out-of-chamber;
+A statistical model that enabled the selection of process parameters
+to maximise the layer height and deposition rate for a given Eective
+Wall Width.
+27
+
+References
+Akula, S. and Karunakaran, K. P., 2006. Hybrid adaptive layer
+manufacturing: An Intelligent art of direct metal rapid tooling process.
+Robotics and Computer-Integrated Manufacturing. 22, 113-123.
+Baufeld, B., Biest, O. V. d. and Gault, R., 2010. Additive manufacturing
+of Ti{6Al{4V components by shaped metal deposition: Microstructure and
+mechanical properties. Materials and Design. 31, S106-S111.
+Boyer, R., Welsch, G., Collings, E. W., 1994. Materials Properties
+Handbook - Titanium Alloys. ASM International.
+Ehrgott, M., 2005. Multicriteria optimization, 2nd ed Springer, Berlin;
+New York.
+Eze, E. (2009), VBC welding system parameter eect on the shape and
+microstructure of additively manufactured Ti6Al4V titanium alloy ,
+Craneld University.
+Kelly, S. M. and Kampe, S. L., 2004a. Microstructural Evolution in
+Laser-Deposited Multilayer Ti{6Al{4V Builds: Part I. Microstructural
+Characterization. Metallurgical And Materials Transactions A-Physical
+Metallurgy And Materials Science. 35A(6), 1869-1879.
+Kelly, S. M. and Kampe, S. L., 2004b. Microstructural Evolution in
+Laser-Deposited Multilayer Ti{6Al{4V Builds: Part II. Thermal Modeling.
+Metallurgical And Materials Transactions A-Physical Metallurgy And
+Materials Science. 35A(6), 1869-1879.
+Kruth, J. P., Levy, G., Klocke, F. and Childs, T. H. C., 2007.
+Consolidation phenomena in laser and powder-bed based layered
+manufacturing. CIRP Annals - Manufacturing Technology. 56, 730-759.
+L utjering, G. and Williams, J.C., 2007. Titanium, 2nd ed Springer, Berlin;
+New York.
+28
+
+Messler, R. W., 1999. Principles of welding: processes, physics, chemistry,
+and metallurgy. John Wiley, New York; Chichester.
+Milewski, J. O., Dickerson, P. G., Nemec, R. B., Lewis, G. K. and Fonseca,
+J. C., 1999. Application of a manufacturing model for the optimization of
+additive processing of Inconel alloy 690. Journal of Materials Processing
+Technology. 91, 18-28.
+Montgomery, D. C., 2005. Design and analysis of experiments, 6th ed
+Wiley, Hoboken; Great Britain.
+Murr, L. E., Gaytan, S. M., Ceylan, A., Martinez, E., Martinez, J. L.,
+Hernandez, D. H., Machado, B. I., Ramirez, D. A., Medina, F., Collins, S.
+and Wicker, R. B., 2010. Characterization of titanium aluminide alloy
+components fabricated by additive manufacturing using electron beam
+melting. Acta Materialia. 58, 1887-1894.
+Roy, R., Azene, Y. T., Farrugia, D., Onisa, C. and Mehnen, J., 2009.
+Evolutionary multi-objective design optimisation with real life uncertainty
+and constraints. CIRP Annals - Manufacturing Technology. 58, 169-172.
+Sequeira Almeida, P.M. and Williams, S.W. (2010), "Innovative process
+model of Ti{6Al{4V additive layer manufacturing using Cold Metal
+Transfer (CMT)", 21st International Solid Freeform Fabrication
+Symposium , August 9-11, 2010, Austin, Texas, USA.
+Tolochko, N. K., Mozzharov, S. E., Yadroitsev, I. A., Laoui, T., Froyen, L.,
+Titov, V. I. and Ignatiev, M. B., 2004. Selective laser sintering and
+cladding of single-component metal powders. Rapid Prototyping Journal.
+10(2), 88-97.
+Trautmann, H. and Mehnen, J., 2009. Preference-based Pareto
+optimization in certain and noisy environments. Engineering Optimization.
+41, 23-38.
+29
+
+Wang, F., Mei, J. and Wu, X., 2006. Microstructure study of direct laser
+fabricated Ti alloys using powder and wire. Applied Surface Science. 253,
+1424-1430.
+Weman, K., 2003. Welding processes handbook, Woodhead Publishing,
+Cambridge, Eng.
+Xiong, X., 2008. A new method of direct metal prototyping: Hybrid
+plasma deposition and milling. Rapid Prototyping Journal. 14, 53-56.
+Zhang, H., Xu, J. and Wang, G., 2003. Fundamental study on plasma
+deposition manufacturing. Surface and Coatings Technology. 171, 112-118.
+30

@@ -1,0 +1,804 @@
+A sintering model for plasma-sprayed zirconia thermal barrier
+coatings. Part II: Coatings bonded to a rigid substrate
+A. Cipitria, I.O. Golosnoy, T.W. Clyne*
+Department of Materials Science & Metallurgy, Cambridge University, Pembroke Street, Cambridge CB2 3QZ, UK
+Received 9 July 2008; received in revised form 15 October 2008; accepted 15 October 2008
+Available online 29 December 2008
+Abstract
+The sintering model described in Part I, which relates to free-standing plasma-sprayed thermal barrier coatings, is extended here to the
+case of a coating attached to a rigid substrate. Through-thickness shrinkage measurements have been carried out for coatings attached to
+zirconia substrates, and these experimental data are compared with model predictions. The model is then used to explore the inﬂuence of
+the substrate material (zirconia vs. a nickel superalloy), and of the in-plane coating stiﬀness. Both diﬀerential thermal expansion stresses
+and tensile stresses arising from the constraint imposed on in-plane shrinkage can be relaxed via two diﬀusional mechanisms: Coble creep
+and microcrack opening. This relaxation allows progression towards densiﬁcation, although the process is somewhat inhibited, com-
+pared with the case of a free-standing coating. Comparison of the stored elastic strain energy with the critical strain energy release rate
+for interfacial cracking allows estimates to be made of whether debonding is energetically favoured.1
+/C2112008 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.
+Keywords: Plasma-sprayed thermal barrier coatings; Modelling; Diﬀusion; Constrained sintering; Variational principle
+1. Introduction
+The model described in Part I of this pair of papers [1]
+refers to unconstrained (detached) coatings. Obviously,
+under service conditions these coatings will remain
+attached to a substrate. At least in most cases, both the
+thickness and the stiﬀness of the coating will be signiﬁ-
+cantly lower than those of the substrate, so that the in-
+plane dimensions of the coating will be forced to conform
+to those of the substrate. This naturally aﬀects the progres-
+sion of the sintering, and the associated changes in proper-
+ties. It also tends to create residual stresses within the
+coating, although stress relaxation phenomena are likely
+to be operative at these elevated temperatures. Of course,
+stresses can also arise during sintering in the absence of a
+substrate, for example, as a result of diﬀerential shrinkagebetween diﬀerent parts, but in general the presence of a
+rigid substrate is expected to create larger stresses, plus
+there may be diﬀerential thermal contraction eﬀects
+between substrate and coating as a consequence of changes
+in temperature.
+There have been several previous studies of constrained
+sintering. For example, Bordia and coworkers published a
+series of papers [2–6] in the 1980s and 1990s, concerning
+the mechanisms by which constraint from the presence of
+a rigid substrate can give rise to stresses and damage, such
+as crack formation, and also exploring possible constitutive
+relations describing constrained sintering. Garino and
+coworkers [7–9] also attempted to quantify the eﬀect of
+constraint on sintering rates, using essentially empirical
+relationships. Particular attention has been paid [10,11] to
+the anisotropic nature of the process and the recent review
+of Green et al. [12]also highlights this aspect. These treat-
+ments were based on the concept of a viscous Poisson coef-
+ﬁcient. However, the handling of anisotropy in this way
+appeared to be rather incomplete and unsatisfactory. The
+eﬀects of rigid inclusions and heterogeneities on the
+1359-6454/$34.00 /C2112008 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.
+doi:10.1016/j.actamat.2008.10.058*Corresponding author.
+E-mail address: twc10@cam.ac.uk (T.W. Clyne).
+1A compiled version of the sintering model can be downloaded from
+www.msm.cam.ac.uk/mmc/publications/software.html .www.elsevier.com/locate/actamatAvailable online at www.sciencedirect.com
+Acta Materialia 57 (2009) 993–1003
+
+
+progression of sintering have also been studied [5,13] and
+there have been several papers oriented towards multi-
+component and multi-layered systems [14,15] , or towards
+the generation of defects such as cracks [6,14,16] .
+There have, however, been few attempts to develop sin-
+tering models based on the variational principle, in which
+the eﬀect of constraint is incorporated. The recent paper
+of Hutchinson et al. [17]is aimed in this direction, but it
+contains no experimental information, although the mod-
+elled microstructure is oriented speciﬁcally towards plasma
+vapour deposited coatings. In the present paper, the theo-
+retical framework outlined in Part I, which relates to a
+microstructure representative of plasma-sprayed coatings,
+is extended to encompass the eﬀect of constraint. Compar-
+isons are presented between predictions and experimental
+data, allowing the validity and limitations of the model
+to be explored.
+2. Experimental procedures
+2.1. Production of vacuum plasma-sprayed coatings on
+zirconia substrates
+Samples for constrained sintering experiments were pro-
+duced by vacuum plasma spraying (VPS) of yttria stabi-
+lized zirconia (YSZ) powder, with the composition given
+inTable 1 , onto fully dense zirconia substrates. The higher
+particle velocities typical of VPS lead to improved coating
+adhesion. The spraying conditions are listed in Table 2 .
+Technox 2000 zirconia tiles (Dynamic-Ceramic Ltd.) were
+employed, with dimensions 50 /C250/C25m m3and a compo-
+sition of 3 mol.% YSZ (tetragonal). They were grit blasted
+with alumina, in order to increase the surface roughness
+and promote coating adhesion. A thermocouple was spot
+welded onto a metallic plate, which was cemented to the
+back of the tile. The tile was preheated to about 600 /C176C
+immediately prior to spraying. Sintering experiments were
+carried out both on specimens cut from the sprayed tile
+and also on detached coatings obtained from the same
+sprayed material.
+2.2. Dilatometry
+Dilatometry was carried out in the through-thickness
+direction, on specimens attached to zirconia substrates, in
+air at 1400 /C176C. Dimensional changes were monitored using
+a DIL 402C Netzsch pushrod dilatometer. The through-
+thickness shrinkage of free-standing VPS and APS coatings
+was also measured. (Spraying conditions are given in Table
+2.)2.3. Microstructural examination
+Microstructural examinations were carried out as
+detailed in Part I. It should be noted that the microstruc-
+ture of the VPS coatings was rather diﬀerent from that of
+the APS coatings shown in Part I. This is illustrated by
+Fig. 1 , which shows low and high magniﬁcation views. It
+can be seen in Fig. 1 b that the splat structure is rather ﬁner
+than that of the APS coatings (see Fig. 1 in Part I), both in
+terms of the splat thickness and, particularly, in terms of
+typical spacing between inter-splat contact points.
+3. Constrained sintering model framework
+An extension to the nomenclature of Part I is shown in
+Table 3 .
+3.1. Model geometry
+The model geometry of Part I is also employed here,
+with the additional constraint that the coating is attached
+to a ﬂat, rigid substrate of inﬁnite extent in the in-plane
+directions (i.e. the in-plane dimensions are much greater
+than the coating thickness and there are no edge eﬀects).
+In the predictions presented here, the substrate is either zir-
+conia or a nickel superalloy, with the possibility of diﬀeren-
+tial thermal contraction misﬁt strains being absent in the
+ﬁrst case and present in the second. The model concerns
+isothermal sintering, with no thermal gradients present
+and no externally applied forces or bending moments. It
+therefore relates to homogeneous constrained sintering,
+with uniform strain and stress ﬁelds through the thickness
+of the coating, no strain gradients or specimen curvatures
+and no strains or stresses in the substrate (due to its sub-
+stantially greater stiﬀness and thickness).
+Table 1
+Chemical composition (wt.%) of powder supplied by Sulzer Metco Inc.
+ZrO 2 Y2O3 SiO 2 Al2O3 CaO Fe 2O3 HfO 2 MgO Th TiO 2 U
+Rem. 7.41 0.02 0.07 <0.01 <0.01 1.62 <0.01 <0.002 0.08 <0.002Table 2
+VPS and APS spraying conditions.
+VPS APS
+Chamber pressure (mbar) 200 (Ar) Atmospheric
+Substrate temperature ( /C176C) /C24600 /C24200
+Plasma gun type F4 (Plasma
+Technik VPS)9 MB (Sulzer Metco
+Plasma System)
+Nozzle diameter (mm) 8 6
+Plasma gas ﬂow rates (l min/C01) Ar, 50 H 2,8 N 2, 35.4 H 2,8
+Carrier gas ﬂow rates (l min/C01) Ar, 4 N 2, 5.2
+Arc current (A) 750 500
+Voltage (V) 50 78.6
+Power (kW) 37.5 39.3
+Stand-oﬀ distance (mm) 400 (preheat)
+250 (spraying)114994 A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003
+
+3.2. Formulation of the variational principle
+3.2.1. Free energy of the system
+The (rigid) substrate inhibits in-plane dimensional
+changes. However, sintering still proceeds and, driven
+by free energy reduction, microstructural changes can
+take place and can modify the relaxed (stress-free)
+dimension in the in-plane direction, as well as in the
+through-thickness direction. Relaxed and actual in-plane
+coating dimensions can diﬀer, so that in-plane stresses
+are present (see Fig. 2 ), but there are no through-thick-
+ness stresses. Moreover, if substrate and coating are of
+dissimilar materials, a thermal expansion mismatch strain
+may also be generated during temperature change
+(Fig. 2 ). The stored elastic strain energy increases the
+free energy of the system. For a coating with fully inter-
+connected porosity, no contribution to the free energy
+arises from the pressure acting on free surfaces, and
+the free energy per unit volume of material, G, is given
+byG¼UEþGk
+¼1
+VZ
+VZekl
+0rijdeij/C20/C21
+dVzﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ}|ﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ{Stored elastic strain energy
+þZ
+AScSdASþZ
+AgbcgbdAgbzﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ}|ﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ{Interfacial free energy2
+66643
+7775
+ð1Þ
+where UEis the stored elastic strain energy per unit volume
+of material, Gkis the free energy per unit volume of mate-
+rial, associated with interfaces (free surface and grain
+boundaries), and is the same as that for a free-standing
+coating [1],Vis the volume of the material corresponding
+to a modelled domain, ASandAgbare the total free surface
+and grain boundary areas, respectively, and cSandcgbare
+the surface and grain boundary energies.
+The in-plane elastic strain (relative diﬀerence between
+stress-free and actual dimensions) is the sum of the (time-
+dependent) strain due to constrained sintering /C0eS(t) (see
+Fig. 2 b) and the (time-independent) thermal expansion
+mismatch strain, /C0eT(seeFig. 2 a). This net strain, which
+is assumed isotropic (equal biaxial), is given by
+eEðtÞ¼/C0 eT/C0eSðtÞ¼/C0 ð acoat/C0asubsÞðT/C0TDÞ/C0eSðtÞð2aÞ
+where acoatandasubsare the thermal expansivities of coat-
+ing and substrate, respectively, and TD, the deposition tem-
+perature, is taken as a reference temperature deﬁning the
+stress-free state. A value of 200 /C176C is assumed here for
+TD, although it should be recognized that in reality it is
+likely to change with time, since diﬀerential thermal con-
+traction misﬁt stresses can be relaxed, as well as those from
+sintering. Expressed in terms of the geometrical parameters
+of the model, the in-plane elastic strain can be written
+eE
+ipðtÞ¼/C0 eT/C0eSðtÞ
+¼/C0 ð acoat/C0asubsÞðT/C0TDÞþrsðtÞ/C0rs0
+rs0þaðtÞ/C0a0
+a0/C18/C19
+ð2bÞ
+Fig. 1. SEM micrographs of fracture surfaces of as-sprayed YSZ coatings,
+produced by VPS spraying onto a zirconia substrate, with (a) low and (b)
+high magniﬁcations.Table 3
+Nomenclature of additional symbols for the constrained sintering model
+(see Part I for other symbols).
+Symbol Units Meaning
+E Pa Young’s modulus
+Gic Jm/C02Critical interfacial strain energy release rate
+U Jm/C03Stored strain energy per unit volume of material
+a /C176C/C01Thermal expansion coeﬃcient
+e – Strain
+m – Poisson’s ratio
+r Pa Stress
+Superscripts
+E Elastic
+S Due to constrained sintering
+T Due to thermal expansion mismatch
+Subscripts
+av Averaged
+coat Coating
+subs Substrate
+k Associated with interfaces (free surfaces and grain
+boundaries)A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003 995
+
+while the through-thickness shrinkage is given by
+DL
+L0/C18/C19
+tt¼/C0hðtÞ/C0h0
+h0ð2cÞ
+An averaged uniform stress, rav, is assumed to be present
+throughout the coating, so that any local stress variations,
+such as those due to the presence of pores and microcracks,
+are neglected. There are no in-plane shear stresses or
+through-thickness normal stresses. Similarly, an averaged
+(macroscopic) value is assumed for the in-plane Young’s
+modulus of the coating, Eav. Since the stress state is an equal
+biaxial one, the relationship between the in-plane stress and
+the associated in-plane strain can be written
+ravðtÞ¼Eav
+1/C0meEðtÞð 3Þ
+where mis the Poisson’s ratio of the coating (assumed iso-
+tropic). The eﬀect of diﬀerent values of Eavis investigated
+here, but its value is assumed to remain constant during
+sintering. This is a limitation of the current formulation,
+since it is known that the stiﬀness tends to increase during
+sintering [18–23] .
+The averaged in-plane stress and strain are integrated over
+the total volume of the system, VT, which includes the volume
+of the material, V, and the volume of the voids. The stored
+elastic strain energy per unit volume of material is given by
+UEðtÞ¼1
+VZ
+VTEav
+ð1/C0mÞðeEðtÞÞ2dV
+¼1
+½1/C0PðtÞ/C138Eav
+ð1/C0mÞðeEðtÞÞ2ð4Þ
+where P(t) is the overall porosity.3.2.2. Rate of energy dissipation
+The rate of energy dissipation per unit volume of mate-
+rial,W, during the microstructural evolution of a coating
+on a substrate, is treated in a similar way to the free-stand-
+ing case [1], so that there are contributions from diﬀusion
+along grain boundaries and free surfaces and from grain
+boundary migration
+W¼1
+VZ
+Agb1
+2MgbXdgbðjgbÞ2dAgbzﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ ﬄ}|ﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ ﬄ{Grain boundary diffusion
+þZ
+AS1
+2MSXdSðjSÞ2dASzﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ}|ﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ{Surface diffusion2
+664
+þZ
+Agb1
+2mmðvmÞ2dAgbzﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ}|ﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ{Grain boundary migration 3
+775ð5Þ
+where Mis the atomic mobility, Xis the volume per
+lattice site associated with a diﬀusing species, jis the
+volumetric ﬂux per unit length (along an interface), d
+is the thickness of the layer through which diﬀusion
+takes place, mmis the grain boundary mobility and vm
+is the grain boundary migration velocity. Calculation
+of the diﬀusion ﬂuxes and grain boundary migration
+rate is carried out in a similar way to that outlined in
+Part I.
+One diﬀerence with respect to the free-standing case,
+however, is that diﬀusion along grain boundaries can be
+reversed in direction, in order to relax the in-plane tensile
+stress. This mechanism is essentially Coble creep. Further-
+more, if the stress is high enough, the reversed grain bound-
+ary diﬀusion can result in opening of the microcracks.
+Fig. 2. Schematic representations of elastic strains arising from: (a) thermal expansion misﬁt and (b) constrained sintering.996 A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003
+
+Lattice diﬀusion and grain deformation by Nabarro–
+Herring creep, are, however, omitted from the present
+formulation, since it seems likely that they can be
+neglected.
+3.2.3. Final equations
+The system progresses so as to minimize a function P,
+combination of the rate of free energy reduction, _G, and
+the energy dissipation rate, W
+P_h;_zs;_rs;_Ns;_a;_yc/C0/C1
+¼dG
+dt_h;_zs;_rs;_Ns;_a;_yc/C0/C1
+þW_h;_zs;_rs;_Ns;_a;_yc/C0/C1
+ð6Þ
+The minimum occurs at a stationary point of the function
+P[17,24–26] , such that
+dP¼d_GþW/C0/C1
+¼0 ð7Þ
+Eq.(7)represents a linear system of six ordinary diﬀer-
+ential equations, which can be written in matrix form
+@2Wð1Þ
+@_hðÞ2@2Wð1Þ
+@_h@_zs@2Wð1Þ
+@_h@_rs00 0
+@2Wð1Þ
+@_h@_zs@2Wð1Þ
+@_zsðÞ2@2Wð1Þ
+@_zs@_rs00 0
+@2Wð1Þ
+@_h@_rs@2Wð1Þ
+@_zs@_rs@2Wð1Þ
+@_rsðÞ2 00 0
+000@2Wð1Þ
+@_NsðÞ200
+000 0@2Wð2Þ
+@_aðÞ2@2Wð2Þ
+@_a@_yc
+000 0@2Wð2Þ
+@_a@_yc@2Wð2Þ
+@_ycðÞ20
+BBBBBBBBBBBBBB@1
+CCCCCCCCCCCCCCA_h
+_zs
+_rs
+_Ns
+_a
+_yc0
+BBBBBBBB@1
+CCCCCCCCA
+¼/C0@dGð1Þ
+k
+dt/C16/C17
+@_hþ@dUE
+dt/C0/C1
+@_h
+@dGð1Þ
+k
+dt/C16/C17
+@_zsþ@dUE
+dt/C0/C1
+@_zs
+@dGð1Þ
+k
+dt/C16/C17
+@_rsþ@dUE
+dt/C0/C1
+@_rs
+@dGð1Þ
+k
+dt/C16/C17
+@_Nsþ@dUE
+dt/C0/C1
+@_Ns
+@dGð2Þ
+k
+dt/C16/C17
+@_aþ@dUE
+dt/C0/C1
+@_a
+@dGð2Þ
+k
+dt/C16/C17
+@_ycþ@dUE
+dt/C0/C1
+@_yc0
+BBBBBBBBBBBBBBBBBBBBBBBB@1
+CCCCCCCCCCCCCCCCCCCCCCCCAð8Þ
+The additional terms due to constrained sintering, related
+toUEderivatives, are listed in Table 4 . The components
+of the matrix and the vector on the right-hand side depend
+on the generalized coordinates ( h,zs,rs,Ns,a,yc), but not on
+the generalized velocities ð_h;_zs;_rs;_Ns;_a;_ycÞ. The matrix is
+symmetric and non-singular, so it can be inverted algebra-
+ically. The linear system of ordinary diﬀerential equations
+is solved numerically, using the fourth-order Runge–Kutta
+method.4. Model predictions and comparisons with experimental
+data
+The input data relating to the pore geometry are listed in
+Table 5 . In addition to the material property data used
+with the free-standing model (Part I), further data needed
+for the constrained sintering model are given in Table 6 .
+Predictions are presented for coatings attached to zirconia
+or nickel-based superalloy substrates and the eﬀect of dif-
+ferent (constant) values of the in-plane coating stiﬀness is
+investigated.
+4.1. Through-thickness shrinkage
+Comparisons presented between theory and experiments
+are limited for the constrained case to the through-thick-
+ness shrinkage of coatings attached to zirconia substrates
+(since metallic substrates would tend to melt and/or react
+with the coating if heat treated isothermally). Fig. 3 shows
+predicted and measured through-thickness shrinkage plots
+for detached APS, detached VPS and attached VPS coat-
+ings. It can be seen from the plots for the two detached
+coatings that the ﬁner microstructure of the VPS coatings
+leads to more rapid shrinkage than for APS coatings.
+The predicted plots capture this eﬀect. The plots for (iden-
+tical) VPS coatings, attached and detached, show that the
+(in-plane) constraint leads to an acceleration of the
+through-thickness shrinkage rate. Again, the predicted
+curves show similar trends to those observed experimen-
+tally, with the assumed coating stiﬀness of 20 GPa corre-
+sponding to typical measured values for these coatings in
+the as-sprayed state [23]. While this comparison is necessar-
+ily limited, it does suggest that the model is capturing the
+main features of the behaviour. The minor discrepancies
+between observed and predicted plots can be attributed
+to experimental error and the simpliﬁcations incorporated
+in the model. (It may be noted that running the constrained
+model with Ecoatset to zero is equivalent to the detached
+case, since no stresses will be generated in the coating under
+these conditions.)Table 4
+Additional terms in Eq. (8)associated with constrained sintering (see Part
+I for other terms).
+Stored elastic strain energy
+@dUE
+dt/C0/C1
+@_h¼Eav
+1/C0mðeEÞ2B1/C16/C17
+@dUE
+dt/C0/C1
+@_zs¼0
+@dUE
+dt/C0/C1
+@_rs¼Eav
+ð1/C0mÞðeEÞ2B2þ1
+ð1/C0PÞEav
+ð1/C0mÞB4/C16/C17
+@dUE
+dt/C0/C1
+@_Ns¼0
+@dUE
+dt/C0/C1
+@_a¼Eav
+ð1/C0mÞðeEÞ2B3þ1
+ð1/C0PÞEav
+ð1/C0mÞB5/C16/C17
+@dUE
+dt/C0/C1
+@_yc¼0B1¼Vð1Þ
+ð1/C0PÞ2r2sh2
+B2¼2Vð1Þ
+ð1/C0PÞ2r3sh
+B3¼2Vð2Þ
+ð1/C0PÞ2a2L0zs0
+B4¼/C02
+rs0eE
+B5¼/C02
+a0eEA. Cipitria et al. / Acta Materialia 57 (2009) 993–1003 997
+
+4.2. Microstructural changes during sintering
+The behaviour is, of course, dependent on the way that
+the microstructure evolves, although only the densifying
+mechanisms (occurring via grain boundary diﬀusion) con-
+tribute to the shrinkage represented in Fig. 3 . Some insights
+into the way that the microstructure evolves, and the eﬀect
+of the presence of a substrate, can be obtained from the
+predictions presented in Fig. 4 , which refer to a coating
+with a stiﬀness of 10 GPa, being heat treated at 1400 /C176C.
+For a free-standing coating, both the radius of the mod-
+elled domain, rs, and the microcrack separation, a, decrease
+with time (leading to in-plane shrinkage). However, in a
+coating attached to a zirconia substrate, splats expand in
+the in-plane directions ( rsincreases) – see Fig. 4 a. This
+occurs via a reversal of the direction of grain boundary dif-
+fusion, allowing through-thickness cracks to rearrange so
+as to relax the stress, leading to a reduction of a– seeFig. 4 b. With a nickel substrate, on the other hand, both
+the radius of the modelled domain, rsand the microcrack
+separation, a, initially increase, in order to relax the ther-
+mal expansion mismatch strain, but after this has happened
+rscontinues to expand, allowing ato shrink, in a similar
+manner to the zirconia substrate case. This reversal of grain
+boundary diﬀusion when a substrate is present results in
+enhanced reduction of the height of the modelled domain,
+hand to hence faster through-thickness shrinkage – see
+Fig. 4 c. It can be seen in Fig. 4 d that the overall porosity
+level initially increases on a Ni substrate, due to this micro-
+crack opening, although in general the changes in porosity
+are small and are not strongly aﬀected by attachment to a
+substrate (and hence would be very diﬃcult to detect
+experimentally).
+The initial transients being more rapid with the Ni sub-
+strate is due to the presence of relatively high initial (diﬀer-
+ential thermal expansion) stresses in that case. However, it
+is important to note that, while the presence of the sub-
+strate inhibits in-plane shrinkage, it does not inﬂuence
+non-densifying sintering mechanisms. These depend on
+surface diﬀusion, and they reduce the surface area without
+causing densiﬁcation. For these zirconia coatings, under
+the conditions of interest, surface diﬀusion plays an impor-
+tant role in controlling many of the microstructural
+changes, and those predominantly induced by it take place
+in a similar manner for detached and bonded coatings. ForTable 5
+Model input data for pore geometry.
+Unit Monosized (APS) Bimodal (APS) Bimodal (VPS)
+Inter-splat pores
+zs0 m 1.25 /C210/C061.25/C210/C061.25/C210/C061.00/C210/C061.00/C210/C06
+h0 m 1.313 /C210/C061.275 /C210/C061.350 /C210/C061.025 /C210/C061.100 /C210/C06
+rs0 m 3.00 /C210/C063.00/C210/C063.00/C210/C062.10/C210/C062.10/C210/C06
+rb0 m 1.162 /C210/C061.162 /C210/C061.162 /C210/C068.133 /C210/C078.133 /C210/C07
+g0 m 5.00 /C210/C075.00/C210/C075.00/C210/C075.00/C210/C075.00/C210/C07
+b0=2 (h0/C0zs0) m 125 /C210/C0950/C210/C09200/C210/C0950/C210/C09200/C210/C09
+(h/C0zs)/C01m/C011.6/C21074.0/C21071.0/C21074.0/C21071.0/C2107
+(Ab/AT)01(rb0/rs0)2% 15 1 51 51 51 5
+P % 4.05 1.67 6.30 2.07 7.73
+S m2m/C036.88/C21056.83/C21056.92/C21058.56/C21058.74/C2105
+Intra-splat microcracks
+a0 m 3.75 /C210/C063.75/C210/C063.75/C210/C063.75/C210/C063.75/C210/C06
+yc0 m 3.688 /C210/C063.725 /C210/C063.650 /C210/C063.725 /C210/C063.650 /C210/C06
+xb0 m 1.125 /C210/C061.125 /C210/C061.125 /C210/C061.125 /C210/C061.125 /C210/C06
+L0 m 3.75 /C210/C063.75/C210/C063.75/C210/C063.75/C210/C063.75/C210/C06
+b0=2( a0/C0yc0) m 125 /C210/C0950/C210/C09200/C210/C0950/C210/C09200/C210/C09
+(a/C0yc)/C01m/C011.6/C21074.0/C21071.0/C21074.0/C21071.0/C2107
+(Ab/AT)01(xb0/L0) % 30 30 30 30 30
+P % 2 (1.17) 2 (0.47) 2 (1.87) 2 (0.47) 2 (1.87)
+S m2m/C032 (1.93 /C2105) 2 (1.89 /C2105) 2 (1.98 /C2105) 2 (1.89 /C2105) 2 (1.98 /C2105)
+Globular voids
+rv m 1.00 /C210/C061.00/C210/C061.00/C210/C061.00/C210/C061.00/C210/C06
+P % 4 4444
+S m2m/C031.25/C21051.25/C21051.25/C21051.25/C21051.25/C2105
+Total
+P % 10.4 6.6 14.0 7.01 15.46
+S m2m/C031.20/C21061.19/C21061.21/C21061.36/C21061.39/C2106
+Table 6
+Additional material property input data for the constrained sintering
+model (see Part I for other material property data).
+Units Source
+Eav Pa 20 /C2109[22]
+m – 0.25 [30]
+acoat /C176C/C019/C210/C06[31]
+asubs (Ni) /C176C/C0111/C210/C06[31]998 A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003
+
+example, the reduction in surface area with time, and the
+growth rate of the inter-splat contact area, are predicted
+to be very similar for free-standing coatings (see Figs. 5a
+and 6 a of Part I) and for coatings bonded to zirconia or
+nickel substrates.
+4.3. Relaxation of in-plane elastic stresses
+Fig. 5 shows how in-plane stresses change during sinter-
+ing, for coatings on zirconia and nickel substrates, and for
+two diﬀerent coating stiﬀnesses. It can be seen that, on a
+zirconia substrate (zero stress initially), there is actually
+an increase in stress level in the early stages, as microstruc-
+tural changes occur which would have led to shrinkage in a
+free-standing coating. However, these stresses subsequently
+become relaxed, as the driving force for (densifying) sinter-
+ing becomes reduced and a quasi-steady state is estab-
+lished, with low levels of in-plane stress. With a nickel
+substrate, on the other hand, relatively high (diﬀerential
+thermal expansion) stresses are present from the start, so
+relaxation occurs from the start and leads to a quasi-steady
+state similar to that on the zirconia substrate. These are dif-
+fusion-driven stress relaxation phenomena (Coble creep
+and microcrack opening), which are a consequence of the
+reversal of the diﬀusion along grain boundaries. It is clear
+that, at these relatively high temperatures, this occurs quite
+rapidly in these coatings. Of course, the pore architecture is
+ﬁne, so diﬀusion distances are short. Consequently, these
+stresses, both from diﬀerential thermal expansion and from
+sintering shrinkage (see Fig. 2 ), tend to become quicklyrelaxed (i.e. substantial relaxation in less than an hour) at
+these high temperatures.
+4.4. Stored elastic strain energy and interfacial debonding
+(coating spallation)
+An issue of practical importance is that of whether
+the stored energy associated with (in-plane) elastic
+strains is likely to be suﬃcient to cause spallation.
+Microstructural features of the interface, including its
+roughness, phases present in the vicinity (such as ther-
+mally grown oxides and intermetallics), defects such as
+porosity, microcracks, etc. are all likely to aﬀect the
+ease of interfacial crack growth (i.e. the interfacial frac-
+ture energy). However, analysing local stress and strain
+ﬁelds in the vicinity of the interface, which has been
+the subject of numerous studies, is unlikely to yield a
+reliable rationale for the prediction of debonding. A
+potentially more fruitful approach is to recognize that
+the driving force for debonding will at least largely
+come from relaxation of stresses within the coating as
+interfacial cracking occurs – this is indeed how most
+coating spallation events are driven (and explains why
+thicker coatings tend to be more likely to debond). A
+necessary (but not suﬃcient) condition for spallation
+(at least by unstable propagation of an interfacial crack)
+is that the stored elastic strain energy in the coating
+(per unit area of interface) should be greater than the
+interfacial fracture energy, and this is a potentially fruit-
+ful rationale for lifetime prediction.
+Fig. 3. Comparison between experimental data and model predictions for the through-thickness coating shrinkage at 1400 /C176C, for detached ( E= 0) APS
+and VPS coatings, and for VPS coatings attached to a (dense) zirconia substrate. The model predictions are based on a bimodal distribution (50 and
+200 nm) for the initial open dimension of both inter-splat pores and microcracks. Other microstructural parameters are those appropriate for the two types
+of coating – see Table 5 .A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003 999
+
+Fig. 6 shows how the stored elastic strain energy per unit
+volume in the coating decreases during holding at elevated
+temperature, with a Ni substrate and for three diﬀerent
+coating stiﬀnesses. The initial stress is due to (prior) diﬀer-
+ential thermal expansion, and clearly it is higher when the
+coating is stiﬀer. It is worth noting that these values of UE
+(in J m/C03) can be multiplied by the coating thickness (in m)
+to give the strain energy release rate for interfacial debond-
+ing (in J m/C02). Since interfacial fracture energies are
+thought [27]to be of the order of 10–100 J m/C02for these
+coatings (although admittedly likely to change with
+extended exposure to high temperature, as a result of thick-
+ening of the thermally grown oxide, and possibly other
+microstructural changes in the vicinity of the interface), itcan be seen that these creep phenomena are likely to reduce
+the driving force for debonding below the critical range
+quite rapidly, even for relatively stiﬀ coatings.
+Of course, overall, the eﬀect of sintering is still likely to be
+such as to promote debonding. This is because it leads to sub-
+stantial stiﬀening of the coating. (The modelling presented
+here has not covered this aspect, although it would be possi-
+ble to devise a model for stiﬀness based on a geometrical rep-
+resentation of the pore architecture similar to that used here.)
+While it is clear that stresses do get rapidly relaxed during
+sintering, they are regenerated (assuming substrate and coat-
+ing have diﬀerent expansivities) every time the system is
+cooled down – and indeed it is during cooling that spallation
+is likely to occur. The plots shown in Fig. 6 conﬁrm that these
+Fig. 4. Predicted evolution at 1400 /C176C of values of parameters representing the microstructure, for a stiﬀness of 10 GPa, showing (a) radius of modelled
+domain, rs, (b) spacing between intra-splat microcracks, a, (c) domain height, hand (d) porosity, P.1000 A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003
+
+stresses (and the associated stored elastic strain energy) can
+reach dangerously high levels when the coating stiﬀness is rel-
+atively high, although of course there is no need to model the
+sintering process in order to establish this. (These stresses
+will be compressive in the coating after cooling, whereas in
+the modelling presented here they are tensile – since the tem-
+perature is 1400 /C176C, while the stress-free temperature was
+taken to be 200 /C176C – but the magnitude of the stored elastic
+strain energy will be similar when this temperature change
+is reversed.)
+The modelling results presented here indicate that
+attachment to a rigid substrate does not actually retardmicrostructural evolution (inter-splat contact area growth
+and surface area reduction) very substantially, since non-
+densifying (surface diﬀusion) sintering mechanisms are
+entirely unaﬀected. Nevertheless, it modiﬁes the material
+redistribution (through-thickness shrinkage and in-plane
+expansion) so as to relax the thermal stresses. However,
+as mentioned above, the increased stiﬀness caused by sin-
+tering leads to higher stresses and stored strain energy in
+the coating when it is subsequently cooled, increasing the
+danger of spallation. Quantiﬁcation of this would require
+a linkage between stiﬀness and pore architecture. It may
+be noted, however, that such a linkage is already in place
+Fig. 5. Predicted changes in coating stress during heat treatment at 1400 /C176C, for two diﬀerent coating stiﬀnesses, with substrates of (a) zirconia and (b)
+nickel.A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003 1001
+
+for thermal conductivity [28]. One outcome of the current
+modelling is that increases in conductivity due to sintering
+are expected to occur rather similarly for detached and
+attached coatings. It would be helpful to explore whether
+this can be conﬁrmed experimentally.
+There is a further point which may turn out to be of sig-
+niﬁcance. The experiments conducted here, and indeed
+most such experiments, are based on extended isothermal
+heat treatments, whereas service conditions involve thermal
+cycling, with rapid heating and cooling (and hence substan-
+tial through-thickness thermal gradients). Recent dilatom-
+etry experiments (on detached coatings) indicated [29]
+that thermal cycling retarded the rate of shrinkage (even
+though heating and cooling rates were relatively slow). This
+suggests that some form of reversal of the microstructural
+changes associated with sintering (e.g. rupturing of ﬁne dif-
+fusional bridges) may arise from the stresses created during
+(rapid) heating and cooling, which would certainly be more
+pronounced under service conditions than during those
+experiments. This is an area requiring further work.
+5. Conclusions
+The following conclusions can be drawn from this work:
+(a) YSZ coatings were produced on zirconia substrates
+by vacuum plasma spraying. Through-thickness
+shrinkage rates of these coatings, while attached to
+the substrate, were measured at elevated tempera-
+tures and compared with those of the same coatings
+when detached. Faster through-thickness shrinkage
+was observed for the attached coatings.(b) A model, based on the variational principle, has been
+developed to treat the sintering of plasma-sprayed
+coatings, when attached to rigid substrates. In-plane
+elastic strains arise due to inhibition of the in-plane
+shrinkage associated with sintering, and also from
+diﬀerential thermal expansion when there are temper-
+ature changes and the substrate has a diﬀerent expan-
+sivity from that of the coating. Predictions from the
+model are consistent with the experimentally
+observed shrinkage behaviour for both free-standing
+and attached coatings.
+(c) The model has been used to explore predicted
+changes in pore architecture during sintering, and
+also the build-up and relaxation of global elastic
+strains and stresses. Stress relaxation occurs in the
+model by Coble creep and microcrack opening, as a
+consequence of the reversal of the diﬀusion along
+grain boundaries.
+(d) Tensile stresses caused by inhibition of the (in-plane)
+shrinkage associated with sintering retard the densiﬁ-
+cation rate. However, in the temperature range of pri-
+mary interest, stress relaxation mechanisms operate
+relatively quickly, so that this inhibition is not very
+pronounced. Moreover, non-densifying (surface dif-
+fusion) sintering mechanisms are unaﬀected by
+attachment to a substrate, and these mechanisms tend
+to play a prominent role in the overall microstruc-
+tural changes taking place. Rates of increase in ther-
+mal conductivity, and probably of stiﬀness, are
+therefore expected to occur rather similarly with
+free-standing and attached coatings (although it
+may be that progression of the microstructural
+Fig. 6. Predicted changes, during heat treatment at 1400 /C176C, in the energy per unit volume associated with the elastic strain, for coatings of diﬀerent
+stiﬀness on a Ni substrate.1002 A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003
+
+changes arising during sintering can be retarded in
+gas turbine engines by the stresses generated during
+rapid heating and cooling).
+(e) While stored elastic strain energy levels in these coatings
+arising from (in-plane) inhibition of sintering shrinkage
+tend to remain low, those from diﬀerential thermal expan-
+sion can be high immediately after a temperature change,
+particularly after cooling to a temperature at which stress
+relaxation rates are slow. It has been shown that such
+strain energies, when converted to strain energy release
+rates per unit area for typical coating thicknesses, could
+exceed the fracture energy of the interface, and thus make
+spallation energetically favourable, particularly if the coat-
+ing stiﬀness has been raised by sintering.
+Acknowledgements
+Financial support has come from a Basque Government
+scholarship (for A.C.), from EPSRC via a Platform Grant
+(for I.O.G.) and from Sulzer Metco (US) Inc. The authors
+are grateful for the extensive technical assistance of Sulzer
+Metco and for various useful discussions with Sulzer Met-
+co personnel, notably Mitch Dorfman and Clive Britton.
+References
+[1] Cipitria A, Golosnoy IO, Clyne TW. Acta Mater 2009;57:980.
+[2] Bordia RK, Raj R. J Am Ceram Soc 1985;68:287.
+[3] Bordia RK, Scherer GW. Acta Metall 1988;36:2393.
+[4] Bordia RK, Scherer GW. Acta Metall 1988;36:2399.
+[5] Bordia RK, Scherer GW. Acta Metall 1988;36:2411.
+[6] Bordia RK, Jagota A. J Am Ceram Soc 1993;76:2475.
+[7] Scherer GW, Garino T. J Am Ceram Soc 1985;68:216.[8] Garino TJ, Bowen HK. J Am Ceram Soc 1987;70:C315.
+[9] Garino TJ, Bowen HK. J Am Ceram Soc 1990;73:251.
+[10] Bordia RK, Zuo R, Guillon O, Salamone SM, Ro ¨del J. Acta Mater
+2006;54:111.
+[11] Wonisch A, Guillon O, Kraft T, Moseler M, Riedel H, Rodel J, et al.
+Acta Mater 2007;55:5187.
+[12] Green DJ, Guillon O, Rodel J. J Eur Ceram Soc 2008;28:1451.
+[13] Hsueh CH. Scripta Metall 1985;19:1213.
+[14] Cheng T, Raj R. J Am Ceram Soc 1989;72:1649.
+[15] Lu XJ, Xiao P. J Eur Ceram Soc 2007;27:2613.
+[16] Jagota A, Hui CY. Mech Mater 1991;11:221.
+[17] Hutchinson RG, Fleck NA, Cocks ACF. Acta Mater 2006;54:
+1297.
+[18] Eaton HE, Novak RC. Surf Coat Technol 1987;32:227.
+[19] Ahrens M, Lampenscherf S, Vassen R, Stover D. J Thermal Spray
+Technol 2004;13:432.
+[20] Tsipas SA, Golosnoy IO, Damani R, Clyne TW. J Thermal Spray
+Technol 2004;13:370.
+[21] Choi SR, Zhu DM, Miller RA. J Am Ceram Soc 2005;88:2859.
+[22] Paul S, Cipitria A, Golosnoy IO, Clyne TW. J Thermal Spray
+Technol 2007;16:798.
+[23] Thompson JA, Clyne TW. Acta Mater 2001;49:1565.
+[24] Pan J, Cocks ACF, Kucherenko S. Proc R Soc Lond A
+1997;453:2161.
+[25] Cocks ACF, Gill SPA, Pan J. Adv Appl Mech 1999;36:81.
+[26] Pan J. Int Mater Rev 2003;48:69.
+[27] Tsui YC, Clyne TW. Adhesion of thermal barrier coating systems and
+incorporation of an oxidation barrier layer. In: Berndt CC, editor.
+Thermal spray: practical solutions for engineering problems. Pro-
+ceedings of the 9th national thermal spray conference. Cincinatti,
+OH: ASM; 1996. p. 275.
+[28] Golosnoy IO, Tsipas SA, Clyne TW. J Thermal Spray Technol
+2005;14:205.
+[29] Paul S, Cipitria A, Tsipas SA, Clyne TW. Surf Coat Technol
+2009;203:1069.
+[30] German RN. Sintering theory and practice. New York: John Wiley;
+1996.
+[31] Evans AG, Mumm DR, Hutchinson JW, Meier GH, Pettit FS. Prog
+Mat Sci 2001;46:505.A. Cipitria et al. / Acta Materialia 57 (2009) 993–1003 1003

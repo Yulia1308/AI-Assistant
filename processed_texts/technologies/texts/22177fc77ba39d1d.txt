@@ -1,0 +1,793 @@
+Author’s Accepted Manuscript
+Failure analysis of thermally cycled columnar
+thermal barrier coatings produced by high-velocity-
+air fuel and axial-suspension-plasma spraying: A
+design perspective
+Ashish Ganvir, V enkatesh Narayanan, Nicolaie
+Markocsan, Mohit Gupta, Zdenek Pala, Frantisek
+Lukac
+PII: S0272-8842(17)32540-3
+DOI: https://doi.org/10.1016/j.ceramint.2017.11.084
+Reference: CERI16739
+To appear in: Ceramics International
+Received date: 6 July 2017
+Revised date: 29 September 2017
+Accepted date: 13 November 2017
+Cite this article as: Ashish Ganvir, V enkatesh Nara yanan, Nicolaie Markocsan,
+Mohit Gupta, Zdenek Pala and Frantisek Lukac, Failu re analysis of thermally
+cycled columnar thermal barrier coatings produced b y high-velocity-air fuel and
+axial-suspension-plasma spraying: A design perspect ive, Ceramics International,
+https://doi.org/10.1016/j.ceramint.2017.11.084
+This is a PDF file of an unedited manuscript that h as been accepted for
+publication. As a service to our customers we are p roviding this early version of
+the manuscript. The manuscript will undergo copyedi ting, typesetting, and
+review of the resulting galley proof before it is p ublished in its final citable form.
+Please note that during the production process erro rs may be discovered which
+could affect the content, and all legal disclaimers  that apply to the journal pertain.
+www.elsevier.com /locate/ceri
+
+Failure analysis of thermally cycled columnar thermal barrier coatings produce d by high-velocity-air fuel and 
+axial-suspension-plasma spraying: A design perspective  
+Mr. Ashish Ganvir1, Mr. Venkatesh Narayanan2, Prof. Nicolaie Markocsan3, Dr. Mohit Gupta4  
+1,2,3,4University West, Gustava Melins gata 2, 46132 Trollhättan, Sweden ;  
+Dr. Zdenek Pala5, Dr. Frantisek Lukac6, 
+5,6Institute of Plasma Physics CAS, Za Slovankou 3, 182 00 Prague, Czech  Republic 
+ 
+Corresponding Address:  Ashish Ganvir , PhD Student, 
+University West,  Gustava Melins gata 2, 416132 Trollhättan, Sweden 
+Email: ashish.ganvir@hv.se, Direct: +46-520223347 Mobile: +46-76782 2713 
+ 
+Abstract 
+Axial-suspension-plasma spraying (ASPS) is a fairly recent thermal spray technology which enables 
+production of ceramic top coats in TBCs, incorporating simultaneously the p roperties of both the 
+conventional-plasma sprayed (highly insulating porous structures) and electron-beam-physical-vapor-
+deposit ed (strain-tolerant columnar structures) top coats. TBCs are required to in sulate the hot components 
+in a gas turbine engine against high temperature and harsh operating co nditions. Periodic heating and 
+cooling of turbine engines during operation can create sever thermal cy clic fatigue conditions which can 
+degrade the performance of these coatings eventually leading to the failure. An in-depth experimental 
+investigation was performed to understand the failure behavior of columnar TBCs s ubjected to thermal 
+cyclic fatigue (TCF) test at 1100 ᵒC. The study reveal ed that the TCF performance was influenced to an 
+extent, by the top coat microstructure, but was primarily affected by th e severity of thermally grown oxide 
+(TGO) growth at the bond coat-top coat interface. Mixed failure modes compr ising crack propagation 
+through the bond coat-TGO interface, through TGO and within the top co at were identified. Based on the 
+analysis of the experimental results and thorough discussion a no vel design of microstructure for the high 
+TCF performance columnar TBC is proposed. 
+Keywords 
+Columnar Thermal Barrier Coatings; Axial Suspension Plasma spraying ; Thermal Cyclic Fatigue, High Velocity 
+Air Fuel Spraying 
+
+1 Introduction 
+The development of columnar structured ceramic top coats for thermal barrier co ating (TBC) application using 
+suspension plasma spraying (SPS) is an emerging topic in the field of  thermal spray. Several  authors have made 
+an attempt in producing columnar structures using SPS [1] –[4]. The motivation behind producing such columnar 
+structures is to intensify the strain tolerance effect in the TBC system which can enhance the functional life of 
+the TBC under thermal cyclic loading [5], [6] .  
+TBCs are widely used in aeronautic and power industry to provide main ly thermal and oxidation protection to 
+the hot section components of gas turbine [7] –[9], especially the turbine blades which are submitted to high 
+operating temperatures (> 1000 ᵒC) [5], [10]. TBCs are a complex, usually bilayer, system consisting  of an 
+insulating ceramic top coat, typically made up of 7-8 wt. % yttria stabilized zirconia  (8YSZ) [9], [11] , deposited 
+on a metallic bond coat which not only provides oxidation protection to the base material (ty pically a nickel 
+based super alloy) but also helps in minimizing the thermal expansion mism atch between the base material and 
+the ceramic top coat [8], [12], [13] . Both metallic bond coat and ceramic top coat play crucial role in tailoring the 
+functional life of a TBC [14] –[16]. So far the two most used and commercialized techniques to produce the 
+ceramic top coats are electron beam physical vapor deposition (EBPVD) and atmo spheric plasma spraying 
+(APS) [17]. EBPVD produces columnar microstructure that can offer hig h thermal strain tolerance and hence 
+provides long lifetime for TBCs mainly attributed to the strain tolerant capability  of such columnar structures 
+[18]. However, the dense columns and wide inter-columnar spacing resu lt in poor thermal insulation capability 
+(higher thermal conductivity, i.e. > 1.5 W/m-K) [19] . Unlike EBPVD, APS cannot produce a columnar 
+structured ceramic top coat but it can produce a porous coating structur e which usually results in a thermal 
+conductivity much lower than that of  EBPVD coatings (lower than 1 W/ m-K) [15] .  
+SPS has shown to be a promising technique to produce a top coat microstructu re which can incorporate both the 
+columnar structure as well as high porosity, which can combine both hig h strain tolerance and better thermal 
+insulation effects respectively within the same top coat [20], [21].  More recent advancement in the SPS 
+technology is the high power axial suspension plasma spraying (ASPS) techn ique which has shown to be capable 
+of  producing variety of ceramic top coat microstructures [22], [ 23]. By ASPS it is also possible to produce 
+columnar structures with not only high porosity but also with a var ied pore size distribution ranging from few 
+tens of micrometer to few nano-meter [22], [24]. Due to the inhomoge neous distribution of pores in the top coat 
+microstructure produced by ASPS, understanding the role of different t ypes of microstructures on both the 
+thermal conductivity and functional life becomes an important research topic . To some extent these types of 
+
+columnar microstructures were previously studied in order to understand  their influence on the thermal 
+conductivity [22], [23] . It was also found that the varied pore size distribution in such a heterog eneous columnar 
+microstructures have a significant influence on the thermal conductivity [ 22], [23] . However, limited literature is 
+available discussing the influence of such a heterogeneous top coat micro structure (produced by ASPS) on the 
+life of  TBCs when subjected to a thermal cyclic fatigue (TCF) test at high  temperature (>1000 ᵒC) [25] –[27].  
+The significance of the metallic bond coat in controlling the TCF life of a T BC is as crucial as a ceramic top coat 
+[28], [29]. In fact, selection and processing of metallic bond coat is  reported to be the most influential factor in 
+deciding the TCF life [14]. So far, literature showed that the most commonly  used and commercialized therma l 
+spray techniques for depositing metallic bond coats are APS, vacuum plasma s praying (VPS) [30] and high 
+velocity oxy fuel (HVOF) [31], [32] . However all these techniques have shown to produce coatings with 
+significant porosity [31], [32] and for a TBC denser bond coats ar e preferred as they can provide better oxidation 
+resistance than porous one [31], [32] .  More recently developed high velocity air fuel (HVAF) has shown to be a 
+potential technique to produce much denser coatings due to the extremely hig h velocity of  spray particles in this 
+process [33] . HVAF can also ensure minim al in-situ particle oxidation and reduced phase transformation or 
+elemental depletion/decomposition of in-flight particles due to the lower in-flight par ticle temperature [34] . 
+Additionally, HVAF sprayed bond coats are found to have much smoother sur face due to high impact velocity 
+[35], which is reported to be beneficial in increasing the column density (num ber of columns per unit length) in  
+SPS sprayed ceramic top coats. Furthermore, a higher column density is bene ficial for the strain tolerance and 
+hence a higher TCF life can be obtained [35]. Unlike other techniques as mentio ned above limited literature is 
+available o n investigating the HVAF sprayed bond coats and their significance in the TC F life of  TBC s [25], 
+[27], [35].  
+In a convectional TBC, whether consisting of an EBPVD ceramic top coat o r APS sprayed ceramic top coat and 
+APS/VPS/HVOF bond coat, plenty of literature can be found discussing the failur e behavior of these 
+conventional TBCs [36] –[39]. However, very limited literature is found to have addressed the failu re behavior of 
+TBCs produced using ASPS (ceramic top coat) and HVAF (metallic bond coat) [25] , [27], [35] . Considering the 
+novelty of both spraying technique s (ASPS and HVAF) and hence the resultant different TBCs, this work was an 
+attempt in understanding the failure behavior in these TBCs. Based on the ex perimental findings from this work 
+an improvement of microstructural design of a TBC to obtain a high  life under thermal cyclic loading at high 
+temperature is proposed .   
+
+2 Experimental Characterization  
+2.1 Coating materials and methods  
+ 
+Figure 1: Back scattered SEM pictures of feedstock material used to deposit the bond coats (powder A and B) 
+and ceramic TBC (suspension S). Both the topography (A and B) an d cross-sections (A1 and B1) of bond coat 
+powders (A and B) are shown respectively. SEM morphology of dried  suspension 8YSZ powder particles is also 
+shown in (S and S1)  
+ 
+Compositi
+on (wt. %) Ni Co Cr Al Y Hf Si Other Nominal 
+particle size 
+distribution 
+(µm) 
+A 
+(AMDRY 
+9951) 29.0 
+-35.0 Bal. 18.0 -
+24.0 5.0 -
+11.0 0.1 -
+0.8 - - 1.0 -38 +5.5 
+B 
+(AMDRY 
+386-2) Bal. 18.0 -
+26.0 13.0 -
+21.0 10.0 -
+15.0 0.1 -
+1.0 0.1 -
+1.0 0.1 -
+0.7 ≤5.0 -88 +16  
+Table 1: Composition and nominal particle size distribution provided by the m anufacture for both the bond coat 
+sprayed materials A and B used in this study 
+ 
+ 
+Figure 2: Schematic of the configuration of all eight different types of TBCs studied in this work. Coating AE-1 
+to AE-4 have four different types of top coats (Exp-1-Exp-4) depos ited on bond coat A, whereas coating BE-1 to 
+BE-4 have same four different top coats deposited on a bond coat B 
+ 
+
+
+The substrate material used in this work was a Hastelloy®X and the bond coat material used were CoNiCrAlY 
+(AMDRY 9951, Oerlikon Metco, Wohlen, Switzerland) and NiCoCrAlY (AMDRY 386 -2, Oerlikon Metco, 
+Wohlen, Switzerland) commercially available powders . The choice of the above mentioned two different bond 
+coat materials was in order to see the effect of different bond chemistry o n lifetime of TBC and also due to its 
+easier commercial availability.   From here on, these powders will be referred as powder A and powder B and the 
+bond coats sprayed using these two powders will be referred as bond coat A  and bond coat B respectively. 
+Detailed compositional matrix for both bond coat powders is provided in tab le 1. SEM pictures of both bond coat 
+powders can also be seen in figure 1. The figure shows that the m orphology of both powders was spherical 
+however the cross-section micrographs reveal a difference. The difference  is the presence of dark grey 
+precipitates in a light grey matrix in powder B whereas these are not visible in powder A. Unlike powder A, the 
+presence of dark grey precipitates in powder B was due to the different ch emistry of the powder B than powder 
+A (see table 1). About 200µm thick bond coat for both types were dep osited by HVAF process (Uniquecoat, 
+Richmond, USA). Both bond coat materials were sprayed using the same HVAF parameters where the spray 
+distance, powder feed rate, Nitrogen carrier gas flow and a gun traverse v elocity utilized was 350 mm, 10 0 
+g/min, 60 l/min and 100 m/min respectively.     
+The top coat layer was deposited using a suspension of 8YSZ (INNOVNANO, Co imbra, Portugal) with a 
+particle size distribution (d10=150 nm, d50 = 400 nm, and d90= 1µm) an d a solid loading of 25 wt. % powder in 
+ethanol. An Axial III plasma torch (Northwest Mettech Corp., Vancouver, Can ada) equipped with a Nanofeed 
+350 suspension feed system was utilized to spray YSZ top coats. SEM pictures o f the dried suspension 8YSZ 
+powder are shown in figure 1. Four different types of top coats were deposited on each of the two bond coats 
+resulting in total eight different TBCs. The spraying conditions for top  coat spraying are provided in table 2. The 
+specimens were configured as a complete three-layer (substrate-bond coat -top coat) system of two different 
+geometries which were thin square plates (25*25*1.6 mm) and thick rectang ular plates (50*30*6 mm). Thick 
+rectangular plates were subjected to TCF testing and thin plates were used for micr ostructure, X-ray diffraction 
+(XRD) and image analysis in as-sprayed condition. Configuration of  all the eight different types of TBCs 
+produced in this study as described above is also shown schematically in figure 2. 
+TBC types/ 
+spray 
+parameters  Spray 
+distance 
+(mm) Surface 
+speed 
+(mm/s) Suspension feed 
+rate (mL/min) Total Gas 
+flow rate 
+(L/min) Total power 
+(kW) Total 
+enthalpy (kJ) 
+Exp-1 100 750 45 300 108 7 
+Exp-2 100 2160 45 200 110 9.9 
+
+Exp-3 75 750 100 300 142 12.4 
+Exp-4 75 1450 70 250 119 11.1 
+Table 2:  Spray parameters for depositing the four different types of top coats usin g axial suspension plasma 
+spraying 
+2.2 Thermal cyclic fatigue testing  
+The as-sprayed thick rectangular plates were subjected to TCF testing to investigate the ability of the TBCs to 
+survive under thermal cyclic exposure. For TCF testing the experiment was p erformed in a specifically designed 
+commercial automated furnace (ENTECH ECF 14/16 ÄNGELHOLM-SWEDEN ). The test includes heating the 
+specimen in the furnace chamber, immediate transfer of the heated speci men to a cooling chamber where a 
+camera captures images to keep track of the progress of the thermal cyclic behavior and finally transferring it 
+back to the heating chamber. One complete TCF cycle consists of 1 hour heati ng at 1100 ᵒC and 10 minutes 
+cooling with compressed air down to about 100 ᵒC. The pictures are captured just after heating during each cycle 
+and the thermal cycling for an individual specimen is continued until a 2 0% spallation of the TBC layer is 
+observed in the captured pictures and then the specimen is removed for  post failure analysis.  
+2.3 Microstructure and phase analysis 
+To characterize the microstructure of coatings and powders, scanning electr on microscopy (SEM) was 
+performed using TM3000 (HITACHI, Tokyo, Japan) and EVO 50 (ZE ISS, Oberkochen, Germany) microscopes 
+respectively . Prior to SEM analysis of polished cross-sections, the specimens wer e mounted using vacuum 
+impregnation in a low viscosity epoxy resin and then cut u sing a diamond saw blade. The transverse sections 
+were again cold mounted using fast curing epoxy resin. The mounted samples were then ground and mirror 
+polished semi-automatically using a Buehler PowerPro 5000 (Buehler,  USA), polishing machine. Pre-mounting 
+in a low viscosity epoxy resin was done to avoid the damage to the T BC during cutting and grinding. 
+The phase compositions of as-sprayed and thermally cycled coatings were identified by XRD using X-r ay 
+Powder D8 Discover diffractometer (Bruker AXS, Germany) with Cu- Kα radiation in the 20 to 90ᵒ  2θ range. 
+Refined values of average crystallite sizes for as-sprayed and cycled coatings wer e obtained by exploiting whole 
+powder pattern modelling (WPPM ) [40]. Refinement of lattice parameters and quantification of the identified 
+phases and the mean crystallite size was done using TOPAS 4.2 software.  
+
+2.4 Image analysis  
+Image analysis was adapted in this work to understand the various featu res qualitatively and quantitatively. 
+Microstructural features such as porosity and column density were quantif ied using Fiji (Fiji Is Just ImageJ) 
+which is a distribution version of ImageJ software [41].  
+2.4.1 Porosity measurement 
+(a)  Image analysis: Porosity measurement is a challenge in SPS TBCs due to the varied scaled po rosity (scaled 
+from -µm to –nm) present in it hence two magnification procedure as described elsewhere [23],  [24] was 
+adopted. Two magnifications chosen were low (x500) covering an area of about 75000 µm2 and high (x7000) 
+covering an area of about 875 µm2. For each sample at each magnification about 30 to 40 micrographs were 
+captured using SEM throughout the cross-section of the polished specim en. The porosity was categorized in fine 
+(< 2µm2) and coarse (>2µm2) size range. High magnification micrographs were used to count only fin e porosity 
+whereas low magnification micrographs were used to count only coarse por osity. Firstly, a SEM image was 
+cropped appropriately, the brightness and contrast was normalized using  auto-brightness contrast adjustment, 
+images were automatically threshold and a count mask was used to consider  the appropriate size range . The 
+count mask utilized in this procedure helps to avoid the overlapping of  same pores. For instance in case of low 
+magnification micrograph the fine pores are filtered out and only coarse por es are counted and vice-versa for the 
+high magnification micrographs. The procedure was automated for all the 30-40 images in both fine and coarse 
+case and the mean value of each was then added to obtain the total porosity. Fin e pores that can be measured at 
+the high magnification used in this work was up to about 100 nm. However, in this study mercury infiltration 
+porosimetry (MIP) was also used which can detect pores down to few nm.   
+(b) Mercury intrusion porosimetry (MIP) : In order to measure the porosity and most importantly the pore size 
+distribution a PASCAL 440 system from POROTEC GmbH was used to inf iltrate coatings with mercury. Free 
+standing ceramic top coats were used for MIP for which the top coat wa s separated from the substrate by 
+dissolving the bond coat in aqua regia. The mercury porosimeter consist of  two parts that is a low-pressure 
+regime and high-pressure regime. Only high-pressure regime data ( above around 130 to 150 kPa) measuring 
+pore diameter less than 10 µm is considered here, as due to the very rough nature of the ceramic top coat low 
+pressure regime may introduce an error in the porosity values. This is because at low pressure regime mercury 
+may not fully impregnate the coating and may only remain at the valleys  on the coating surface which are 
+
+present due to the high roughness and hence it can over predict the coating poro sity. The high-pressure regime 
+can detect pores down to few nano meters in diameter. 
+2.4.2 Column density measurement 
+Column density was also measured here which is defined as the number  of columns, present in the ceramic top 
+coat, per unit length. To measure column density, about 25 images were take n at a magnification of 200x over 
+the entire length of the sample in cross-section. A straight line was drawn at half of the coating thickness and the 
+length of the resulting line was measured in micrometres. All the column bo undaries or vertical cracks, 
+intersecting the line and having a vertical length greater than half of the coati ng thickness were counted. The 
+column density was then calculated, using the following formula:  
+               (      
+  )                                               
+                        
+3 Experimental results and discussion  
+3.1 Phase analysis and crystallite size measurement  
+XRD was performed on as-sprayed bond coats (without the top coat layer) , as-sprayed TBCs (on the top coat) 
+and failed TBCs after TCF testing (on both the top/front and rear surface) . XRD on the rear side of the top coat 
+was performed to study the phases present in the TGO-traces which were intact with the top coat layer after 
+failure. All the XRD results examined by Rietveld refinement are summarized  in figure 3 and table 3 .  
+3.1.1 Bond coat and TGO  
+As shown in figure 3(a), as-sprayed bond coat-A mainly consist of a gamma phase which is about 94 % and only 
+6% beta-phase. Whereas as-sprayed bond coat-B showed only 36% gamma phase and 64% beta phase. As 
+reported in literature [42] β-(Ni(Co)Al)) (beta phase) is precipitate in a continuous γ -(Co/Ni/Cr) (gamma phase) 
+matrix. Beta phase is an aluminum rich phase which acts as an aluminum reserv oir in the formation of α -alumina 
+(corundum) as the TGO [42], [43] . Figure 3 (c) shows the X-Ray diffractogram at the rear-side of the top coat fo r 
+TBC BE-1 where the presence of α -alumina, spinels and t-ZrO 2 can be noticed. The XRD patterns from all TBCs 
+(like as shown in figure 3(c) for BE-1) were used to analyze the TGO phases. Quantities of these phases as 
+obtained by quantitative Rietveld analysis [44] are summarized in table 3.   
+
+Table 3 shows the distribution of weight percentage of the spinels in all TBCs and a ratio between wt. % of 
+spinels and total wt. % of spinels and α -Al2O3. Even though the quantitative results from Rietveld analysis 
+shown in table 3 would be most likely influenced by the way the top coat spalled off from the bond coat. 
+Qualitatively it can be said that only two types of oxides existed i.e. corun dum (α - Al2O3) and spinels in all 
+TBCs along with t-ZrO 2 as expected. To be more specific Stiger et al . [45] described spinels in TGO as NiAl 2O4 
+and showed its formation on the corundum interface. However, the chem ical composition of the bond coat 
+allows for Ni(Cr,Al) 2O4 and/or (Ni,Co)(Cr,Al) 2O4 as well. It can be seen from Table 3 that AE-1 to AE- 4 TBCs 
+showed relatively higher spinels content (about 64-75%) than BE-1 to BE -4 (about 40 to 46%). The reason for 
+the presence of higher spinels in AE-1 to AE-4 than BE-1 to BE-4 TBCs can be due to the difference in their 
+bond coat chemistry. The presence of spinels in TGO is considered as detrimen tal for the TBC life due to its 
+faster growth rate which leads to the rapid local volume change in TGO that generates e xcessive stresses [28]. It 
+has been identified as impossible to completely eliminate the formation of such detrimental spinels [28], [43], 
+[46]. Hence it is crucial to diminish as much the formation and growth of the detri mental spinels as possible. As 
+can be seen from the XRD results discussed above the amount of spinels  can be reduced by choosing th e 
+appropriate bond coat chemistry, possibly a bond coat with an alumi num rich higher beta phase content in as-
+sprayed conditions. 
+3.1.2 Ceramic top coat   
+XRD results performed on a top coat (on the top front side of the TBC) co nfirmed the presence of non-
+transformable tetragonal (t’) phase in all TBCs . Viazzi et al. [47] has defined the stability domain for 
+transformable tetragonal (t) and non- transformable tetragonal (t’) phases in term s of their lattice parameter 
+   √   ratio. The ratio    √  tends to 1.010 for (t’) phase whereas it is superior to 1.01 0 for (t) phase [47]. This 
+was used to analyze the results of top coats studied in this work. Th e ratio for as-sprayed top coats was found to 
+be around 1.0 10 confirming the presence of (t’) phase, which is what aimed for in a typical 8YSZ top coat (due 
+to its metastable nature up to about 1200 ᵒC) [48], [49] . Whereas the    √   value after failure was around 1.012 
+which was just on the verge of t’ to t transformation. However, there was no phase tran sformation from 
+tetragonal to monoclinic observed, which is considered as one of the detrimental e ffect in YSZ top coats at 
+higher temperatures as it may lead to failure due to the martensitic volume ex pansion. Since the thermal cycling 
+was performed at 1100 ᵒC it was not expected to notice such a phase change [49].  
+
+ 
+Figure 3 : XRD plots of (a) as-sprayed bond coats (before depositing the top coat la yer) showing the presence and 
+amount of gamma and beta phases, (b) changes in crystallite size in ceramic to p coats for all coatings before and 
+after failure and (c) failed specimen confirming the presence of α-alumina and spinels along with tetragonal 
+zirconia at the rear-side of the top coat in TBC BE-1 after failure  
+Except Exp-3 all other three top coats have shown increase in the crystallite size after  failure as shown in figure 
+3 (b). The increase is not surprising, above 800 ᵒC YSZ top coats show an increase in the crystallite size due to 
+grain growth (which is the final stage of the sintering), as reported in literature [50]. This also suggests that 
+significant sintering (densification of pores or coarsening of pores) migh t have occurred in all top coats during 
+thermal cycling. Due to the sintering effect the ceramic coating may become sti ffer which can decrease the strain 
+tolerance effect and hence may affect the thermal cyclic lifetime of the TBC. The increase in crystallite size as 
+can be seen from figure 3(b) was much higher (more than 40%) f or Exp-1 than other three types. This suggests 
+that Exp-1 has gone through significant microstructural changes which includes sintering and grain growth, 
+making this type of microstructure more susceptible for such changes tha n other three types at this temperature. 
+Apart from the significant change in the crystallite size, Exp-1 has also s hown least crystallite size (in as-sprayed 
+state) among all other top coats. And as vastly reported in literature the fractur e toughness of 8 wt. % YSZ 
+ceramics decreases with decreasing grain size [51] –[53]. This also suggests that Exp-1 may have relatively lower 
+fracture toughness, than other top coats studied in this work. Due to the lower fracture toughness of the ceramic 
+top coats the fatigue crack initiation and propagation can be easier. This may q uickly delaminate the ceramic top 
+coat leading to failure of the coating and hence affecting the cyclic lifetime of the TBC.  
+ 
+
+
+ID/Phases Spinels 
+(wt. %) α- Al2O3 
+(wt. %) Ratio 
+(%) ID/Phases Spinels 
+(wt. %) α- Al2O3 
+(wt. %) Ratio 
+(%) 
+AE-1 32 10.7 75 BE-1 19.8 23.9 45 
+AE-2 27 15 64 BE-2 16.5 19.5 46 
+AE-3 28.9 15.3 65 BE-3 17.1 25.9 40 
+AE-4 28 13.3 68 BE-4 19 22.9 45 
+Table 3: Distribution of various phases in wt. % (spinels and α- Al2O3 balanced with t-ZrO 2) present at the rear 
+side of the top coat (after it spalled off and separated from the bond coat) with few traces of TGO left on the rear 
+side of it and the ratio of spinels with respect to α- Al2O3 (ratio= wt. % spinels / (wt. % spinels + wt. % α- 
+Al2O3)) 
+3.2 Microstructure and EDS analysis 
+All the three layers that are bond coat, TGO and ceramic top coat were analysed u sing SEM and EDS and 
+detailed results and discussion is presented in this section.   
+3.2.1 Bond coat and TGO  
+As-sprayed SEM micrographs of both bond coats-A and B are shown in  figure 4 (a) and (b) respectively and 
+corresponding micrographs after failure are shown in figure 4 (a-1) and (b-1) respectively. The white arrows 
+pointing in the as-sprayed micrographs (see figure 4 (a) and (b) ) show the presence of beta phase in a gamma 
+phase matrix. It can be noticed that bond coat-B showed a relatively larger distrib ution of beta phase than in 
+bond coat-A, which is complementary to the XRD results as discussed in the previous section. The 
+corresponding micrographs after failure (a-1 for bond coat A and b -1 for B) show the absence of beta phase in A 
+whereas a distribution of beta phase in the gamma phase matrix in the b ond coat B can be seen. This is due to the 
+complete depletion of aluminum-rich beta phase from bond coat A but not f rom bond coat B and hence bond 
+coat B showed a depletion region which can be seen in figure 5 (e-1 to h-1) marked by blue arrows. Depletion 
+region is formed due to the incomplete diffusion of aluminum from  the bond coat which is also resulting in the 
+formation α-Al2O3 (in the TGO). Elemental mapping by EDS performed on bond coat B in T BC BE-1 can be 
+seen in figure 4 (c). It can be noticed that the beta and gamma phases as obser ved in figure 4 (c) were confirmed 
+as Al rich and Cr/Ni/Co rich phases respectively which also support the XRD results . 
+Analyzing the TGO layer in TBCs on both bond coats it was noticed that, it mainly  consists of two types of 
+phases: a dark (marked by white arrow) and a light grey phase (marked b y black arrow) (see figure 4 (d) and 
+(e)). Moreover, EDS analysis further revealed that a dark grey phase is an Al rich phase whereas a light grey is a 
+mixture of Ni, Co and Cr (see figure 4 (d-1 and e-1)). As identified from the XRD results and found in the 
+literature that the dark grey phase is corundum (α -Al2O3) and the light grey phase is spinels comprising oxides of 
+Ni/Cr/Co [42], [43], [54] (the exact molecular formula as reported b y Shillington et al. is {(Ni, Co)(Cr, 
+Al) 2O4}[55]). As discussed earlier, the aluminum-rich beta phase helps in the f ormation of α-Al2O3 in the TGO 
+
+due to the diffusion of aluminum from the bond coat. α-Al2O3 is reported to be the major oxide to grow in the 
+TGO layer followed by other oxides which are reported as mixed oxides or spinels  in conventional TBCs [42], 
+[43].  
+SEM micrographs in figure 4 (d) and (e) clearly show that the light gr ey phase (spinels) in bond coat-A is 
+significantly thick (about 2-3 µm) along with the dark grey phase (α -Al2O3) (about 5-7 µm) whereas bond coat B 
+mainly showed the presence of dark gre y phase (α -Al2O3) (about 7-8 µm) along with significantly lower light 
+grey phase (about 1 µm).   This can be again related to the earlier discussion from XRD results that the presence 
+of higher amount of beta phase in bond coat B might have resulted in the formation of mainly α -Al2O3 in the 
+bond coat B TGO layer. Whereas in case of bond coat A lack of sufficient am ount of beta phase might have 
+resulted in the formation of spinels to a larger extent than in bond coat B. Hence, as mentioned in the 
+introduction, like conventional TBCs deposited by APS/EBPVD (for top coats) an d APS/VPS/HVOF (for bond 
+coats) where it was shown that the bond chemistry does play important role; it is also cr ucial in such new TBCs 
+to choose a bond coat chemistry wisely in a way so that the bond coat will have sufficient amount of beta phase 
+present in it (in as-sprayed condition).    
+ 
+Figure 4: SEM micrographs and EDS analysis of bond coats and TGO showi ng: [1] The as-sprayed ((a) & (b)) 
+and after failure ((a-1) & (b-1)) SEM polished cross-sectioned micros tructures of bond coats-A & B in TBCs 
+AE-1 & BE-1 respectively and the elemental mapping in bond coat B in TBC  BE-1 (c) after failure; [2] The 
+
+
+polished SEM micrographs of TGO in TBC AE-2 (d) and BE-2 (e) as well as the corresponding EDS mapping 
+for AE-2 (d-1) and BE-2 (e-1) respectively  
+3.2.2 Ceramic top coat   
+All four types of ceramic top coats studied in this work, as can be seen f rom polished SEM cross-section (figure 
+5 (a) to (d) and (e) to (h)) showed a columnar structure. However,  they have significantly different 
+microstructural features such as porosity, inter-columnar spacing, column w idth, column density etc. Figure 5 
+reveals that similar columnar top coat microstructure was deposited on both b ond coat-A ((a) to (d)) and bond 
+coat-B ((e) to (h)). Comparing the SEM micrographs of all the four types of top coats on both bond coats, Exp- 2 
+looks very porous on the other hand Exp- 3 looks relatively dense among all four top coats.  
+Apart from their porosity, an important distinction among the four t ypes of top coats is the presence of relatively 
+higher spherical particles mainly in between the columns (shown by red ar rows in figure 5). Exp-1 and Exp- 2 
+have shown relatively higher content of such spherical particles than the other t wo types (especially Exp-1). This 
+was because of the relatively cold spray parameters (lower power and en thalpy) and longer spray distance used 
+to deposit Exp-1 and Exp-2 as can be seen from table 2. These particles are mainly those that travel along the 
+periphery of the plasma plume which is relatively colder than the core of th e plasma plume before arriving at the 
+bond coat. The spraying temperature was too low and/or the spray dis tance was too long to melt and keep these 
+particles in molten state before impacting the bond coat. Hence these particles could be th e one that were either 
+re-solidified before the final impact on the bond coat or arrived without melti ng at all. The presence of such 
+spherical particles in the coating means poor splashing of the molten/semimo lten ceramic particles during 
+coating deposition which may result in a weak er cohesion. Weaker cohesion in the ceramic coating can ease the 
+crack initiation and propagation during thermal cycling which can also af fect the TBC lifetime. In addition, the 
+presence of these spherical particles in the column gaps may also deteriorate the strain tolerance effect that is 
+believed to be inherited due to the columns and inter-columnar spacing which may also affect the thermal cyclic 
+lifetime of the TBC. For instance inter-columnar spacing completely filled wi th these spherical particles may not 
+provide similar strain tolerance effect as a discrete inter-columnar spacing (no spherical particles).  
+SEM micrographs of all the failed coatings can also be seen in figure 5 (a-1 to d-1 and e-1 to h-1). Important 
+observations from these micrographs are the widening of inter-columnar spacing (marked by black arrows) in all 
+top coats after failure which is clearly visible in magnified micrographs (fi gure 5 (i-1) and (j-1) for top coats 
+Exp-1 and E xp-3 in AE-1 and AE-3 TBCs respectively). The failure in all TBCs was  observed to be close to the 
+
+bond coat-TGO-top coat interface as shown by the white arrows in figure 5  (a-1 to d-1 and e-1 to h-1). The 
+similar failure behavior was also experienced in conventional TBCs [43] .  
+ 
+Figure 5: SEM micrographs of the polished cross-sections of all the eight TBCs  in as-sprayed conditions (a to h) 
+and after failure (a-1 to h-1). Also, the magnified SEM pictures close to the inter-columnar spacing in as-sprayed 
+conditions (i & j) and after failure (i-1 & j-1) of top coats in AE-1 and AE- 3 TBCs respectively 
+3.2.3 Crack propagation and failure behavior   
+Cracking was observed to occur in several ways as shown in figur e 6 in a TBC BE-1 and similar observations 
+were noticed in all other TBCs as well. These are (a) cracking along the bond co at-TGO interface (feature A); 
+(b) cracking through the TGO alumina layer (feature B) and through spinels (feature C); and (c) cracking 
+
+
+through the top coat layer close to the TGO-top coat interface (feature D) an d far from the interface (feature E). 
+Similar cracking pattern were also noticed in literature in conventional TBCs [42] , [43], [54], [55] except the 
+cracks D and E, which were observed to be predominantly initiating at the inter-columnar spacing.  Hence both 
+cracks D and E can be considered as unique for these TBCs especially the way  these cracks initiated at the inter-
+columnar spacing. In addition to all these cracks (features A to E) all TBCs also showed opening or widening of 
+inter-columnar spacing (feature F) and coalescence of fine pores into coarse por es or pore coarsening (feature 
+G).   
+ 
+Figure 6: SEM micrograph showing the failure behavior of TBC BE-1 highlighting the different features: TGO-
+bond coat interface crack (A) , crack propagating through the TGO (Alumina) (B) , TGO-top coat interface crack 
+propagating through spinels (C), cracks trough the top coat close to  the top coat-TGO interface (D) and far from 
+the top coat-TGO interface (E), widening of inter-columnar spacing (F) an d coalescence of adjacent fine pores 
+(G) 
+Cracking along the bond coat-TGO interface (feature A):  Bond coat roughness is crucial in a thermally sprayed 
+coating as it provides mechanical anchoring of the top coat layer on the underlying bond coat. The roughness 
+however creates a wavy profile with hills and valleys on the bond coat. It c an be noticed from figure 6 that the 
+TGO is formed following nearly the same bond coat roughness prof ile. As suggested by Evans et al. [43] and 
+Schilichting et al. [54] in case of conventional TBCs this wavy profile creates a different stress distribution along 
+the profile in the TGO. Due to the wavy profile of the TGO geometry, out- of-plane stresses are produced 
+resulting in tension at the hills and compression at the valleys [56]. T his tension at the hills acts as a driving 
+force for the crack propagation through the bond coat-TGO interface [56] . These cracks are formed because of 
+the volume change near the top coat-bond coat interface due to the formation  of an extra layer (TGO) . As the 
+TGO layer is form ed due to bond coat oxidation in this case, such a crack formation cann ot be easily avoided. 
+
+
+However, controlling the bond coat roughness may help to minimize the var iation in stress profile and hence 
+may suppress the crack propagation. As mentioned in the introduction sectio n that the HVAF technique utilized 
+in this work can already produce much smoother bond coat than the co nventional ones. The roughness (Sa) for 
+both bond coats A and B as measured by white light interferometer was abou t 7-8 µm which is significantly 
+lower than the conventional plasma sprayed bond coats (typically reported  as about 11-12 µm) [35]. However, 
+more work on optimization of HVAF process for bond coat production  is still needed to be done.    
+Cracking through the TGO (feature B and C) : Thermodynamically stable α -alumina slowly grows first as a TGO 
+and continues to grow to a certain critical thickness. The α -alumina layer grown on a highly wavy bond coat 
+profile cracks on cooling as a result of high local curvatures and thermal expan sion mismatch between bond coat 
+and α -alumina (see features B in figure 6). These cracks can now provide an easy ingress of oxyge n to the 
+underlying bond coat. This may then further continue the α -alumina formation if there is still some aluminum 
+left, otherwise start forming oxides of other underlying bond coat eleme nts which in this case were Ni, Co, Cr 
+etc. (in this study spinels were observed only). Spinels are reported  to have lower fracture toughness than the 
+alumina which then eases the cracking through TGO and allowing the cracks to propagate through the spinels 
+(see feature C in figure 6) [55] . As mentioned in last paragraph the TGO formation will always occur and af ter a 
+critical thickness of α -alumina it may crack allowing other oxides to form. However, if form ation of other oxides 
+(spinels) is minimized by choosing an appropriate bond coat chemistry then the crack propagation through TGO 
+can be minimized. That means unlike in this study a bond coat powder  with almost negligible amount of gamma 
+phase shou ld be utilized.     
+Cracking through the ceramic top coat layer close to the TGO-top coat interf ace (feature D) : Cracking in a top 
+coat layer close to the TGO-top coat interface is also associated with the TGO form ation. The crack initiates at 
+the region where the curvature of the bond coat roughness profile chang es from concave to convex (see feature 
+D in figure 6 ). This is in accordance with the literature in case of conventional TBCs [5 7]. The interfacial 
+fracture toughness of the top coat/spinels interface is lower than that of the top coat /α- Al2O3 interface which can 
+increase the possibility of fracture between the top coat and TGO [55]. This is noticed as the most common way 
+of failure among all other cracking modes discussed in this study. Such crack propagation can be minimized by 
+increasing the fracture toughness at the interface. This can be achieved by  depositing a thin dense YSZ layer 
+(possibly 50-60 microns) in between the top coat. 
+
+Cracking through the top coat layer far from the TGO-top coat interface (feature E) : Cracking in a top coat layer 
+far from the TGO-top coat interface are not associated with the TGO formatio n. In fact, these are fatigue cracks 
+induced due to the thermal cycling of the TBC. Constant heating and co oling of the TBCs at high temperature 
+can generate extra stresses in the top coat layer and the relaxation of these stre sses may occur either by opening 
+or widening of inter-columnar spacing and or cracking in the top coat layer. The extent of such cracks was 
+observed to be higher in Exp-1 compared to other top coats . These cracks are mostly found to initiate at the inter-
+columnar spacing and propagate almost perpendicular to it through the column  (see figure 6 (feature E)). This 
+could be because of the weaker cohesion in Exp-1 top coat which as explain ed earlier is due to the presence of 
+significantly higher spherical particles than other coatings. Poor cohesion can ea se the crack initiation and 
+propagation within the top coat layer which can affect the lifetime of the TBC.  
+Opening or widening of inter-columnar spacing (Feature F) and pore coars ening (feature G): Sufficiently 
+longer exposure under cycling conditions of the TBC at high er temperature can alter the top coat microstructure 
+by changing some of the microstructural features such as porosity and g rains. These changes are due to the well-
+known sintering effect of 8YSZ top coats [58] –[61]. As reported in the literature [27], [62] similar ASPS 
+columnar structured top coats experiences mainly densification of pores, co arsening of pores, widening of inter-
+columnar spacing and grain growth due to sintering. Similar observations  were also noticed in all the TBCs 
+studied in this work such as opening/widening of inter-columnar s pacing (feature F) and coarsening of pores 
+(feature G) as marked in figure 6. These changes can also accelerate the crack initiation  in top coat during 
+thermal cycling and hence it is crucial to minimize these sintering related micro structural changes.  
+3.3 Porosity, column density and thermal cyclic fatigue (TCF) lifetime of T BCs  
+The TCF life of all TBCs investigated in this study is shown in figu re 7 (a). In addition to TCF life, quantitative 
+analysis of microstructural features such as change in coarse (b), fine (c) and (d) total porosity after failure 
+compared to as-sprayed and column density (e) as calculated by image anal ysis for all top coats is also shown .   
+All the TBCs with bond coat-B have shown higher TCF life than thos e with bond coat-A (see figure 7 (a)) which 
+clearly suggests that the bond coat composition/chemistry plays a crucial r ole in deciding the TCF life. From 
+figure 7 (a) there seems to be no clear correlation between the top coat microstructure (porosity and column 
+density) and the TCF life in case of bond coat- B TBCs. However, the correlation becomes rather clear and 
+significant in case of TBCs with bond coat-A. Higher porosity (as- sprayed) and column density has shown to 
+provide higher TCF life (Exp-2 on bond coat-A). This is because high er porosity and column density can provide 
+
+better strain tolerance in a coating which is needed as the coating undergoes thermal c ycling. However, Exp- 1 
+was an exception as it showed shorter life than Exp-3 and Exp-4 even though it consists of higher total porosity 
+and column density. This leads to the conclusion that having only higher  total porosity and column density may 
+not necessarily provide high TCF life and hence better understanding of d ifferent pore sizes and their relative 
+contribution in total porosity should be considered.  
+The exception in Exp- 1 could be because of several reasons and some of them were already discu ssed in earlier 
+sections. Exp-1 showed presence of higher amount of spherical particles whic h were observed in between the 
+inter-columnar spacing as well as within the column. As explained earlier presen ce of such particles means poor 
+splashing which could have weaken the cohesion in the Exp- 1 top coat .  In addition, presence of these particles 
+also result ed in no discrete inter-columnar spacing since the spacing were filled up  with th ese spherical particles 
+(see figure 4). Unlike other top coats where the inter-columnar spacing  were discrete, Exp-1 top coat cannot 
+provide the similar strain tolerance effect as it showed no discrete inter-column ar spacing. The presence of these 
+spherical particles can be a weak link to initiate the fatigue cracks at or near the inter -columnar spacing and ease 
+the crack propagation through the column due to weak cohesion. Moreover , Exp-1 has shown least crystallite 
+size which may lead to the decreased fracture toughness. Not only that b ut also a significantly higher change in 
+crystallite size providing a hint that there might have been significantly high er other sintering related changes 
+like pore densification and or pore coarsening etc. making such a microstr ucture least stable among all others at 
+1100 ᵒC.  
+To better understand the other sintering related microstructural changes, it is im portant to carefully study the 
+change in total porosity. Due to the very wide distribution of pores in suc h top coats, changes in both coarse 
+(>2µm^2) and fine porosity (<2µm^2) in all top coats were also considered (see figure 7 (b) and (c) respectiv ely) 
+along with the change in total porosity (see figure 7 (d)). Almost all top coats showed a significant increase in 
+coarse porosity (see figure 7(b)) whereas fine porosity appeared  to remain unchanged or a slight decrease (see 
+figure 7 (c)). Total porosity after failure as shown in figure 7 (d ) was also observed to be increasing for all top 
+coats and the increase in total porosity is certainly due to the large contrib ution from the increase in the coarse 
+porosity. The increase in coarse porosity can be attributed to several microstr uctural changes during thermal 
+cycling which are marked in figure 6. These changes were mainly widening  of inter-columnar spacing (feature 
+F), formation of new cracks (feature D and E), and coalescence of adjacen t pores (feature G) etc. It should be 
+borne in mind that the image analysis employed in this work could  count pores with smallest diameter of about 
+100nm and hence a change in fine porosity calculated by image analy sis was rather an under prediction. As 
+
+reported earlier by authors’ group , these top coats can show very fine pores, up to few nano-meters as well  [22], 
+[24]. Hence high resolution (up to few nm) MIP was also performed on as-sprayed Exp-1 and Exp-2 top coats 
+after removing them from the bond coats from TBC AE-1 and AE-2 respectively.    
+MIP results confirmed the presence of very fine pores (less than 100 nm) in both Exp-1 and Exp-2 (see figure 7 
+(f)). In addition, it was also found that Exp-1 showed significan tly higher amount of very fine pores (less than 
+100nm) compared to Exp-2 whereas Exp-2 has shown higher amou nt of submicron pores (between 1 µm to 
+100nm). From these observations in combination with the image analys is porosity results, it can be then at least 
+qualitatively said that the decrease in fine porosity (densification) could be significantly higher in Exp-1 than 
+Exp-2. Higher densification can make coatings stiffer and hence decrease the strain tolerance effect during 
+thermal cycling. Also, presence of sub-micrometric pores could be an advantag e over very fine nano pores or 
+coarse pores as it is clear from image analysis results that in both Exp-1  and Exp-2 these pores did not show a 
+significant change. Due to the varied pore size distribution, the evolution o f different pore sizes may vary during 
+the thermal cycling. Hence, a detailed systematic study is further needed to und erstand the mechanisms and role 
+of these sintering related phenomena such as pore coarsening, densification,  grain growth etc. in coatings 
+performance.  
+ 
+
+
+Figure 7: Figure showing (a) the thermal cyclic fatigue lifetime in number of cy cles to failure; change in (b) 
+coarse, (c) fine and (d) total porosity after the failure compared to as-s prayed as an area percentage, (e) column 
+density as cracks per mm and (f) cumulative porosity of top coat lay ers showing pore size distribution for Exp- 1 
+(in coating-1) and Exp-2 (in coating-2)  
+3.4 Designing columnar TBCs for higher TCF performance  
+Based on the results and discussion in previous sections several factor s were seen to be important in designing 
+the columnar TBC for improved TCF life. All these factors are summarized in f igure 8. As understood from the 
+discussion so far, all three layers (top coat, TGO and bond coat) play si gnificant role in controlling the TCF life 
+of columnar TBCs. Hence in order to optimize such TBCs for improv ed TCF life, as shown in figure 8 both 
+bond coat-TGO and top coat approach should be considered. In case of  bond coat layer, roughness and chemistry 
+are important; where lower bond coat roughness, higher beta phase and lower  gamma phase are desired . 
+Composition of TGO is crucial and presence of higher Alumina and lesser Spinel s in the TGO is desired which 
+also depends on the chemistry of bond coat.  
+In case of the top coat layer, factors such as microstructure, phase constituent s of the top coat material and the 
+stability of the microstructure at an operating temperature for longer duration ( sintering resistance) are crucial. It 
+is important to have a columnar top coat microstructure as it is the most appropr iate choice for providing higher 
+TCF life as shown in the literature due to its better strain tolerance ability. However , having just a columnar 
+microstructure is not sufficient and several factors need to be considered. Su ch as negligible spherical particles, 
+higher porosity and higher column density with discrete inter-columnar s pacing. In addition to higher total 
+porosity the pore size distribution is also crucial. More importantly, to have higher amount of fine sub-micron 
+sized pores than coarse micron and very fine nano sized pores. As very fine nano  sized pores may be easily 
+susceptible to densification on the other hand coarse micro size pores may un dergo pore coarsening. All in all, it 
+is important to have a stable microstructure which can minimize the sintering r elated microstructural changes 
+such as pore coarsening, densification and grain growth.  
+
+ 
+Figure 8: Design flow chart showing various possible factors that should be considered while designing a 
+columnar structured 8YSZ TBC for higher TCF life  
+ 
+Figure 9 : Schematic of a design of two different TBCs (ceramic top coat on top of  the bond coat) (a) an un-
+desired design which can result in lower TCF life (a) compared with the desired and  ideal design to achieve a 
+higher TCF life  
+Based on the factors that are considered in the flow chart as shown in figu re 8, a schematic of an optimized novel 
+design for a columnar TBC which can be produced by using recent thermal spray techniques i.e. ASPS (top coat) 
+and HVAF (bond coat) is recommended in figure 9 along with a design wh ich should be avoided in order to 
+achieve better TCF life. The proposed design of columnar TBC (figure 9 (b )) appears to be similar to the strain 
+tolerant columnar EBPVD TBCs except the presence of more pores in the column u nlike EBPVD which have 
+denser columns. The presence of porous columns can not only impro ve the strain tolerance and hence TCF life 
+but it can also help in lowering the thermal conductivity which is also one of th e important criterion that is 
+considered in designing the TBC.  
+
+
+4 Conclusion  
+Four different types of columnar 8YSZ ceramic top coats sprayed by axial suspension plasma spraying on two 
+different MCrAlY bond coats , deposited by a high velocity air fuel spray process on a nickel based s uper alloy 
+substrate were studied in this work. In-depth experimental investigatio n was performed to understand the failure 
+behavior in columnar TBCs when subjected to thermal cyclic fatigue test at 1100 ᵒC. The failure in such TBCs 
+was found to be more bond coat driven but not completely independent o f the top coat microstructure. The 
+influence of top coat microstructure became much more prominent whe n a bond coat used had a lesser beta 
+phase and more gamma phase in as-sprayed state .  
+Several factors related to all three layers which are ceramic top coat, TGO and metallic b ond coat were identified 
+as crucial which played significant role in controlling the TCF life. Considerin g all these factors a novel and 
+optimized design of microstructure for high TCF performance columnar 8YSZ TBC is proposed. Presence of 
+higher porosity (with higher submicron sized pores than micron or n ano sized pores), higher column density with 
+discrete int er-columnar spacing, absence of spherical particles in a top coat microstructure  resulted in higher 
+TCF life. Additionally, bond coat consisting of higher beta phase and lower g amma phase in as-sprayed 
+conditions resulted in lower spinels content in TGO during thermal cycling which  resulted in higher TCF life as 
+well.   
+Acknowledgements 
+Firstly, first author would like to thank Västra Götland region, Sweden for fu nding the research work through the 
+project ‘PROSAM’. The authors would also like to acknowledge Dr. Nicolas Curry, Mr. Jonas Olsson and Mr. 
+Stefan Björklund for helping with the spraying of coatings. Auth ors also thank Mrs. Ms. Sigrid Schwartz-Lückge 
+and Prof. Robert Vassen from Forschungszentrum Julich, Germany for  helping out with the MIP experiments 
+and providing an internship opportunity respectively.  
+References 
+[1] K. VanEvery et al. , “Column Formation in Suspension Plasma -Sprayed Coatings and Resultant Thermal 
+Properties,” J. Therm. Spray Technol. , vol. 20, no. 4, pp. 817 –828, Jun. 2011. 
+[2] B. Bernard, L. Bianchi, A. Malie, A. Joulia, and B. Remy, “Columnar su spension plasma sprayed coating 
+microstructural control for thermal barrier coating application,” J. Eur. Ceram. Soc. , vol. 36, no. 4, pp. 
+1081 –1089, Mar. 2016. 
+[3] P. Sokolowski, S. Koz erski, L. Pawlowski, and A. Ambroziak, “The key process parameters influencing 
+formation of columnar microstructure in suspension plasma sprayed zirco nia coatings,” Surf. Coat. 
+Technol. , vol. 260, pp. 97 –106, Dec. 2014. 
+
+[4] N. Schlegel, S. Ebert, G. Mauer, and R. Vassen, “Columnar -Structured Mg- Al-Spinel Thermal Barrier 
+Coatings (TBCs) by Suspension Plasma Spraying (SPS),” J. Therm. Spray Technol. , vol. 24, no. 1 –2, pp. 
+144–151, Jan. 2015. 
+[5] U. Schulz et al. , “Some recent trends in research and technology  of advanced thermal barrier coatings,” 
+Aerosp. Sci. Technol. , vol. 7, no. 1, pp. 73 –80, Jan. 2003. 
+[6] U. Schulz, O. Bernardi, A. Ebach- Stahl, R. Vassen, and D. Sebold, “Improvement of EB -PVD thermal 
+barrier coatings by treatments of a vacuum plasma-spray ed bond coat,” Surf. Coat. Technol. , vol. 203, no. 
+1–2, pp. 160 –170, Oct. 2008. 
+[7] Z. Huda and P. Edi, “Materials selection in design of structures and engines  of supersonic aircrafts: A 
+review,” Mater. Des. , vol. 46, pp. 552 –560, Apr. 2013. 
+[8] D. W. Par ker, “Thermal barrier coatings for gas turbines, automotive engines an d diesel equipment,” 
+Materials & Design , vol. 13, no. 6, pp. 345 –351, 1992. 
+[9] R. A. Miller, “Current status of thermal barrier coatings —  An overview,” Surf. Coat. Technol. , vol. 30, 
+no. 1, pp. 1 –11, Jan. 1987. 
+[10] W. A. Sirignano and F. Liu, “Performance Increases for Gas -Turbine Engines through Combustion Inside 
+the Turbine,” J. Propuls. Power , vol. 15, no. 1, pp. 111 –118, 1999. 
+[11] R. Kitazawa, M. Tanaka, Y. Kagawa, and Y. F. Liu, “Damage evolution of TBC s ystem under in -phase 
+thermo- mechanical tests,” Mater. Sci. Eng. B , vol. 173, no. 1 –3, pp. 130 –134, Oct. 2010. 
+[12] G. W. Meetham, “High temperature materials in gas turbine engines,” vol. 9,  no. 4, pp. 213– 219, Aug. 
+1988.  
+[13] R. A. Miller, “Thermal barrier coatings for aircraft engines: history and dir ections,” J. Therm. Spray 
+Technol. , vol. 6, no. 1, pp. 35 –42, Mar. 1997. 
+[14] D. Naumenko, V. Shemet, L. Singheiser, and W. J. Quada kkers, “Failure mechanisms of thermal barrier 
+coatings on MCrAlY- type bond coats associated with the formation of the thermally grown oxide, ” J. 
+Mater. Sci. , vol. 44, no. 7, pp. 1687 –1703, Apr. 2009. 
+[15] N. Curry, N. Markocsan, L. A –stergren, X.-H. Li, an d M. Dorfman, “Evaluation of the Lifetime and 
+Thermal Conductivity of Dysprosia- Stabilized Thermal Barrier Coating Systems,” J. Therm. Spray 
+Technol. , vol. 22, no. 6, pp. 864 –872, Aug. 2013. 
+[16] N. Curry, K. VanEvery, T. Snyder, and N. Markocsan, “Thermal  Conductivity Analysis and Lifetime 
+Testing of Suspension Plasma- Sprayed Thermal Barrier,” Coatings , vol. 4, no. 3, pp. 630 –650, Aug. 2014. 
+[17] M. Movchan and Y. Rudoy, “Composition, structure and properties of gr adient thermal barrier coatings 
+(TBCs) produced by electron beam physical vapor deposition (EB- PVD).,” Mater. Des. , vol. 19, no. 5 –6, 
+pp. 253 –258, Dec. 1998. 
+[18] X. Zhao, X. Wang, and P. Xiao, “Sintering and failure behaviour of EB -PVD thermal barrier coating after 
+isothermal treatment,” Surf. Coat. Technol. , vol. 200, no. 20 –21, pp. 5946 –5955, May 2006. 
+[19] T. R. Kakuda, A. M. Limarga, T. D. Bennett, and D. R. Clarke, “Evolu tion of thermal properties of EB -
+PVD 7YSZ thermal barrier coatings with thermal cycling,” Acta Mater. , vol. 57, no. 8, pp. 2583 –2591, 
+May 2009. 
+[20] N. Curry, K. VanEvery, T. Snyder, J. Susnjar, and S. Bjorklund,  “Performance Testing of Suspension 
+Plasma Sprayed Thermal Barrier Coatings Produced with Varied Suspension P arameters,” Coatings , vol. 
+5, no. 3, pp. 338 –356, Jul. 201 5. 
+[21] P. Carpio et al. , “Correlation of thermal conductivity of suspension plasma sprayed yttria  stabilized 
+zirconia coatings with some microstructural effects,” Mater. Lett. , vol. 107, pp. 370 –373, Sep. 2013. 
+[22] A. Ganvir et al. , “Influence of Microst ructure on Thermal Properties of Axial Suspension Plasma-Sprayed 
+YSZ Thermal Barrier Coatings,” J. Therm. Spray Technol. , vol. 25, no. 1 –2, pp. 202 –212, Nov. 2015. 
+[23] A. Ganvir, C. Kumara, M. Gupta, and P. Nylen, “Thermal Conductivity in Suspension Spray ed Thermal 
+Barrier Coatings: Modeling and Experiments,” J. Therm. Spray Technol. , pp. 1 –12, Dec. 2016. 
+[24] A. Ganvir, N. Curry, S. Bjorklund, N. Markocsan, and P. Nylen, “C haracterization of Microstructure and 
+Thermal Properties of YSZ Coatings Obtained b y Axial Suspension Plasma Spraying (ASPS),” J. Therm. 
+Spray Technol. , vol. 24, no. 7, pp. 1195 –1204, Jun. 2015. 
+[25] S. Mahade, N. Curry, S. Bjorklund, N. Markocsan, and P. Nylen, “Failure analysis of Gd2Zr2O7/YSZ 
+multi-layered thermal barrier coatings sub jected to thermal cyclic fatigue,” J. Alloys Compd. , vol. 689, pp. 
+1011 –1019, Dec. 2016. 
+[26] D. Zhou, O. Guillon, and R. Vass en, “Development of YSZ Thermal Barrier Coatings Using Axial 
+Suspension Plasma Spraying,” Coatings , vol. 7, no. 8, p. 120, Aug. 2017.  
+[27] M. Gupta, N. Markocsan, X.- H. Li, and R. L. Peng, “Improving the lifetime of suspension plas ma sprayed 
+thermal barrier coatings,” Surf. Coat. Technol. , Sep. 2017. 
+[28] W. R. Chen, X. Wu, B. R. Marple, and P. C. Patnaik, “Oxidation and crack nucl eation/growth in an air-
+plasma- sprayed thermal barrier coating with NiCrAlY bond coat,” Surf. Coat. Technol. , vol. 197, no. 1, 
+pp. 109 –115, Jul. 2005. 
+
+[29] X. Li, X. Huang, Q. Yang, and Z. Tang, “Effects of substrate material and  TBC structure on the cycli c 
+oxidation resistance of TBC systems,” Surf. Coat. Technol. , vol. 258, pp. 49 –61, Nov. 2014. 
+[30] Y. Z. Liu, X. B. Hu, S. J. Zheng, Y. L. Zhu, H. Wei, and X. L.  Ma, “Microstructural evolution of the 
+interface between NiCrAlY coating and superalloy during isothermal oxidation,” Mater. Des. , vol. 80, pp. 
+63–69, Sep. 2015. 
+[31] W. R. Chen, X. Wu, B. R. Ma rple, D. R. Nagy, and P. C. Patnaik, “TGO growth behaviour in TBC s with 
+APS and HVOF bond coats,” Surf. Coat. Technol. , vol. 202, no. 12, pp. 2677 –2683, Mar. 2008. 
+[32] P. Richer, M. Yandouzi, L. Beauvais, and B. Jodoin, “Oxidation behav iour of CoNiCrAlY b ond coats 
+produced by plasma, HVOF and cold gas dynamic spraying,” Surf. Coat. Technol. , vol. 204, no. 24, pp. 
+3962 –3974, Sep. 2010. 
+[33] E. Sadeghimeresht, N. Markocsan, and P. Nylen, “Microstructural characteristics  and corrosion behavior 
+of HVAF- and HV OF-sprayed Fe- based coatings,” Surf. Coat. Technol.  
+[34] E. Sadeghimeresht, N. Markocsan, and P. Nylen, “Microstructural and electroch emical characterization of 
+Ni-based bi- layer coatings produced by the HVAF process,” Surf. Coat. Technol. , vol. 304, pp. 6 06–619, 
+Oct. 2016. 
+[35] N. Curry, Z. Tang, N. Markocsan, and P. Nylen, “Influence of b ond coat surface roughness on the 
+structure of axial suspension plasma spray thermal barrier coatings — Thermal and lifetime performance,” 
+Surf. Coat. Technol. , vol. 268, pp. 15 –23, Apr. 2015. 
+[36] M. Ranjbar- far, J. Absi, G. Mariaux, and D. S. Smith, “Crack propagation modelin g on the interfaces of 
+thermal barrier coating system with different thickness of the oxide layer an d different interface 
+morphologies,” Mater. Des. , vol. 32, no. 10, pp. 4961 –4969, Dec. 2011. 
+[37] M. Ranjbar- Far, J. Absi, G. Mariaux, and F. Dubois, “Simulation of the effect of mater ial properties and 
+interface roughness on the stress distribution in thermal barrier coatings  using finite element metho d,” 
+Mater. Des. , vol. 31, no. 2, pp. 772 –781, Feb. 2010. 
+[38] X. C. Zhang, B. S. Xu, H. D. Wang, and Y. X. Wu, “Effects of ox ide thickness, Al2O3 interlayer and 
+interface asperity on residual stresses in thermal barrier coatings,” Mater. Des. , vol. 27, no. 10, pp. 989 –
+996, 2006. 
+[39] M. Mrdak, M. Rakin, B. Medjo, and N. Bajic, “Experimental study of in sulating properties and behaviour 
+of thermal barrier coating systems in thermo cyclic conditions,” Mater. Des. , vol. 67, pp. 337 –343, Feb. 
+2015.  
+[40] P. Scard i and M. Leoni, “Whole powder pattern modelling,” Acta Crystallogr. Sect. A , vol. 58, no. 2, pp. 
+190–200, Mar. 2002. 
+[41] “ImageJ Software,” Image Processing and Analysis in Java . [Online]. Available: http://imagej.nih.gov/ij/. 
+[Accessed: 17-Nov-2014]. 
+[42] A. Rabiei and A. G. Evans, “Failure mechanisms associated with the therm ally grown oxide in plasma -
+sprayed thermal barrier coatings,” Acta Mater. , vol. 48, no. 15, pp. 3963 –3976, Sep. 2000. 
+[43] A. G. Evans, D. R. Mumm, J. W. Hutchinson, G. H. Meier, and F. S. Pettit, “Mechanisms controlling the 
+durability of thermal barrier coatings,” Prog. Mater. Sci. , vol. 46, no. 5, pp. 505 –553, 2001. 
+[44] I. C. Madsen, N. V. Y. Scarlett, and N. A. S. Webster, “Quantitative Phase Analysi s,” in Uniting Electron 
+Crystallography and Powder Diffraction , U. Kolb, K. Shankland, L. Meshi, A. Avilov, and W. I. F. 
+David, Eds. Springer Netherlands, 2012, pp. 207 –218. 
+[45] M. J. Stiger, N. M. Yanar, M. G. Topping, F. S. Pettit, and G. H. Meier, “Thermal barrier coatings for the 
+21st century,” Z. Fuer Met. Res. Adv. Tech. , vol. 90, no. 12, pp. 1069 –1078, 1999. 
+[46] W. R. Chen, X. Wu, D. Dudzinski, and P. C. Patnaik, “Modification of oxide layer in plasma -sprayed 
+thermal barrier coatings,” Surf. Coat. Technol. , vol. 200, no. 20 –21, pp. 5863 –5868, May 2006. 
+[47] C. Viazzi, J.- P. Bonino, F. Ansart, and A. Barnabé, “Structural study of metastable tetragon al YSZ 
+powders produced via a sol –gel route,” J. Alloys Compd. , vol. 452, no. 2, pp. 377 –383, Mar. 2008. 
+[48] M. Hajizadeh-Oghaz, R. S. Razavi, and M. R. Loghman- Estarki, “Synthesis and characterization of non -
+transformable tetragonal YSZ nanopowder by means of Pechini method for thermal barrier coatings 
+(TBCs) applications,” J. Sol-Gel Sci. Technol. , vol. 70, no. 1, pp. 6 –13, Apr. 2014. 
+[49] R. A. Miller, J. L. Smialek, and R. G. Garlick, “Phase stability in plas ma-sprayed, partially stabilized 
+zirconia- yttria,” in Science and Technology of Zirconia, Advances in Ceramics , vol. 3, Westerville, OH: 
+The American Ceramic Society, 1981, pp. 2 41–253. 
+[50] K. Wang, H. Peng, H. Guo, and S. Gong, “Effect of Sintering on Therm al Conductivity and Thermal 
+Barrier Effects of Thermal Barrier Coatings,” Chin. J. Aeronaut. , vol. 25, no. 5, pp. 811 –816, Oct. 2012. 
+[51] J. Eichler, J. Rodel, U. Eisele, and M. Hoffman, “Effect of Grain Size on Mechanical Properties of 
+Submicrometer 3Y- TZP: Fracture Strength and Hydrothermal Degradation,” J. Am. Ceram. Soc. , vol. 90, 
+no. 9, pp. 2830 –2836, Sep. 2007. 
+[52] B. A. Cottom and M. J. Mayo, “Fracture toughness of nan ocrystalline ZrO2-3mol% Y2O3 determined by 
+vickers indentation,” Scr. Mater. , vol. 34, no. 5, pp. 809 –814, Mar. 1996. 
+
+[53] M. Trunec and Z. Chlup, “Higher fracture toughness of tetragonal zirco nia ceramics through 
+nanocrystalline structure,” Scr. Mater. , vol. 61, no. 1, pp. 56 –59, Jul. 2009. 
+[54] K. W. Schlichting, N. P. Padture, E. H. Jordan, and M. Gell, “Failure mod es in plasma -sprayed thermal 
+barrier coatings,” Mater. Sci. Eng. A , vol. 342, no. 1 –2, pp. 120 –130, Feb. 2003. 
+[55] E. A. G. Shillington and D. R. Clarke, “Spalling failure of a thermal barr ier coating associated with 
+aluminum depletion in the bond- coat,” Acta Mater. , vol. 47, no. 4, pp. 1297 –1305, Mar. 1999. 
+[56] D. R. Clarke and W. Pompe, “Critical radius for interfac e separation of a compressively stressed film from 
+a rough surface,” Acta Mater. , vol. 47, no. 6, pp. 1749 –1756, Apr. 1999. 
+[57] R. Vassen, S. Giesen, and D. Stover, “Lifetime of Plasma -Sprayed Thermal Barrier Coatings: Comparison 
+of Numerical and Experime ntal Results,” J. Therm. Spray Technol. , vol. 18, no. 5 –6, p. 835, Dec. 2009. 
+[58] A. Cipitria, I. O. Golosnoy, and T. W. Clyne, “A sintering model for  plasma -sprayed zirconia thermal 
+barrier coatings. Part II: Coatings bonded to a rigid substrate,” Acta Mater. , vol. 57, no. 4, pp. 993 –1003, 
+Feb. 2009. 
+[59] S. Deshpande, “High Temperature Sintering and Oxidation Behavior in Plasma Spra yed TBCs [Single 
+Splat Studies] Paper 2 —Relevance of Variation in Materials Systems of TBC Components,” J. Surf. Eng. 
+Mater. Adv. Technol. , vol. 03, no. 01, pp. 116 –132, 2013. 
+[60] H. Kassner, A. Stuke, M. Rodig, R. Vassen, and D. Stover, “Influence of Porosity on Thermal 
+Conductivity and Sintering in Suspension Plasma Sprayed Thermal Barrier Coatings,” Adv. Ceram. Coat. 
+Interfaces III Ceram. Eng. Sci. Proc , vol. 46, p. 147, Apr. 2009. 
+[61] B. Siebert, C. Funke, R. Vassen, and D. Stover, “Changes in porosity and Young’s Modulus due to 
+sintering of plasma sprayed thermal barrier coatings,” J. Mater. Process. Technol. , vol. 92 –93, pp. 217 –
+223, Aug. 1999. 
+[62] A. Ganvir, N. Markocsan, and S. Joshi, “Influence of Isothermal Heat Trea tment on Porosity and 
+Crystallite Size in Axial Suspension Plasma Sprayed Thermal Barrier Coatings for Gas T urbine 
+Applications,” Coatings , vol. 7, no. 1, p. 4, Dec. 2016. 
+ 

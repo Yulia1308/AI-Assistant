@@ -1,0 +1,471 @@
+Formation of vertical cracks in solution-precursor plasma-sprayed
+thermal barrier coatings
+Liangde Xiea,⁎,1, Dianying Chena, Eric H. Jordanb, Alper Ozturkb, Fang Wua,
+Xinqing Mac, Baki M. Cetegenb, Maurice Gella
+aDepartment of Materials Science and Engineering, Institute of Materials Science, University of Connecticut, Storrs, CT 06269-3136, United States
+bDepartment of Mechanical Engineering, Institute of Materials Science, University of Connecticut, Storrs, CT 06269-3136, United States
+cInframat Corporation, Farmington, CT 06032, United States
+Received 18 June 2005; accepted in revised form 12 January 2006
+Available online 23 February 2006
+Abstract
+When tailored to make durable thermal barrier coatings (TBCs), the Solution Precursor Plasma Spray (SPPS) process produces a
+microstructure containing uniformly vertical cracks. These cracks provide a high degree of strain tolerance to the ceramic top coat. In order to
+understand the formation of vertical crack in SPPS process, coatings of various thicknesses were deposited on a variety of substrates with vastly
+different thermal properties. These coatings were characterized in the as-sprayed state and after heat treatment. It has been determined that the
+tensile stress derived from the pyrolysis of precursor occurring during coating deposition or post heat-treatment is the major driving force for the
+formation of vertical cracks in SPPS TBCs.
+© 2006 Elsevier B.V. All rights reserved.
+Keywords: Thermal barrier coatings; Plasma spray; Solution precursor plasma spray; Vertical cracks
+1. Introduction
+Ceramic thermal barrier coatings (TBCs) of 6 ∼g wt.%
+Y2O3−ZrO 2(7YSZ) are widely used to protect and to insulate
+metallic components in gas-turbine engines from high tem-
+peratures, which can prolong the lifetime of the component and/
+or increase the allowable operating temperatures (see, e.g.,
+overview articles by Miller [1,2], Jones [3], Evans et al. [4], and
+Padture et al. [5]and references therein). TBCs are subjected to
+cyclic thermal environment in service. As a result, residual
+stresses are generated in the coating due to the differences in the
+coefficient of thermal expansion (CTE) between the ceramic
+coating and the metallic substrate. In order to achieve high
+durability in TBCs, the ceramic top-coat is required to have
+some capability to tolerate the resulting thermal strain or to be
+“strain tolerant ”.
+The two commercial processes used for the deposition of
+TBCs are air plasma spray (APS) and electron-beam physical-vapor deposition (EB-PVD). APS TBCs are relatively low-cost,
+have lower thermal conductivities relative to EB-PVD TBCs,
+but are generally less durable [1–5]. In order to increase the
+durability of APS TBCs by improving the strain tolerance of the
+coating, Taylor [6]developed dense vertically cracked (DVC)
+APS TBCs. The DVC TBCs have a density greater than 88% of
+the theoretical density. A majority of vertical cracks runs normal
+to the ceramic/metal interface and has a length greater than half
+of the coating thickness. Improved thermal cyclic durability has
+been reported for the DVC TBCs compared to the normal APS
+TBCs [6].
+In the APS process, the coating is formed by the accumulation
+of splat layers deposited each time the plasma torch passes over
+the substrate. The vertical cracks in DVC TBCs are generated
+through the alignment of micro vertical cracks produced in each
+splat layer due to shrinkage of the deposited splats [6].I tw a s
+found that if the coating density is less than about 88% of the
+theoretical density, the shrinkage strain can be absorbed or
+compensated by the porosity, which prevents the formation of
+the vertical cracks [6]. The improved stain tolerance of DVC
+TBCs is partially offset by the higher thermal conductivity
+associated with the higher coating density.
+Surface & Coatings Technology 201 (2006) 1058 –1064
+www.elsevier.com/locate/surfcoat
+⁎Corresponding author. Tel.: +1 516 338 2516; fax: +1 860 338 2488.
+E-mail  address: liangde.xie@ sulzer.com (L. Xie).
+1Currently with Sulzer Metco (US) Inc., Westbury, NY 11590, United States.
+0257-8972/$ - see front matter © 2006 Elsevier B.V. All rights reserved.
+doi:10.1016/j.surfcoat.2 006.01.020
+
+Recently, it has been demonstrated that Solution Precursor
+Plasma Sprayed (SPPS) TBCs also possess vertical cracks [7–
+10], which contribute to their superior thermal cyclic durability
+[11,12] . In the SPPS process, an aqueous chemical precursor,
+containing Zr and Y, is injected directly into the plasma jet. The
+atomized precursor droplets undergo rapid evaporation and
+breakup in the plasma flame. This is followed by precipitation
+or gelation, pyrolysis and melting in the plasma flame. Together
+with the pyrolyzed and/or molten 7YSZ ceramic particles or
+droplets, precursor at various reaction stages also reaches the
+substrate. When a coating thicker than 150 μm is sprayed, most
+of the precursor on the substrate is pyrolyzed during coating
+deposition process due to the continuous heating of the plasma
+flame. In contrast to DVC coatings, the vertical cracks are
+formed in SPPS TBCs when the density of the coating is less
+than 85% of the theoretical limit [7–12]. Therefore, the
+mechanism for vertical crack formation in SPPS TBCs appears
+to be different from what is observed in the DVC TBCs. This
+research is aimed at understanding the mechanism for vertical
+crack formation in SPPS TBCs.
+2. Experimental procedures
+In order to understand the mechanism of vertical crack
+formation in SPPS TBCs, a series of experiments have been
+conducted where substrate material, coating thickness, and post-
+coating heat treatment were systematically varied.
+All coatings were sprayed using a direct current (DC) plasma
+torch (Metco 9 MB, Sulzer Metco, Westbury, NY). The plasma
+power used was in the range 35 to 45 kW. Ar and H 2were used as
+the primary and the secondary plasma gases, respectively,whereas N 2was used as the solution-precursor atomizing gas.
+The precursor used here was aqueous acetate and nitrate salts, to
+result in a 7 wt.% Y 2O3−ZrO 2(7YSZ) in the coating [7].
+Substrates used in this work include: (i) copper, (ii) bond-
+coated Ni-base superalloy (NiCoCrAlY bond-coat, CMSX-4
+single crystal superalloy), and (iii) fully-dense polycrystalline
+alumina. The thermal physical properties of these substrates,
+along with 7YSZ ceramic, are presented in Table 1 . The
+thicknesses of the coatings were varied from 70 to 200 μm.
+The coatings on bond-coated Ni-base superalloy substrates
+were heat-treated at 300, 600, or 1121 °C for 1 h. All SPPS
+TBCs are deposited under the same processing conditions, the
+details of which can be found in previous publications [7–10].
+All as-sprayed and heat-treated SPPS TBCs were cut to
+prepare the cross-sections. These cross-sections were then
+polished to a 1 μm finish using routine metallographic methods.
+The polished cross-sections of the SPPS TBCs were character-
+ized using a scanning electron microscope (SEM) (ESEM 2020,
+Philips Electron Optics, Eindhoven, The Netherlands). Hard-
+ness measurements (Vickers indenter, 100 g load) were per-
+formed at random locations on the polished cross-section of theTable 1
+Thermal properties of the three different substrates and dense 7YSZ measured at
+room temperature [14,15]
+Coefficient of thermal expansion
+(×10−6/°C)Thermal conductivity
+(W/m K)
+Cu 20.3 401.0
+Superalloy
+(CMSX-4)16.0 20.0
+Alumina 8.0 11.8
+7YSZ 9.0 3.0
+50 µm 50 µm 
+50 µm (a) (b)
+(c)TBC
+Bond Coat
+SubstrateBond CoatVertical
+Crack
+Vertical
+Crack
+Fig. 1. Microstructure of SPPS TBC on bond coated superalloy substrate. (a) 70 μm, (b) 100 μm, (c) 200 μm.1059 L. Xie et al. / Surface & Coatings Technology 201 (2006) 1058 –1064
+
+TBCs. The reported hardness value for each specimen is an
+average of 10 measurements.
+The coating surface temperature was measured during the
+SPPS deposition process using a single-wavelength (7.92 μm)
+infrared pyrometer (Model 38-99C99, Ircon Corp., Niles, IL)
+that was previously calibrated against a black body oven in the
+temperature range 300 –1000 °C. The pyrometer was fixed at a
+distance of 1m away from the substrate and was focused at
+the center of the sample (spot diameter 8 mm). The raw data
+output from the pyrometer was corrected to take into account
+the emissivity of ZrO 2by using the data published by Liebert
+[13], which is a function of temperature and the coating
+thickness. The emissivity of the coating is given by [13]:
+e¼4:52e4:4xT−ð0:725xþ0:28Þ0:00VxV0:51 mm ð1Þ
+where,εis the emissivity; xis the thickness of the coating in
+mm; and, Tis the actual surface temperature of the coating.
+3. Experimental results
+3.1. Effect of coating thickness
+Fig. 1 shows the microstructures of the SPPS TBCs of
+thicknesses 70, 100, and 200 μm on the bond-coated Ni-based
+superalloy substrates. No vertical cracks are observed in the
+70-μm coating. In contrast, vertical cracks appear in the 100
+and 200μm coatings, and the vertical crack density of the latter
+is higher. It was found the average of the vertical crack spacing,
+the distance between two adjacent vertical cracks, decreases with
+increasing coating thickness, which is plotted in Fig. 2 . It was
+also observed that majority of the vertical cracks connect to the
+top surface of the coating, but do not always connect to the
+ceramic/metal interface.
+Fig. 3 a is a schematic illustration showing the temperature
+measurement procedure. Fig. 3 b shows the coating surface
+temperature during deposition of 70 and 100 μm thick coatings.
+Since the pyrometer is focused on a fixed spot (a diameter of
+8 mm), the temperature increases as the plasma jet approaches
+that spot and then decreases as the jet moves away. It can beseen that the maximum coating surface temperature is ∼700 °C
+for the 70 μm thick coating and 800 °C for the 100 μm thick
+coating. Coating surface temperature increases with increasing
+coating thickness due to the heating effect of the plasma jet. As
+shown in Fig. 4 , the coating hardness is also found to increase
+with increasing coating thickness.
+3.2. Effect of heat treatment
+In order to study the effect of heat treatment, the 70 μm
+crack-free coating ( Fig. 5 a) was heat-treated for 1 h at three
+different temperatures. No vertical cracks were observed for a
+heat-treatment temperature of 300 °C ( Fig. 5 b). However, when
+the heat-treatment temperature was increased to 600 °C, vertical
+cracks can be observed in the coating ( Fig. 5 c). With a further050100150200250300
+70 100 160 200As-Sprayed
+Heat-TreatedCrack Spacing ( µm)
+Coating Thickness ( µm)8
+Fig. 2. Effect of coating thickness and 1-h post heat treatment at 1121 °C on
+vertical crack spacing (for coatings on bond coated superalloy substrate).
+0100200300400500600700800900
+012345678100    
+70µm
+µmTemperature ( °C)
+Spray Time (min)(b)
+Substrate
+Plasma Flame(a)
+Fig. 3. Coating surface temperature profile during deposition of 70 and 100 μm
+thick coatings on bond coated superalloy substrate.
+70 µµm1 00 µm1 60 µm2 00 µmCoating Hardness (GPa)
+Coating Thickness ( µm)23456
+Fig. 4. Change of coating hardness with coating thickness for coatings on bond
+coated superalloy substrate.1060 L. Xie et al. / Surface & Coatings Technology 201 (2006) 1058 –1064
+
+increase in the heat-treatment temperature to 1121 °C, the
+density of vertical cracks was found to increase ( Fig. 5 d). The
+vertical-crack spacing for TBCs heat-treated at 1121 °C for 1 h is
+also shown in Fig. 2 . It can be seen that the vertical-crack spacing
+attains a steady state value of ∼115μm, independent of the
+coating thickness. The coating hardness was found to increase
+slightly after the 1-h heat treatment at 300 °C. A significant
+increase in the coating hardness was noted at the higher heat-
+treatment temperatures ( Fig. 6 ).
+3.3. Effect of substrate properties
+In order to determine the effect of thermal-expansion-mis-
+match stresses on the vertical cracking in SPPS TBCs,substrates of different coefficients of thermal expansion
+(CTE) were arranged side-by-side and coated at the same
+time. Table. 1 lists the CTEs and the thermal conductivities of
+the three substrates used in this study: copper, Ni-base
+superalloy, and alumina [14,15] .Fig. 7 shows the microstruc-
+tures of the coatings on the three different substrates. While no
+vertical cracks are visible in coatings on the Ni-base superalloy
+and copper substrates, vertical cracks can be seen in the coating
+on the alumina substrate. The hardness of the coating on
+alumina substrate is much higher than that of coatings on both
+the copper and Ni-base superalloy substrates ( Fig. 8 ).
+The maximum specimen surface temperature during the
+SPPS process was found to be 580 °C for the coating on copper
+substrate, 680 °C for coating on Ni-base superalloy substrate,
+and 780 °C for coatings on alumina substrate ( Fig. 9 ).
+Coatings of various thicknesses were also deposited on
+copper and alumina substrates, under identical conditions. It
+was found that a 20- μm coating on alumina substrate had no
+vertical crack, but vertical cracks did appear for a coating with a
+thickness of 40 μm. For coatings on copper substrates,
+no vertical cracks were visible for a 100 μm thick coating.
+However, when coating thickness exceeds 150 μm, vertical
+cracks were observed in the coating.
+4. Discussion
+The driving force for the formation of uniformly spaced
+vertical cracks in the 7YSZ TBCs is the in-plane tensile stress.
+During the deposition of SPPS coatings, in-plane tensile stresses
+can be generated as a result of: 1) thermal expansion mismatch
+between the ceramic top coat and the metallic substrate, 2)
+(a) As-Sprayed
+(c) 1 h @ 600  0C (d) 1 h @ 1121  0C (b) 1 h @ 300 0C 
+50 µm 50 µm 
+50 µm 50 µm TBC
+Bond Coat
+Substrate
+CrackCrack
+Fig. 5. Microstructrure of 70 μm thick SPPS TBCs on bond coated CMSX-4 substrate. (a) As-sprayed, and after 1-h post heat treatment at (b) 300 °C, (c) 600 °C,
+(d) 1121 °C.
+Coating Hardness (GPa)
+Heat Treatment Temperature ( °°C)As-Sprayed 300 600 112123456
+Fig. 6. Change of coating hardness after 1-h post heat treatment at various
+temperatures (for coatings on bond coated superalloy substrate).1061 L. Xie et al. / Surface & Coatings Technology 201 (2006) 1058 –1064
+
+transient cooling following deposition, and 3) pyrolysis of
+precursor incorporated into the coating. Stresses from thermal
+expansion mismatch and transient cooling are generated in APS
+coatings, as well. However, APS coatings deposited under
+similar conditions do not have vertical cracks. Therefore,
+stresses from pyrolysis of precursor incorporated into the
+coating are probably the major driving force for the formation
+of vertical cracks in SPPS TBCs. In order to confirm this
+conclusion, the contribution to vertical-crack formation of the
+stresses generated from the above-mentioned three sources are
+analyzed in the following section.
+4.1. Thermal expansion mismatch stress
+The thermal expansion coefficient of metallic substrate
+(16×10−6to 20×10−6°C−1) is larger than that of the 7YSZtop-coat (9×10−6°C−1)[14,15] . Therefore, thermal expansion
+mismatch stresses will be generated during coating deposition
+when the ceramic coating and metallic substrate are heated and
+cooled during successive passes of the plasma torch and after
+final cooling to room temperature.
+During deposition, the temperature of the substrate and the
+coating increase with time ( Fig. 9 ). As a result, in-plane tensile
+stresses are generated in the coating due to the larger CTE of the
+substrate. In order to investigate the contribution of tensile
+stress from substrate expansion, three substrates having
+different coefficients of thermal expansion (CTE) were plasma
+sprayed at the same time with a 70 μm thick coating. It should
+be mentioned that since the coating is thin and compliant
+compared to the substrate, the elastic modulus of the substrate is
+not important. For copper and superalloy substrates, the
+resultant stress is tensile upon heating since their CTE is larger
+50 µm 
+Al2O350 µm 50 µm (a)
+(c)(b)
+TBC
+Bond Coat
+CMSX-4
+CrackTBC
+Cu
+TBC
+Fig. 7. SPPS TBCs of 70 μm thick on different types of substrate. (a) Bond coated superalloy, (b) Cu, (c) Al 2O3.Coating Hardness (GPa)
+Type of SubstrateAl2O3 CMSX-4 Cu34567
+Fig. 8. Coating hardness of 70 μm thick SPPS TBCs on different types of
+substrate.
+Temperature ( °C)
+Spray Time (min)200300400500600700800900
+0.0 1.0 2.0 3.0 4.0Alumina
+CMSX-4
+Copper
+Fig. 9. Coating surface temperature profiles during deposition of 70 μm thick
+coatings on different types of substrate.1062 L. Xie et al. / Surface & Coatings Technology 201 (2006) 1058 –1064
+
+than that of YSZ. The stress is compressive for the coating on
+the Al 2O3substrate due to Al 2O3's smaller CTE relative to that
+of YSZ.
+If the tensile stress from substrate expansion on heating is the
+major driving force for vertical crack formation, it would be
+expected that vertical cracks would form most readily on the
+sample where the difference in CTE with the substrate multiplied
+by the temperature change is the largest, which in the present case
+would be the copper substrate. However, the results indicate that
+the coating on the Cu substrate, the one with largest CTE, contains
+no vertical cracks; while the coating on the Al 2O3substrate, which
+has the lowest CTE, has many vertical cracks. This observation
+indicates that thermal expansion mismatch stress generated
+during coating deposition when the ceramic coating and the
+metallic substrate are heated is not a major driving force for the
+formation of vertical cracks in SPPS coatings.
+After the completion of coating deposition, the ceramic top
+coat and substrate are cooled from 400 ∼800 °C to room tem-
+perature. The resulting thermal expansion mismatch stress in the
+coating on the metallic substrates is compressive since the CTE
+of substrate is larger than that of YSZ. Therefore, this thermal
+expansion mismatch stress on cooling will not contribute to the
+formation of vertical cracks.
+Based on the above analysis, it can be concluded that thermal
+expansion mismatch stresses are not a major driving force for
+the formation of vertical cracks in SPPS TBCs.
+4.2. Transient cooling stress
+As it can be seen in Fig. 9 , the coating surface temperature
+increases and then decreases rapidly when the plasma torch passes
+over the coating. During the transient cooling stage, the coating
+surface cools down first and the resulting contraction is restricted
+by the relatively hotter underlayer, which leads to the generation
+of in-plane tensile stresses. The amplitude of this stress depends
+on the temperature gradient through the coating thickness, given
+the same CTE of the coating. Since the temperature gradient is
+caused by the repetitive heating of the plasma flame and surface
+cooling, the gradient is determined by the heating capability of the
+plasma flame and the surface cooling condition. Hotter plasma
+and stronger surface cooling give rise to higher temperature
+gradients through the coating during the transient cooling stage.
+For the same processing condition, the temperature difference
+between the coating surface and substrate generated during
+transient cooling is less than 40 °C and not sufficient to explain
+cracking by itself. In addition, for 100- μm and 70-μmc o a t i n g s ,
+the temperature difference between coating surface and the
+substrate is similar. However, the 100- μm coating has vertical
+cracks while the 70- μm coating does not, which suggests that the
+tensile stress generated during transient cooling, as a result of the
+thermal gradient, is not the major driving force for the formation
+of vertical cracks in SPPS TBCs.
+4.3. Precursor pyrolysis stress
+In SPPS process, precursor at various reactions stages, like
+evaporation and gelation, reaches the substrate. The deposition ofunpyrolized precursor has been confirmed by TGA and DTA
+analysis [7]. Unpyrolized precursor starts to decompose at
+temperatures above ∼350 °C [7]. When the unpyrolized pre-
+cursor is exposed to a temperature higher than 350 °C, during
+deposition or post-deposition heat-treatment, the precursor will
+decompose and crystallize (pyrolysis). However, pyrolysis of the
+precursor will not be completed until a much higher temperature,
+like 700 °C at a heating rate of 20 °C/min, due to kinetics of the
+reactions. As a result, unpyrolyzed precursor was observed in thin
+SPPS coatings though the maximum coating temperature is
+higher than 350 °C ( Figs. 3 and 9 ).
+The pyrolysis of precursor is accompanied by large volume
+shrinkage due to the evaporation of remaining water and py-
+rolysis of acetate and nitrate salts [7,8]. The extent of volume
+shrinkage depends on the nature and amount of the unpyrolized
+precursor in the coating. Both factors can change rapidly during
+the deposition process. It is estimated that the volume shrinkage
+can be as large as 2% to 3%, based on thermogravimetric (TGA)
+analysis of crushed free-standing SPPS coatings [7]. This would
+result in an in-plane tensile stress of the order of 400 MPa,
+assuming an elastic modulus of 40 GPa for the SPPS coating.
+The tensile strength of SPPS TBCs is about 25 MPa [12],
+therefore, the stress resulting from precursor pyrolysis in the
+coating is sufficient to create vertical cracks in SPPS TBCs.
+It is also consistent with experimental observations that
+stresses from precursor pyrolysis in the coating play a dominant
+role in the formation of vertical cracks in SPPS TBCs. Vertical
+cracks are generated in coatings with a thickness larger than a
+critical value that increases with the thermal conductivity of the
+substrate, as described in Section 3.3. During coating de-
+position, the coating temperature is higher than the precursor
+decomposition temperature ( ∼350 °C) [7]after the first 2 ∼3
+passes and it increases with time. Therefore, precursor
+incorporated into the coating will start to decompose during
+coating deposition. Precursor pyrolysis occurs more extensively
+in thicker coatings due to longer spraying time and higher
+coating temperature ( Fig. 3 ), which leads to the generation of
+higher tensile stress that promotes the formation of vertical
+cracks. The coatings on substrates of lower thermal conductivity
+experience higher temperatures during coating deposition;
+therefore, the critical coating thickness for vertical crack
+generation is smaller.
+Moreover, the effect of precursor pyrolysis on vertical crack
+formation is verified in post-heat treatment experiments. When
+a7 0μm thick crack-free sample is subjected to heat-treatment at
+temperature (300 °C) below the precursor decomposition
+temperature (350 °C), no vertical cracks are generated after
+the heat-treatment due to the absence of tensile stress resulting
+from pyrolysis. If the heat-treatment temperature is higher
+than the precursor decomposition temperature, e.g., 600 and
+1121 °C, vertical cracks are generated in identical samples
+due to the pyrolysis of precursor remaining in the coating. In
+addition, APS coatings on identical substrates do not contain
+vertical cracks after same post-heat treatment.
+Based on the experimental observations and the above
+discussion, the following mechanism of vertical crack
+formation is proposed. During deposition, the unpyrolyzed1063 L. Xie et al. / Surface & Coatings Technology 201 (2006) 1058 –1064
+
+precursor incorporated into the coating starts to decompose
+when the coating temperature is higher than the precursor
+decomposition temperature. Precursor decomposition pro-
+duces shrinkage and tensile stress which is the primary
+cause of cracking in the coating acting in conjunction with
+other sources of tensile stress mention above. Once the total
+tensile stress primarily caused by the precursor decomposition
+exceeds the tensile strength of the coating, vertical cracks
+form at the external surface of the coating ( Figs. 1b and 5c ).
+These cracks extend further into the coating with the
+continuation of precursor decomposition during deposition
+or post heat treatment ( Figs. 1c and 5d ).
+5. Summary and conclusions
+Coatings of various thicknesses were deposited on a variety of
+substrates with vastly different thermal properties. These coatings
+were characterized in the as-sprayed state and after heat treatment.
+It has been determined that the tensile stress, derived from the
+pyrolysis of precursor occurring during coating deposition or post
+heat-treatment, is the major driving force for the formation of the
+vertical cracks in SPPS TBCs. It is proposed that during
+deposition, the precursor in the coating starts to decompose
+when the coating temperature is higher than the precursor
+decomposition temperature. Once the tensile stress caused by the
+precursor decomposition exceeds the tensile strength of the
+coating, vertical cracks form at the top surface. These cracks
+extend further toward the coating/substrate interface with the
+continuation of precursor decomposition during deposition or
+post heat treatment.Acknowledgement
+This work is supported by U.S. Office of Naval Research under
+Grant No. N000014-02-1-0171, managed by Drs. Lawrence
+Kabacoff and Steven Fishman.
+References
+[1] S. Miller, Mater. World 4 (1996) 446.
+[2] R.A. Miller, J. Therm. Spray Technol. 6 (1997) 35.
+[3] R.L. Jones, in: K.H. Stern (Ed.), Thermal barrier coatings, Metall. Ceram.
+Prot. Coat., Chapman & Hall, London, 1996, p. 194.
+[4] A.G. Evans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, F.S. Pettit, Prog.
+Mater. Sci. 46 (2001) 505.
+[5] N.P. Padture, M. Gell, E.H. Jordan, Science 296 (2002) 280.
+[6] T.A. Taylor, U. S. Patent No. 5073433, 1991.
+[7] L. Xie, X. Ma, E.H. Jordan, N.P. Padture, D. Xiao, M. Gell, Mater. Sci.
+Eng., A Struct. Mater.: Prop. Microstruct. Process. 362 (2003) 204.
+[8] L. Xie, X. Ma, E.H. Jordan, N.P. Padture, D. Xiao, M. Gell, J. Mater. Sci.
+39 (2004) 1639.
+[9] L. Xie, X. Ma, A. Ozturk, E.H. Jordan, N.P. Padture, B. Cetegen, D. Xiao,
+M. Gell, Surf. Coat. Technol. 183 (2004).
+[10] N.P. Padture, K.W. Schlichting, T. Bhatia, A. Ozturk, B. Cetegen, E.H.
+Jordan, M. Gell, S. Jiang, T.D. Xiao, P.R. Strutt, E. Garcia, P. Miranzo,
+M.I. Osendi, Acta Mater. 49 (2001) 2251.
+[11] E.H. Jordan, L. Xie, X. Ma, M. Gell, N.P. Padture, B. Cetegen, J. Therm.
+Spray Technol 13 (2004) 57.
+[12] M. Gell, L. Xie, X. Ma, E.H. Jordan, N.P. Padture, Surf. Coat. Technol.
+177–178 (2004) 97.
+[13] C.H. Liebert, Thin Solid Films 53 (1978) 235.
+[14] Y.S. Touloukian, R.W. Powell, C.Y. Ho, P.G. Clemens, Thermophysical
+Properties of Matter, vol. 1 –2, Plenum, New York, 1970.
+[15] Y.S. Touloukian, R.K. Kirby, R.E. Taylon, et al., Thermophysical
+Properties of Matter, vol. 12 –13, Plenum, New York, 1975.1064 L. Xie et al. / Surface & Coatings Technology 201 (2006) 1058 –1064

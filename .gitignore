@@ -29,3 +29,8 @@ processed_texts/
 /ЧАСТЬ*.txt
 Thumbs.db
 Desktop.ini
+
+.idea/
+*.log
+*.zip
+.pytest_cache/

@@ -1,0 +1,651 @@
+Effect of microstructure and phase of
+nanostructured YSZ thermal barrier coatings
+on its thermal shock behaviour
+M. Pourbafrani1, R. Shoja Razavi1, S. R. Bakhshi1, M. R. Loghman-Estarki *1and
+H. Jamali1
+The purpose of this work is the evaluation and comparison of plasma sprayed nanostructured
+7 wt-% yttria stabilised zirconia (t-7YSZ) with two different sizes and 15YSZ coating with cubic
+phase (c-15YSZ). To this end, two kinds of 7YSZ nanogranules consisting of agglomerated
+nanosized particles (40–50 and 90–100 nm respectively) and 15YSZ were plasma sprayed on
+nickel based superalloy substrates with NiCrAlY as the bond coat. The thermal shock behaviours
+of all as sprayed thermal barrier coatings (TBCs) were investigated at 1000 uC. The results
+indicated that the thermal cycling lifetime of nanostructured 7YSZ TBCs was longer than that of
+the nanostructured 15YSZ TBCs due to higher fracture toughness. Moreover, 7YSZ TBC with
+smaller particle size (labelled as non-commercial 7YSZ) shows better thermal shock resistance
+than 7YSZ TBC with bigger particle size (labelled as commercial 7YSZ) due to lower elastic
+modulus and residual stress.
+Keywords: Thermal shock, Plasma spraying, TGO, Crack, Nanostructure, YSZ
+Introduction
+Higher efﬁciency requires the gas turbines to operate at
+higher temperatures. However, such high heat input
+weakens the structure of the gas turbine. Therefore,
+ceramic thermal barrier coatings (TBCs) are widely used
+as insulation materials protecting the underlying metal-
+lic structure of a gas turbine blade. This had led to
+further increase in operating temperature and some
+decrease in the amount of cooling air.1–4Nowadays,
+state of the art 7 wt-% yttria stabilised zirconia (7YSZ)
+is widely used as standard TBC topcoat materials.5,6
+Over the past 10 years, nanostructured zirconia TBCs
+have become a hot research ﬁeld. Nanostructured YSZ
+TBC exhibits improved wear resistance, thermal shock
+resistance and thermal insulation capability, high bond-
+ing strength and low thermal conductivity, as compared
+to the conventional one.7–10The thermal shock perfor-
+mance of the nanostructured TBC was enhanced because
+it had high porosity and uniform pore distribution
+without penetrating and parallel cracks and monoclinic
+phase.6,10Stress is the main reason for the life difference
+between the nanostructured and conventional TBCs.9,10
+In some research, thermal shock behaviours of
+conventional and nanostructured 7YSZ TBCs6,7,9,10
+were evaluated; however, little attention has been paid
+to the effect of stabiliser (Y 2O3) content and particle sizeon the thermal shock lifetime of YSZ coatings up to
+now.
+In this work, t-7YSZ (7YSZ with tetragonal phase)
+with two different sizes (the size of initial feedstock
+powder 540–50 and 90–100 nm respectively) and c-
+15YSZ (YSZ with cubic phase and 40–50 nm in
+diameter) granules are sprayed onto Ni based superalloy
+by atmospheric plasma spraying. Then, thermal shock
+behaviours of these coatings were compared to each
+other.
+Experimental
+Materials and procedures
+Thermal barrier coatings, composed of a bond coating
+and a top coating, were air plasma sprayed on a Ni
+based superalloy (Inconel 738, Ni–15Cr–8 ?5Co) sub-
+strate. The substrate geometry was a square of 15 615
+mm2surface area with 10 mm thickness. The spraying
+material for the bond coat was commercial
+Ni22Cr10Al1Y (wt-%, Amdry 9621 powder, particle
+size of 45 to 90 mm), and the top coats were yttria
+stabilised zirconia (ZrO 2–15 wt-%Y 2O3and ZrO 2–7 wt-
+%Y 2O3). The ceramic powders of nanostructured 7YSZ
+(Nanox S4007 powder, particle size 590–100 nm) were
+purchased from Inframat Company. The 7YSZ and
+15YSZ nanogranules with smaller particle size than
+commercial 7YSZ were fabricated in the laboratory
+from their nanopowders (particle size 540–50 nm,
+purity599?99%).11–13The original 7YSZ and 15YSZ
+nanopowders were agglomerated before plasma spray-
+ing via the spray drying method.11The detailed synthesis *Corresponding author, email loghman57@gmail.com1Department of Material Engineering, Malek Ashtar University of
+Technology, Isfahan, Shahin-shahr, Iran
+/C2232015 Institute of Materials, Minerals and Mining
+Published by Maney on behalf of the Institute
+Received 27 August 2014; accepted 9 October 2014
+DOI 10.1179/1743294414Y.0000000397 Surface Engineering 2015 VOL31 NO1 64
+
+method of YSZ nanopowders and nanogranules was
+reported in our current research.11–13Some speciﬁca-
+tions of powders are shown in Table 1. Before the
+spraying process, the substrates were successively
+ground with SiC paper up to 800 #(10mm). They were
+then cleaned with absolute ethyl alcohol in an ultrasonic
+set. In order to remove moisture and other adsorbates
+and improve coating adhesion, the substrates were
+preheated at 95 uC for 5 min before the TBCs’ spraying.
+The substrates were then grit blasted by alumina
+particles with the size of 125 mm. Subsequently, the
+substrates were placed into the air plasma spray (APS)
+system (Switzerland PT Corporation, Plasma-Technik
+A3000S equipped with F4-MB gun) for overlaying with
+NiCrAlY bond coating. Nanostructured YSZ granules
+were sprayed onto as sprayed bond coat specimen by an
+APS system respectively. The APS parameters for
+depositing bond coat and top coat and their thickness
+are given in Table 2.
+Thermal shock test
+The thermal shock test was carried out in a mufﬂe
+furnace. When the temperature of the furnace reached up
+to 1000 uC, the specimens were pushed into the furnace.
+The specimens were held ,10 min in the furnace, and
+then, they were directly quenched into the water. As the
+water for test was so capacious, the temperature rise of
+water was not obvious. The temperature of water
+throughout the cycling was between 23 and 27 uC. When
+the samples were cooled to the ambient temperature, they
+were taken out, dried and put into the high temperature
+furnace again, repeating the same process. More than
+20% of the cracked and spalled region of the surface of
+top coating was adapted as criterion for the failure of the
+coating, and three parallel tests were carried out for each
+condition. The macroscopic images of the samples in time
+during the thermal shock test were captured using a
+digital camera. The weight changes of the samples were
+measured to a precision of 0 ?1 mg by an analytical
+balance (TE214S, Sartorius, Germany). The water
+quenched thermal shock test was also performed by
+other investigations.6,10,14The repetition of the test results
+was veriﬁed using three test samples in the same way.Coating characterisation
+The microstructure of as sprayed coatings was investi-
+gated by a ﬁeld emission scanning electron microscope
+[S-4160, HitachiLtd, Japan, equipped with an energy
+dispersive spectrometer (EDS)]. The phase analysis was
+carried out by X-ray diffraction (XRD; BrukerD8
+Advance diffractometer, Germany) with ﬁltered Cu Ka
+radiation (0 ?15406 nm). The surface roughness ( Ra)o f
+substrates before spraying was measured by a roughness
+tester (MitutoyoSJ-201P, Japan). The measured surface
+roughness Raof substrates was 9 ?1¡0?5mm. The
+nanoindenter NHTX S/N 01-03119 (CSM Instruments
+S.A.) with a Berkovich type diamond tip (B-J87) was
+used to determine the elastic modulus E, hardness and
+fracture toughness of ceramic coatings. Indenting was
+carried out on well polished cross-section. Fracture
+toughness comparisons were performed using 200 gf
+load based on the formula in equation (1)15–18
+K1C~0:016(E=H)1=2(P=C3=2) (1)
+where Eand Hare respectively Young modulus and
+hardness, both in GPa, Prepresents the applied load
+and Cis the average of half crack lengths from 10
+indentations. For Hvalues, the measured hardness
+results in this experiment were applied.
+For Young modulus, a Hertz contact equation
+(equation (2)) was used15–18
+Em~pðÞ1=21{u2
+s/C0/C1
+2A cðÞ1=2S~pðÞ1=21{u2
+s/C0/C1
+2A cðÞ1=2dp
+dh(2)
+where A,nsandSare contact area, poison ratio and
+stiffness of unloading curve ( S~dp
+dh). The Hvalue for
+samples was extracted from equation (3)
+H~PMax
+Ac(3)
+ehere PMaxis the maximum of loaded force and Acis its
+contact area.
+At least, 7 indentations on the polished cross-section
+of coatings were performed and averaged. The percen-
+tage of nanozones (non-melted area) was estimated byTable 1 Some speciﬁcations of powders used for plasma spraying
+Type of material Particle size before and after agglomeration Morphology Manufactured method, purchase
+15YSZ 40–50 nm, 30–90 mm Semispherical Sol–gel, spray drying and calcination
+Non-commercial 7YSZ 40–50 nm, 20–95 mm Semispherical Sol–gel, spray drying and calcination
+Commercial 7YSZ 90–100 nm, 20–100 mm Spherical Inframat company
+NiCrAlY 45–90 mm Spherical Sulzer metco, Gas atomized
+Table 2 Plasma spraying parameters and coating thickness
+Type of materialTop and bond
+coat thickness/ mmCurrent/A
+Voltage/VPrimary gas (Ar),
+Secondary
+gas (H 2) SLPM*Carrier
+gas (Ar)
+SLPM*Spray
+distance/mm,
+spray angle/ uPowder
+feedrate/g
+min21Nozzle and
+injector
+diameter/mm
+15YSZ 230 ¡20, 100–110 600, 72 35, 10 3 .5 120, 90 18 6, 1 .8
+Commercial 7YSZ 230 ¡15, 120–130 600, 72 35, 10 3 .5 120, 90 18 6, 1 .8
+Non-commercial 7YSZ 230 ¡15, 120–130 600, 72 35, 10 3 .5 120, 90 18 6, 1 .8
+NiCrAlY 45–90 (particle size) 600, 75 65, 14 2 .3 120, 90 40 6, 2 .5
+*Standard liter per minute.Pourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+Surface Engineering 2015 VOL31 NO1 65
+
+image analysis software (ImageJ software) from the
+SEM image of polished cross-section of samples.
+Results and discussion
+Microstructure of feedstock and its
+corresponding coating
+Figure 1 shows the morphology of the three feedstocks.
+From Fig. 1 a, cande, it is clear that all feedstocks exhibit
+semispherical shape with the size of 30–90 mm (Table 1).
+From high magniﬁcation image of each feedstock
+(Fig. 1 b, d andf), it is clearly observed that laboratory
+made (non-commercial) granules were composed of
+nanoparticles with diameter of nearly 40 to 50 nm
+(Fig. 1 bandd), but commercial 7YSZ (Fig. 1 e) consisted
+of nanoparticles with 90 to 100 nm in diameter (Fig. 1 f).
+Figure 2 presents the XRD patterns of three feed-
+stocks and their corresponding coatings. The phase of
+15YSZ nanoagglomerate was cubic (Fig. 2 a), and the
+corresponding coating was mainly cubic after plasma
+spraying process (Fig. 2 b). The non-commercial 7YSZ
+nanoagglomerated feedstock formed non-transformable
+tetragonal (t’) phase (Fig. 2 c), and the t’ phase was kept
+stable during the plasma spraying (Fig. 2 c). The t phase
+was normal tetragonal phase, and the content of the
+Y2O3in the t phase was lower when compared with that
+of t’ phase.19,20The nanostructured commercial 7YSZ
+feedstock was composed of t’ and m phases (Fig. 2 d).The corresponding coating was predicted to be com-
+posed of the t’ phase after the plasma spraying process
+(Fig. 2 e). The t’ phase is formed owing to the quenching
+(rate of 106Ks21) of molten droplets during plasma
+spraying.8Furthermore, the free yttria phase was not
+observed in the XRD pattern of all nanostructured as
+sprayed coatings. Moreover, the obvious shrinkage of
+the diffraction peaks in the XRD patterns of three
+coatings should be related to partial loss of the
+nanostructure in fully molten and resolidiﬁed regions
+as seen in Fig. 3 a, cande.
+The fractured cross-section morphologies of three
+nanostructured coatings are shown in Fig. 3 a–f. It can
+be noted that two types of microstructure are present in
+all nanostructured coatings. The columnar grains were
+solidiﬁed from the melted fraction of YSZ powder, and
+the loose microstructure was retained from the unmelted
+YSZ powder (nanozones). Therefore, all coatings exhi-
+bited a bimodal microstructure consisting of nanozones
+and microcolumnar grains. The formation of this
+structure was also reported by other researches.19,20
+The percentage of nanozones embedded in non-
+commercial, commercial 7YSZ and 15YSZ coatings
+were,25¡2, 20¡2a n d2 4 ¡2% respectively. The
+nanozones contained a large volume fraction of pores,
+with size ranging from several tens to several hundreds
+of nanometres. This porous structure could enhance the
+thermal insulation properties of TBCs.8,9,14
+1 Surface morphology of feedstocks: a,bnon-commercial nanostructured 7YSZ; c,d15YSZ nanoagglomerates; e,fnanos-
+tructured commercial 7YSZ feedstockPourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+66 Surface Engineering 2015 VOL31 NO1
+
+Figure 3 g–ipresents the polished cross-sections of as
+sprayed nanostructured TBCs, which are composed of
+the 7YSZ or 15YSZ top coat and NiCrAlY bond coat
+deposited on the superalloy substrate by APS process.
+According to this ﬁgure, all three top coatings are well
+bonded to the bond coating. The thickness of bond and
+top coatings is shown in Table 2.
+Thermal shock behaviours of TBCs
+Figure 4 a–cshows the macroscopic images of the
+nanostructured TBCs during thermal shock testing. As
+can be seen, for all coatings, failure started from the
+edges of the sample and then propagated to the adjacent
+areas. Beginning of the failure from the edges was due to
+the extreme heating and cooling conditions encountered
+and singularity of thermal stresses at the edges. Other
+studies6,10have also mentioned the edge effect on failure
+during the thermal cycling. Furthermore, by a closelook at Fig. 4 aand b, it was seen that some coating
+delamination occurred in the centre of commercial and
+non-commercial 7YSZ after 310 and 330 cycles respec-
+tively. It should be mentioned that ‘spallation’ involved
+complete uplifting and detachment of the coating
+(leaving the substrate uncovered), while ‘delamination’
+indicates partial removal of a coating layer with the
+substrate being still covered.
+Figure 4 d–fpresents the weight changes as a function
+of cycle number for three nanostructured samples during
+thermal shock testing. On the basis of this ﬁgure, both
+nanostructured 7YSZ coatings, as compared to the
+15YSZ one, exhibited a better performance during
+thermal shock testing. As can be seen, the weight of
+15YSZ sample (Fig. 4 f) was ﬁrst increased due to
+substrate free surface oxidation and then reduced
+suddenly after 50 cycles. After each weight loss
+(Figs. 4 fand 5 d), a weight gain was observed that could
+2 Patterns (XRD) of feedstocks and corresponding coatings of a,bnanostructured 15YSZ, c,dnanostructured non-com-
+mercial 7YSZ and e,fnanostructured commercial 7YSZPourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+Surface Engineering 2015 VOL31 NO1 67
+
+be due to both substrate and bond coat oxidation.
+According to Fig. 4 dande, both gradual and sudden
+weight loss were observed. The sudden and gradual
+weight loss of samples can be attributed to spallation
+and delamination mechanisms respectively.
+The polished cross-sections of the nanostructured
+15YSZ, non-commercial 7YSZ and commercial 7YSZ
+TBCs after failure are shown in Fig. 5. As can be seen
+(Fig. 5 aand b), the main failure mechanism of both
+nanostructured 7YSZ coatings is in a similar mode and
+have occurred as spallation of the top coat, near and
+parallel to the top coat/bond coat interface was the main
+reason of both 7YSZ TBCs failure. However, the
+delamination of top coating was also observed in both
+coatings. This phenomenon was conﬁrmed by macro-
+scopic images (Fig. 4 aandb) and weight changes graphs
+(Fig. 4 dande).
+Based on Fig. 5 c, formation and propagation of crack
+within the ceramic top coat near and parallel top coat/
+bond coat interface (spallation) were the main reasons of
+15YSZ TBC failure. The lack of thickness loss of these
+coatings during thermal shock also rejected the coating
+delamination mechanism. Therefore, analysis of the
+weight change graph (Fig. 4 f) and the microscopic
+(Fig. 5 c) and macroscopic images (Fig. 4 c) showed that
+the failure of 15YSZ coating occurred as the spallation
+of the top coating.The EDS analyses of top coat/bond coat interfaces of
+three nanostructured TBCs after thermal shock testing
+are shown in Fig. 6. Based on this analysis, for all
+coatings (Fig. 6), thermally grown oxide (TGO) was
+formed on the top coat/bond coat interface. The SEM
+images of samples after thermal shock testing (Fig. 5)
+also conﬁrm the formation of the TGO layer. It seems
+that the small thickness of the TGO in 15YSZ coating is
+due to short thermal shock lifetimes of coatings (50
+cycles).21–23
+Figure 7 presents the XRD patterns of nanostruc-
+tured TBCs after failure. As can be seen, non-
+commercial 7YSZ (Fig. 7 a)a n dc o m m e r c i a l7 Y S Z
+(Fig. 7 b) coatings were made of a non-transformable
+tetragonal (t’) phase with a very small amount of
+calcium zirconium oxide (CaZrO 3). The formation of
+CaZrO 3was due to calcium in the tap water that reacted
+with zirconium during the test.20The further reaction of
+the calcium salt with the nanostructured non-commer-
+cial 7YSZ coating, as compared to the commercial one,
+can be attributed to the higher surface roughness
+(R59?8 versus 8 ?6mm), the presence of more porous
+nanozones (20 ¡2% versus 25 ¡2%) and longer thermal
+exposure time (391 cycles versus 484 cycles) in the non-
+commercial coating as compared to commercial one.
+These structural features will lead to increase in the
+reactive surface area and, consequently, increase in the
+3 Field emission SEM image of fractured cross-section of as sprayed nanostructured a,b15YSZ, c,dnon-commercial
+7YSZ and e,fcommercial 7YSZ; g–iﬁeld emission SEM images of polished cross -section of as sprayed nanostructured
+TBCs g15YSZ, hnon-commercial 7YSZ and icommercial 7YSZPourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+68 Surface Engineering 2015 VOL31 NO1
+
+amount of chemical reactions. The formation of CaZrO 3
+compound in the top coating can affect on the
+delamination of both 7YSZ coating.24In the case of15YSZ (Fig. 7 c), it can be seen that c phase of coating
+was also kept unchanged during thermal shock cycles.
+The lack of formation of CaZrO 3phase in 15YSZ
+4 Photographs of nanostructured acommercial 7YSZ, bnon-commercial 7YSZ and c15YSZ samples during after differ-
+ent thermal shock cycles (note: number is numbe r of cycles, and dimension of each samples is 15 615610 mm);
+d–fweight changes as function of cycle number for acommercial YSZ, bnon-commercial 7YSZ and c15YSZ TBCs
+during thermal shock testingPourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+Surface Engineering 2015 VOL31 NO1 69
+
+coating can be attributed to short thermal exposure
+time (50 cycles). After long term thermal cycling, the
+metastable non-transformable tetragonal phase may be
+decomposed into low stabiliser tetragonal phase by the
+diffusion of the stabiliser (Y 2O3), and the low stabiliser
+tetragonal phase may be transformed to the monoclinic
+phase. The tetragonal to monoclinic phase transforma-
+tion is martensitic in nature, and it is accompanied by a
+signiﬁcant volume increase in approximately 3–5 vol.-%,
+affecting the integrity of the coating.25–29Nevertheless,
+in this study, no phase change was observed during the
+thermal shock of all coatings. Accordingly, stresses
+resulting from phase transformation had no contribu-
+tion to degradation of all coatings.
+Previous studies25–29showed that oxidation of the
+bond coat (formation of TGO) and thermal mismatch
+stress were the main factors inﬂuencing degradation of
+TBCs. The growth of the TGO affects the eventual
+spallation of the TBC when it is cycled to high
+temperature in an oxidising environment. Experimental
+and ﬁeld data suggest that typical TGO thickness at
+TBC spallation is in the 6 to 7 mm range.1However, in
+all coatings, the thickness of TGO was too small. Thus,
+it seems that the formation of this layer have little effect
+on spallation of three coatings.
+In layered systems, the coefﬁcient of thermal expan-
+sion (CTE) is an important property because thermal
+stress resulting from the CTE mismatch between the
+layers may lead to the degradation. Therefore, CTE
+mismatch can be one of the key factors responsible for
+the failure of TBCs. The mean CTE of Inconel 738 Nibased substrate, NiCrAlY bond coat and plasma
+sprayed YSZ top coat from room temperature to
+1000uC is reported to be 16 61026,1 7?561026and
+10?761026uC21respectively.20,28The substrate and
+bond coat, due to the relatively similar chemical compo-
+sitions, have low CTE mismatch. However, since the
+difference of CTE between the ceramic top coat and the
+underlying metallic components is high, it can be
+anticipated that top coat/bond coat interface stresses
+upon heating/cooling of the substrate/coating system are
+expected to be higher. Therefore, thermal stresses caused
+by the mismatch of the thermal expansion are concen-
+trated on the interface between ceramic top coat and
+metallic bond coat. With continuous exposure of
+samples to thermal cycles, these stresses result in crack
+nucleation and propagation in ceramic top coat.
+Afterward, these initial cracks assisted each other, and
+with propagation in top coat, near and parallel to top
+coat/bond coat interface ﬁnally resulted in top coat
+spallation. Therefore, during thermal shock testing, the
+failure of all nanostructured coatings were dominated by
+thermal stresses generated due to the difference in CTE
+between the ceramic top coat and the underlying
+metallic components. Crack formation and propagation
+in top coat and remaining little parts of top coat on
+bond coat (Fig. 5) also conﬁrm this fact.
+As mentioned before, the spallation of top coating
+was the main reason of three TBCs. However, some
+delamination (Fig. 5 aandb) of top coating was seen for
+commercial and non-commercial 7YSZ coating. It was
+due to the formation of the high amount of CaZrO 3
+5 Images (SEM) of polished cross-section of nanostructured acommercial 7YSZ, bnon-commercial 7YSZ and c15YSZ
+TBCs after thermal shock failurePourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+70 Surface Engineering 2015 VOL31 NO1
+
+phase in top coating and stresses concentration (focus)
+on the top coat surface due to the direct contact between
+surface and quenching media.
+Thermal shock lifetime
+The thermal cycling lifetimes of the three nanostructured
+TBCs are graphically presented in Fig. 7 d. It can be seen
+that the non-commercial and commercial 7YSZ TBCs
+exhibit an excellent average thermal cycling lifetime,,9?68 and 7 ?82 times higher than that of the 15YSZ
+TBC. It was due to the different phase of 7YSZ (t’
+phase) and 15YSZ (c phase) coatings. By taking n
+(0?1222),E(26?49, 29 ?1a n d3 1 ?68 GPa for non-
+commercial and commercial 7YSZ and 15YSZ coating
+respectively) and H(6?61, 6?52 and 5 ?51 GPa for non-
+commercial and commercial 7YSZ and 15YSZ coating
+respectively) values in equations (1)–(3), the fracture
+toughness of non-commercial and commercial 7YSZ
+6 Analyses (EDS) from top coat/bond co at interface of nanostructured acommercial 7YSZ, bnon-commercial 7YSZ,
+c15YSZ TBCs and dEDS analysis of bond coat/substrate of non-commercial 7YSZ after failure
+7 Patterns (XRD) of nanostructured anon-commercial 7YSZ, bcommercial 7YSZ and c15YSZ coatings after TBCs fail-
+ure; dthermal cycling lifetimes of three nanostructured T BCs (number of cycles with standard deviation is 50 ¡5,
+484¡7 and 391 ¡8 cycles for 15YSZ, non-commercial and commercial 7YSZ respectively)Pourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+Surface Engineering 2015 VOL31 NO1 71
+
+and 15YSZ coatings was obtained to be 1 ?81, 1?29 and
+0?62 MPa(m)1/2respectively. The signiﬁcant difference
+in fracture toughness between the 7YSZ coatings and
+the 15YSZ coating was a potential explanation for the
+early failure of the 15YSZ coating. Bose1also reported
+that for an yttrium level in zirconia lattice .10%, the
+cubic phase was formed. This phase generally lacks the
+strength and durability characteristic of the t’ phase.
+Moreover, thermal shock lifetime of non-commercial
+7YSZ is 1 ?23 times higher than that of commercial 7YSZ
+coating. The structure of YSZ is believed to have a
+profound inﬂuence on the coating durability. This is
+because structural properties, such as porosity and
+microcrack distribution, are believed to impart tolerance
+to thermal stresses to the material. The structure of YSZ
+is affected by plasma spray parameters and particle size
+of feedstock. However, for all coatings, plasma spray
+parameters were kept constant ( seeTable 2). Thus, the
+different particle size of commercial and non-commer-
+cial feedstocks induced the very different structures and
+then affected the durability of both coatings.
+Moreover, the effect of top coating thickness on
+thermal shock life time of TBC was investigated. For
+this affair, one sample with top coating thickness more
+than 500 micrometer with c-YSZ was treated under
+water quenching method. The lifetime of this sample was
+reduced from 50 cycle to 21 cycle. This affair show the
+effect of top coating thickness on lifetime of TBC.
+However, image analysis shows that the porosity of
+non-commercial 7YSZ coating (10 ¡2%) was higher
+than commercial YSZ coating (7 ¡2%). This will cause
+reduction in the elastic modulus (26 ?49 GPa for non-
+commercial 7YSZ and 29 ?1 GPa for commercial 7YSZ)
+of the non-commercial 7YSZ coating as compared to its
+commercial counterpart. Lower elastic modulus will
+cause more stress relaxation and consequently increase
+in the compliance capabilities. Moreover, nanoindenta-
+tion test results show that the fracture toughness of non-
+commercial 7YSZ [ y1?81 versus 1 ?29 MPa(m)1/2] was
+higher than that of its commercial counterpart.
+As for the 7YSZ TBCs, when the coating was exposed
+to high temperature, the coating will sinter and shrink,
+some micropores will be closed and the elastic modulus
+of 7YSZ TBCs will be different under using different
+feedstock size.31,32When the as sprayed coating was
+cooled to ambient temperature from the high tempera-
+ture, the elastic modulus will affect the residual stress
+due to the residual stress and can be obtained as
+below31,32
+sresidual~Ec|DaDazacTm{Ts ðÞ ½/C138
+1{uc ðÞ(4)
+where Ec,sresidual ,uc,Da,Da,ac,Tmand Tsare the
+elastic modulus of coating, the residual stress, the
+Poisson’s ratio of coating, CTE mismatch between
+the substrate and coating, temperature difference upon
+cooling, melting point of the sprayed material and
+substrate temperature respectively.
+It can be seen from equation (4) that the residual
+stress will increase when the elastic modulus of the
+coating has improved ( Ec526?49 GPa for non-commer-
+cial 7YSZ and 29 ?1 GPa for commercial 7YSZ), so
+controlling the elastic modulus using different feedstock
+particle size is very important because the residual stress
+is often the cause of the coating failure.33,34Conclusion
+The thermal shock behaviour of nanostructured plasma
+sprayed non-commercial and commercial nanostructured
+7YSZ and 15YSZ TBCs was investigated in a compara-
+tive aspect. The major conclusions are as follows.
+1. In all cases, the initial cracks are generated at the
+corner of the square specimen.
+2. The failures of all nanostructured TBCs were
+due to the spallation of top coat, near and parallel to
+top coat/bond coat interface. In the case of nanostruc-
+tured 7YSZ coatings, some delamination was also
+observed due to the formation of high amount of
+CaZrO 3phase in top coating and stresses focus on the
+top coat surface.
+3. The thermal stress caused by the difference in CTE
+between the ceramic top coat and the underlying
+metallic components was identified as the major factor
+of TBCs failure.
+4. 7YSZ TBCs produced from feedstocks consisting
+of smaller nanoparticles show better thermal shock
+lifetime than other counterparts due to the lower elastic
+modulus and residual stress in this TBC.
+Acknowledgements
+The authors would like to thank Mr Mahmoudi and Dr
+Z. Valefi for their cooperation.
+References
+1. S. Bose: ‘High temperature coatings’; 2007, Oxford, UK,
+Butterworth-Heinemann.
+2. Comparative studies on synthesis of nanocrystalline Sc2O
+Loghman-Estarki, M.R., Hajizadeh-Oghaz, M., Edris, H.,
+Razavi, R.S., Y2O3 doped zirconia (SYDZ) and YSZ solid
+solution via modified and classic Pechini method, 2013
+CrystEngComm, 15, 5898.
+3. R. B. Heimann: ‘Applications of plasma-sprayed ceramic coatings’,
+Key Eng. Mater. , 1996, 122–124 , 399–442.
+4. S. R. Choi, D. Zhu and R. A. Miller: ‘Mechanical properties/
+database of plasma-sprayed ZrO2-8wt% Y2O3 thermal barrier
+coatings’, Int. J. Appl. Ceram. Technol. , 2004, 1, (4), 330–342.
+5. N. Markocsan, P. Nyle ´n, J. Wigren and X.-H. Li: ‘Low thermal
+conductivity coatings for gas turbine applications’, J. Therm. Spray
+Technol. , 2007, 16, (4), 498–505.
+6. C. Zhou, N. Wang and H. Xu: ‘Comparison of thermal cycling
+behavior of plasma-sprayed nanostructured and traditional thermal
+barrier coatings’, Mater. Sci. Eng. A , 2007, A452–A453 , 569–574.
+7. D. Zhu and R. A. Miller: ‘Sintering and creep behavior of plasma-
+sprayed zirconia- and hafnia-based thermal barrier coatings’, Surf.
+Coat. Technol. , 1998, 108–109 , 114–120.
+8. R. S. Lima and B. R. Marple: ‘Toward highly sintering-resistant
+nanostructured ZrO2–7wt%Y2O3 coatings for TBC applications
+by employing differential sintering’, J. Therm. Spray Technol. ,
+2008, 17, 846–852.
+9. B. Liang and C. Ding: ‘Thermal shock resistances of nanostruc-
+tured and conventional zirconia coatings deposited by atmospheric
+plasma spraying’, Surf. Coat. Technol. , 2005, 197, 185–192.
+10. C. Liu, Z. Zhang, X. Jiang, M. Liu and Z. Zhu: ‘Comparison of
+thermal shock behaviors between plasma-sprayed nanostructured
+and conventional zirconia thermal barrier coatings’, Trans.
+Nonferrous Met. Soc. , 2009, 19, 99–107.
+11. M. R. Loghman-Estarki, H. Edris, R. Shoja Razavi, H. Jamali, R.
+Ghasemi, M. Pourbafrany, M. Erfanmanesh and M. Ramezani: ‘Spray
+drying of nanometric YSZ powders to obtain plasma sprayable
+nanostructured granules’, Ceram. Int. , 2014, 40, 3721–3729.
+12. M. Hajizadeh Oghaz, R. Shoja Razavi, M. R. Loghman-Estarki
+and R. Ghasemi: ‘Optimization of morphology and particle size of
+modified sol gel synthesized YSZ Nano powder using Taguchi
+method’, J. Nano Res. , 2013, 21, 65–69.
+13. M. Hajizadeh Oghaz, R. Shoja Razavi and M. R. Loghman-
+Estarki: ‘Synthesis and characterization of non-transformable
+tetragonal YSZ nanopowder by means of Pechini method forPourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+72 Surface Engineering 2015 VOL31 NO1
+
+thermal barrier coatings (TBCs) applications’, J. Sol-Gel Sci.
+Technol. , 2014, 70, 6–13.
+14. H. Jamali, R. Mozafarinia, R. Shoja Razavi, R. Ahmadi-Pidani
+and M. R. Loghman-Estarki: ‘Fabrication and evaluation of
+plasma-sprayed nanostructured and conventional YSZ thermal
+barrier coatings’, Curr. Nanosci. , 2012, 8, 402–408.
+15. W. C. Oliver and G. M. Pharr: ‘An improved technique for determining
+hardness and elastic modulus using load and displacement sensing
+indentation experiments’, J. Mater. Res. , 1992, 7, 1564–1583.
+16. B. R. Lawn, A. G. Evans and D. B. Marshall: ‘Elastic/plastic
+indentation damage in ceramics: the median/radial crack system’,
+J. Am. Ceram. Soc. , 1980, 63, 574–581.
+17. J. L. Loubet, J. M. Georges, J. M. Marchesini and G. Meille:
+‘Vickers indentation curves of magnesium oxide (MgO)’, J. Tribol. ,
+1984, 106, 43–49.
+18. M. F. Doerner and W. D. Nix: ‘A method for interpreting the data
+from depth-sensing indentation instruments’, J. Mater. Res. , 1986,
+1, 601–608.
+19. R. S. Lima, A. Kucuk and C. C. Berndt, ‘Bimodal distribution of
+mechanical properties on plasma sprayed nanostructured partially
+stabilized zirconia’, Mater. Sci. Eng. A , 2002, A327 , 224–232.
+20. H. Jamali, R. Mozafarinia, R. Shoja Razavi and R. Ahmadi-
+Pidani: ‘Thermal shock resistance of plasma-sprayed nanostruc-
+tured and conventional YSZ thermal barrier coatings’, Ceram. Int. ,
+2012, 38, 6805–6712.
+21. Y. Liu, C. Persson and J. Wigren: ‘Experimental and numerical life
+prediction of thermally cycled thermal barrier coatings’, J. Therm.
+Spray Technol. , 2004, 13, 415–424.
+22. S. Ahmaniemi, P. Vuoristo, T. Mantyla, C. Gualco, A. Bonadei
+and R. D. Maggio: ‘Thermal cycling resistance of modified thick
+thermal barrier coatings’, Surf. Coat. Technol. , 2005, 190, 378–387.
+23. C. Zhou, Q. Zhang and Y. Li: ‘Thermal shock behavior of
+nanostructured and microstructured thermal barrier coatings on a
+Fe-based alloy’, Surf. Coat. Technol. , 2013, 217, 70–75.
+24. M. Ranjbar-Far, J. Absi, G. Mariaux and S. Shahidi: ‘Effect of
+residual stresses and prediction of possible failure mechanisms on
+thermal barrier coating system by finite element method’, J. Therm.
+Spray Technol. , 2010, 19, 1054–1061.25. A. N. Khan and J. Lu: ‘Behavior of air plasma sprayed thermal
+barrier coatings, subject to intense thermal cycling’, Surf. Coat.
+Technol. , 2003, 166, 37–43.
+26. R. Vaßen, S. Giesen and D. Sto ¨ver: ‘Lifetime of plasma-sprayed
+thermal barrier coatings: comparison of numerical and experi-
+mental results’, J. Therm. Spray Technol. , 2009, 18, 835–845.
+27. J. T. DeMasi-Marcin, K. D. Sheffler and S. Bose: ‘Mechanisms of
+degradation and failure in a plasma-deposited thermal barrier
+coating’, J. Eng. Gas Turbines Power , 1990, 112, (4), 521–526.
+28. R. Ahmadi-Pidani, R. Shoja-Razavi, R. Mozafarinia and H.
+Jamali: ‘Improving the thermal shock resistance of plasma sprayed
+CYSZ thermal barrier coatings by laser surface modification’, Opt.
+Lasers Eng. , 2012, 50, 780–786.
+29. C. Giolli, A. Scrivani, G. Rizzi, F. Borgioli, G. Bolelli and L.
+Lusvarghi: ‘Failure mechanism for thermal fatigue of thermal
+barrier coating systems’, J. Therm. Spray Technol. , 2009, 18, 223–
+230.
+30. A. N. Khan and J. Lu: ‘Thermal cyclic behavior of air plasma
+sprayed thermal barrier coatings sprayed on stainless steel
+substrates’, Surf. Coat. Technol. , 2007, 201, 4653–4658.
+31. F. M. Ranjbar, J. Absi, G. Mariaux and S. Shahidi: ‘Effect of
+residual stresses and prediction of possible failure mechanisms on
+thermal barrier coating system by finite element method’, J. Therm.
+Spray Technol. , 2010, 19, 1054–1061.
+3 2 .L .W a n g ,Y .W a n g ,X .G .S u n ,J .Q .H e ,Z .Y .P a na n dC .H .
+Wang: ‘Microstructure and indentation mechanical properties
+of plasma sprayed nanobimodal and conventional ZrO 2–
+8wt%Y 2O3thermal barrier coatings’, Vacuum , 2012, 86, 1174–
+1185.
+33. M. R. Loghman-Estarki, M. Nejati, et al. , Evaluation of hot
+corrosion behavior of plasma sprayed scandia and yttria co-
+stabilized nanostructured thermal barrier coatings in the presence
+of molten sulfate and vanadate salt, Journal of the European
+Ceramic Society, (2014), http://dx.doi.org/10.1016/j.jeurceram-
+soc.2014.08.029.
+34. M. R. loghman-Estarki, et al. ,L i f et i m eo fn e wS Y S Zt h e r m a l
+barrier coatings produced by plasma spraying method under
+thermal shock test and high temperature treatment, Ceramics
+International 40 (2014), 1405–1414.Pourbafrani et al. Thermal shock behaviour of nanostructured YSZ
+Surface Engineering 2015 VOL31 NO1 73

@@ -1,0 +1,209 @@
+{% extends "base.html" %}
+
+{% block title %}Документы — FF Pro{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h2>База документов</h2>
+    <p>Статьи, диссертации и отчёты, по которым отвечает ассистент. Для каждого документа показано, сколько рисунков и режимов напыления из него извлечено.</p>
+    <div class="hero-stats">
+        <div class="hero-stat"><b id="statDocs">-</b>документов</div>
+        <div class="hero-stat"><b id="statFigures">-</b>рисунков</div>
+        <div class="hero-stat"><b id="statRegimes">-</b>режимов напыления</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h3>Как добавить документы</h3>
+        <p class="card-hint">PDF можно загрузить прямо здесь; для большого числа файлов удобнее положить их в папку и запустить индексацию (см. README)</p>
+    </div>
+    <div style="padding: 20px;">
+        <div class="form-group" style="margin-bottom: 14px;">
+            <input type="file" id="fileInput" accept=".pdf" multiple>
+        </div>
+        <button class="btn-primary" onclick="uploadFiles()">Загрузить в базу</button>
+        <div id="uploadStatus" style="margin-top: 14px; font-size: 0.8125rem; color: var(--text-muted);"></div>
+    </div>
+</div>
+
+<div class="toolbar">
+    <input type="search" id="docSearch" class="form-input" placeholder="Поиск по названию, автору или файлу...">
+    <span class="pill" id="docCount"></span>
+</div>
+
+<div class="table-wrapper">
+    <table class="data-table">
+        <thead>
+            <tr><th>Документ</th><th>Авторы</th><th>Язык</th><th>Стр.</th><th>Рисунков</th><th>Режимов</th><th>Характеристики</th><th></th></tr>
+        </thead>
+        <tbody id="docRows"><tr><td colspan="8">Загрузка...</td></tr></tbody>
+    </table>
+</div>
+
+<dialog id="charDialog" style="border: 1px solid var(--border); border-radius: 12px; padding: 0; width: min(900px, 96vw);">
+    <div style="padding: 20px; max-height: 80vh; overflow: auto;">
+        <h3 style="margin: 0 0 6px;">Характеристики материалов из этой статьи</h3>
+        <p class="card-hint" style="margin: 0 0 12px;">Значения, сохранённые в справочник из ответов ассистента по этой статье.</p>
+        <div id="charBody" class="status-message">Загрузка...</div>
+        <div style="display: flex; gap: 8px; margin-top: 16px; justify-content: flex-end;">
+            <button class="btn-secondary" onclick="document.getElementById('charDialog').close()">Закрыть</button>
+        </div>
+    </div>
+</dialog>
+
+<dialog id="delDialog" style="border: 1px solid var(--border); border-radius: 12px; padding: 0; width: min(560px, 94vw);">
+    <div style="padding: 20px;">
+        <h3 style="margin: 0 0 12px;">Удалить документ</h3>
+        <p id="delText" style="font-size: 0.9375rem; line-height: 1.5;"></p>
+        <div id="delChars" style="display:none; margin-top:10px; font-size:0.875rem;">
+            <label style="display:flex; gap:8px; align-items:flex-start; margin-bottom:6px;">
+                <input type="radio" name="delCharsMode" value="keep" checked style="margin-top:3px;">
+                <span>Оставить характеристики с пометкой «источник удалён» (они могут использоваться в расчётах)</span></label>
+            <label style="display:flex; gap:8px; align-items:flex-start;">
+                <input type="radio" name="delCharsMode" value="delete" style="margin-top:3px;">
+                <span>Удалить характеристики вместе со статьёй</span></label>
+            <small style="color: var(--text-muted);">Значения от GigaChat, введённые вручную и из собственных экспериментов не затрагиваются.</small>
+        </div>
+        <p id="delResult" style="font-size: 0.8125rem; color: var(--text-muted);"></p>
+        <div style="display: flex; gap: 8px; margin-top: 16px; justify-content: flex-end;">
+            <button class="btn-secondary" id="delCancel" onclick="document.getElementById('delDialog').close()">Отмена</button>
+            <button class="btn-primary" id="delOk" style="background: var(--status-err);" onclick="doDelete()">Удалить</button>
+        </div>
+    </div>
+</dialog>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    let allDocs = [];
+
+    function esc(s) {
+        return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function renderDocs() {
+        const q = document.getElementById('docSearch').value.trim().toLowerCase();
+        const rows = allDocs.filter(d => !q ||
+            [d.title, d.authors, d.filename].some(v => (v || '').toLowerCase().includes(q)));
+        document.getElementById('docCount').innerText = `Показано: ${rows.length} из ${allDocs.length}`;
+        const body = document.getElementById('docRows');
+        if (!rows.length) {
+            body.innerHTML = '<tr><td colspan="8">Ничего не найдено</td></tr>';
+            return;
+        }
+        body.innerHTML = rows.map(d => {
+            const noTitle = !d.title || d.title.indexOf('Ошибка извлечения') !== -1;
+            const title = noTitle ? esc(d.filename) + ' <span class="pill warn">нет метаданных</span>' : esc(d.title);
+            return `<tr>
+                <td><b>${title}</b></td>
+                <td>${esc(d.authors) || '-'}</td>
+                <td>${esc(d.language) || '-'}</td>
+                <td>${d.pages || '-'}</td>
+                <td>${d.figures}</td>
+                <td>${d.regimes ? '<span class="pill ok">' + d.regimes + '</span>' : '0'}</td>
+                <td><button class="btn-ghost" onclick="showChars('${esc(d.doc_id)}')">Показать</button></td>
+                <td><button class="btn-ghost" style="color: var(--status-err);" onclick="askDelete('${esc(d.doc_id)}')">Удалить</button></td>
+            </tr>`;
+        }).join('');
+    }
+
+    async function loadDocs() {
+        try {
+            const resp = await fetch('/assistant/documents/list');
+            const data = await resp.json();
+            allDocs = data.items || [];
+            document.getElementById('statDocs').innerText = allDocs.length;
+            document.getElementById('statFigures').innerText = allDocs.reduce((a, d) => a + d.figures, 0);
+            document.getElementById('statRegimes').innerText = allDocs.reduce((a, d) => a + d.regimes, 0);
+            renderDocs();
+        } catch (e) {
+            document.getElementById('docRows').innerHTML = '<tr><td colspan="8">Не удалось загрузить список документов</td></tr>';
+        }
+    }
+
+    async function uploadFiles() {
+        const input = document.getElementById('fileInput');
+        if (!input.files.length) return;
+        const formData = new FormData();
+        for (const file of input.files) formData.append('file', file);
+        const statusDiv = document.getElementById('uploadStatus');
+        statusDiv.innerHTML = '<span class="pill">обработка</span> может занять до минуты на файл';
+        try {
+            const resp = await fetch('/assistant/upload', { method: 'POST', body: formData });
+            const data = await resp.json();
+            statusDiv.innerHTML = data.results.map(r => r.status === 'done'
+                ? `<span class="pill ok">готово</span> ${esc(r.filename)} — ${r.chunks_indexed} фрагментов`
+                : r.status === 'duplicate'
+                ? `<span class="pill">уже есть</span> ${esc(r.filename)} — ${esc(r.message)}`
+                : `<span class="pill warn">ошибка</span> ${esc(r.filename)} — ${esc(r.message)}`).join('<br>');
+            loadDocs();
+        } catch (e) {
+            statusDiv.innerHTML = `<span class="pill warn">ошибка</span> ${esc(e)}`;
+        }
+    }
+
+    async function showChars(id) {
+        const body = document.getElementById('charBody');
+        body.className = 'status-message';
+        body.textContent = 'Загрузка...';
+        document.getElementById('charDialog').showModal();
+        try {
+            const resp = await fetch(`/assistant/catalog/documents/${encodeURIComponent(id)}/characteristics`);
+            const d = await resp.json();
+            if (!resp.ok) { body.textContent = d.error || 'Не удалось загрузить'; return; }
+            if (!d.items.length) { body.textContent = 'Из этой статьи в справочник пока ничего не сохранено.'; return; }
+            body.className = '';
+            body.innerHTML = '<table class="data-table"><thead><tr><th>Материал</th><th>Свойство</th><th>Значение</th><th>Температура, °C</th><th>Условия</th><th>Стр.</th><th>Статус</th></tr></thead><tbody>' +
+                d.items.map(x => `<tr><td>${esc(x.material)}</td><td>${esc(x.title)}</td>
+                    <td>${x.value == null ? '-' : x.value} ${esc(x.unit)}</td><td>${x.temp_c == null ? '-' : x.temp_c}</td>
+                    <td>${esc(x.condition) || '-'}</td><td>${esc(x.page) || '-'}</td>
+                    <td>${x.verified ? '<span class="pill ok">проверено</span>' : '<span class="pill warn">не проверено</span>'}</td></tr>`).join('') +
+                '</tbody></table>';
+        } catch (e) { body.textContent = 'Ошибка запроса: ' + e; }
+    }
+
+    let delId = null;
+
+    async function askDelete(id) {
+        delId = id;
+        document.getElementById('delResult').textContent = '';
+        document.getElementById('delOk').style.display = 'inline-block';
+        document.getElementById('delCancel').textContent = 'Отмена';
+        try {
+            const resp = await fetch(`/assistant/documents/${encodeURIComponent(id)}/delete-preview`);
+            const d = await resp.json();
+            if (!resp.ok) { alert(d.error || 'Документ не найден'); loadDocs(); return; }
+            document.getElementById('delText').textContent = d.text;
+            document.getElementById('delChars').style.display = (d.characteristics && d.characteristics.length) ? 'block' : 'none';
+            document.querySelector('input[name="delCharsMode"][value="keep"]').checked = true;
+            document.getElementById('delDialog').showModal();
+        } catch (e) { alert('Ошибка запроса: ' + e); }
+    }
+
+    async function doDelete() {
+        const ok = document.getElementById('delOk');
+        ok.disabled = true;
+        try {
+            const mode = document.querySelector('input[name="delCharsMode"]:checked').value;
+            const resp = await fetch(`/assistant/documents/${encodeURIComponent(delId)}/delete`, {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ characteristics: mode }) });
+            const d = await resp.json();
+            if (!resp.ok) { document.getElementById('delResult').textContent = d.error || 'Не удалось удалить'; return; }
+            document.getElementById('delText').textContent = `Документ «${d.title}» удалён.`;
+            document.getElementById('delResult').textContent =
+                `Удалено: фрагментов текста и других записей индекса ${d.chunks}, режимов ${d.regimes}, рисунков ${d.figures}. ${d.models_text}` +
+                (d.characteristics_text ? ' ' + d.characteristics_text : '');
+            document.getElementById('delChars').style.display = 'none';
+            ok.style.display = 'none';
+            document.getElementById('delCancel').textContent = 'Закрыть';
+            loadDocs();
+        } catch (e) { document.getElementById('delResult').textContent = 'Ошибка запроса: ' + e; }
+        finally { ok.disabled = false; }
+    }
+
+    document.getElementById('docSearch').addEventListener('input', renderDocs);
+    loadDocs();
+</script>
+{% endblock %}

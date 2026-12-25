@@ -1,0 +1,482 @@
+Materials Science and Engineering A  476 (2008) 1–7
+Enhanced thick thermal barrier coatings that exhibit varying porosity
+Andrea Scrivania, Gabriele Rizzia, Christoper C. Berndtb,c,∗
+aTurbocoating S.p.A, Parma, Italy
+bJames Cook University, School of Engineering, Townsville, Queensland Australia
+cStony Brook University, Department of Materials Science and Engineering, Stony Brook, NY, USA
+Received 25 January 2007; accepted 10 April 2007
+Abstract
+Thick thermal barrier coatings (TBCs) are deﬁned within the current work as coatings that range from 1.5 to 2 mm in thickness. The microstructure
+and the porosity of the yttria partially stabilized zirconia (YPSZ) coating are controlled with respect to its resistance to thermal cycling fatigue
+(TCF). TBCs have been produced by means of a MCrAlY bond coat and YPSZ top coat, both sprayed by air plasma spray. Plasma spray experiments
+have been performed to obtain an appropriate coating microstructure. Ceramic coatings have been prepared at four levels of plasma jet energy to
+obtain different levels of porosity, with the aim of keeping the general ceramic coating microstructure constant.
+An analysis has been performed to develop a relationship between the surface roughness and internal porosity. Phase content in “as-coated”
+YPSZ coatings has been investigated by XRD and compared with the as-received powder to investigate the inﬂuence of the plasma spray process
+on the phase content of the coating. The samples have been submitted to TCF tests, according to the procedure of two OEMs. Post mortem analyses
+via XRD of the thermally cycled samples have been compared with the as-received samples.
+This study has enabled the determination of an appropriate TBC microstructure that demonstrates high TCF resistance, independent of the
+coating porosity. The deposition process is robust and the properties of the coating exhibit low sensitivity to slight changes in spray parameters
+that may occur within a high-volume production environment; thereby ensuring reliable performance of TBC’s during their service life.
+© 2007 Elsevier B.V. All rights reserved.
+Keywords: Thermal barrier coating; Microstructural design; Cyclic thermal tests; YPSZ
+1. Introduction
+Thermal barrier coatings (TBCs) consist of (i) a bond coat of
+MCrAlY alloy (where “M” can be Ni, Co or a combination of
+both), that can be achieved by air plasma spray, vacuum plasma
+spray or high velocity oxygen fuel, and (ii) a top coat of yttria
+partially stabilized zirconia (YPSZ) formed by air plasma spray
+[1–6] . These coatings are applied on gas turbine and aeronauti-
+cal engine components [7–9] to improve their high temperature,
+corrosion and oxidation resistance due to (i) a reduction in the
+service temperature at the substrate surface; as well as (ii) the
+low heat conduction coefﬁcient of YPSZ. A major outcome
+is improvement of service lifetime through a reduction of the
+engine component temperature during operation.
+Typically, the speciﬁcations of original equipment manu-
+facturers (OEMs) classify the ceramic top coat according to
+∗Corresponding author.
+E-mail address: Christopher.Berndt@jcu.edu.au (C.C. Berndt).the thickness. A thin TBC (i.e., “tTBC”) could be deﬁned
+as a coating of about 200–800 /H9262m; while a thick TBC (i.e.,
+“TTBC”) is generally deﬁned as a zirconia coating with a
+thickness greater than 800 /H9262m and usually between 1.5 and
+2 mm.
+This current study examines TTBCs for application on gas
+turbine combustion chambers; primarily on heat shields and lin-
+ers over the turbine surfaces. The TTBC thickness ranges from
+1.5 to 2 mm. For this application, the OEM speciﬁcation is gen-
+erally for a MCrAlY bond coat and an YPSZ top coat, both
+deposited by an atmospheric plasma spray process. Zirconium
+oxide (ZrO 2) has been selected because of its low intrinsic heat
+conductivity. Furthermore, the coefﬁcient of thermal expansion
+of ZrO 2is higher than in most oxides (such as alumina or chro-
+mia), a fact that facilitates the deposition of the ceramic coating
+on a metal alloy substrate. However, of signiﬁcant pertinence
+to the current work, it has been found [3,10–12] that zirconia
+exhibits a volume expansion of ∼4% during the transforma-
+tion from the tetragonal to the monoclinic phase. Many studies
+have veriﬁed that resulting stresses [13–21] give rise to rel-
+0921-5093/$ – see front matter © 2007 Elsevier B.V. All rights reserved.
+doi:10.1016/j.msea.2007.04.035
+
+2 A. Scrivani et al. / Materials Science and Engineering A  476 (2008) 1–7
+atively poor mechanical stability that promotes failure of the
+coating/substrate system.
+Partial stabilisation of the tetragonal phase at room tempera-
+ture through addition of suitable oxides such as calcium oxide,
+magnesium oxide, hafnium oxide, ytterbium oxide, or yttrium
+oxide is beneﬁcial in promoting stable coatings. Yttria (Y 2O3)
+is normally preferred since other popular oxides such as CaO
+and MgO tend to vaporise at high temperatures [22–26] . YPSZ
+is a multiphase material, where at room temperature the stable
+cubic phase coexists with the tetragonal phase (metastable at
+room temperature) and a minor content of monoclinic phase.
+This structure demonstrates more desirable mechanical prop-
+erties in terms of mechanical strength and fracture toughness
+[27–35] . The presence of monoclinic phase in the coating should
+be avoided to prevent the volume variation induced by phase
+transformation, which could occur during the service life of the
+coating. Powders with low monoclinic content are preferred and
+phase content in the coating is checked carefully and matched
+with industrial standards.
+The microstructure of the TBC is linked closely to its per-
+formance under service conditions. Porosity and cohesion are
+important to avoid the formation and propagation of cracks dur-
+ing service. Generally, OEMs specify high porosity in order
+to have a beneﬁcial contribution to increased thermal cycling
+fatigue (TCF) resistance of the coating. Porosity versus thermal
+conductivity relationships [6,36–42] have been explored thor-
+oughly with a view to understanding how such microstructures
+may inﬂuence the performance of components [43,44] .
+The current development of TTBCs focuses attention on the
+microstructure and the porosity of the YPSZ coating. Four lev-
+els of porosity have been obtained by varying the power of
+the plasma jet, while the overall structure of the coating has
+been maintained. This is executed by using a suitable spray pro-
+gram, which is deﬁned by ﬁne pores uniformly distributed in
+a microstructure that demonstrates high cohesion. This study
+enabled determination of a TBC microstructure that resists the
+TCF test while also exhibiting life time results that were inde-
+pendent of the coating porosity.
+2. Experimental
+Nickel alloy metal coupons 60 mm ×40 mm ×7 mm were
+used as substrates for the present study. The samples were coated
+with commercial MCrAlY powders with a particle size distribu-
+tion of 45–90 /H9262m and applied by air plasma spray to a thickness
+of about 100–300 /H9262m. The ceramic coating was deposited by air
+plasma spray, using an YPSZ commercial powder (produced by
+H.C.Starck) with a particle size distribution of 45–125 /H9262m[45].
+The composition of the powder is shown in Table 1 . The apparent
+density was measured according to standard ASTM B212 and
+is 2.2–2.5 g/cm3[46]. The total amount of cubic and tetragonal
+phase content is 99 wt.%; whereas the monoclinic phase content
+is 1 wt.% in the as-received feedstock.
+Preliminary tests have been reported that establish the best
+spray procedure to obtain an appropriate microstructure. These
+tests [25,47–54] indicated that the angle of the torch with respect
+to the substrate surface was critical. The current spray programTable 1
+Indicative chemical composition of YSZ powder used for spraying experiments
+Compound Analytical results (mass fraction in %)
+ZrO 2 Bal.
+Y2O3 7–9
+HfO 2 Max. 2.0
+Al2O3 Max. 0.2
+Fe2O3 Max. 0.3
+SiO 2 Max. 0.5
+TiO 2 Max. 0.4
+CaO 0.03
+MgO <0.01
+U + Th 0.04
+was further reﬁned and the so-determined spray variables kept
+constant for all the spray trials.
+The enthalpy of the plasma jet was adjusted to four levels
+by changing the hydrogen content in the plasma. The following
+four spray parameter sets were obtained: (i) Set A: highest power
+level; (ii) Set B: high power level; (iii) Set C: low power level;
+and (iv) Set D: lowest power level. One sample for each set was
+used for metallographic characterization via optical microscope
+(Zeiss Axiovert 100A) with an image analyser based on grey
+contrast, in order to determine the structure and the porosity of
+the ceramic coating.
+Roughness measurements have been performed on “as
+coated” samples with the purpose to correlate the coating
+porosity with its surface roughness [55–59] . Surface roughness
+parameters Ra, Ry, Rz and Rq are deﬁned according to stan-
+dard ISO 4287 [60]. For each sample, three measurements in
+different positions were taken by means of a contact probe pro-
+ﬁlometer. The average and standard deviation were calculated.
+For each sample, the real proﬁle has been taken inside a 4 mm
+evaluation length. The inﬂuence due to waviness components
+was taken into account by dividing the measured proﬁle into
+ﬁve base lines, each 0.8 mm in length. The references lines were
+obtained from the parameter detection of these ﬁve sections.
+The phase content of the samples was analysed by means
+of XRD to investigate how different process parameters inﬂu-
+enced the presence of crystallographic phases and their content
+in the ﬁnal coating. These results for the as-processed coatings
+were compared with the raw powder used for spraying. XRD
+measurements were performed by means of a Philips PW1130
+diffractometer and an angular range of 25◦<2θ<4 5◦. After TCF
+tests, described below, XRD measurements were performed to
+determine if the test produces a change in the phase content of
+the coating.
+Speciﬁc trials were performed to compare the deposition efﬁ-
+ciency of the various spray trials. The deposition efﬁciency is
+deﬁned as the ratio between the mass of deposited coating to the
+mass of the sprayed powder.
+TCF tests were performed to determine the manner in which
+porosity contributed to the TCF resistance; i.e., the performance
+of the coatings when subjected to a rapid temperature change.
+Two test procedures were used in accordance to the industrial
+standards of two OEMs. In the ﬁrst case, described as “1000 C,
+short soak cycles, short duration”, three samples for each param-
+
+A. Scrivani et al. / Materials Science and Engineering A 476 (2008) 1–7 3
+eter set were submitted to the following thermal shock cycle,
+applied 1000 times: (i) rapid heating of coated samples to about
+1000◦C; (ii) stop at 1000◦C for 5 min; (iii) rapid cooling to
+room temperature; and (iv) stop at room temperature for 5 min.
+In the second case, described as “1150 C, long soak cycles”,
+three samples for each parameter set (only Sets B, C and D) were
+tested to the following thermal shock cycle procedure, applied
+250 times: (i) 5-min heat up to the steady-state temperature at
+1150◦C; (ii) 45-min soak at the steady-state temperature; and
+(iii) 15-min forced air cool down.
+The OEM speciﬁcations require that the two procedures be
+executed for at least 1000 and 250 cycles, respectively, without
+showing any cracking in order to pass the TCF test. It would be
+expected that the samples subjected to the higher temperature for
+the longer time would show the shortest thermal cycle lifetimes
+since the oxidation products would be greater; this leading to
+more signiﬁcant residual stresses that initiate cracking.
+3. Results and discussion
+Metallographic analysis indicated that the TTBC thickness
+was 1800–1850 /H9262m and that the porosity ranged from 11% to
+28% as shown in Table 2 .Fig. 1 shows that the coating structure
+was homogeneous with ﬁne pores uniformly dispersed in the
+coating matrix. Microscopic analysis of the coating indicates,
+qualitatively, that the cohesion of the coating was excellent with
+YPSZ particles well-bound within the coating. No cracks areTable 2
+Levels of porosity obtained for each set of spraying parameters
+Parameter set Porosity (%)
+Set A 11–14
+Set B 16–17
+Set C 20–23
+Set D 26–28
+present in the ceramic coating. The porosity is the result of a
+number of ﬁnely dispersed pores that decrease proportionally
+with respect to the increased power of the plasma jet. Porosity
+decreases under high power levels because the particles are more
+likely to melt at high plasma energy levels; thereby enhancing
+ﬂow and compaction of the coating during its build up.
+The roughness results are recorded in Table 3 .Figs. 2 and 3
+exhibit the trends of porosity and roughness parameter Ra,
+respectively, with regard to the plasma power. Note that the
+power level increases from Set A to the Set D conditions. A
+common trend is that a high Ra parameter is related to a greater
+degree of porosity. On the other hand, the porosity level is sub-
+stantially linear in the entire range of plasma power. The Ra
+parameter has an asymptotic behavior stabilizing at ∼12/H9262ma t
+the lower values of porosity. Within the tested power range, the
+roughness value cannot be taken as an index of the porosity.
+The other roughness parameters Ry, Rz and Rq follow the same
+behavior of Ra, and are not illustrated on the graph. An interest-
+Fig. 1. (a) Structure of YPSZ coating obtained by Set A. (b) Structure of YPSZ coating obtained by Set B. (c) Structure of YPSZ coating obtained by Set C. (d)
+Structure of YPSZ coating obtained by Set D.
+
+4 A. Scrivani et al. / Materials Science and Engineering A  476 (2008) 1–7
+Table 3
+Media of the surface roughness results obtained for each TBC coating
+Ra Ry Rz Rq
+Set-A
+Mean ( /H9262m) 11.98 87.02 86.82 15.08
+Standard deviation ( /H9262m) 0.62 2.45 3.41 0.65
+Set-B
+Mean ( /H9262m) 11.98 86.54 86.40 15.01
+Standard deviation ( /H9262m) 0.41 4.09 4.66 0.96
+Set-C
+Mean ( /H9262m) 12.44 81.87 81.65 15.37
+Standard deviation ( /H9262m) 1.55 12.81 10.20 1.90
+Set-D
+Mean ( /H9262m) 13.58 87.61 87.25 16.80
+Standard deviation ( /H9262m) 1.20 4.79 5.41 0.98
+ing observation is that the standard deviations of the roughness
+parameter increases, generally, with respect to the porosity; i.e.,
+the higher the porosity, then the greater is the dispersion in the
+roughness measurement.
+The tests demonstrate interesting results with regard to the
+deposition efﬁciency (DE). The DE value increased with a cor-
+responding increase in plasma spray power; and displayed an
+inverse relationship with respect to the porosity. Deposition efﬁ-
+ciency is a good qualitative parameter to evaluate the porosity
+of a coating. Exact values of DE are not reported here due to
+the commercial nature of this applied research; however, typical
+DEs on inﬁnitely ﬂat plates for the TBC industry are about 60%
+[61–63] . The spray efﬁciency, which is a measure of the amount
+of original feedstock that is applied to the OEM component, is
+also a critical number that concerns the economics of a manu-
+facturing process. The spray efﬁciency may fall off by a factor
+of 2 or 3 lower than the DE depending on the exact geometry of
+the part, the spray parameters and the robot movements.
+XRD analysis conﬁrms that the monoclinic phase content is
+reduced in the coatings with respect to the original as-receivedTable 4
+Cycles to cause spallation for TCF test (>250 cycles at 1150◦C)
+TCF test results (II procedure)
+Set Minimum number of
+cycles requiredMaximum number of
+cycles reached
+A 250 Not tested
+B 250 410
+C 250 455
+D 250 455
+powder. In terms of volume percentage, the value moves from
+1.0% in the powder to near zero in the coating. This behaviour is
+valid for the coatings obtained under the four plasma parametric
+sets. Fig. 4 shows the XRD spectra of the powder and coatings
+sprayed by parameters Set-A (representative for all the sprayed
+sets) respectively. All the XRD spectra of the coatings (Set-
+A to Set-D) are coincident and are very similar to that of the
+powder.
+It is reasonable to speculate that the monoclinic phase content
+decreases with the dwell time in the plasma stream; a result that
+conﬁrms previous work. However, the results of the present work
+indicate that the variation of plasma jet power and enthalpy does
+not affect the phase formation in the coatings, at least not in the
+power range used in these tests.
+TCF tests, according to OEM procedures, have been per-
+formed on the samples produced under all the parameter sets.
+The XRD analysis performed on a sample after a TCF test indi-
+cates how the phase content does not change, preserving the
+material exclusively in the tetragonal and cubic phases. There-
+fore, it would appear that the TCF test does not cause any phase
+transformation in the coating.
+All the samples passed 1000 cycles with good performance in
+the ﬁrst TCF procedure. The samples exhibited minor spallation
+at the edges of the metal samples. Sample Sets B, C and D were
+subjected to the second TCF procedure and they all exceeded the
+minimum number (250) of cycles by attaining up to about 455
+Fig. 2. Porosity trend in relation with the deposition sets of parameters.
+
+A. Scrivani et al. / Materials Science and Engineering A 476 (2008) 1–7 5
+Fig. 3. Roughness Ra parameters in relation with the deposition sets of parameters.
+cycles; at which stage the test was stopped, as shown in Table 4 .
+These results imply that high cohesion of the coating coupled
+with a good structure is more important than the absolute TBC
+porosity value. The presence of ﬁne and uniformly distributed
+Fig. 4. (a) XRD spectra of powder. (b) XRD spectra of coating Set-A (repre-
+sentative for all the sprayed sets).pores contributes to the TCF resistance but the number of pores,
+i.e. the overall porosity, is of less importance.
+This result of the current work indicates that the developed
+process is robust and the TBC coating has low sensitivity to
+possible variation of the parameters during spraying. A com-
+plimentary study is being performed concerning abradibility
+tests. The highest porosity coatings exhibit good performance
+as abradable coatings and will be reported in the future.
+4. Conclusions
+This paper addresses the development of thick TBCs (with
+thickness of 1.5–2 mm), focusing attention on the microstructure
+and porosity of the YPSZ coating in relation to its resistance to
+thermal cycling fatigue.
+TBC coatings have been produced by means of a MCrAlY
+bond coat and YPSZ; both sprayed by air plasma spray. A suit-
+able spray program has been developed with the purpose of
+obtaining an appropriate coating structure. Ceramic coatings
+were sprayed at four power levels of the plasma jet to obtain dif-
+ferent porosity levels. Metallographic analysis determined that
+the coating structure depends on the spray program, while the
+plasma jet power level inﬂuences mainly the porosity. In the case
+of the current work, the porosity is the result of a number of ﬁnely
+dispersed pores, which varies on the plasma power level. XRD
+analysis showed that the coatings have the same crystallographic
+structure, and that this does not depend on the power level of the
+plasma.
+All the samples passed TCF testing that was performed in
+accordance to the procedures of two OEMs. The results were
+independent of the porosity, which varied from 11% to 28%.
+The thermal spray process is, therefore, robust in relation to the
+TCF needs.
+This study enabled the determination of an appropriate TTBC
+microstructure that (i) exhibited high TCF resistance that was
+independent of the coating porosity and (ii) demonstrated a high
+cohesion structure with ﬁne and uniformly distributed pores.
+
+6 A. Scrivani et al. / Materials Science and Engineering A  476 (2008) 1–7
+This result suggests that the TCF properties of the coating have
+low sensitivity to slight changes in the parameters that may occur
+during a daily production process; thereby enabling a constant
+high quality TTBC for service environments.
+Acknowledgements
+The authors gratefully acknowledge the contribution of Nelso
+Antolotti, President of Turbocoating S.p.A., to the development
+of the TTBC coating; as well as the help of Dr. Alessandro Lanzi,
+Dr. Samantha Ianelli and Dr. Dario Russo from Turbocoating
+S.p.A. Thanks are also extended to Heinz Rechtenbacher, Han-
+nah Medici and the Metallurgy Department of the Alstom Power
+Support GmbH (Mannheim, Germany). Further acknowledg-
+ments should be extended to Carlo Giolli, a PhD student in the
+Chemistry Department of the University of Florence, for the TCF
+tests. This work was partially supported by the European Com-
+munity during the FP5 project “Abranew” under the contract
+NNE-2001-53526.
+References
+[1] V . Arnault, R. Mevrel, S. Alperine, Y . Jaslier, Rev. Metall.–Cah. Inf. Tech.
+96 (1999) 585–597.
+[2] W. Beele, G. Marijnissen, A. van Lieshout, Surf. Coat. Technol. 121 (1999)
+61–67.
+[3] R.A. Miller, J. Thermal Spray Technol. 6 (1997) 35–42.
+[4] G. Montavon, High Temp. Mater. Processes 8 (2004) 45–93.
+[5] L. Pawlowski, J. Thermal Spray Technol. 8 (1999) 279–295.
+[6] P.K. Wright, A.G. Evans, Curr. Opin. Solid State Mater. Sci. 4 (1999)
+255–265.
+[7] A. Scrivani, U. Bardi, L. Carraﬁello, A. Lavacchi, F. Niccolai, G. Rizzi, J.
+Thermal Spray Technol. 12 (2003) 504–507.
+[8] Y .A. Tamarin, E.B. Kachanov, S.V . Zherzdev, Thermophysical Properties of
+Ceramic Layers in TBC-EB, High Temperature Corrosion and Protection
+of Materials 4, Partts 1 And 2, vol. 251–252, Transtec Publications Ltd,
+Zurich-Uetikon, 1997, pp. 949–955.
+[9] Y .A. Tamarin, S.V . Zherzdev, Technological aspects of forming TBC-EB
+ceramic layers, High Temperature Corrosion and Protection of Materials
+5, Parts 1 And 2, vol. 369-3, Trans Tech Publications Ltd., Zurich-Uetikon,
+2001, pp. 587–593.
+[10] S.O. Chwa, A. Ohmori, Surf. Coat. Technol. 153 (2002) 304–312.
+[11] S.M. Meier, D.K. Gupta, J. Eng. Gas Turbines Power–Trans. Asme 116
+(1994) 250–257.
+[12] Y .C. Zhou, T. Hashida, Jsme Int. J. Series A-Solid Mech. Mater. Eng. 45
+(2002) 57–64.
+[13] D.S. Balint, J.W. Hutchinson, J. Mech. Phys. Solids 53 (2005) 949–973.
+[14] K.A. Khor, Z.L. Dong, Y .W. Gu, Thin Solid Films 368 (2000) 86–92.
+[15] K.A. Khor, Y .W. Gu, Thin Solid Films 372 (2000) 104–113.
+[16] P.S. Ming, J.S. Xiao, J. Liu, X.Q. Zhou, J. Wuhan University Technology-
+Mater. Sci. Edn. 20 (2005) 44–47.
+[17] S.Q. Nusier, G.M. Newaz, J. Eng. Gas Turbines Power–Trans. Asme 120
+(1998) 813–819.
+[18] T.A. Taylor, P.N. Walsh, Surf. Coat. Technol. 188-89 (2004) 41–48.
+[19] T.A. Taylor, P.N. Walsh, Surf. Coat. Technol. 177 (2004) 24–31.
+[20] Y .S. Tian, C.Z. Chen, D.Y . Wang, Q.M. Ji, Surf. Rev. Lett. 12 (2005)
+369–378.
+[21] A. Tomasi, P. Scardi, L. Lutterotti, P.G. Orsini, Thermochim. Acta 227
+(1993) 9–18.
+[22] P. Ramaswamy, S. Seetharamu, K.B.R. Varma, K.J. Rao, Ceram. Int. 25
+(1999) 317–324.
+[23] P.C. Tsai, C.S. Hsu, Surf. Coat. Technol. 183 (2004) 29–34.
+[24] S.Y . Chen, W.H. Deng, P.Y . Shen, Mater. Sci. Eng. B–Solid State Mater.
+Adv. Technol. 22 (1994) 247–255.[25] A. Scrivani, N. Antolotti, S. Bertini, U. Bardi, R. Groppetti, in: C.C. Berndt
+(Ed.), Thermal Spray 2001: New Surface for a New Millennium, ASM
+International, Materials Park, OH, USA, Singapore, 2001, pp. 1207–1212.
+[26] D.S. Suhr, T.E. Mitchell, R.J. Keller, in: A.H. Hueur, L.W. Hobbs (Eds.),
+Advances in Ceramics, vol. 3, The American Ceramic Society, Westerville,
+OH, USA, 1982, pp. 503–517.
+[27] M. Bartsch, B. Baufeld, S. Dalkilic, I. Mircea, Testing and Characterization
+of Ceramic Thermal Barrier Coatings, Functionally Graded Materials Viii,
+vol. 492–493, Trans Tech Publications Ltd., Zurich-Uetikon, 2005, pp. 3–8.
+[28] T. Patterson, D.I. Orloff, F. Loom, Math. Computer Modell. 35 (2002)
+165–190.
+[29] G. Qian, T. Nakamura, C.C. Berndt, S.H. Leigh, Acta Mater. 45 (1997)
+1767–1784.
+[30] Y .C. Zhou, T. Hashida, C.Y . Jian, J. Eng. Mater. Technol.–Trans. (2003)
+176–182.
+[31] Y .C. Zhou, T. Tonomori, A. Yoshida, L. Liu, G. Bignall, T. Hashida, Surf.
+Coat. Technol. 157 (2002) 118–127.
+[32] J. Aktaa, K. Sfar, D. Munz, Acta Mater. 53 (2005) 4399–4413.
+[33] J.W. Hutchinson, A.G. Evans, Surf. Coat. Technol. 149 (2002) 179–184.
+[34] D.R. Mumm, A.G. Evans, Acta Mater. 48 (2000) 1815–1827.
+[35] G.N. Heintze, R. McPherson, in: S. Somiya, H. Yanagida, N. Yamamoto
+(Eds.), Advances in Ceramics, vol. 24, The American Ceramic Society,
+Westerville, OH, USA, 1988, pp. 431–437.
+[36] B. Baufeld, M. Bartsch, S. Dalkilic, M. Heinzelmann, Surf. Coat. Technol.
+200 (2005) 1282–1286.
+[37] B. Baufeld, M. Schmucker, Surf. Coat. Technol. 199 (2005) 49–56.
+[38] B. Baufeld, E. Tzimas, H. Mullejans, S. Peteves, J. Bressers, W. Stamm,
+Mater. Sci. Eng. A–Struct. Mater. Prop. Microstruct. Processing 315 (2001)
+231–239.
+[39] A. Kulkarni, A. Vaidya, A. Goland, S. Sampath, H. Herman, Mater. Sci.
+Eng. A-Struct. Mater. Prop. Microstruct. Processing 359 (2003) 100–111.
+[40] A.A. Kulkarni, A. Goland, H. Herman, A.J. Allen, J. Ilavsky, G.G. Long,
+F. De Carlo, J. Thermal Spray Technol. 14 (2005) 239–250.
+[41] A.A. Kulkarni, A. Goland, H. Herman, A.J. Allen, J. Ilavsky, G.G. Long,
+C.A. Johnson, J.A. Ruud, J. Am. Ceram. Soc. 87 (2004) 1294–1300.
+[42] P.K. Wright, Mater. Sci. Eng. A-Struct. Mater. Prop. Microstruct. Process-
+ing 245 (1998) 191–200.
+[43] B. Baufeld, E. Tzimas, H. M ¨ullejans, S. Peteves, J. Bressers, W. Stamm,
+Mat. Sci. Eng. A315 (2000) 231–239.
+[44] P.K. Wright, A.G. Evans, Curr. Opin. Solid State Mater. Sci. (1999)
+255–265.
+[45] V . Debout, A. Vardelle, P. Abelard, P. Fauchais, E. Meillot, E. Bruneton,
+S. Schelz, N. Branland, in: B.R. Marple, M.M. Hyland, Y .-C. Lau, R.S.
+Lima, J. V oyer (Eds.), ITSC 2006: Building on 100 Years of Success, ASM
+International, Materials Park, OH, USA, 2006, p. 6.
+[46] Anonymous, ASTM-B212: Standard Test Method for Apparent Density
+of Free-Flowing Metal Powders Using the Hall Flowmeter Funnel, ASTM
+International, West Conshohocken, PA, USA, 1999.
+[47] J. Day, X. Huang, N.L. Richards, J. Thermal Spray Technol. 14 (2005)
+471–479.
+[48] P. Fauchais, M. Fukumoto, A. Vardelle, M. Vardelle, J. Thermal Spray
+Technol. 13 (2004) 337–360.
+[49] J. Ilavsky, A.J. Allen, G.G. Long, S. Krueger, C.C. Berndt, H. Herman, J.
+Am. Ceram. Soc. 80 (1997) 733–742.
+[50] S.H. Leigh, C.C. Berndt, Surf. Coat. Technol. 89 (1997) 213–224.
+[51] G. Montavon, S. Sampath, C.C. Berndt, H. Herman, C. Coddet, Surf. Coat.
+Technol. 91 (1997) 107–115.
+[52] A. Zagorski, F. Stadelmaier, Surf. Coat. Technol. 146 (2001) 162–167.
+[53] A. Scrivani, U. Bardi, F. Niccolai, G. Rizzi, R. Groppetti, in: D. Hui (Ed.),
+Proceedings of ICCE/8, Tenerife, Spain, 2001, p. 4.
+[54] A. Scrivani, H.K. Pugsley, G. Rizzi, in: B.R. Marple, C. Moreau (Eds.),
+Thermal Spray 2004: Advances in Technology and Application, ASM
+International, OH, USA, 2004.
+[55] R.S. Lima, A. Kucuk, C.C. Berndt, Surf. Coat. Technol. 135 (2001)
+166–172.
+[56] M. Ahrens, R. Vassen, D. Stover, Surf. Coat. Technol. 161 (2002) 26–35.
+[57] M.J. Pindera, J. Aboudi, S.M. Arnold, Mater. Sci. Eng. A-Struct. Mater.
+Prop. Microstruct. Processing 284 (2000) 158–175.
+
+A. Scrivani et al. / Materials Science and Engineering A 476 (2008) 1–7 7
+[58] F.I. Trifa, G. Montavon, C. Coddet, P. Nardin, M. Abrudeanu, Mater. Char-
+act. 54 (2005) 157–175.
+[59] S. Guessasma, G. Montavon, C. Coddet, Comput. Mater. Sci. 29 (2004)
+315–333.
+[60] Anonymous, ISO 4287: Surface roughness – Terminology – Surface and
+its parameters, in: 1991.[61] A.M. Limarga, S. Widjaja, T.H. Yip, Surf. Coat. Technol. 197 (2005)
+93–102.
+[62] T.H. Ko, Int. Commun. Heat Mass Transfer 33 (2006) 993–1001.
+[63] G. Montavon, C.C. Berndt, C. Coddet, S. Sampath, H. Herman, J. Thermal
+Spray Technol. 6 (1997) 153–166.

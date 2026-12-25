@@ -1,0 +1,786 @@
+{% extends "base.html" %}
+
+{% block title %}Подбор режима — FF Pro{% endblock %}
+
+{% block content %}
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Подбор режима напыления</h2>
+        <p class="page-subtitle">Регрессионные модели "параметры процесса → свойство покрытия" строятся автоматически по данным, собранным из загруженных статей</p>
+    </div>
+</div>
+
+<div class="card" id="modeCard">
+    <div style="padding: 14px 20px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+        <label for="regimeMode" style="margin: 0;"><b>Строить зависимости по:</b></label>
+        <select id="regimeMode" onchange="changeMode()" style="max-width: 360px;">
+            <option value="all">всем режимам</option>
+            <option value="verified">только проверенным и своим экспериментам</option>
+            <option value="own">только своим экспериментам</option>
+        </select>
+        <small id="modeInfo" style="color: var(--text-muted); font-weight: 600;"></small>
+        <small style="color: var(--text-muted);">Влияет на подбор, график и модели ниже. Свои эксперименты добавляются на странице «Режимы».</small>
+    </div>
+</div>
+
+<div class="card" id="taskCard">
+    <div class="card-header">
+        <h3>Задание словами</h3>
+        <p class="card-hint">Опишите задачу своими словами, например: «Нужно покрытие из ПР-НХ16СР3 плазменным напылением, пористость не более 5 %, твёрдость не ниже 600 HV». Программа выделит материал, метод и требования и покажет их таблицей. Подбор запустится только после вашего подтверждения</p>
+    </div>
+    <div style="padding: 20px;">
+        <textarea id="taskText" rows="3" style="width:100%;" placeholder="Нужно покрытие из ... методом ..., пористость не более ..., твёрдость не ниже ..."></textarea>
+        <div style="margin-top:10px;"><button class="btn-primary" onclick="parseTask()">Разобрать задание</button></div>
+        <div id="taskResult" style="margin-top:16px;"></div>
+    </div>
+</div>
+
+<div class="card" id="advCard">
+    <div class="card-header">
+        <h3>Подбор по нескольким требованиям</h3>
+        <p class="card-hint">Выберите метод и материал, добавьте любые требования («не более» или «не менее»), например пористость не более 5 %, твёрдость не менее 600. Программа посчитает по моделям из статей несколько вариантов режима и покажет, откуда взято каждое значение</p>
+    </div>
+    <div style="padding: 20px;">
+        <div class="form-group">
+            <label for="advMatSearch">Материал покрытия (поиск по названию и синониму)</label>
+            <input type="text" id="advMatSearch" placeholder="например, НХ16 или YSZ" autocomplete="off" oninput="searchCoating()" style="margin-bottom:6px;">
+            <div id="advMatList" style="margin-bottom:8px; font-size:0.8125rem;"></div>
+            <label for="advGroup">Метод и материал покрытия</label>
+            <select id="advGroup"></select>
+            <small id="advMatWarn" style="display:block; color:var(--warning, #b45309);"></small>
+            <small id="advGroupInfo"></small>
+        </div>
+        <div id="advReqs"></div>
+        <label style="display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:0.875rem;">
+            <input type="checkbox" id="advRisky" style="margin-top:3px;">
+            <span>Использовать и ненадёжные модели (результат ориентировочный). Нужно, если по выбранной группе мало режимов в статьях и надёжных моделей нет.</span>
+        </label>
+        <div style="display: flex; gap: 8px; margin-top: 12px;">
+            <button class="btn-secondary" onclick="addRequirement()">+ Требование</button>
+            <button class="btn-primary" onclick="runAdvise()">Подобрать варианты</button>
+        </div>
+    </div>
+</div>
+
+<div class="card" id="advResultCard" style="display: none;">
+    <div class="card-header">
+        <h3>Результат подбора</h3>
+    </div>
+    <div id="advResult" style="padding: 20px;"></div>
+</div>
+
+<div class="card" id="advHistoryCard">
+    <div class="card-header">
+        <h3>История подборов</h3>
+        <p class="card-hint">Каждый подбор сохраняется. Если после него изменились данные (исправлен режим, добавлен эксперимент, удалена статья), при открытии появится предупреждение и кнопка «Пересчитать»</p>
+    </div>
+    <div id="advHistory" style="padding: 20px;"></div>
+</div>
+
+<div class="section-header section-header-top">
+    <div>
+        <h2 class="page-title" style="font-size: 1.0625rem;">Квадратичные модели (справочно)</h2>
+        <p class="page-subtitle">Более высокий R² здесь объясняется бо́льшим числом коэффициентов модели, а не обязательно лучшим качеством — интерактивный подбор режима для них не выполняется</p>
+    </div>
+</div>
+<div class="card">
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Модель</th>
+                    <th style="width: 90px; text-align: right;">R²</th>
+                    <th style="width: 90px; text-align: right;">Точек</th>
+                    <th style="width: 120px; text-align: right;">Степ. свободы</th>
+                    <th style="width: 160px;">Риск переобучения</th>
+                </tr>
+            </thead>
+            <tbody id="quadraticTable">
+                <tr><td colspan="5" class="status-message">Загрузка...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card">
+    <div style="padding: 16px 20px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 260px;"><b>Проверка и исправление режимов</b><br>
+            <small style="color: var(--text-muted);">Таблица режимов, карточки с историей исправлений, вкладка «Проверить вручную» и собственные эксперименты теперь на отдельной странице.</small></div>
+        <a href="/assistant/regimes/data" class="btn-primary" style="text-decoration: none;">Открыть страницу «Режимы» <span id="reviewCount"></span></a>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    let regimeMode = 'all';
+    let allModels = [];
+
+    async function loadModels() {
+        const select = document.getElementById('modelSelect');   // старого блока выбора модели на странице больше нет
+        if (select) select.innerHTML = '<option>Загрузка...</option>';
+
+        try {
+            const resp = await fetch(withMode('/assistant/regimes/models'));
+            const data = await resp.json();
+
+            allModels = [];
+            (data.multivariate || []).forEach(m => allModels.push({ ...m, type: 'multi', group: '2 параметра (дистанция + температура, линейная)' }));
+            (data.univariate || []).forEach(m => allModels.push({ ...m, type: 'uni', group: '1 параметр' }));
+
+            if (!select) {
+                // нечего заполнять
+            } else if (allModels.length === 0) {
+                select.innerHTML = '<option>Нет построенных моделей (недостаточно данных)</option>';
+            } else {
+                let lastGroup = null;
+                let html = '';
+                allModels.forEach((m, i) => {
+                    if (m.group !== lastGroup) {
+                        if (lastGroup !== null) html += '</optgroup>';
+                        html += `<optgroup label="${m.group}">`;
+                        lastGroup = m.group;
+                    }
+                    html += `<option value="${i}">${m.key}</option>`;
+                });
+                html += '</optgroup>';
+                select.innerHTML = html;
+                showModelInfo();
+            }
+
+            const quadBody = document.getElementById('quadraticTable');
+            if (data.quadratic_info && data.quadratic_info.length) {
+                quadBody.innerHTML = data.quadratic_info.map(q => {
+                    const riskBadge = q.overfitting_risk
+                        ? '<span class="badge badge-warning">высокий риск</span>'
+                        : '<span class="badge badge-success">приемлемо</span>';
+                    return `<tr>
+                        <td>${q.key}</td>
+                        <td style="text-align:right;">${fmtNum(q.r2)}</td>
+                        <td style="text-align:right;">${q.n_points}</td>
+                        <td style="text-align:right;">${q.degrees_of_freedom}</td>
+                        <td>${riskBadge}</td>
+                    </tr>`;
+                }).join('');
+            } else {
+                quadBody.innerHTML = '<tr><td colspan="5" class="status-message">Недостаточно точек для квадратичных моделей</td></tr>';
+            }
+        } catch (e) {
+            select.innerHTML = '<option>Ошибка загрузки моделей</option>';
+        }
+    }
+
+    function showModelInfo() {
+        const sel = document.getElementById('modelSelect');
+        if (!sel) return;
+        const idx = sel.value;
+        const model = allModels[idx];
+        if (!model) return;
+
+        const exactFitWarning = model.is_exact_fit
+            ? ' — <span class="badge badge-warning">точная подгонка</span>'
+            : '';
+
+        let rangeText = model.type === 'uni'
+            ? `диапазон параметра: [${model.x_range[0]}, ${model.x_range[1]}]`
+            : `дистанция: [${model.distance_range[0]}, ${model.distance_range[1]}], температура: [${model.temperature_range[0]}, ${model.temperature_range[1]}]`;
+
+        document.getElementById('modelInfo').innerHTML =
+            `${model.equation}<br>R² = ${fmtNum(model.r2)}, точек данных: ${model.n_points}, ${rangeText}${exactFitWarning}`;
+    }
+
+    document.addEventListener('change', e => {
+        if (e.target && e.target.id === 'modelSelect') showModelInfo();
+    });
+
+    async function getRecommendation() {
+        const idx = document.getElementById('modelSelect').value;
+        const model = allModels[idx];
+        const maxResult = document.getElementById('maxResult').value;
+        const resultCard = document.getElementById('resultCard');
+        const resultDiv = document.getElementById('recommendationResult');
+
+        if (!model) { alert('Сначала выберите модель'); return; }
+        if (maxResult === '') { alert('Укажите требуемое ограничение'); return; }
+
+        resultCard.style.display = 'block';
+        resultDiv.innerHTML = '<p class="status-message">Считаю...</p>';
+
+        try {
+            const resp = await fetch('/assistant/regimes/recommend', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ type: model.type, key: model.key, max_result: maxResult, mode: regimeMode })
+            });
+            const data = await resp.json();
+
+            if (data.error) {
+                resultDiv.innerHTML = `<p class="status-message">Ошибка: ${data.error}</p>`;
+                return;
+            }
+
+            let cards = '';
+
+            if (data.model_type === 'uni') {
+                if (data.optimal) {
+                    const flag = data.optimal.in_observed_range ? '' : ' <span class="badge badge-warning">экстраполяция</span>';
+                    cards += `<div class="prop-card">
+                        <span class="prop-label">Оптимальное значение параметра</span>
+                        <span class="prop-value">${data.optimal.x_opt}${flag}</span>
+                    </div>
+                    <div class="prop-card">
+                        <span class="prop-label">Прогноз результата в оптимуме</span>
+                        <span class="prop-value">${data.optimal.y_opt}</span>
+                    </div>`;
+                }
+                const c = data.constraint;
+                if (c && c.feasible === true && c.x_range) {
+                    const flag = c.fully_in_observed_range ? '' : ' <span class="badge badge-warning">частично экстраполяция</span>';
+                    const noteText = c.note ? `<p style="margin-top: 6px; font-size: 0.8125rem; color: var(--text-muted);">${c.note}</p>` : '';
+                    cards += `<div class="prop-card" style="grid-column: 1 / -1;">
+                        <span class="prop-label">Допустимый диапазон параметра</span>
+                        <span class="prop-value">[${c.x_range[0]}, ${c.x_range[1]}]${flag}</span>
+                        ${noteText}
+                    </div>`;
+                } else if (c && c.feasible === false) {
+                    cards += `<div class="prop-card" style="grid-column: 1 / -1;">
+                        <span class="badge badge-danger">На сетке нет подходящего варианта</span>
+                        <p style="margin-top: 8px; font-size: 0.8125rem; color: var(--text-muted);">${c.reason}</p>
+                    </div>`;
+                } else if (c && c.note) {
+                    cards += `<div class="prop-card" style="grid-column: 1 / -1;">
+                        <span class="badge badge-secondary">Информация</span>
+                        <p style="margin-top: 8px; font-size: 0.8125rem; color: var(--text-muted);">${c.note}</p>
+                    </div>`;
+                }
+            } else if (data.model_type === 'multi') {
+                const c = data.constraint;
+                if (c && c.feasible === true) {
+                    cards += `<div class="prop-card">
+                        <span class="prop-label">Рекомендованная дистанция</span>
+                        <span class="prop-value">${c.distance} <span class="prop-unit">мм</span></span>
+                    </div>
+                    <div class="prop-card">
+                        <span class="prop-label">Рекомендованная температура</span>
+                        <span class="prop-value">${c.temperature} <span class="prop-unit">°C</span></span>
+                    </div>
+                    <div class="prop-card">
+                        <span class="prop-label">Прогноз результата</span>
+                        <span class="prop-value">${c.y_opt}</span>
+                    </div>`;
+
+                    if (data.similar_real_regime) {
+                        const s = data.similar_real_regime;
+                        cards += `<div class="prop-card" style="grid-column: 1 / -1; text-align: left;">
+                            <span class="prop-label">Похожий реальный режим из статьи (для сравнения, не предсказание)</span>
+                            <span style="font-size: 0.8125rem;">дистанция ${s.distance_mm} мм, температура ${s.temperature_c} °C, реальная пористость ${s.porosity_percent ?? 'н/д'}%</span>
+                        </div>`;
+                    }
+                } else if (c && c.feasible === false) {
+                    cards += `<div class="prop-card" style="grid-column: 1 / -1;">
+                        <span class="badge badge-danger">На сетке нет подходящего варианта</span>
+                        <p style="margin-top: 8px; font-size: 0.8125rem; color: var(--text-muted);">${c.reason}</p>
+                    </div>`;
+                } else if (c && c.note) {
+                    cards += `<div class="prop-card" style="grid-column: 1 / -1;">
+                        <span class="badge badge-secondary">Информация</span>
+                        <p style="margin-top: 8px; font-size: 0.8125rem; color: var(--text-muted);">${c.note}</p>
+                    </div>`;
+                }
+            }
+
+            resultDiv.innerHTML = `<p style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 16px;">Уравнение: ${data.equation}</p>
+                <div class="properties-grid">${cards || '<p class="status-message">Нет данных для отображения</p>'}</div>`;
+            if (data.model_type === 'uni') {
+                const img = new Image();
+                img.alt = 'График зависимости';
+                img.style.cssText = 'max-width: 100%; margin-top: 16px;';
+                img.onload = () => resultDiv.appendChild(img);
+                img.src = '/assistant/regimes/plot?mode=' + regimeMode + '&key=' + encodeURIComponent(model.key);
+            }
+        } catch (e) {
+            resultDiv.innerHTML = `<p class="status-message">Ошибка запроса: ${e}</p>`;
+        }
+    }
+
+    // ---------- Подбор по нескольким требованиям ----------
+    const ADV_PROPS = { porosity_percent: 'Пористость (%)', hardness: 'Твёрдость', bond_strength: 'Прочность сцепления' };
+    let advGroups = [];
+    let advLast = null;        // { id, result, final, sources, stale, stale_message }
+    let advSelected = null;
+    const escHtml = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    const fmtNum = x => (typeof x === 'number' ? x.toLocaleString('ru-RU', { maximumFractionDigits: Math.abs(x) >= 100 ? 1 : 2 }) : escHtml(x));
+    const RELIAB_BADGE = { 'надёжная': 'badge-success', 'слабая': 'badge-warning', 'высокий риск': 'badge-danger' };
+
+    async function loadGroups() {
+        const sel = document.getElementById('advGroup');
+        try {
+            const resp = await fetch(withMode('/assistant/regimes/select/groups'));
+            const gd = await resp.json();
+            advGroups = gd.groups || [];
+            document.getElementById('modeInfo').textContent =
+                `Режимов в расчёте: ${gd.points}; моделей: ${gd.summary ? gd.summary.models : 0}.`;
+            if (!advGroups.length) {
+                sel.innerHTML = '<option>Нет групп с моделями (мало режимов в статьях)</option>';
+                document.getElementById('advGroupInfo').textContent = '';
+                return;
+            }
+            sel.innerHTML = advGroups.map((g, i) => `<option value="${i}">${escHtml(g.group)}</option>`).join('');
+            showGroupInfo();
+            if (!document.querySelector('.adv-req')) addRequirement();
+        } catch (e) {
+            sel.innerHTML = '<option>Ошибка загрузки</option>';
+        }
+        loadHistory();
+    }
+
+    // Поиск материала покрытия по синонимам; рядом число режимов и статей, предупреждение при нехватке данных
+    let matTimer = null;
+    let matItems = [];
+    const nk = x => String(x || '').toLowerCase().replace(/ё/g, 'е').replace(/[^0-9a-zа-я.&]+/g, '');
+    function searchCoating() {
+        clearTimeout(matTimer);
+        matTimer = setTimeout(async () => {
+            const q = document.getElementById('advMatSearch').value.trim();
+            const box = document.getElementById('advMatList');
+            if (!q) { box.innerHTML = ''; filterGroups(''); return; }
+            const r = await fetch('/assistant/catalog/coating-search?q=' + encodeURIComponent(q));
+            const d = await r.json().catch(() => ({ items: [] }));
+            const items = d.items || [];
+            matItems = items;
+            box.innerHTML = items.length ? items.slice(0, 8).map(m =>
+                `<div style="margin:2px 0;"><a href="#" data-name="${escHtml(m.name)}" onclick="pickCoating(this.dataset.name); return false;">${escHtml(m.name)}</a>
+                 <small>режимов: ${m.regimes}, статей: ${m.articles}${m.found_by ? '; найдено по названию «' + escHtml(m.found_by) + '»' : ''}</small>
+                 ${m.warning ? `<small style="color:#b45309;"> — ${escHtml(m.warning)}</small>` : ''}</div>`).join('')
+                : '<small>В справочнике нет такого материала.</small>';
+        }, 250);
+    }
+    function pickCoating(name) {
+        document.getElementById('advMatSearch').value = name;
+        filterGroups(name);
+    }
+    function filterGroups(name) {
+        const sel = document.getElementById('advGroup');
+        const warn = document.getElementById('advMatWarn');
+        warn.textContent = '';
+        if (!advGroups.length) return;
+        const item = matItems.find(x => x.name === name);
+        const names = new Set([name, ...(item ? item.synonyms : [])].map(nk));
+        const idx = advGroups.map((g, i) => [g, i]).filter(([g]) => !name || names.has(nk((g.group.split(' | ')[1] || ''))));
+        if (name && !idx.length) {
+            sel.innerHTML = '<option value="">Для этого материала нет моделей подбора</option>';
+            warn.textContent = 'Для этого материала нет моделей: мало режимов с пористостью, твёрдостью или прочностью сцепления. Подбор невозможен.';
+            document.getElementById('advGroupInfo').textContent = '';
+            return;
+        }
+        sel.innerHTML = idx.map(([g, i]) => `<option value="${i}">${escHtml(g.group)}</option>`).join('');
+        showGroupInfo();
+        if (name) fetch('/assistant/catalog/coating-search?q=' + encodeURIComponent(name)).then(r => r.json()).then(d => {
+            const m = (d.items || []).find(x => x.name.toLowerCase() === name.toLowerCase());
+            if (m && m.warning) warn.textContent = m.warning;
+        }).catch(() => {});
+    }
+
+    function currentGroup() {
+        return advGroups[document.getElementById('advGroup').value];
+    }
+
+    function showGroupInfo() {
+        const g = currentGroup();
+        if (!g) return;
+        document.getElementById('advGroupInfo').textContent = 'Модели есть для: ' +
+            g.properties.map(p => `${p.name} (${p.reliability}, точек ${p.n_points}, R² ${fmtNum(p.r2)})`).join('; ');
+        const onlyRisky = g.properties.every(p => p.reliability === 'высокий риск');
+        if (onlyRisky) document.getElementById('advRisky').checked = true;
+    }
+
+    function addRequirement() {
+        const g = currentGroup();
+        if (!g) return;
+        const box = document.getElementById('advReqs');
+        const used = new Set([...box.querySelectorAll('.req-field')].map(e => e.value));
+        const free = g.properties.filter(p => !used.has(p.field));
+        if (!free.length) { alert('Для этой группы больше нет свойств с моделями'); return; }
+        const row = document.createElement('div');
+        row.className = 'adv-req';
+        row.style.cssText = 'display:flex; gap:8px; align-items:center; margin-bottom:8px; flex-wrap:wrap;';
+        row.innerHTML = `
+            <select class="req-field">${g.properties.map(p =>
+                `<option value="${p.field}" ${p.field === free[0].field ? 'selected' : ''}>${escHtml(ADV_PROPS[p.field] || p.name)}</option>`).join('')}</select>
+            <select class="req-op"><option value="<=">не более</option><option value=">=">не менее</option></select>
+            <input type="number" class="req-value" step="any" placeholder="значение" style="width:140px;">
+            <button class="btn-ghost" onclick="this.parentElement.remove()">убрать</button>`;
+        if (free[0].field === 'hardness' || free[0].field === 'bond_strength') row.querySelector('.req-op').value = '>=';
+        box.appendChild(row);
+    }
+
+    function readRequirements() {
+        return [...document.querySelectorAll('.adv-req')].map(r => ({
+            field: r.querySelector('.req-field').value,
+            op: r.querySelector('.req-op').value,
+            value: r.querySelector('.req-value').value
+        }));
+    }
+
+    async function runAdvise(override) {
+        let payload = override;
+        if (!payload) {
+            const g = currentGroup();
+            if (!g) { alert('Нет доступной группы'); return; }
+            const reqs = readRequirements();
+            if (!reqs.length || reqs.some(r => r.value === '')) { alert('Заполните значения всех требований'); return; }
+            payload = { method: g.method, material: g.material, requirements: reqs,
+                        allow_risky: document.getElementById('advRisky').checked };
+        }
+        const card = document.getElementById('advResultCard');
+        const out = document.getElementById('advResult');
+        card.style.display = 'block';
+        out.innerHTML = '<p class="status-message">Считаю...</p>';
+        try {
+            const resp = await fetch(withMode('/assistant/regimes/select/advise'), {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...payload, mode: regimeMode })
+            });
+            const data = await resp.json();
+            if (data.error) { out.innerHTML = `<p class="status-message">${escHtml(data.error)}</p>`; return; }
+            advLast = data;
+            advLast.advisor_dialog = [];
+            renderAdvise(data);
+            loadHistory();
+        } catch (e) {
+            out.innerHTML = `<p class="status-message">Ошибка запроса: ${e}</p>`;
+        }
+    }
+
+    function renderAdvise(data) {
+        const d = data.result;
+        const out = document.getElementById('advResult');
+        let html = '';
+        if (data.created_at) html += `<p>Дата расчёта: ${escHtml(data.created_at)}</p>`;
+        if (data.stale) {
+            html += `<p><span class="badge badge-warning">Данные изменились</span> ${escHtml(data.stale_message || '')} <button class="btn-secondary" onclick="recalcSelection(${data.id})">Пересчитать</button></p>`;
+        }
+        html += `<p style="margin:0 0 8px;"><b>${escHtml(d.method)}</b>, ${escHtml(d.material)}. Требования: ` +
+            d.requirements.map(r => `${escHtml(r.name)} ${r.op_text} ${String(r.value).replace('.', ',')} ${escHtml(r.unit)}`).join('; ') + '</p>';
+        const MODE_TEXT = { all: 'все режимы', verified: 'только проверенные и собственные эксперименты', own: 'только собственные эксперименты' };
+        html += `<p style="margin:0 0 8px; font-size:0.8125rem; color:var(--text-muted);">Данные для моделей: ${MODE_TEXT[data.data_mode || regimeMode] || ''}.</p>`;
+        if (!d.feasible) {
+            html += `<p><span class="badge badge-danger">На сетке нет подходящего варианта</span> ${escHtml(d.unreachable_reason)}</p>`;
+        }
+        if (d.warnings && d.warnings.length) {
+            html += '<p style="margin:10px 0 4px;"><span class="badge badge-warning">Надёжность</span></p><ul style="margin:0 0 12px 18px; font-size:0.8125rem; color:var(--text-muted);">' +
+                d.warnings.map(w => `<li>${escHtml(w)}</li>`).join('') + '</ul>';
+        }
+        const ranges = Object.entries(d.param_ranges || {});
+        if (ranges.length) {
+            html += '<p style="font-size:0.8125rem; color:var(--text-muted);">Область данных из статей: ' +
+                ranges.map(([k, r]) => `${escHtml(k)} ${fmtNum(r.min)}–${fmtNum(r.max)} ${escHtml(r.unit)}`).join('; ') +
+                '. Рекомендации даны только внутри неё.</p>';
+        }
+        const pkeys = d.variants.length ? d.variants[0].params.map(p => p) : [];
+        html += '<div class="table-wrapper"><table class="data-table"><thead><tr><th>№</th><th>Вариант</th>' +
+            pkeys.map(p => `<th>${escHtml(p.key)}, ${escHtml(p.unit)}</th>`).join('') + '<th>Прогноз</th><th>Статус</th></tr></thead><tbody>';
+        d.variants.forEach(v => {
+            const status = v.feasible ? '<span class="badge badge-success">Требования выполняются по прогнозу</span>' : '<span class="badge badge-danger">Требования не выполняются по прогнозу</span>';
+            const fc = v.checks.map(c => {
+                const exact = c.forecast_raw ?? c.forecast;
+                const sameRounded = exact !== c.limit && fmtNum(exact) === fmtNum(c.limit);
+                const number = x => sameRounded ? String(x).replace('.', ',') : fmtNum(x);
+                return `${escHtml(c.name)}: ${number(exact)} <small>(${c.op_text} ${String(c.limit).replace('.', ',')}${c.ok ? '' : ', не выполнено'})</small>`;
+            }).join('<br>');
+            html += `<tr onclick="selectVariant(${v.number})" style="cursor:pointer;" id="advRow${v.number}"><td>${v.number}</td><td>${escHtml(v.title)}</td>` +
+                v.params.map(p => `<td>${fmtNum(p.value)}</td>`).join('') + `<td>${fc}</td><td>${status}</td></tr>`;
+        });
+        html += '</tbody></table></div><div id="advDetail" style="margin-top:16px;"></div>';
+        html += '<h4 style="margin:18px 0 6px;">Использованные модели</h4><div class="table-wrapper"><table class="data-table"><thead><tr><th>Свойство</th><th>Уравнение</th><th>R²</th><th>RMSE</th><th>Точек</th><th>Статей</th><th>Надёжность</th></tr></thead><tbody>' +
+            d.models.map(m => `<tr><td>${escHtml(m.property)}</td><td><small>${escHtml(m.equation)}</small></td><td>${fmtNum(m.r2)}</td><td>${fmtNum(m.loo_rmse)} ${escHtml(m.unit_y)}</td><td>${m.n_points}</td><td>${m.n_articles ?? "—"}</td><td><span class="badge ${RELIAB_BADGE[m.reliability] || ''}">${escHtml(m.reliability)}</span></td></tr>`).join('') +
+            '</tbody></table></div>';
+        out.innerHTML = html;
+        const pick = (advLast && advLast.final && advLast.final.variant) || (d.variants.find(v => v.feasible) || d.variants[0] || {}).number;
+        if (pick) selectVariant(pick, false);
+    }
+
+    let variantQueue = Promise.resolve();
+    async function selectVariant(n, persist = true) {
+        if (!advLast) return;
+        advSelected = n;
+        const d = advLast.result;
+        const v = d.variants.find(x => x.number === n);
+        if (!v) return;
+        document.querySelectorAll('[id^=advRow]').forEach(r => r.style.background = '');
+        const row = document.getElementById('advRow' + n);
+        if (row) row.style.background = '#eff6ff';
+        let h = `<h4 style="margin:0 0 8px;">Вариант ${v.number}: ${escHtml(v.title)}</h4>`;
+        if (v.infeasible_reason) h += `<p><span class="badge badge-danger">Требования не выполняются по прогнозу</span> ${escHtml(v.infeasible_reason)}</p>`;
+        h += '<p style="font-size:0.8125rem; margin:8px 0 4px;"><b>Чувствительность</b> (изменение прогноза при увеличении параметра на 1 единицу):</p><ul style="margin:0 0 10px 18px; font-size:0.8125rem;">' +
+            v.sensitivity.map(s => `<li>${escHtml(s.name)}: ` + Object.entries(s.per_param).map(([k, x]) =>
+                `${x > 0 ? '+' : ''}${fmtNum(x)} на 1 ед. «${escHtml(k)}»`).join('; ') + '</li>').join('') + '</ul>';
+        if (v.feasible) h += '<p>По прогнозу требования выполняются. ' +
+            d.models.filter(m => m.reliability === 'высокий риск').map(m => escHtml(m.property) + ' — высокий риск. ').join('') +
+            'Требуется экспериментальная проверка.</p>';
+        const s = v.similar_real_regime;
+        if (s) {
+            h += `<p style="font-size:0.8125rem;"><b>${s.source_kind === "own" ? "Собственный эксперимент" : "Ближайший опубликованный режим"}</b>: ` +
+                s.params.map(p => `${escHtml(p.key)} ${fmtNum(p.value)} ${escHtml(p.unit)}`).join(', ') +
+                `; пористость ${s.porosity_percent ?? 'н/д'}, твёрдость ${s.hardness ?? 'н/д'}; ${s.doc_title ? '«' + escHtml(s.doc_title) + '»' : (s.source_kind === 'own' ? 'собственный эксперимент' : 'статья без названия')}${s.source_page ? ', стр. ' + escHtml(s.source_page) : ''}</p>`;
+        }
+        if (s?.regime_id) h += `<p><a href="/assistant/regimes/data?regime=${Number(s.regime_id)}" target="_blank" rel="noopener">Полная карточка режима</a></p>`;
+        h += '<div id="advFinal"></div>';
+        h += '<div id="advPlot" style="margin-top:14px;"></div>';
+        h += `<div style="margin-top:12px;"><button class="btn-primary" onclick="downloadWord()">Скачать итоговый режим в Word</button></div>`;
+        h += `<div style="margin-top:18px; padding:14px 16px; border-radius:10px; background:#f8fafc; border:1px solid var(--border);">
+            <h4 style="margin:0 0 6px;">Вопрос советнику</h4>
+            <p style="font-size:0.8125rem; color:var(--text-muted); margin:0 0 8px;">Советник объясняет результат по посчитанным числам. Примеры: «Почему выбрана такая дистанция?», «Что будет, если увеличить ток дуги на 20?», «Насколько можно доверять прогнозу?»</p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;"><input id="advQuestion" style="flex:1; min-width:260px;" placeholder="Ваш вопрос по этому результату"
+                onkeydown="if(event.key==='Enter') askAdvisor()"><button class="btn-secondary" onclick="askAdvisor()">Спросить</button></div>
+            <div id="advDialog" style="margin-top:12px;"></div></div>`;
+        document.getElementById('advDetail').innerHTML = h;
+        renderFinal(advLast.final && advLast.final.variant === n ? advLast.final : null);
+        renderAdvisorDialog();
+        renderPlot(n);
+        if (persist) {
+            const selection = advLast;
+            variantQueue = variantQueue.then(async () => {
+                const resp = await fetch(`/assistant/regimes/select/${selection.id}/variant`, {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ variant: n }) });
+                const data = await resp.json();
+                if (!resp.ok) throw new Error(data.error || 'Не удалось сохранить вариант');
+                if (advLast === selection && advSelected === n && data.final) {
+                    advLast.final = data.final;
+                    renderFinal(data.final);
+                }
+            }).catch(error => {
+                const box = document.getElementById('advFinal');
+                if (box && advLast === selection && advSelected === n) box.textContent = error.message;
+            });
+        }
+    }
+
+    function renderFinal(f) {
+        const box = document.getElementById('advFinal');
+        if (!box || !f) return;
+        box.innerHTML = '<h4 style="margin:14px 0 6px;">Итоговый режим</h4><div class="table-wrapper"><table class="data-table"><thead><tr><th>Параметр</th><th>Значение</th><th>Откуда взято</th></tr></thead><tbody>' +
+            f.rows.map(r => `<tr><td>${escHtml(r[0])}</td><td>${escHtml(r[1])}</td><td><small>${escHtml(r[2])}</small></td></tr>`).join('') + '</tbody></table></div>';
+    }
+
+    function renderPlot(n) {
+        const box = document.getElementById('advPlot');
+        if (!box || !advLast) return;
+        const models = advLast.result.models;
+        if (!models.length) { box.innerHTML = ''; return; }
+        const field = box.dataset.field || models[0].field;
+        box.dataset.field = field;
+        const src = (advLast.sources || []).map(s => `<li>${escHtml(s.title)}${s.page ? ', стр. ' + escHtml(s.page) : ''}${s.own ? ' (собственный эксперимент)' : ''}</li>`).join('');
+        const sources = src ? `<p style="font-size:0.8125rem; margin:10px 0 2px;"><b>Источники, из которых взяты точки:</b></p><ul style="margin:0 0 0 18px; font-size:0.8125rem;">${src}</ul>` : '';
+        if (advLast.stale) {
+            box.innerHTML = '<p>Для графика нужно пересчитать подбор.</p>' + sources;
+            return;
+        }
+        const opts = models.map(m => `<option value="${m.field}" ${m.field === field ? 'selected' : ''}>${escHtml(m.property)}</option>`).join('');
+
+        box.innerHTML = `<h4 style="margin:0 0 6px;">График</h4>
+            <label style="font-size:0.8125rem;">Свойство: <select onchange="document.getElementById('advPlot').dataset.field=this.value; renderPlot(${n})">${opts}</select></label>
+            <div><img alt="График подбора" style="max-width:100%; margin-top:8px;" src="/assistant/regimes/select/${advLast.id}/plot.png?field=${encodeURIComponent(field)}&variant=${n}&t=${Date.now()}"
+                onerror="this.replaceWith(document.createTextNode('График для этой модели построить нельзя'))"></div>
+            ${sources}`;
+    }
+
+    function downloadWord() {
+        if (!advLast) return;
+        window.location = `/assistant/regimes/select/${advLast.id}/export.docx?variant=${advSelected || ''}`;
+    }
+
+    async function recalcSelection(id) {
+        await variantQueue;
+        const resp = await fetch(`/assistant/regimes/select/${id}/recalc`, { method: 'POST' });
+        const data = await resp.json();
+        if (data.error) { alert(data.error); return; }
+        advLast = data;
+        renderAdvise(data);
+        loadHistory();
+    }
+
+    async function loadHistory() {
+        const box = document.getElementById('advHistory');
+        if (!box) return;
+        try {
+            const resp = await fetch('/assistant/regimes/select/history');
+            const items = (await resp.json()).items || [];
+            if (!items.length) { box.innerHTML = '<p class="status-message">Подборов пока нет</p>'; return; }
+            box.innerHTML = '<div class="table-wrapper"><table class="data-table"><thead><tr><th>Дата</th><th>Метод и материал</th><th>Требования</th><th></th></tr></thead><tbody>' +
+                items.map(it => `<tr><td>${escHtml(it.created_at)}</td><td>${escHtml(it.method)} | ${escHtml(it.material)}</td><td>${escHtml(it.summary)}</td>` +
+                    `<td style="white-space:nowrap;"><button class="btn-secondary" onclick="openSelection(${it.id})">Открыть</button> ` +
+                    `<button class="btn-ghost" onclick="deleteSelection(${it.id})">удалить</button></td></tr>`).join('') + '</tbody></table></div>';
+        } catch (e) { box.innerHTML = '<p class="status-message">Не удалось загрузить историю</p>'; }
+    }
+
+    async function openSelection(id) {
+        await variantQueue;
+        const resp = await fetch(`/assistant/regimes/select/${id}`);
+        const data = await resp.json();
+        if (data.error) { alert(data.error); return; }
+        advLast = data;
+        document.getElementById('advResultCard').style.display = 'block';
+        renderAdvise(data);
+        document.getElementById('advResultCard').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    async function deleteSelection(id) {
+        if (!confirm('Удалить этот подбор из истории?')) return;
+        await fetch(`/assistant/regimes/select/${id}/delete`, { method: 'POST' });
+        loadHistory();
+    }
+
+    document.addEventListener('change', e => {
+        if (e.target && e.target.id === 'advGroup') {
+            document.getElementById('advReqs').innerHTML = '';
+            showGroupInfo(); addRequirement();
+        }
+    });
+
+
+    // ---------- Советник по результату ----------
+    function renderAdvisorDialog() {
+        const box = document.getElementById('advDialog');
+        if (!box || !advLast) return;
+        box.innerHTML = (advLast.advisor_dialog || []).map(d =>
+            `<p style="margin:8px 0 2px;"><b>Вопрос:</b> ${escHtml(d.q)}</p>` +
+            `<div style="white-space:pre-wrap; padding:8px 12px; border-radius:8px; background:#fff; border:1px solid var(--border);">${escHtml(String(d.a).replace(/\*\*/g, ''))}</div>`).join('');
+    }
+
+    async function askAdvisor() {
+        const input = document.getElementById('advQuestion');
+        const question = input.value.trim();
+        if (!question || !advLast) return;
+        const box = document.getElementById('advDialog');
+        box.insertAdjacentHTML('beforeend', '<p id="advWait" class="status-message">Советник думает...</p>');
+        try {
+            const resp = await fetch(`/assistant/regimes/select/${advLast.id}/ask`, {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ question, variant: advSelected }) });
+            const data = await resp.json();
+            document.getElementById('advWait')?.remove();
+            if (data.error) { box.insertAdjacentHTML('beforeend', `<p class="status-message">${escHtml(data.error)}</p>`); return; }
+            advLast.advisor_dialog = (advLast.advisor_dialog || []).concat([{ q: question, a: data.answer }]);
+            input.value = '';
+            renderAdvisorDialog();
+        } catch (e) {
+            document.getElementById('advWait')?.remove();
+            box.insertAdjacentHTML('beforeend', `<p class="status-message">Ошибка запроса: ${e}</p>`);
+        }
+    }
+
+    // ---------- Задание словами ----------
+    let taskParsed = null;
+    const STATUS_BADGE = { ok: 'badge-success', warn: 'badge-warning', error: 'badge-danger' };
+    const STATUS_TEXT = { ok: 'понято', warn: 'проверьте', error: 'не понято' };
+
+    async function parseTask() {
+        const text = document.getElementById('taskText').value.trim();
+        const out = document.getElementById('taskResult');
+        if (!text) { alert('Опишите задачу словами'); return; }
+        out.innerHTML = '<p class="status-message">Разбираю...</p>';
+        try {
+            const resp = await fetch('/assistant/regimes/task/parse', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, mode: regimeMode }) });
+            const data = await resp.json();
+            if (data.error) { out.innerHTML = `<p class="status-message">${escHtml(data.error)}</p>`; return; }
+            taskParsed = data;
+            renderTask(data);
+        } catch (e) { out.innerHTML = `<p class="status-message">Ошибка запроса: ${e}</p>`; }
+    }
+
+    function optionList(options, value) {
+        const list = options.slice();
+        if (value && !list.includes(value)) list.unshift(value);
+        return '<option value="">— выберите —</option>' + list.map(o => `<option ${o === value ? 'selected' : ''}>${escHtml(o)}</option>`).join('');
+    }
+
+    function badge(status) { return `<span class="badge ${STATUS_BADGE[status]}">${STATUS_TEXT[status]}</span>`; }
+
+    function renderTask(d) {
+        const rows = d.requirements.map((r, i) => `<tr class="task-req">
+            <td><select class="tr-field">${Object.entries(ADV_PROPS).map(([k, v]) => `<option value="${k}" ${k === r.field ? 'selected' : ''}>${escHtml(v)}</option>`).join('')}</select></td>
+            <td><select class="tr-op"><option value="<=" ${r.op === '<=' ? 'selected' : ''}>не более</option><option value=">=" ${r.op === '>=' ? 'selected' : ''}>не менее</option></select></td>
+            <td><input type="number" step="any" class="tr-value" value="${r.value ?? ''}" style="width:110px;"> <small>${escHtml(r.unit || '')}</small></td>
+            <td>${badge(r.status)} <small>${escHtml(r.message || '')}</small></td></tr>`).join('');
+        const noReq = d.requirements.length ? '' : '<p><span class="badge badge-danger">Требований нет</span> В тексте не найдено требований вида «пористость не более 5 %» или «твёрдость не ниже 600 HV». Допишите их в задание и разберите снова. Вопросы по готовому результату («что будет, если увеличить ток на 10?») задаются в блоке «Вопрос советнику» под результатом подбора.</p>';
+        let html = '<p style="font-size:0.8125rem; color:var(--text-muted);">' + (d.source === 'llm' ? 'Задание разобрано GigaChat, результат проверен по справочникам и моделям.' : 'Задание разобрано по правилам (GigaChat не дал разбор). Проверьте таблицу.') + '</p>';
+        html += `<div class="table-wrapper"><table class="data-table"><thead><tr><th>Поле</th><th>Значение</th><th></th></tr></thead><tbody>
+            <tr><td>Метод напыления</td><td><select id="taskMethod">${optionList(d.method.options, d.method.value)}</select></td><td>${badge(d.method.status)} <small>${escHtml(d.method.message || '')}</small></td></tr>
+            <tr><td>Материал покрытия</td><td><select id="taskMaterial">${optionList(d.material.options, d.material.value)}</select></td><td>${badge(d.material.status)} <small>${escHtml(d.material.message || '')}</small></td></tr>
+            </tbody></table></div>
+            <h4 style="margin:14px 0 6px;">Требования</h4>
+            <div class="table-wrapper"><table class="data-table"><thead><tr><th>Свойство</th><th>Условие</th><th>Значение</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`;
+        html += noReq;
+        if (d.group_message) html += `<p><span class="badge badge-danger">Нет моделей</span> ${escHtml(d.group_message)}</p>`;
+        html += `<label style="display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:0.875rem;"><input type="checkbox" id="taskRisky" style="margin-top:3px;" ${advAllRisky(d) ? 'checked' : ''}>
+            <span>Использовать и ненадёжные модели (результат ориентировочный)</span></label>
+            <div style="margin-top:12px;"><button class="btn-primary" onclick="confirmTask()">Подтвердить и подобрать</button>
+            <small style="margin-left:8px; color:var(--text-muted);">Можно исправить любое поле выше до подтверждения</small></div>`;
+        document.getElementById('taskResult').innerHTML = html;
+    }
+
+    function advAllRisky(d) {
+        const g = advGroups.find(x => x.method === d.method.value && x.material === d.material.value);
+        if (!g) return false;
+        // нужны ненадёжные модели, если хотя бы по одному из требований модель с высоким риском
+        return d.requirements.some(r => (g.properties.find(p => p.field === r.field) || {}).reliability === 'высокий риск');
+    }
+
+    // Переносит подтверждённое задание в форму подбора ниже, чтобы было видно, что именно считается
+    function fillAdviseForm(payload) {
+        const idx = advGroups.findIndex(g => g.method === payload.method && g.material === payload.material);
+        if (idx >= 0) {
+            document.getElementById('advGroup').value = String(idx);
+            showGroupInfo();
+        }
+        document.getElementById('advReqs').innerHTML = '';
+        payload.requirements.forEach(r => {
+            addRequirement();
+            const row = [...document.querySelectorAll('.adv-req')].pop();
+            row.querySelector('.req-field').value = r.field;
+            row.querySelector('.req-op').value = r.op;
+            row.querySelector('.req-value').value = r.value;
+        });
+        document.getElementById('advRisky').checked = !!payload.allow_risky;
+    }
+
+    function confirmTask() {
+        const method = document.getElementById('taskMethod').value;
+        const material = document.getElementById('taskMaterial').value;
+        const reqs = [...document.querySelectorAll('.task-req')].map(r => ({
+            field: r.querySelector('.tr-field').value, op: r.querySelector('.tr-op').value, value: r.querySelector('.tr-value').value }));
+        if (!method || !material) { alert('Выберите метод и материал'); return; }
+        if (!reqs.length || reqs.some(r => r.value === '')) { alert('Заполните значения всех требований'); return; }
+        const payload = { method, material, requirements: reqs, allow_risky: document.getElementById('taskRisky').checked };
+        fillAdviseForm(payload);
+        document.getElementById('advCard').scrollIntoView({ behavior: 'smooth' });
+        runAdvise(payload);
+    }
+
+    loadGroups();
+
+    // ---------- Режим расчёта ----------
+    function withMode(url) { return url + (url.includes('?') ? '&' : '?') + 'mode=' + regimeMode; }
+    function changeMode() {
+        regimeMode = document.getElementById('regimeMode').value;
+        const oldCard = document.getElementById('resultCard');
+        if (oldCard) oldCard.style.display = 'none';
+        document.getElementById('advResultCard').style.display = 'none';
+        document.getElementById('advReqs').innerHTML = '';
+        loadModels();
+        loadGroups();
+    }
+
+    async function loadReviewCount() {
+        try {
+            const d = await (await fetch('/assistant/regimes/review/count')).json();
+            if (d.count) document.getElementById('reviewCount').textContent = '(на проверке: ' + d.count + ')';
+        } catch (e) {}
+    }
+
+    loadModels();
+    loadReviewCount();
+</script>
+{% endblock %}

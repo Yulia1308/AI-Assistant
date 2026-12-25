@@ -1,0 +1,585 @@
+Accepted Manuscript
+Title: Hot Corrosion Behavior of YSZ, Gd 2Zr2O7and
+YSZ/Gd 2Zr2O7Thermal Barrier Coatings Exposed to Molten
+Sulfate and Vanadate Salt
+Authors: Yasin Ozgurluk, Kadir Mert Doleker, Abdullah Cahit
+Karaoglanli
+PII: S0169-4332(17)32695-8
+DOI: http://dx.doi.org/10.1016/j.apsusc.2017.09.047
+Reference: APSUSC 37126
+To appear in: APSUSC
+Received date: 11-5-2017
+Revised date: 2-8-2017
+Accepted date: 7-9-2017
+Please cite this article as: Yasin Ozgurluk, Kadir Mert Doleker, Abdullah Cahit
+Karaoglanli, Hot Corrosion Behavior of YSZ, Gd2Zr2O7 and YSZ/Gd2Zr2O7 Thermal
+Barrier Coatings Exposed to Molten Sulfate and Vanadate Salt, Applied Surface
+Sciencehttp://dx.doi.org/10.1016/j.apsusc.2017.09.047
+This is a PDF ﬁle of an unedited manuscript that has been accepted for publication.
+As a service to our customers we are providing this early version of the manuscript.
+The manuscript will undergo copyediting, typesetting, and review of the resulting proof
+before it is published in its ﬁnal form. Please note that during the production process
+errors may be discovered which could affect the content, and all legal disclaimers that
+apply to the journal pertain.
+
+Hot Corrosion Behavior of YSZ, Gd 2Zr2O7 and YSZ/Gd 2Zr2O7 Thermal Barrier 
+Coatings Exposed to Molten Sulfate and Vanadate Salt 
+ 
+Yasin Ozgurluk1*, Kadir Mert Doleker1, Abdullah Cahit Karaoglanli1 
+ 
+1 Department of Metallurgical and Materials Engineering, Faculty of Eng ineering, Bartin, Turkey 
+e-mail: ozgurlukyasin@gmail.com 
+ 
+ 
+Highlights 
+ 
+ TBCs of CoNiCrAlY, YSZ, Gd 2Zr2O7 and YSZ/ Gd2Zr2O7 coatings were deposited on 
+the surface of Inconel 718 superalloy.  
+ 
+ CGDS and EB-PVD techniques were used for deposition of the TBCs. 
+ 
+ Hot corrosion behavior of TBCs produced by EB-PVD techniques were reported. 
+ 
+ YSZ/Gd 2Zr2O7 TBC double layer coating system showed better performance than 
+YSZ and Gd2Zr2O7 coatings TBCs. 
+ 
+ 
+Abstract 
+ 
+Thermal barrier coatings (TBCs) are mostly used in critical components of aircraft gas 
+turbine engines. Hot corrosion is among the main deteriorating factors in TBCs which results 
+from the effect of molten salt on the coating –gas interface. This type of corrosion is observed 
+as a result of contamination accumulated during combustion processes. Fuels used in aviation 
+industry generally contain impurities such as vanadium oxide (V 2O5) and sodium sulfate 
+(Na 2SO 4). These impurities damage turbines’ inlet at elevated temperatures because of 
+chemical reaction. Yttria stabilized zirconia (YSZ) is a conventional top coating material for 
+TBCs while Gd 2Zr2O7 is a new promising top coating material for TBCs. In this study, 
+CoNiCrAlY metallic bond coat was deposited on Inconel 718 nickel based superalloy 
+
+substrate material with a thickness about 100 μm using cold gas dynamic s pray (CGDS) 
+method. Production of TBCs were done with deposition of YSZ, Gd 2Zr2O7, YSZ/Gd 2Zr2O7 
+ceramic top coating materials using EB- PVD method, having a total thickness of 300 μm. Hot 
+corrosion behavior of YSZ, Gd 2Zr2O7, YSZ/Gd 2Zr2O7 TBC systems were exposed to 45 wt.% 
+Na2SO 4 and 55 wt.% V 2O5 molten salt mixtures at 1000 ᵒC temperature. TBC samples were 
+investigated and compared using scanning electron microscope (SEM), energy dispersive 
+spectroscopy (EDS) analysis and X-ray diffractometer (XRD). The hot corrosion failure 
+mechanisms of YSZ, Gd 2Zr2O7 and YSZ/Gd 2Zr2O7 TBCs in the molten salts were evaluated. 
+ 
+ 
+Keywords: Thermal Barrier Coatings (TBCs); Hot Corrosion; YSZ; Gd2Zr2O7;  
+YSZ/ Gd2Zr2O7; Molten Salt. 
+ 
+1. Introduction  
+Thermal barrier coatings (TBCs) are widely used in components that are exposed to 
+high temperatures in gas turbines of engines operating at very high temperatures [1-3]. The 
+main purpose of a TBC system is to provide thermal insulation of gas turbine engine parts and 
+to protect these components from harmful effects of oxidation, hot corrosion, wear and fly ash 
+[4, 5]. In general, a typical TBC system consists of a ceramic top coat stabilized with rare 
+earth elements in order to provide thermal insulation, a metallic bond coat used to minimize 
+the thermal expansion mismatch and to increase the adhesion of the ceramic top coat, and a 
+high temperature resistant nickel based superalloy substrate material [6, 7]. The most common 
+use of nickel-based alloys is the Inconel 718 superalloy substrate material, which has good 
+resistance to oxidation and corrosion [8-10].  
+MCrAlY-type coatings as metallic bond coating materials  is used to protect superalloy 
+base materials in the hot parts of land and aviation gas turbines from oxidation and hot 
+corrosion.The element, also referred to as “M” in the coating is generally nickel or cobalt  [11-
+13]. Chromium and Aluminum are added to the coating content to increase resistance against 
+oxidation and hot corrosion. The Yttrium (Y) element added in low amounts is also added to 
+increase adhesion strength to the substrate surface of the oxide layer in the coating [1-4, 14-
+16]. MCrAlY-type coatings are generally produced using thermal spray coating methods such 
+as Atmospheric Plasma Spray (APS), Super Sonic Atmospheric Plasma Spray, Detonation 
+gun (D-gun), High Velocity Oxy Fuel (HVOF) and Cold Gas Dynamic Spray (CGDS). 
+Among these thermal spray methods used, CGDS method is called as cold spray method 
+
+because it is performed at lower temperatures than other methods  In this method, the coating 
+is carried out by deposition of coating material onto the substrate surface at high speeds [14, 
+17]. The main principle of the system is to ensure that material to be coated with severe 
+plastic deformation adheres onto the substrate surface. The low temperature during the 
+coating process ensures that the oxide and porosity ratio is minimized in the microstructure of 
+the resulting coating [14, 17-19]. Porosity measurements of the CGDS coating vary between 
+1-1.5%. Atmospheric plasma spraying (APS) and electron beam vapor deposition (EB-PVD) 
+methods are used for the production of ceramic top coating materials [1, 17, 19]. The APS 
+method is a cheap and conventional method. APS method is widely used because it is 
+economically preferred in TBCs production. Since the coating process in APS method was 
+carried out at high temperature in open atmosphere, a highly porous coating microstructure 
+with low density was obtained [2, 14].  In addition, the material to be coated in this method is 
+deposited on the surface in a laminar form. In EB-PVD method, which has been widely 
+preferred as a novel method for deposition of TBCs, the substrate material is produced in 
+ingot form and the coating process is applied via physical vapor deposition under vacuum 
+conditions, thus resulting in a less porous coating microstructure with higher density [6, 17].  
+Moreover, in this method the coating process is deposited as a columnar and frequent coating 
+structure as opposed to the laminar structure of the APS method.  
+The low porosity between the columns allows providing a more durable coating 
+against failure mechanisms caused by molten salts such as hot corrosion and CMAS effect in 
+the TBC system [6, 8, 20, 21]. As the most important failure mechanism, hot corrosion occurs 
+as a result of reaction of air and fuel impurities such as Na 2SO 4 and V 2O5 with the top coating 
+layer at high temperatures resulting in failures in the coating structure [21-23]. As a means to 
+minimize the effects of hot corrosion, alternative TBC production methods have been applied 
+in addition to the use of rare earth elements as top coating materials. The most commonly 
+used ceramic coating material against this damage mechanism is Zr 2O (YSZ) stabilized with 
+Yttria due to its low thermal conductivity and good phase stability [4, 5, 7, 22]. In recent 
+years, zirconates stabilized with rare earths as top coating materials in TBC systems have 
+begun to be preferred due to the phase transformation temperatures, higher melting points and 
+lower thermal conductivity than YSZ. The general formula for rare earth zirconates is 
+A2B2O7. These zirconates which are A plus 3 charged cation, B plus 4 charged cations are 
+described [4, 7, 24]. The thermal correlation will decrease due to the fact that partial or 
+complete replacement of the anions in the ionic crystal by other elements will increase the 
+phonon distribution [1, 25]. Therefore, rare earth zirconate ceramics having a pyrochlore 
+
+structure or fluorite type structure such as La 2Zr2O7, Nd 2Zr2O7, Gd 2Zr2O7 and Sm 2Zr2O7 are 
+preferred as alternative and new generation ceramic top coating materials for TBCs [7, 25, 
+26]. 
+In this research, YSZ as a conventional ceramic top coating material, Gd 2Zr2O7 and 
+YSZ/ Gd2Zr2O7 as new generation coating materials with rare earth zirconate content, were 
+deposited as ceramic top coatings with EB-PVD method onto the CoNiCrAlY bond coat    
+which was previously deposited onto Inconel 718 super alloy substrate with CGDS method, 
+and the produced coatings were subjected to corrosion tests at 1000°C for a comparative 
+analysis of coating performances.  
+ 
+2. Experimental  
+2.1. Substrate material and preparation of bond and top coatings  
+  
+Inconel 718 nickel based superalloy disc shaped samples with a diameter of 25.4 mm 
+and thicknesses of 5 mm, were used as substrate. CoNiCrAlY (Co - 32Ni - 21Cr - 8Al - 0.5Y 
+(wt.%))  metal powders (−38 + 5.5 μm particle size, Sulzer Metco, Amdry 9951, 5 -37 µm) 
+were sprayed producing metallic bond coating by using CGDS technique approximately 100 
+µm thickness on superalloy substrate material. After producing bond coating, deposition of 
+ceramic top coatings were accomplished with a thickness about 200 µm using YSZ (ZrO 2–
+8wt.%Y 2O3), Gd 2Zr2O7 (Gd 2O3–30 vol.% ZrO 2) and YSZ/Gd 2Zr2O7  double ceramic based 
+powders by EB-PVD technique. In this technique, YSZ (ZrO 2–8wt.%Y 2O3), Gd 2Zr2O7 
+(Gd 2O3–30 vol.% ZrO 2) and YSZ/Gd 2Zr2O7  ceramic ingot materials were utilized in the 
+range of 40-50 mm height. Before coating process, samples was heated with electron beam 
+900  20°С temperatures. Rotating speed of the samples was fixed at 25 rpm by fixture. 
+Deposition of ceramic protective coating was carried out on 800 20°С temperatures. The 
+spray parameters of the bond coats and the deposition parameters of the YSZ, Gd 2Zr2O7 and 
+YSZ/Gd 2Zr2O7 top coats, produced by EB-PVD (UE-202, Kiev, Ukraine) technique, are given 
+in Table 1. 
+ 
+2.2. Hot corrosion tests  
+ 
+TBC samples with different top coatings were exposed to hot corrosion test. The 
+mixture of (45 wt. %) Na 2SO 4+ (55 wt. %) V 2O5 deposit was spread onto the surfaces of the 
+TBC specimens with a salt content of 10 mg/cm2, keeping 1,5 mm from the edge to avoid the 
+
+edge effect. The samples were then put in an electric furnace with an air atmosphere under a 
+maximum temperature of 1000°C for 5 hours. After each 5 hours of testing at 1000°C, the 
+samples were allowed to cool down inside the furnace, and then the coatings were inspected 
+using scanning electron microscopy (SEM, Tescan, MAIA3 XMU, Czech Republic). The 
+samples were then recoated with the (45 wt. %) Na 2SO 4 + (55 wt. %) V 2O5 salt mixture and 
+the heating profile was repeated for each sample. Since each sample had different resistance 
+to hot corrosion, each sample was subjected to different number of hot corrosion tests.  Test 
+cycles were repeated on each sample until a 45% deterioration was observed on the sample 
+surfaces. The morphology and microstructure of the as-sprayed coatings and the coatings after 
+the hot corrosion tests were examined using field emission scanning electron microscopy 
+(SEM, Tescan, MAIA3 XMU, Czech Republic) equipped with energy dispersive 
+spectroscopy (EDS; Oxford Xmax 50, Britain). The phases of the TBCs were analyzed using 
+an X-ray diffraction (Rigaku Dmax 2200 PC, Cu Ka radiation, Rigaku, Japan). 
+ 
+3. Results and discussion 
+ 
+3.1. Microstructural properties of as sprayed TBCs 
+ 
+Figure 1 shows the as-sprayed interface images of YSZ (Fig. 1a), Gd2Zr2O7 (Fig. 1b) 
+and YSZ/ Gd2Zr2O7 (Fig. 1c) coating systems in which bond coatings were deposited with 
+CGDS and top coatings were deposited with EB-PVD methods.  CoNiCrAlY-based metallic 
+bond coatings produced by the CGDS method have a uniform and dense microstructure with 
+low porosity and oxide content. Previous studies in the literature have also indicated that 
+coatings produced using the CGDS technique with CoNiCrAlY have similar structur al 
+properties [17, 19]. The microstructures with columnar and low porosity of the YSZ, 
+Gd2Zr2O7, and YSZ/ Gd2Zr2O7 TBCs produced using the EB-PVD technique are shown in Fig. 
+1a-c.  
+Parameters such as spin speed, room pressure, substrate temperature, or condensation 
+affect the porosity of the top coat during storage of the EB-PVD in TBC systems with 
+excellent thermal insulation properties. No pores or gaps were observed except for the gap 
+between the columns in the top coat [6, 17, 19]. 
+Figure 2 shows as-sprayed top surface images of the TBCs produced using the EB-
+PVD technique. It is seen that there is no deterioration or spallation on the coating surface 
+except for some regional gaps between the columns. The columnar, dense and crack-free 
+structure of EB-PVD-deposited TBC system prevents the penetration of molten salts into the 
+
+structure and reduces the effect of damage mechanism in hot corrosion damage [6, 17]. The 
+elemental mapping analyzes of the YSZ, Gd2Zr2O7 and YSZ/ Gd2Zr2O7 TBC systems 
+produced by the EB-PVD method are given in detail in Figures 3, 4 and 5, respectively. In 
+elemental mapping analysis, as well as the columnar microstructure of the TBCs, the regions 
+in which the elements in the coating content are located and the compounds formed by the 
+these elements are shown through colored maps. The matrix content of the CoNiCrAlY-
+containing bond coating produced by the CGDS method and the regions in which the β-NiAl 
+phase structure takes place are seen in the elemental mapping analysis. 
+ 
+ 
+ 
+ 
+3.2. Hot corrosion effect on TBC samples 
+ 
+Figure 6 shows the interface images of YSZ, Gd2Zr2O7 and YSZ/ Gd2Zr2O7 coatings 
+subjected to hot corrosion test as a result of 5'h cycles using 45% Na2SO 4 + 55% V 2O5 salt 
+mixtures at 1000 ᵒC. Figure 6a shows the YSZ top coating, figure 6b shows the Gd2Zr2O7 top 
+coating and figure 6c shows the YSZ/ Gd2Zr2O7 top coating. Each of the obtained interface 
+images has different resistance to hot corrosion damage. In total, the hot corrosion test cycles 
+were terminated after  the damage occurr ed at about 45% as a result of  YSZ sample 25h, 
+Gd2Zr2O7 15h and YSZ/ Gd2Zr2O7 30h tests and  interface SEM images were taken. 
+In hot corrosion behavior and damage mechanism, molten Na2SO 4 + V 2O5 salt 
+mixtures first penetrate through micro-cracks, pores and porositi es at 1000 ° C. The molten 
+hot corrosion salts react with stabilized zirconium stabilizers in the tetragonal phase. After the 
+stabilizers are fully depleted, the zirconium transforms into monoclinic phase. Therefore, 
+volumetric expansion occurs in the coating. Furthermore, crystal structures such as YVO 4 and 
+GdVO 4 with long rod-like structure cause additional stresses on the coating surface [1, 4, 25, 
+27-30].  
+Figure 6a shows that after a total of 25h of hot corrosion at 5h cycles at 1000 °C, 
+serious deterioration and spillage of the YSZ coating begins. It is observed that the thickness 
+of YSZ coating is decreased due to the damage caused by Na 2SO 4 + V 2O5, and the YSZ top 
+coat and bond coat interface appear to be severely damaged during coating. In some regions, 
+cracks divide the YSZ layer into several sub-layers. This also indicates that the YSZ coating 
+has begun to deteriorate. Some cracks appear to be deep enough to reach the top coat interface 
+
+with bond coating in EB-PVD coated YSZ. This is the most important factor that will affect 
+the adhesion of the ceramic top coat. Compared to Figures 1a and 6a, it is evident that the 
+YSZ coating exhibits a noticeable reduction in thickness prior to the hot corrosion test and in 
+the thickness after the hot corrosion test. Penetration of the molten salt into the YSZ coating 
+causes the formation of YVO 4 crystals throughout the affected thickness of the coating. The 
+formation of YVO 4 crystals allows the removal of Y 2O3 from ZrO 2, which is stabilized in the 
+tetragonal phase, and provides a monoclinic phase transition from the stable ZrO 2 tetragonal 
+phase. Therefore, in this phase conversion, the volume expansion in the layer will occur and 
+this volume expansion will damage the coating [1, 2, 5, 16, 25, 26, 28, 31-33].  
+ 
+The interface cross-sectional image obtained after the hot corrosion test of the 
+Gd2Zr2O7 TBC sample is given in Fig. 6b. The interfacial cross-sectional image was formed 
+after a total of 15 hours of hot corrosion occurred at 5h cycles at 1000 ° C. Compared with the 
+conventional YSZ coating, the top coating with Gd2Zr2O7 content which started to undergo 
+delamination before, also showed GdVO 4 crystals as well as monoclinic zirconia as hot 
+corrosion products. It is evident in the comparison of interfacial SEM images before (Fig. 1b) 
+and after (Fig. 6b) the hot corrosion tests that, there is a significant reduction in the coating 
+thickness as in the YSZ sample. 
+As opposed to these results, in the previous studies deteriorations and spillage on TBC 
+systems with Gd2Zr2O7 content were observed after longer periods than conventional YSZ 
+coatings [9, 10, 25]. This is attributable to the fact that V 2O5 and NaVO 3, which are molten 
+salts at high temperatures in the hot corrosion test, react more easily with Gd2Zr2O7 than YSZ. 
+The cross-sectional interface SEM image of the top coating with YSZ/ Gd2Zr2O7 
+content, which is widely used in new generation TBC systems in recent years and also 
+referred to as double layer coating, is given in Fig. 6c. The degradations in this TBC system 
+began to occur after a total of 30 hours of hot corrosion with 5h cycles at 1000 ° C. The hot 
+corrosion products of this coating are GdVO 4 and YVO 4 as well as monoclinic zirconia. 
+Compared to Fig. 1c and Fig. 6c, the effect of hot corrosion on the double coating is observed. 
+The reason why the double coating is more durable than other coating samples is that 
+the Gd2Zr2O7 based ceramic coating on the top surface reacts with hot corrosion molten salts 
+such as V2O5 and NaVO 3 and forms the crystal structure of GdVO 4. The vanadium in the 
+molten salts is consumed by the formation of the GdVO 4 crystal structure. As a result of 
+continuing hot corrosion cycles, the addition of V 2O5 and Na2SO 4 salt mixtures to the coating 
+surface continuously creates new vanadium and NaVO 3 sources, so hot corrosion treatments 
+
+ensure that Gd2Zr2O7 in the top coating is depleted. Then, the molten hot corrosion salts 
+reaching the second top coat of the structure reacted with yttrium and caused the formation of 
+YVO 4 crystals. 
+In the literature, the reactions occurring during the hot corrosion tests in the ceramic 
+based thermal barrier coatings containing Gd2Zr2O7 and YSZ are different from the YSZ. In 
+such coatings vanadium reacts with all of the Gd2Zr2O7 coating. As a result of these reactions, 
+the GdVO 4 crystal structure is formed and the damage mechanism of hot corrosion is delayed 
+[9, 10, 25, 34].  
+Some regions of the YSZ/ Gd2Zr2O7 coated coatings are still undisturbed when 
+compared to other single layer coatings, and the Gd2Zr2O7 phase appears to dominate the non-
+destructive regions. The size and quantity of GdVO 4 crystals are smaller and have a dendritic 
+shape. On the YSZ sample, large quantities of YVO 4 crystals are observed after the hot 
+corrosion test. 
+ At the high temperatures, V 2O5 and Na 2SO 4 salt mixture reacts and yields NaVO 3 [1, 
+2, 4, 10, 20, 25, 26]. 
+ 
+V2O5 + Na 2SO 4 2(NaVO 3) + SO 3                                               (1) 
+ 
+Then, NaVO 3, having a melting point of 610 ° C, reacts with yttrium in YSZ to form YVO 4. 
+ 
+ZrO 2 (Y2O3) + 2(NaVO 3)  ZrO 2 + 2(YVO 4) + Na2O                       (2) 
+ 
+Furthermore, Na2O directly react with V 2O5 to yield NaVO 3. 
+ 
+Na2O (base) +V 2O5 (acid)                                 2NaVO 3 (salt)                                          (3) 
+ 
+Vanadium and yttrium easily react to form yttrium vanadate at a temperature above 
+800ᵒC and cause monoclinic ZrO 2 formation. The molten NaVO 3 also enhances atomic 
+mobility and causes the depletion of yttria and the formation of YVO 4 crystals from YSZ [1-
+3, 22, 25, 28, 29].  
+ A series of reactions occur when Gd2Zr2O7 and YSZ/ Gd2Zr2O7 coatings are exposed to 
+a mixture of Na 2SO 4 + V 2O5 molten salt at 1000 ᵒC. In addition to the first reaction of Na2SO 4 
+and V 2O5, yielding NaVO 3; other possible reactions are listed below: [25, 34]  
+ 
+
+Gd2Zr2O7 + 2NaVO 3 2GdVO 4(s) +2ZrO 2 (monoclinic) + Na2O          (4) 
+ 
+Gd2O3 + 2NaVO 3                                       2GdVO 4(s) + Na2O(s)                                  (5)   
+ 
+           There was no evidence that there was a direct reaction between Na2SO 4 and YSZ and 
+Gd2Zr2O7. For this reason, it is believed that the interaction between these compounds is at 
+higher temperatures than the experimental temperature, based on the studies reported by other 
+researchers. Also at high temperatures V 2O5 react with Gd2Zr2O7; yielding GdVO 4, 
+monoclinic ZrO 2 or ZrV 2O7 [25, 34].  
+ 
+3V2O5  + Gd2Zr2O7                                     2ZrV 2O7  + 2GdVO 4                                   (6)           
+V2O5    + Gd2Zr2O7                                     2GdVO 4 + 2ZrO 2 (monoclinic)                                (7) 
+ 
+After every 5h cycle of hot corrosion tests, images taken from the top surface provide 
+a great deal of information about the behavior of the test period and the change of 
+microstructures. In Figure 7, SEM images taken from the top surface are given after each 5h 
+cycle of the YSZ sample. At high magnification images, YVO 4 crystals having a long rod-like 
+and volumetric dense structure are found after the first 5h cycle. Equations 1, 2 and 3 are 
+dominant in the YSZ sample. Significant changes were observed in YVO 4 crystals after each 
+hot corrosion cycle. The long, rod like and dendritic crystals began to turn into a plate-shape 
+by reducing the volumetric density and shortening the progressive hot corrosion cycle. This 
+change, which is dominated by nucleation and growth mechanism, continues until the 
+consumption of Y 2O3, which is a stabilizer in the structure. After the depletion of Y 2O3, the 
+zirconia, which is stable in the tetragonal state, passes through the monoclinic phase and 
+increases the volume in the coating. In elemental mapping analysis performed before the hot 
+corrosion test and shown in Fig. 3, Y 2O3 was found to be present in the YSZ. The elemental 
+mapping analysis after the hot corrosion test and given in Fig. 10 shows that Y 2O3 is 
+transformed into YVO 4. In addition, the EDS analysis results in figure 13 show that the 
+content of formed the long rod-like structures is YVO 4 crystals. The phases in the XRD 
+analyzes performed before and after hot corrosion describe the cause of the damage to the 
+TBC system produced with the YSZ containing ceramic topcoat. In XRD analyzes, 
+monoclinic zirconia and YVO 4 peaks were reported to be formed after testing of zirconium, 
+which is completely stabilized in the tetragonal phase prior to hot corrosion tests. 
+
+Figure 8 shows S EM surface images at 5000x magnification obtained after hot 
+corrosion of the Gd2Zr2O7 TBC system. The GdVO 4 crystal as the hot corrosion product, has 
+been found after the first 5h hot corrosion cycle of the Gd2Zr2O7 TBC sample, which c an 
+withstand a total of 15h of hot corrosion in 5h cycles. The GdVO 4 structure, which is in the 
+nucleation phase in some regions of the coating surface and the long crystal structures in some 
+regions, is spread over the entire surface during the progressive hot corrosion proce ss. During 
+the ongoing hot corrosion tests, long rod-like structures of GdVO 4 crystals spread over the 
+entire surface are transformed into plate-like structures. According to the reactions in 
+equations 4, 5, 6 and 7, it can be said that Gd2Zr2O7 is formed by the effect of molten hot 
+corrosion salts [25, 34-36]. Figure 14 shows the elemental mapping analysis result obtained 
+after hot corrosion of this sample. The effect of hot corrosion on the Gd2Zr2O7 TBC sample is 
+apparent when comparing the elemental mapping analyzes obtained before the hot corrosion 
+as shown in Fig. 4 and after the hot corrosion as shown in Fig. 14. In addition to this analysis, 
+it is understood that these structures, which were formed when the point EDS analysis was 
+applied on the structures forming after hot corrosion, are GdVO 4. The results of EDS and 
+elemental mapping are consistent with previous studies [34-36]. Figure 17, which supports the 
+results of these analyzes, shows the XRD analysis performed before and after hot corrosion. 
+In the case of a coating consisting entirely of Gd2Zr2O7 phase prior to hot corrosion, different 
+peaks were found outside this phase structure after hot corrosion. These peaks formed after 
+hot corrosion are GdVO 4 peaks. It was understood that the reason for the deterioration of this 
+coating was the phase transformations that occurred in the structure [25, 34-37].  
+The structures formed in each 5h cycle in the double-coated TBC system obtained 
+from the top surface SEM images at 5000x magnification after 30h of hot corrosion test are 
+shown in detail in Fig. 9. Since the coating system composed of two different coatings as 
+Gd2Zr2O7 top coating and YSZ bottom coating, formation of different structures were 
+observed after hot corrosion cycles.  First, molten hot corrosion salts interact with Gd2Zr2O7, 
+and GdVO 4 begins to form crystal structures that are thin, long and dendritic. The progress of 
+hot corrosion process has led to a change in the structure of the coating. Thin, long and 
+dendritic structures are transformed into rod-shaped, thick structures. The V 2O5 and NaVO 3 
+structures in the molten salt react with Gd2Zr2O7 as in Equations 4, 5, 6 and 7, and cause 
+GdVO 4 and monoclinic zirconia formation. The formation of GdVO 4 delays the formation of 
+YVO 4 crystals, thus delaying the conversion of tetragonal zirconia in YSZ to monoclinic 
+zirconia. Even fine grained Gd2Zr2O7 particles in the structure prevent the molten salts from 
+reacting with YSZ, thus increasing the resistance to hot corrosion [25, 34, 37]. Figures 5 and 
+
+12 show a map showing the elemental distribution in the structure before and after the test of 
+this sample. When comparing these two shapes, it is seen that both YSZ and Gd2Zr2O7 are 
+applied as top coat in the coating before the test. After 30h hot corrosion test, Gd2Zr2O7 is not 
+found in the structure. However, in the EDS analysis carried out from the upper surface after 
+the test in Fig. 15, there are structures showing the compounds formed by gadolinium, 
+zirconium, yttrium and oxygen elements. In the XRD analys es obtained after the test, it is 
+seen that some parts of the coating are damaged because of the phases such as GdVO 4 and 
+monoclinic zirconia produced by these elements.  It is also understood that Gd2Zr2O7 in the top 
+coating is consumed with molten salts and transferred to the bottom YSZ, while in some 
+regions it continues to consume Gd2Zr2O7. 
+In the investigations of Gd2Zr2O7-based coatings, Gd2Zr2O7 as a single phase on the 
+top surface is usually observed before XRD and elemental analysis, and after the test, 
+Gd2Zr2O7 transformed into GdVO 4 and monoclinic zirconia with high temperature effect of 
+molten vanadium and other salts proves the accuracy of the results in this work [8, 25, 34, 36, 
+37].  
+ 
+4. Conclusion  
+In the experimental study, CoNiCrAlY bond coating was deposited on Inconel 718 
+superalloy substrate material using CGDS method. Ceramic top coatings with YSZ, 
+Gd2Zr2O7, and YSZ/ Gd2Zr2O7 content were respectively deposited by EB-PVD method on the 
+produced bond coating. These samples were subjected to hot corrosion tests by spreading 
+mixtures of 55% V 2O5 and 45% Na2SO 4 salt at 5h intervals at 1000 °C. The results of the 
+XRD, EDS and mapping analyzes performed after the tests are listed below: 
+ 10 mg/ cm2 salt mix corrosive agent powders were spread on to coating surfaces for hot 
+corrosion tests are quite sufficient to deterioration at high temperatures. 
+ Higher percentages of V 2O5 in the V 2O5 + Na2SO 4 hot corrosion salts spread on the 
+coatings,  caused the coatings to be damaged more quickly. 
+ As a result of the performed tests, double coatings of YSZ/ Gd2Zr2O7 proved to be 
+more resistant to hot corrosion than other single coatings. 
+ After the hot corrosion tests, monoclinic zirconia and YVO 4 long rod-shaped crystal 
+structures are formed  in YSZ coating, the monoclinic zirconia and GdVO 4 crystal 
+structure are formed  in coatings with Gd2Zr2O7 and YSZ/ Gd2Zr2O7 as a hot corrosion 
+product. 
+
+ EDS, XRD and mapping analysis results indicated that the structure of the tetragonal 
+zirconia after the tests changed to monoclinic zirconia and damaged the coatings. 
+ Hot corrosion molten salts severely damaged the column morphology of the EB-PVD 
+method, reducing the thermal insulation properties and strain tolerance of TBCs. 
+ 
+Gd2Zr2O7 coatings, a good alternative topcoat material for TBCs, have relatively low 
+fracture toughness compared to YSZ, causing extensional stresses and early cracking in hot 
+corrosion damage that occurs at high temperatures. On the other hand, low thermal 
+conductivity and high thermal expansion coefficient of Gd2Zr2O7 based coating materials 
+necessitate greater stability at high temperatures. In this context, the future studies should be 
+carried out on the application of improved Gd2Zr2O7 based coatings in double coatings. 
+ 
+Acknowledgments 
+This investigation was ﬁnancially supported by The Scientific and Technological Research 
+Council of Turkey (TUBITAK, 113R049). 
+ 
+References 
+[1] A. Afrasiabi, M. Saremi, A. Kobayashi, A comparative study on hot corrosion resistance 
+of three types of thermal barrier coatings: YSZ, YSZ+Al 2O3 and YSZ/Al 2O3, Materials 
+Science and Engineering: A, 478 (2008) 264-269. 
+[2] R. Ahmadi-Pidani, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Evaluation of hot 
+corrosion behavior of plasma sprayed ceria and yttria stabilized zirconia thermal barrier 
+coatings in the presence of Na 2SO 4+V 2O5 molten salt, Ceramics International, 38 (2012) 
+6613-6620. 
+[3] A. Ajay, V.S. Raja, G. Sivakumar, S.V. Joshi, Hot corrosion behavior of solution 
+precursor and atmospheric plasma sprayed thermal barrier coatings, Corrosion Science, 98 
+(2015) 271-279. 
+[4] D.R. Clarke, C.G. Levi, Materials design for The next generation thermal barrier coatings, 
+Annual Review of Materials Research, 33 (2003) 383-417. 
+[5] N. Eliaz, G. Shemesh, R.M. Latanision, Hot corrosion in gas turbine components, 
+Engineering Failure Analysis, 9 (2002) 31-43. 
+[6] L. Zhou, S. Mukherjee, K. Huang, Y.W. Park, Y. Sohn, Failure characteristics and 
+mechanisms of EB-PVD TBCs with Pt- modified NiAl bond coats, Materials Science and 
+Engineering: A, 637 (2015) 98-106. 
+[7] X. Zhou, B. Zou, L. He, Z. Xu, J. Xu, R. Mu, X. Cao, Hot corrosion behaviour of 
+La2(Zr 0.7Ce0.3)2O7 thermal barrier coating ceramics exposed to molten calcium magnesium 
+aluminosilicate at different temperatures, Corrosion Science, 100 (2015) 566-578. 
+[8] M.G. Gok, G. Goller, Microstructural characterization of GZ/CYSZ thermal barrier 
+coatings after thermal shock and CMAS+hot corrosion test, Journal of the European Ceramic 
+Society, 37 (2017) 2501-2508. 
+
+[9] L. Guo, M. Li, S. He, C. Zhang, Q. Wang, F. Ye, Preparation and hot corrosion behavior 
+of plasma sprayed nanostructured Gd2Zr2O7-LaPO4 thermal barrier coatings, Journal of 
+Alloys and Compounds, 698 (2017) 13-19. 
+[10] M.H. Habibi, Hot Corrosion Behaviour of New Candidates for Thermal Barrier Coatings 
+Application in Turbine Simulated Environments, in, University of Tehran, Ph.D Thesis, 1-
+127, 2014. 
+[11] S.M. Jiang, X. Peng, Z.B. Bao, S.C. Liu, Q.M. Wang, J. Gong, C. Sun, Preparation and 
+hot corrosion behaviour of a MCrAlY+AlSiY composite coating, Corrosion Science, 50 
+(2008) 3213-3220. 
+[12] A.C. Karaoglanli, K.M. Doleker, B. Demirel, A. Turk, R. Varol, Effect of shot peening 
+on the oxidation behavior of thermal barrier coatings, Applied Surface Science, 354, Part B 
+(2015) 314-322. 
+[13] G.Y. Lai, High-temperature corrosion and materials applications, ASM International, 
+2007. 
+[14] I. Burlacov, J. Jirkovský, L. Kavan, R. Ballhorn, R.B. Heimann, Cold gas dynamic 
+spraying (CGDS) of TiO 2 (anatase) powders onto poly(sulfone) substrates: Microstructural 
+characterisation and photocatalytic efficiency, Journal of Photochemistry and Photobiology 
+A: Chemistry, 187 (2007) 285-292. 
+[15] Z. Chen, J. Mabon, J.-G. Wen, R. Trice, Degradation of plasma-sprayed yttria-stabilized 
+zirconia coatings via ingress of vanadium oxide, Journal of the European Ceramic Society, 29 
+(2009) 1647-1656. 
+[16] Z. Chen, S. Speakman, J. Howe, H. Wang, W. Porter, R. Trice, Investigation of reactions 
+between vanadium oxide and plasma-sprayed yttria-stabilized zirconia coatings, Journal of the 
+European Ceramic Society, 29 (2009) 1403-1411. 
+[17] K.M. Doleker, A.C. Karaoglanli, Comparison of oxidation behavior of YSZ and 
+Gd2Zr2O7 thermal barrier coatings (TBCs), Surface and Coatings Technology, 318 (2017) 
+198-207.  
+[18] P. Gavendová, J. Čížek, J. Čupera, M. Hasegawa, I. Dlouhý, Microstructure Modification 
+of CGDS and HVOF Sprayed CoNiCrAlY Bond Coat Remelted by Electron Beam, Procedia 
+Materials Science, 12 (2016) 89-94. 
+[19] A.C. Karaoglanli, A. Turk, Isothermal oxidation behavior and kinetics of thermal barrier 
+coatings produced by cold gas dynamic spray technique, Surface and Coatings Technology, 
+318 (2017) 72-81. 
+[20] R. Rajendran, Gas turbine coatings – An overview, Engineering Failure Analysis, 26 
+(2012) 355-369. 
+[21] Z. Xu, L. He, R. Mu, S. He, G. Huang, X. Cao, Hot corrosion behavior of rare earth 
+zirconates and yttria partially stabilized zirconia thermal barrier coatings, Surface and 
+Coatings Technology, 204 (2010) 3652-3661. 
+[22] X. Wang, L. Guo, H. Peng, L. Zheng, H. Guo, S. Gong, Hot-corrosion behavior of a 
+La2Ce2O7/YSZ thermal barrier coating exposed to Na 2SO 4+V 2O5 or V 2O5 salt at 900°C, 
+Ceramics International, 41 (2015) 6604-6609. 
+[23] K. Yuan, R. Lin Peng, X.-H. Li, A. Talus, S. Johansson, Y.-D. Wang, Hot corrosion of 
+MCrAlY coatings in sulphate and SO 2 environment at 900°C: Is SO 2 necessarily bad?, 
+Surface and Coatings Technology, 261 (2015) 41-53. 
+[24] H.-f. Liu, X. Xiong, X.-b. Li, Y.-l. Wang, Hot corrosion behavior of Sc 2O3–Y2O3–ZrO 2 
+thermal barrier coatings in presence of Na 2SO 4+V 2O5 molten salt, Corrosion Science, 85 
+(2014) 87-93. 
+[25] M.H. Habibi, L. Wang, S.M. Guo, Evolution of hot corrosion resistance of YSZ, 
+Gd2Zr2O7, and Gd 2Zr2O7+YSZ composite thermal barrier coatings in Na 2SO 4+V 2O5 at 
+1050°C, Journal of the European Ceramic Society, 32 (2012) 1635-1642. 
+
+[26] M.H. Habibi, L. Wang, J. Liang, S.M. Guo, An investigation on hot corrosion behavior 
+of YSZ- Ta2O5 in Na 2SO 4+V 2O5 salt at 1100°C, Corrosion Science, 75 (2013) 409-414. 
+[27] N. Mifune, Y. Harada, T. Doi, R. Yamasaki, Hot-Corrosion Behavior of Graded Thermal 
+Barrier Coatings Formed by Plasma-Spraying Process, Journal of Thermal Spray Technology, 
+13 (2004) 561-569. 
+[28] N. Reddy, A.S. Gandhi, Molten salt att ack on t′ yttria -stabilised zirconia by dissolution 
+and precipitation, Journal of the European Ceramic Society, 33 (2013) 1867-1874. 
+[29] G. Sreedhar, V.S. Raja, Hot corrosion of YSZ/Al 2O3 dispersed NiCrAlY plasma-sprayed 
+coatings in Na 2SO 4–10 wt.% NaCl melt, Corrosion Science, 52 (2010) 2592-2602. 
+[30] J. Zhang, A. Kobayashi, Corrosion resistance of the Al 2O3+ZrO 2 thermal barrier coatings 
+on stainless steel substrates, Vacuum, 83 (2008) 92-97. 
+[31] H. Dong, Y. Ren, D. Wang, X. Li, Y. Bai, J. Wang, W. Ma, Hot corrosion behaviors of 
+SrZrO 3 ceramic co-doped with Y 2O3 and Yb 2O3 in molten Na 2SO 4, V2O5, and Na 2SO 4+V 2O5 
+salts mixture, Journal of the European Ceramic Society, 34 (2014) 3917-3924. 
+[32] A.C. Karaoglanli, E. Altuncu, I. Ozdemir, A. Turk, F. Ustel, Structure and durability 
+evaluation of YSZ + Al 2O3 composite TBCs with APS and HVOF bond coats under thermal 
+cycling conditions, Surface and Coatings Technology, 205, 2 (2011) 369-373. 
+[33] S. Li, Z.-G. Liu, J.-H. Ouyang, Growth of YbVO4 crystals evolved from hot corrosion 
+reactions of Yb 2Zr2O7 against V 2O5 and Na 2SO 4+V 2O5, Applied Surface Science, 276 (2013) 
+653-659. 
+[34] Z.-G. Liu, J.-H. Ouyang, Y. Zhou, X.-L. Xia, Hot corrosion behavior of V 2O5-coated 
+Gd2Zr2O7 ceramic in air at 700 –850 °C, Journal of the European Ceramic Society, 29 (2009) 
+2423-2427. 
+[35] M. Li, Y. Cheng, L. Guo, Y. Zhang, C. Zhang, S. He, W. Sun, F. Ye, Preparation of 
+nanostructured Gd 2Zr2O7-LaPO 4 thermal barrier coatings and their calcium-magnesium-
+alumina-silicate (CMAS) resistance, Journal of the European Ceramic Society, 37 (2017) 
+3425-3434. 
+[36] C. Zhang, M. Li, Y. Zhang, L. Guo, J. Dong, F. Ye, L. Li, V. Ji, Hot corrosion behavior 
+of (Gd 0.9Sc0.1)2Zr2O7 in V 2O5 molten salt at 700 –1000 °C, Ceramics International, 
+doi.org/10.1016/j.ceramint.2017.04.048. 
+[37] L. Wang, L. Guo, Z. Li, H. Peng, Y. Ma, S. Gong, H. Guo, Protectiveness of Pt and 
+Gd2Zr2O7 layers on EB-PVD YSZ thermal barrier coatings against calcium –magnesium –
+alumina –silicate (CMAS) attack, Ceramics International, 41 (2015) 11662-11669. 
+ 
+ 
+  
+
+Figure Captions  
+Fig. 1. As-sprayed cross-sectional micrograph of YSZ, Gd 2Zr2O7 and YSZ/Gd 2Zr2O7 TBCs produced by 
+EB-PVD method with CGDS CoNiCrAlY bond coat 
+Fig. 2. As-sprayed surface image of YSZ, Gd 2Zr2O7 and YSZ/Gd 2Zr2O7 TBCs produced by EB-PVD 
+method with CGDS CoNiCrAlY bond coat 
+Fig. 3 . As-sprayed cross-section al elemental mapping analysis image of YSZ coating 
+Fig. 4. As-sprayed cross-section al elemental mapping analysis image of Gd 2Zr2O7 coating 
+Fig. 5. As-sprayed cross-section al elemental mapping analysis image of YSZ/Gd 2Zr2O7 coating 
+Fig. 6. Cross-sectional micrograph of YSZ, Gd 2Zr2O7 and YSZ/Gd 2Zr2O7 TBCs produced by EB-PVD 
+method with CGDS CoNiCrAlY bond coat after hot corrosion tests 
+Fig. 7. Surface of YSZ sample after hot corrosion tests a) 5h, b) 10h, c) 15h, d) 20h and e) 25h 
+Fig. 8. Surface of Gd 2Zr2O7 sample after hot corrosion tests a) 5h, b) 10h and c) 15h 
+Fig. 9. Surface YSZ/Gd 2Zr2O7 sample after hot corrosion tests a) 5h, b) 10h, c) 15h, d) 20h, e) 25h and 
+f) 30h 
+Fig. 10.  Cross-section al elemental mappi ng analysis image of YSZ sample after hot corrosion tests 
+Fig. 11.  Cross-section al elemental mapping analysis image of Gd 2Zr2O7 sample after hot corrosion 
+tests 
+Fig. 12.  Cross-section al elemental mapping analysis image of YSZ/Gd 2Zr2O7 sample after hot corrosion 
+tests 
+Fig. 13.  Surface micrograph of YSZ TBC sample with EDS analysis after the hot corrosion te sts 
+Fig. 14.  Surface micrograph of Gd 2Zr2O7 TBC sample with EDS analysis after the hot corrosion tests 
+Fig. 15.  Surface micrograph of YSZ/Gd 2Zr2O7 TBC sample with EDS analysis after the hot corrosion 
+tests 
+Fig. 16.   XRD analysis of YSZ TBC sample before and after the hot corrosion tests 
+Fig. 17.  XRD analysis of Gd 2Zr2O7 TBC sample before and after the hot corrosion tests 
+
+Fig. 18. XRD analysis of YSZ/Gd 2Zr2O7 TBC sample before and after the hot corrosion tests  
+  
+
+Table 1.  Deposition parameters for metallic bond and ceramic top coats 
+Bond coat Spray pressure 
+(bar)  Gas 
+temperature 
+(°C) Working gas 
+(slpm) Spray distance 
+(mm) Gun speed 
+(mm/s) 
+CoNiCrAlY  30 600 Helium(1000) 15 20 
+Top coat Voltage (kV) Temperature (°C) Vacuum (Torr) Rotation speed 
+(rpm) Condensation 
+ratio (μm/min)  
+YSZ  20 kV  800 ± 20 °C 5 × 10−5 – 1 × 
+10−4 25 4,5 
+Gd 2Zr2O7 20 kV 800 ± 20 °C 5 × 10−5 – 1 × 
+10−4 25 3,7 
+YSZ/Gd 2Zr2O7 20 kV 800 ± 20 °C 5 × 10−5 – 1 × 
+10−4 25 3,5/4,1 
+ 
+ 

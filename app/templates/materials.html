@@ -1,0 +1,280 @@
+{% extends "base.html" %}
+{% block title %}Материалы — FF Pro{% endblock %}
+{% block content %}
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Материалы и сплавы</h2>
+        <p class="page-subtitle">Библиотека химических элементов, материалов и расчётных сплавов для прочностного анализа</p>
+    </div>
+    <div class="header-actions">
+        <a class="btn-secondary" href="/assistant/?q=Найди плотность, теплопроводность, теплоёмкость, температуру плавления, КТР, твёрдость, модуль упругости и коэффициент Пуассона материала " target="_blank">Найти с помощью ассистента</a>
+        <a class="btn-secondary" href="/assistant/catalog/template.xlsx">Шаблон Excel</a>
+        <button class="btn-secondary" onclick="document.getElementById('catImportFile').click()">Загрузить из Excel</button>
+        <button class="btn-primary" onclick="openMaterialModal()">+ Элемент</button>
+        <button class="btn-secondary" onclick="openAlloyModal()">Создать сплав</button>
+    </div>
+</div>
+{% include "materials_catalog_tabs.html" %}
+
+<!-- Химические элементы -->
+<div class="card" id="paneElements">
+    <div class="card-header">
+        <h3>Химические элементы</h3>
+        <p class="card-hint">Базовые материалы с физико-механическими свойствами</p>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th style="width:60px">ID</th>
+                    <th>Название</th>
+                    <th style="width:100px; text-align:right;">Тип</th>
+                    <th style="width:100px; text-align:right;">Плотность, кг/м³</th>
+                    <th style="width:100px; text-align:right;">Теплопроводность, Вт/м·К</th>
+                    <th style="width:100px; text-align:right;">Теплоёмкость, Дж/кг·К</th>
+                    <th style="width:1%; white-space:nowrap; text-align:right;">Действия</th>
+                </tr>
+            </thead>
+            <tbody id="elementsTable">
+                <tr><td colspan="7" class="status-message">Загрузка...<\/td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Сплавы -->
+<div class="section-header section-header-top" id="paneAlloysHead">
+    <h2 class="page-title">Сплавы</h2>
+    <button class="btn-secondary" onclick="openAlloyModal()">+ Сплав</button>
+</div>
+<div class="card" id="paneAlloys">
+    <div class="card-header">
+        <h3>Расчётные сплавы</h3>
+        <p class="card-hint">Композиционные материалы с автоматическим расчётом свойств. Вид (сплав, порошок, покрытие), фракция и производитель задаются в сведениях</p>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th style="width:60px">ID</th>
+                    <th>Название</th>
+                    <th style="width:100px; text-align:right;">Плотность, кг/м³</th>
+                    <th style="width:100px; text-align:right;">Теплопроводность, Вт/м·К</th>
+                    <th style="width:100px; text-align:right;">Теплоёмкость, Дж/кг·К</th>
+                    <th style="width:1%; white-space:nowrap; text-align:right;">Действия</th>
+                </tr>
+            </thead>
+            <tbody id="alloysTable">
+                <tr><td colspan="6" class="status-message">Загрузка...<\/td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+{% include "materials_catalog_panes.html" %}
+
+<!-- ================= МОДАЛКА: МАТЕРИАЛ ================= -->
+<div class="modal-overlay" id="materialModal">
+    <div class="modal modal-lg">
+        <div class="modal-header">
+            <h3 id="matModalTitle">Добавить материал</h3>
+            <button class="modal-close" onclick="closeModal('materialModal')">&times;</button>
+        </div>
+        <div class="modal-body">
+            <form id="matForm">
+                <input type="hidden" id="matId">
+
+                <div class="form-group">
+                    <label>Название *</label>
+                    <input type="text" id="matName" placeholder="Например: Титан ВТ6" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Тип элемента *</label>
+                    <select id="elementType" required>
+                        <option value="">-- Выберите тип --</option>
+                        <option value="Металл">Металл</option>
+                        <option value="Неметалл">Неметалл</option>
+                        <option value="Оксид">Оксид</option>
+                        <option value="Нитрид">Нитрид</option>
+                        <option value="Карбид">Карбид</option>
+                        <option value="Композит">Композит</option>
+                        <option value="Газ">Газ</option>
+                    </select>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Плотность, кг/м³ *</label>
+                        <input type="number" step="any" id="matDensity" placeholder="Плотность" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Твёрдость, HV</label>
+                        <input type="number" step="any" id="matHardness" placeholder="Твёрдость по Виккерсу">
+                    </div>
+                    <div class="form-group">
+                        <label>Теплопроводность, Вт/м·К *</label>
+                        <input type="number" step="any" id="matLambda" placeholder="Теплопроводность" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Теплоёмкость, Дж/кг·К *</label>
+                        <input type="number" step="any" id="matCp" placeholder="Удельная теплоёмкость" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Температура плавления, °C</label>
+                        <input type="number" step="any" id="matTmelt" placeholder="Температура плавления">
+                    </div>
+                    <div class="form-group">
+                        <label>КТР, 10⁻⁶/К *</label>
+                        <input type="number" step="any" id="matKLT" placeholder="Коэффициент теплового расширения" required>
+                    </div>
+                </div>
+
+                <div class="modal-footer" style="margin-top: 20px;">
+                    <button type="button" class="btn-danger" id="matDeleteBtn" style="display:none;" onclick="deleteMaterial()">Удалить</button>
+                    <div class="modal-footer-actions">
+                        <button type="button" class="btn-secondary" onclick="closeModal('materialModal')">Отмена</button>
+                        <button type="submit" class="btn-primary">Сохранить</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- ================= МОДАЛКА: СОЗДАНИЕ СПЛАВА ================= -->
+<div class="modal-overlay" id="alloyModal">
+    <div class="modal modal-xl">
+        <div class="modal-header">
+            <h3 id="alloyModalTitle">Создать сплав</h3>
+            <button class="modal-close" onclick="closeModal('alloyModal')">&times;</button>
+        </div>
+        <div class="modal-body">
+            <form id="alloyForm">
+                <input type="hidden" id="alloyId">
+
+                <div class="form-group">
+                    <label>Название сплава *</label>
+                    <input type="text" id="alloyName" placeholder="Например: ЭИ698" required>
+                </div>
+
+                <div class="form-section">
+                    <h4>Состав сплава (сумма = 100%)</h4>
+                    <div id="alloyComponents">
+                        <!-- Динамические строки компонентов -->
+                    </div>
+                    <button type="button" class="btn-secondary btn-sm" onclick="addAlloyComponentRow()">+ Добавить компонент</button>
+                    <div class="error-msg" id="massSumError" style="margin-top:8px; display:none;">Сумма должна быть 100% (сейчас: <span id="massSum">0</span>%)</div>
+                </div>
+
+                <div class="modal-footer" style="margin-top: 20px;">
+                    <button type="button" class="btn-danger" id="alloyDeleteBtn" style="display:none;" onclick="deleteAlloy()">Удалить</button>
+                    <div class="modal-footer-actions">
+                        <button type="button" class="btn-secondary" onclick="closeModal('alloyModal')">Отмена</button>
+                        <button type="submit" class="btn-primary">Рассчитать и сохранить</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- ================= МОДАЛКА: ПРОСМОТР СПЛАВА ================= -->
+<div class="modal-overlay" id="viewAlloyModal">
+    <div class="modal modal-wide">
+        <div class="modal-header">
+            <h3>Сплав: <span id="viewAlloyName"></span></h3>
+            <button class="modal-close" onclick="closeModal('viewAlloyModal')">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="properties-grid">
+                <div class="prop-card">
+                    <span class="prop-label">Плотность</span>
+                    <span class="prop-value"><span id="viewDensity">—</span> <span class="prop-unit">кг/м³</span></span>
+                </div>
+                <div class="prop-card">
+                    <span class="prop-label">Теплопроводность</span>
+                    <span class="prop-value"><span id="viewLambda">—</span> <span class="prop-unit">Вт/м·К</span></span>
+                </div>
+                <div class="prop-card">
+                    <span class="prop-label">Теплоёмкость</span>
+                    <span class="prop-value"><span id="viewCp">—</span> <span class="prop-unit">Дж/кг·К</span></span>
+                </div>
+                <div class="prop-card">
+                    <span class="prop-label">Температура плавления</span>
+                    <span class="prop-value"><span id="viewTmelt">—</span> <span class="prop-unit">°C</span></span>
+                </div>
+                <div class="prop-card">
+                    <span class="prop-label">КТР</span>
+                    <span class="prop-value"><span id="viewKLT">—</span> <span class="prop-unit">10⁻⁶/К</span></span>
+                </div>
+                <div class="prop-card">
+                    <span class="prop-label">Твёрдость</span>
+                    <span class="prop-value"><span id="viewHardness">—</span> <span class="prop-unit">HV</span></span>
+                </div>
+            </div>
+
+            <h4 style="margin: 20px 0 12px;">Химический состав:</h4>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr><th>Компонент</th><th style="width:140px;">Массовая доля, %</th></tr>
+                    </thead>
+                    <tbody id="viewAlloyComps"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <div class="modal-footer-actions">
+                <button type="button" class="btn-secondary" onclick="closeModal('viewAlloyModal')">Закрыть</button>
+                <button type="button" class="btn-danger" onclick="deleteAlloy()">Удалить</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Источники и проверка данных -->
+<div class="card" id="provCard">
+    <div class="card-header">
+        <h3>Источники данных и проверка</h3>
+        <p class="card-hint">Откуда взяты свойства материалов и подтверждены ли они. Непроверенные значения при создании расчёта дадут предупреждение</p>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead><tr><th>Материал</th><th>Источник</th><th style="width:130px;">Статус</th><th style="width:1%; white-space:nowrap; text-align:right;">Действия</th></tr></thead>
+            <tbody id="provTable"><tr><td colspan="4" class="status-message">Загрузка...</td></tr></tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/materials.js') }}"></script>
+<script src="{{ url_for('static', filename='js/materials_catalog.js') }}"></script>
+<script>
+(function () {
+    const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    async function loadProv() {
+        const tb = document.getElementById('provTable');
+        try {
+            const r = await fetch('/assistant/materials/provenance');
+            const d = await r.json();
+            if (d.error) { tb.innerHTML = `<tr><td colspan="4" class="status-message">${esc(d.error)}</td></tr>`; return; }
+            if (!d.items.length) { tb.innerHTML = '<tr><td colspan="4" class="status-message">Материалов нет</td></tr>'; return; }
+            tb.innerHTML = d.items.map(m => {
+                const ok = m.verified;
+                const status = ok ? '<span style="color:#15803d;">проверено</span>' : '<span style="color:#b45309;">не проверено</span>';
+                const btn = ok ? '' : `<button class="btn-secondary" onclick="provVerify(${m.material_id}, true)">Подтвердить</button>`;
+                return `<tr><td>${esc(m.name)}</td><td style="font-size:0.8125rem;">${esc(m.source || '')}</td><td>${status}</td><td style="text-align:right;">${btn}</td></tr>`;
+            }).join('');
+        } catch (e) { tb.innerHTML = `<tr><td colspan="4" class="status-message">Ошибка: ${esc(e)}</td></tr>`; }
+    }
+    window.provVerify = async function (id, v) {
+        await fetch(`/assistant/materials/${id}/verify`, { method: 'POST',
+            headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ verified: v }) });
+        loadProv();
+    };
+    loadProv();
+})();
+</script>
+{% endblock %}

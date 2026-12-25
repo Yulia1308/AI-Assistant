@@ -1,0 +1,535 @@
+{% extends "base.html" %}
+
+{% block title %}Режимы — FF Pro{% endblock %}
+
+{% block content %}
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Режимы напыления</h2>
+        <p class="page-subtitle">Режимы извлекаются из статей автоматически, поэтому в числах бывают ошибки. Здесь их можно проверить, исправить, отклонить, а также добавить собственные эксперименты. После любого изменения модели пересчитываются.</p>
+    </div>
+</div>
+
+<div id="syncBanner" class="card" style="display: none;"><div style="padding: 12px 20px; font-size: 0.875rem;" id="syncText"></div></div>
+
+<div style="display: flex; gap: 8px; margin-bottom: 12px;">
+    <button class="btn-primary" id="tabAll" onclick="showTab('all')">Все режимы</button>
+    <button class="btn-secondary" id="tabReview" onclick="showTab('review')">Проверить вручную <span id="reviewBadge" class="badge badge-warning" style="display: none;"></span></button>
+</div>
+
+<!-- ---------- Вкладка «Все режимы» ---------- -->
+<div id="paneAll">
+    <div class="card">
+        <div style="padding: 16px 20px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <input type="text" id="fQuery" placeholder="Поиск: № режима, метод, материал, статья" oninput="filterChanged()" style="max-width: 320px;">
+            <select id="fMethod" onchange="filterChanged()"><option value="">любой метод</option></select>
+            <select id="fMaterial" onchange="filterChanged()"><option value="">любой материал</option></select>
+            <select id="fSubstrate" onchange="filterChanged()"><option value="">любая основа</option><option value="-">основа не указана</option></select>
+            <select id="fDoc" onchange="filterChanged()" style="max-width: 260px;"><option value="">любая статья</option></select>
+            <select id="fSource" onchange="filterChanged()">
+                <option value="">любой источник</option>
+                <option value="article">статья</option>
+                <option value="own">собственный эксперимент</option>
+            </select>
+            <select id="fStatus" onchange="filterChanged()">
+                <option value="">любое состояние</option>
+                <option value="verified">проверен</option>
+                <option value="unverified">не проверен</option>
+                <option value="review">на проверке</option>
+                <option value="rejected">отклонён</option>
+                <option value="edited">исправлен</option>
+            </select>
+        </div>
+        <div style="padding: 0 20px 16px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <button class="btn-primary" onclick="openEdit(null)">+ Свой эксперимент</button>
+            <button class="btn-secondary" onclick="window.location='/assistant/regimes/template.xlsx'">Шаблон Excel</button>
+            <button class="btn-secondary" onclick="document.getElementById('importFile').click()">Загрузить из Excel</button>
+            <input type="file" id="importFile" accept=".xlsx" style="display: none;" onchange="importExcel(this)">
+            <span style="flex: 1;"></span>
+            <button class="btn-secondary" onclick="exportExcel()">Выгрузить в Excel (с фильтрами)</button>
+        </div>
+        <div id="importStatus" style="padding: 0 20px 12px; font-size: 0.8125rem; color: var(--text-muted);"></div>
+        <div class="table-wrapper">
+            <table class="data-table">
+                <thead id="tblHead"></thead>
+                <tbody id="tblBody"><tr><td class="status-message">Загрузка...</td></tr></tbody>
+            </table>
+        </div>
+        <div style="padding: 12px 20px; display: flex; gap: 12px; align-items: center;">
+            <button class="btn-ghost" id="moreBtn" style="display: none;" onclick="shown += 50; renderTable()">Показать ещё</button>
+            <small id="tblSummary" style="color: var(--text-muted);"></small>
+        </div>
+    </div>
+</div>
+
+<!-- ---------- Вкладка «Проверить вручную» ---------- -->
+<div id="paneReview" style="display: none;">
+    <div class="card">
+        <div style="padding: 16px 20px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <label for="rKind" style="margin: 0;"><b>Причина:</b></label>
+            <select id="rKind" onchange="loadReview()">
+                <option value="">все причины</option>
+                <option value="values">подозрительные значения</option>
+                <option value="units">единицы не распознаны</option>
+                <option value="new_ref">новый материал или метод</option>
+            </select>
+            <small id="reviewSummary" style="color: var(--text-muted);"></small>
+        </div>
+        <div class="table-wrapper">
+            <table class="data-table">
+                <thead><tr>
+                    <th style="width: 56px;">ID</th><th>Метод / материал</th><th style="width: 140px;">Статья</th>
+                    <th>Что проверить</th><th style="width: 250px;">Действия</th>
+                </tr></thead>
+                <tbody id="reviewBody"><tr><td colspan="5" class="status-message">Загрузка...</td></tr></tbody>
+            </table>
+        </div>
+        <div style="padding: 12px 20px;"><button class="btn-ghost" id="rMore" style="display: none;" onclick="rShown += 50; renderReview()">Показать ещё</button></div>
+    </div>
+</div>
+
+<!-- ---------- Карточка режима ---------- -->
+<dialog id="cardDialog" style="border: 1px solid var(--border); border-radius: 12px; padding: 0; width: min(760px, 96vw);">
+    <div style="padding: 20px;" id="cardBody"></div>
+</dialog>
+
+<!-- ---------- Изменить / добавить ---------- -->
+<dialog id="editDialog" style="border: 1px solid var(--border); border-radius: 12px; padding: 0; width: min(680px, 96vw);">
+    <div style="padding: 20px;">
+        <h3 id="editTitle" style="margin: 0 0 12px;"></h3>
+        <div id="editFields"></div>
+        <h4 style="margin: 14px 0 6px;">Параметры режима</h4>
+        <small style="color: var(--text-muted);">Ключ и значение с единицами, например «Ток дуги» и «280 А». Единицы приводятся к основным автоматически.</small>
+        <div id="editParams" style="margin-top: 8px;"></div>
+        <button class="btn-ghost" onclick="addParamRow('', '')">+ Параметр</button>
+        <datalist id="paramKeys"></datalist>
+        <div id="editError" style="color: var(--status-err); font-size: 0.8125rem; margin-top: 8px;"></div>
+        <div style="display: flex; gap: 8px; margin-top: 16px; justify-content: flex-end;">
+            <button class="btn-secondary" onclick="document.getElementById('editDialog').close()">Отмена</button>
+            <button class="btn-primary" onclick="saveEdit()">Сохранить</button>
+        </div>
+    </div>
+</dialog>
+
+<!-- ---------- Связать со справочником ---------- -->
+<dialog id="linkDialog" style="border: 1px solid var(--border); border-radius: 12px; padding: 0; width: min(520px, 96vw);">
+    <div style="padding: 20px;">
+        <h3 id="linkTitle" style="margin: 0 0 12px;"></h3>
+        <select id="linkTarget" style="width: 100%;"></select>
+        <div id="linkError" style="color: var(--status-err); font-size: 0.8125rem; margin-top: 8px;"></div>
+        <div style="display: flex; gap: 8px; margin-top: 16px; justify-content: flex-end;">
+            <button class="btn-secondary" onclick="document.getElementById('linkDialog').close()">Отмена</button>
+            <button class="btn-primary" onclick="saveLink()">Связать</button>
+        </div>
+    </div>
+</dialog>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    const escHtml = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const STATE_BADGE = { verified: 'badge-success', unverified: 'badge-secondary', review: 'badge-warning', rejected: 'badge-danger' };
+    const FIELDS = [
+        ['method', 'Метод напыления', 'method'], ['coating_material', 'Материал покрытия', 'coating'],
+        ['substrate_material', 'Материал основы', 'text'],
+        ['porosity_percent', 'Пористость, %', 'num'], ['hardness', 'Твёрдость (например, 650 HV)', 'text'],
+        ['bond_strength', 'Прочность сцепления (например, 45 МПа)', 'text'],
+        ['distance_mm', 'Дистанция, мм (необязательно, если есть среди параметров)', 'num'],
+        ['temperature_c', 'Температура частиц, °C (необязательно)', 'num'],
+        ['feed_rate', 'Расход порошка, г/мин (необязательно)', 'num'],
+        ['meas_method', 'Метод измерения', 'text'], ['meas_date', 'Дата (ГГГГ-ММ-ДД)', 'text'],
+        ['layer', 'Слой (подслой / верхний слой / не указано)', 'text'], ['porosity_kind', 'Вид пористости (открытая / общая / закрытая / не указано)', 'text'],
+        ['source_note', 'Автор или файл', 'text'], ['other_properties', 'Комментарий', 'text']
+    ];
+    let rows = [], shown = 50, timer = null, opts = {methods: [], materials: []};
+    let refs = {method: [], coating_material: []};
+    let editId = null, linkCtx = null, reviewRows = [], rShown = 50;
+
+    // ---------- вкладки ----------
+    function showTab(name) {
+        document.getElementById('paneAll').style.display = name === 'all' ? 'block' : 'none';
+        document.getElementById('paneReview').style.display = name === 'review' ? 'block' : 'none';
+        document.getElementById('tabAll').className = name === 'all' ? 'btn-primary' : 'btn-secondary';
+        document.getElementById('tabReview').className = name === 'review' ? 'btn-primary' : 'btn-secondary';
+        if (name === 'review') loadReview();
+    }
+
+    function banner(text) {
+        const box = document.getElementById('syncBanner');
+        if (!text) { box.style.display = 'none'; return; }
+        document.getElementById('syncText').textContent = text;
+        box.style.display = 'block';
+    }
+
+    // ---------- фильтры ----------
+    function fillSelect(id, values, first) {
+        const sel = document.getElementById(id);
+        const keep = sel.value;
+        const head = Array.from(sel.options).filter(o => o.value === '' || o.value === '-').map(o => o.outerHTML).join('');
+        sel.innerHTML = head + values.map(v => {
+            const val = typeof v === 'object' ? v.doc_id : v, label = typeof v === 'object' ? v.title : v;
+            return `<option value="${escHtml(val)}">${escHtml(label)}</option>`;
+        }).join('');
+        sel.value = keep;
+    }
+
+    async function loadFilters() {
+        const d = await (await fetch('/assistant/regimes/filters')).json();
+        opts = d;
+        fillSelect('fMethod', d.methods);
+        fillSelect('fMaterial', d.materials);
+        fillSelect('fSubstrate', d.substrates);
+        fillSelect('fDoc', d.documents);
+        document.getElementById('paramKeys').innerHTML = (d.param_keys || []).map(k => `<option value="${escHtml(k)}">`).join('');
+    }
+
+    function filterParams() {
+        const p = new URLSearchParams();
+        [['q', 'fQuery'], ['method', 'fMethod'], ['material', 'fMaterial'], ['substrate', 'fSubstrate'],
+         ['doc_id', 'fDoc'], ['source', 'fSource'], ['status', 'fStatus']].forEach(([k, id]) => {
+            const v = document.getElementById(id).value.trim();
+            if (v) p.set(k, v);
+        });
+        return p.toString();
+    }
+    function filterChanged() { clearTimeout(timer); timer = setTimeout(() => { shown = 50; loadTable(); }, 250); }
+    async function exportExcel() {
+        const status = document.getElementById('importStatus');
+        status.textContent = 'Готовлю файл...';
+        try {
+            const resp = await fetch('/assistant/regimes/export.xlsx?' + filterParams());
+            if (!resp.ok) {
+                const d = await resp.json().catch(() => ({}));
+                status.textContent = 'Не удалось выгрузить: ' + (d.error || ('ошибка ' + resp.status));
+                return;
+            }
+            const blob = await resp.blob();
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'Режимы.xlsx';
+            document.body.appendChild(a); a.click(); a.remove();
+            status.textContent = 'Файл «Режимы.xlsx» сохранён (режимов: ' + rows.length + ').';
+        } catch (e) { status.textContent = 'Не удалось выгрузить: ' + e; }
+    }
+
+    // ---------- таблица ----------
+    async function loadTable() {
+        try {
+            const d = await (await fetch('/assistant/regimes/table?' + filterParams())).json();
+            rows = d.items || [];
+            renderTable();
+        } catch (e) {
+            document.getElementById('tblBody').innerHTML = `<tr><td class="status-message">Ошибка загрузки: ${escHtml(e)}</td></tr>`;
+        }
+    }
+
+    function paramColumns() {
+        // столбцы параметров формируются по выбранным материалу и методу: самые частые ключи среди показанных режимов
+        const cnt = {};
+        rows.forEach(r => Object.entries(r.params || {}).forEach(([k, v]) => {
+            const id = k + '|' + (v.unit || '');
+            cnt[id] = (cnt[id] || 0) + 1;
+        }));
+        return Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([id]) => {
+            const [k, u] = id.split('|'); return {key: k, unit: u};
+        });
+    }
+
+    function cell(r, f) {
+        const v = r[f], shownV = (v === null || v === undefined || v === '') ? '-' : escHtml(v);
+        if (r.original && Object.prototype.hasOwnProperty.call(r.original, f)) {
+            const old = r.original[f];
+            return `<span title="Исходно: ${escHtml(old === null || old === '' ? 'пусто' : old)}" style="border-bottom: 1px dotted var(--accent); cursor: help;">${shownV}</span>`;
+        }
+        return shownV;
+    }
+
+    function renderTable() {
+        const cols = paramColumns();
+        document.getElementById('tblHead').innerHTML = '<tr><th style="width:56px;">ID</th><th>Метод / материал / основа</th>' +
+            cols.map(c => `<th style="text-align:right;">${escHtml(c.key)}${c.unit ? ', ' + escHtml(c.unit) : ''}</th>`).join('') +
+            '<th style="text-align:right;">Порис., %</th><th>Твёрдость</th><th>Источник</th><th style="width:110px;">Состояние</th></tr>';
+        document.getElementById('tblSummary').textContent = `Найдено режимов: ${rows.length}`;
+        const body = document.getElementById('tblBody');
+        if (!rows.length) { body.innerHTML = '<tr><td class="status-message">Режимов не найдено</td></tr>'; document.getElementById('moreBtn').style.display = 'none'; return; }
+        body.innerHTML = rows.slice(0, shown).map(r => {
+            const src = r.source_kind === 'own'
+                ? '<span class="badge badge-secondary">собственный эксперимент</span>'
+                : `${escHtml(r.doc_title) || 'статья'}${r.source_page ? ', стр. ' + escHtml(r.source_page) : ''}`;
+            const pcells = cols.map(c => {
+                const p = (r.params || {})[c.key];
+                return `<td style="text-align:right;">${p && (p.unit || '') === c.unit ? escHtml(p.value) : '-'}</td>`;
+            }).join('');
+            return `<tr onclick="openCard(${r.regime_id})" style="cursor:pointer;">
+                <td>${r.regime_id}</td>
+                <td>${cell(r, 'method')}<br><small>${cell(r, 'coating_material')}${r.substrate_material ? ' / ' + cell(r, 'substrate_material') : ' / <i>основа не указана</i>'}</small></td>
+                ${pcells}
+                <td style="text-align:right;">${cell(r, 'porosity_percent')}</td>
+                <td>${cell(r, 'hardness')}</td>
+                <td style="font-size:0.8125rem;">${src}</td>
+                <td><span class="badge ${STATE_BADGE[r.state]}">${escHtml(r.state_text)}</span>${r.edited_at ? '<br><small>исправлен</small>' : ''}</td>
+            </tr>`;
+        }).join('');
+        document.getElementById('moreBtn').style.display = rows.length > shown ? 'inline-block' : 'none';
+    }
+
+    // ---------- карточка ----------
+    async function openCard(id) {
+        const resp = await fetch('/assistant/regimes/' + id);
+        const d = await resp.json();
+        if (!resp.ok) { alert(d.error || 'Режим не найден'); return; }
+        const r = d.item;
+        const old = f => (r.original && Object.prototype.hasOwnProperty.call(r.original, f))
+            ? ` <small style="color: var(--text-muted);">(исходно: ${escHtml(r.original[f] === null || r.original[f] === '' ? 'пусто' : r.original[f])})</small>` : '';
+        const val = f => (r[f] === null || r[f] === undefined || r[f] === '') ? '-' : escHtml(r[f]);
+        const props = [['porosity_percent', 'Пористость, %'], ['hardness', 'Твёрдость'], ['bond_strength', 'Прочность сцепления'],
+                       ['layer', 'Слой'], ['porosity_kind', 'Вид пористости'], ['meas_method', 'Метод измерения'], ['meas_date', 'Дата'], ['source_note', 'Автор / файл'], ['other_properties', 'Комментарий'],
+                       ['distance_mm', 'Дистанция, мм'], ['temperature_c', 'Температура, °C'],
+                       ['feed_rate', 'Расход порошка'], ['context', 'Контекст источника']]
+            .filter(([f]) => r[f] !== '' && r[f] !== null || (r.original && f in r.original));
+        const pg = parseInt(String(r.source_page).match(/\d+/) || [0]);
+        const src = r.source_kind === 'own'
+            ? `собственный эксперимент${r.source_note ? ' (' + escHtml(r.source_note) + ')' : ''}`
+            : `${escHtml(r.doc_title) || 'статья'}${r.source_page ? ', стр. ' + escHtml(r.source_page) : ''}`;
+        let h = `<h3 style="margin:0 0 4px;">Режим №${r.regime_id} <span class="badge ${STATE_BADGE[r.state]}">${escHtml(r.state_text)}</span></h3>
+            <p style="margin:0 0 12px; font-size:0.875rem;">${val('method')} / ${val('coating_material')}${r.substrate_material ? ' / основа: ' + escHtml(r.substrate_material) + old('substrate_material') : ' / основа не указана'}</p>
+            <p style="font-size:0.875rem; margin:0 0 10px;"><b>Откуда взят:</b> ${src}
+              ${(r.source_kind !== 'own' && pg) ? ` <button class="btn-ghost" onclick="togglePage('${escHtml(r.doc_id)}', ${pg})">Показать страницу статьи</button>` : ''}</p>
+            <div id="pageBox" style="display:none; margin-bottom:12px;"></div>`;
+        if (r.reasons.length) h += `<p style="font-size:0.8125rem; color: var(--status-err);"><b>Что проверить:</b> ${r.reasons.map(escHtml).join('; ')}</p>`;
+        h += '<h4 style="margin:10px 0 6px;">Свойства</h4><div class="table-wrapper"><table class="data-table"><tbody>' +
+            (props.length ? props.map(([f, t]) => `<tr><td style="width:240px;">${t}</td><td>${val(f)}${old(f)}</td></tr>`).join('') : '<tr><td>Свойства не указаны</td></tr>') + '</tbody></table></div>';
+        const hv = r.hardness_details;
+        if (hv?.spread_hv != null || hv?.load_label) {
+            h += `<p>Твёрдость: ${escHtml(hv.value_hv)} HV${hv.spread_hv == null ? '' : ' ± ' + escHtml(hv.spread_hv)}
+                ${hv.load_label ? ' · нагрузка, обозначение HV' + escHtml(hv.load_label) : ''}</p>`;
+        }
+        h += '<h4 style="margin:14px 0 6px;">Параметры</h4><div class="table-wrapper"><table class="data-table"><thead><tr><th>Параметр</th><th>Исходная запись</th><th>В основных единицах</th><th>Замечания</th></tr></thead><tbody>' +
+            ((r.parameters || []).length ? r.parameters.map(p => `<tr><td>${escHtml(p.key)}</td><td>${escHtml(p.raw)}</td>
+                <td>${p.value === null || p.value === undefined ? '-' : escHtml(p.value) + ' ' + escHtml(p.unit)}</td>
+                <td style="color: var(--status-err);">${(p.issues || []).map(escHtml).join('; ')}</td></tr>`).join('') : '<tr><td colspan="4">Параметры не указаны</td></tr>') + '</tbody></table></div>';
+        h += '<h4 style="margin:14px 0 6px;">История исправлений</h4>';
+        h += r.edits.length ? '<div class="table-wrapper"><table class="data-table"><thead><tr><th>Когда</th><th>Что</th><th>Было</th><th>Стало</th></tr></thead><tbody>' +
+            r.edits.map(e => `<tr><td>${escHtml(e.at)}</td><td>${escHtml(e.title)}</td><td>${escHtml(e.old) || '-'}</td><td>${escHtml(e.new) || '-'}</td></tr>`).join('') + '</tbody></table></div>'
+            : '<p class="status-message" style="margin:0;">Исправлений не было</p>';
+        if (r.observations?.length > 1) {
+            h += '<h4>Наблюдения и источники</h4>' + r.observations.map(o =>
+                `<p><button class="btn-ghost" onclick="openCard(${o.regime_id})">Наблюдение №${o.regime_id}</button>
+                ${escHtml(o.doc_title)}${o.source_page ? ', стр. ' + escHtml(o.source_page) : ''}
+                · Пористость: ${escHtml(o.porosity_percent ?? '—')} · Твёрдость: ${escHtml(o.hardness || '—')}
+                · Адгезия: ${escHtml(o.bond_strength || '—')}</p>`).join('');
+        }
+        if (r.source_candidates?.length) {
+            h += '<h4>Кандидаты из других статей</h4>' + r.source_candidates.map(o =>
+                `<p><button class="btn-ghost" onclick="openCard(${o.regime_id})">№${o.regime_id}</button>
+                ${escHtml(o.doc_title)}${o.source_page ? ', стр. ' + escHtml(o.source_page) : ''}
+                ${o.complete ? '' : '(условия указаны частично)'}
+                <button class="btn-secondary" onclick="linkRegimeSource(${o.observation_id}, ${o.regime_id}, false)">Отдельный опыт</button>
+                <button class="btn-secondary" onclick="linkRegimeSource(${o.observation_id}, ${o.regime_id}, true)">Тот же опыт</button></p>`).join('');
+        }
+        h += `<div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; justify-content:flex-end;">
+            <button class="btn-secondary" onclick="document.getElementById('cardDialog').close()">Закрыть</button>
+            <button class="btn-secondary" onclick="closeCard(); openEdit(${r.regime_id})">Изменить</button>
+            ${r.state === 'verified' ? `<button class="btn-secondary" onclick="act(${r.regime_id}, 'verify', {verified:false})">Снять отметку</button>` : `<button class="btn-secondary" onclick="act(${r.regime_id}, 'verify', {verified:true})">Проверено</button>`}
+            ${r.state === 'rejected' ? `<button class="btn-secondary" onclick="act(${r.regime_id}, 'reject', {rejected:false})">Вернуть</button>` : `<button class="btn-secondary" onclick="act(${r.regime_id}, 'reject', {rejected:true})">Отклонить</button>`}
+            <button class="btn-ghost" style="color: var(--status-err);" onclick="delRegime(${r.regime_id})">Удалить</button></div>`;
+        document.getElementById('cardBody').innerHTML = h;
+        const dlg = document.getElementById('cardDialog');
+        if (!dlg.open) dlg.showModal();
+    }
+    async function linkRegimeSource(id, otherId, sameExperiment) {
+        const response = await post(`/assistant/regimes/${id}/link-source`,
+            {other_id: otherId, same_experiment: sameExperiment});
+        if (!response.ok) { alert(response.data.error || 'Связать режимы не удалось'); return; }
+        banner(response.data.models_text);
+        refreshAll();
+        openCard(id);
+    }
+    function closeCard() { document.getElementById('cardDialog').close(); }
+
+    function togglePage(doc, page) {
+        const box = document.getElementById('pageBox');
+        if (box.style.display === 'block') { box.style.display = 'none'; return; }
+        box.style.display = 'block';
+        box.innerHTML = `<img src="/assistant/documents/${encodeURIComponent(doc)}/page/${page}.png" style="max-width:100%; border:1px solid var(--border);"
+            onerror="this.replaceWith(Object.assign(document.createElement('small'), {textContent: 'Страницу показать не удалось (нет файла статьи или пакета PyMuPDF)'}))">`;
+    }
+
+    // ---------- действия ----------
+    async function post(url, body) {
+        const resp = await fetch(url, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body || {})});
+        const data = await resp.json().catch(() => ({}));
+        return {ok: resp.ok, data};
+    }
+
+    async function act(id, what, body) {
+        const r = await post(`/assistant/regimes/${id}/${what}`, body);
+        if (!r.ok) { alert(r.data.error || 'Не удалось выполнить'); return; }
+        banner(r.data.models_text);
+        if (document.getElementById('cardDialog').open) closeCard();
+        refreshAll();
+    }
+
+    async function delRegime(id) {
+        if (!confirm(`Удалить режим №${id}? Модели будут пересчитаны без него.`)) return;
+        await act(id, 'delete', {});
+    }
+
+    function refreshAll() { loadFilters(); loadTable(); loadReviewBadge(); if (document.getElementById('paneReview').style.display !== 'none') loadReview(); }
+
+    // ---------- изменить / добавить ----------
+    function refOptions(kind, value) {
+        const list = refs[kind] || [];
+        const names = list.map(x => x.name);
+        const extra = value && !names.includes(value) ? [value] : [];
+        return '<option value="">-</option>' + extra.concat(names).map(n => `<option value="${escHtml(n)}" ${n === value ? 'selected' : ''}>${escHtml(n)}</option>`).join('');
+    }
+
+    function addParamRow(key, value) {
+        const div = document.createElement('div');
+        div.className = 'param-row';
+        div.style.cssText = 'display:flex; gap:8px; margin-bottom:6px;';
+        div.innerHTML = `<input list="paramKeys" class="pk" placeholder="Ключ" value="${escHtml(key)}" style="flex:1;">
+            <input class="pv" placeholder="Значение с единицами" value="${escHtml(value)}" style="flex:1;">
+            <button class="btn-ghost" onclick="this.parentElement.remove()">✕</button>`;
+        document.getElementById('editParams').appendChild(div);
+    }
+
+    async function openEdit(id) {
+        editId = id;
+        if (!refs.method.length) {
+            refs.method = (await (await fetch('/assistant/regimes/reference/method')).json()).items || [];
+            refs.coating_material = (await (await fetch('/assistant/regimes/reference/coating_material')).json()).items || [];
+        }
+        let r = null;
+        if (id !== null) { const d = await (await fetch('/assistant/regimes/' + id)).json(); r = d.item; }
+        document.getElementById('editTitle').textContent = id === null ? 'Свой эксперимент' : `Режим №${id}: исправление`;
+        document.getElementById('editError').textContent = '';
+        const own = id === null;
+        document.getElementById('editFields').innerHTML = FIELDS.filter(([f]) => own || !['source_note'].includes(f) || r.source_kind === 'own').map(([f, title, kind]) => {
+            const v = r ? (r[f] === null || r[f] === undefined ? '' : r[f]) : '';
+            const was = r && r.original && Object.prototype.hasOwnProperty.call(r.original, f)
+                ? `<small style="color: var(--text-muted);">Исходно: ${escHtml(r.original[f] === null || r.original[f] === '' ? 'пусто' : r.original[f])}</small>` : '';
+            let input;
+            if (own && kind === 'method') input = `<select id="ef_${f}">${refOptions('method', v)}</select>`;
+            else if (own && kind === 'coating') input = `<select id="ef_${f}">${refOptions('coating_material', v)}</select>`;
+            else input = `<input type="text" id="ef_${f}" value="${escHtml(v)}" ${kind === 'num' ? 'inputmode="decimal"' : ''}>`;
+            return `<div class="form-group" style="margin-bottom:10px;"><label for="ef_${f}" style="font-size:0.8125rem;">${title}</label>${input}${was}</div>`;
+        }).join('');
+        document.getElementById('editParams').innerHTML = '';
+        if (r && r.parameters) r.parameters.forEach(p => addParamRow(p.key, p.raw));
+        else addParamRow('Ток дуги', ''), addParamRow('Дистанция напыления', '');
+        document.getElementById('editDialog').showModal();
+    }
+
+    async function saveEdit() {
+        const body = {};
+        FIELDS.forEach(([f]) => { const el = document.getElementById('ef_' + f); if (el) body[f] = el.value; });
+        const params = {};
+        document.querySelectorAll('#editParams .param-row').forEach(row => {
+            const k = row.querySelector('.pk').value.trim(), v = row.querySelector('.pv').value.trim();
+            if (k && v) params[k] = v;
+        });
+        body.parameters = params;
+        const url = editId === null ? '/assistant/regimes/own' : `/assistant/regimes/${editId}/update`;
+        const r = await post(url, body);
+        if (!r.ok) { document.getElementById('editError').textContent = r.data.error || 'Не удалось сохранить'; return; }
+        document.getElementById('editDialog').close();
+        banner(r.data.models_text);
+        refreshAll();
+    }
+
+    // ---------- Excel ----------
+    async function importExcel(input) {
+        const file = input.files[0];
+        const status = document.getElementById('importStatus');
+        if (!file) return;
+        const fd = new FormData(); fd.append('file', file);
+        status.textContent = 'Загружаю...';
+        try {
+            const resp = await fetch('/assistant/regimes/import', {method: 'POST', body: fd});
+            const d = await resp.json();
+            if (!resp.ok) status.textContent = d.error || 'Не удалось загрузить';
+            else {
+                status.innerHTML = `Добавлено экспериментов: ${d.added}.` + (d.skipped ? ` Уже загружено: ${d.skipped}.` : '') + (d.errors.length ? '<br>Не загружены:<br>' + d.errors.map(escHtml).join('<br>') : '');
+                if (d.models_text) banner(d.models_text);
+                refreshAll();
+            }
+        } catch (e) { status.textContent = 'Ошибка: ' + e; }
+        input.value = '';
+    }
+
+    // ---------- проверить вручную ----------
+    const KIND_TEXT = {values: 'значения', units: 'единицы', new_ref: 'справочник'};
+    async function loadReviewBadge() {
+        const d = await (await fetch('/assistant/regimes/review/count')).json();
+        const b = document.getElementById('reviewBadge');
+        b.textContent = d.count; b.style.display = d.count ? 'inline-block' : 'none';
+    }
+    async function loadReview() {
+        const kind = document.getElementById('rKind').value;
+        const d = await (await fetch('/assistant/regimes/review' + (kind ? '?kind=' + kind : ''))).json();
+        reviewRows = d.items || []; rShown = 50;
+        document.getElementById('reviewSummary').textContent =
+            `К проверке: ${d.to_review} из ${d.total}. По причинам: значения ${d.counts.values}, единицы ${d.counts.units}, справочник ${d.counts.new_ref}. ` +
+            `Ещё ${d.other_methods} относятся к другим методам (испарение, гальваника и т.п.) и в расчётах не используются.`;
+        renderReview();
+    }
+    function renderReview() {
+        const body = document.getElementById('reviewBody');
+        if (!reviewRows.length) { body.innerHTML = '<tr><td colspan="5" class="status-message">Записей на проверку нет</td></tr>'; document.getElementById('rMore').style.display = 'none'; return; }
+        body.innerHTML = reviewRows.slice(0, rShown).map(it => {
+            const newRef = it.reasons.some(x => x.kind === 'new_ref');
+            const refBtns = newRef ? `
+                <button class="btn-ghost" onclick="refAction(${it.regime_id}, 'add')">Добавить как новый</button>
+                <button class="btn-ghost" onclick="openLink(${it.regime_id})">Связать с существующим</button>` : '';
+            return `<tr>
+                <td>${it.regime_id}</td>
+                <td>${escHtml(it.method) || '-'}<br><small>${escHtml(it.coating_material) || '-'}</small></td>
+                <td style="font-size:0.8125rem;">${escHtml(it.doc_title) || '-'}${it.source_page ? ', стр. ' + escHtml(it.source_page) : ''}</td>
+                <td>${it.reasons.map(x => `<span class="badge badge-secondary" title="${KIND_TEXT[x.kind]}">${KIND_TEXT[x.kind]}</span> ${escHtml(x.text)}`).join('<br>')}</td>
+                <td style="white-space:normal;">
+                    <button class="btn-ghost" onclick="openEdit(${it.regime_id})">Исправить</button>
+                    <button class="btn-ghost" onclick="act(${it.regime_id}, 'verify', {verified:true})">Принять</button>
+                    <button class="btn-ghost" onclick="act(${it.regime_id}, 'reject', {rejected:true})">Отклонить</button>
+                    <button class="btn-ghost" onclick="openCard(${it.regime_id})">Карточка</button>${refBtns}
+                </td></tr>`;
+        }).join('');
+        document.getElementById('rMore').style.display = reviewRows.length > rShown ? 'inline-block' : 'none';
+    }
+
+    async function refAction(id, action, target) {
+        const it = reviewRows.find(x => x.regime_id === id) || {};
+        const field = pickRefField(it);
+        const r = await post(`/assistant/regimes/${id}/resolve`, {field, action, target_id: target});
+        if (!r.ok) { alert(r.data.error || 'Не удалось выполнить'); return false; }
+        banner(r.data.models_text); refreshAll(); return true;
+    }
+    function pickRefField(it) {
+        const t = (it.reasons.find(x => x.kind === 'new_ref') || {}).text || '';
+        if (t.startsWith('метод')) return 'method';
+        if (t.startsWith('материал основы')) return 'substrate_material';
+        return 'coating_material';
+    }
+    async function openLink(id) {
+        const it = reviewRows.find(x => x.regime_id === id);
+        const field = pickRefField(it);
+        const kind = field === 'method' ? 'method' : 'coating_material';
+        const list = (await (await fetch('/assistant/regimes/reference/' + kind)).json()).items || [];
+        linkCtx = id;
+        document.getElementById('linkTitle').textContent = 'С чем связать запись?';
+        document.getElementById('linkTarget').innerHTML = list.map(x => `<option value="${x.id}">${escHtml(x.name)}</option>`).join('');
+        document.getElementById('linkError').textContent = '';
+        document.getElementById('linkDialog').showModal();
+    }
+    async function saveLink() {
+        const target = document.getElementById('linkTarget').value;
+        if (await refAction(linkCtx, 'link', target)) document.getElementById('linkDialog').close();
+    }
+
+    // ---------- старт ----------
+    loadFilters(); loadTable(); loadReviewBadge();
+    const requestedRegime = new URLSearchParams(location.search).get('regime');
+    if (requestedRegime && /^\d+$/.test(requestedRegime)) openCard(Number(requestedRegime));
+</script>
+{% endblock %}

@@ -1,0 +1,611 @@
+Impact of Impurity Content on the Sintering
+Resistance and Phase Stability
+of Dysprosia- and Yttria-Stabilized
+Zirconia Thermal Barrier Coatings
+Nicholas Curry, Wyszomir Janikowski, Zdenek Pala, Monika Vile ´mova ´, and Nicolaie Markocsan
+(Submitted June 3, 2013; in revised form August 28, 2013)
+Dysprosia-stabilized zirconia (DySZ) is a promising candidate to replace yttria-stabilized zirconia (YSZ)
+as a thermal barrier coating due to its lower inherent thermal conductivity. It is also suggested in studies
+that DySZ may show greater stability to high temperature phase changes compared to YSZ, possibly
+allowing for coatings with extended lifetimes. Separately, the impurity content of YSZ powders has beenproven to inﬂuence high-temperature sintering behavior. By lowering the impurity oxides within the
+spray powder, a coating more resistant to sintering can be produced. This study presents both high purity
+and standard purity dysprosia and YSZ coatings and their performance after a long heat treatment.
+Coatings were produced using powder with the same morphology and grain size; only the dopant and
+impurity content were varied. Samples have been heat treated for exposure times up to 400 h at atemperature of 1150 /C176C. Samples were measured for thermal conductivity to plot the evolution of coating
+thermal properties with respect to exposure time. Thermal conductivity has been compared to micro-
+structure analysis and porosity measurement to track structural changes. Phase analysis utilizing x-ray
+diffraction was used to determine differences in phase degradation of the coatings after heat treatment.
+Keywords atmospheric plasma spray (APS), thermal and
+phase stability of coatings, thermal barrier coat-
+ings (TBCs), thermal conductivity, zirconia
+1. Introduction
+There has always been a strong drive to maximize the
+efﬁciency of aircraft engines and industrial gas turbines
+(Ref 1,2). Higher turbine inlet temperatures in addition to
+extended life times have been achieved by insulatingcrucial components with thermal barrier coatings (TBCs)
+(Ref 3,4). TBCs are subject to constant development; the
+endeavor for the coating optimization and better under-standing of the mechanisms that govern their performancehas led to signiﬁcant advances in their thermal capability,
+durability, and reliability (Ref 5-7).Yttria-stabilized zirconia (YSZ) was selected earlier in
+the development of TBC applications and remains thematerial of choice due to its optimal combination of
+properties and robust record of performance (Ref 8,9).
+Applying the coating by air plasma spray (APS) generatesa unique porous microstructure, beneﬁcial for its lower
+macroscopic stiffness, and thermal conductivity, which in
+turn translates into stronger thermal cycling performance.However, the structure suffers from the fact that at service
+temperatures, it is susceptible to sintering. Healing of
+microcracks and improved inter-splat bonding results in anotable rise in the elastic modulus; while increased inter-splat bonding in conjunction with modiﬁcations to the
+pore aspect ratio worsens the thermal conductivity
+(Ref 10-12). Sintering in TBCs is also responsible for
+in-plane shrinkage of the ceramic which induces stresses in
+the coating and a greater driving force for its spallation.
+On account of all these effects, sintering is regarded as oneof the major phenomena to trigger failure.
+An additional issue at high temperatures is the possi-
+bility of phase decomposition of the YSZ coating. Whenthe material experiences prolonged exposures to temper-
+atures above 1200 /C176C, yttria segregates within the material
+into high and low concentration tetragonal prime phases.On slow cooling, the low yttria phase transforms intomonoclinic phase with a resultant volume expansion. This
+expansion may induce cracking within the coating and
+accelerate failure (Ref 13).
+The reduction of silica and alumina impurities within
+the YSZ has been reported to reduce the sintering rate
+This article is an invited paper selected from presentations at the
+2013 International Thermal Spray Conference, held May 13-15,
+2013, in Busan, South Korea, and has been expanded from the
+original presentation.
+Nicholas Curry and Nicolaie Markocsan , University West,
+Trollha ¨ttan, Sweden; Wyszomir Janikowski , University of Man-
+chester, Manchester, UK; and Zdenek Pala and Monika
+Vile´mova ´, Institute of Plasma Physics, Academy of Sciences of
+the Czech Republic, Prague, Czech Republic. Contact e-mail:
+nicholas.curry@hv.se.JTTEE5
+DOI: 10.1007/s11666-013-0014-9
+1059-9630/$19.00 /C211ASM International
+Journal of Thermal Spray TechnologyPeer Reviewed
+
+(Ref 14-16). High purity samples were shown to be less
+prone to shrinkage, exhibited less reduction in area as wellas smaller increases in thermal conductivity when com-pared to their low purity counterparts. As expected, this
+resulted in longer measured thermal cyclic lives for the
+low silica/alumina TBCs. Guo and Xiao (Ref 17) have
+shown that sintering rate in YSZ is also sensitive to levels
+of Fe
+2O3. There are some conﬂicting results in literature
+relating to the effect of purity on the phase stability ofYSZ. Tsipas (Ref 18) presents data that shows slower
+phase decomposition in YSZ containing greater quantities
+of impurity agents (silica). However, Xie et al. (Ref 15)
+have conversely shown that higher impurity content leadsto faster decomposition.
+Varying dopants is another means of tuning coating
+chemistry with the intention of improved thermo-mechanical performance. In that area, dysprosium has
+been emerging as a promising alternative to yttrium. Due
+to the larger ionic radius of dysprosium, it induces a greateramount of lattice strain in the crystal structure; thus,
+enhancing the phonon scattering and lowering thermal
+conductivity values over the complete temperature range,which persists after exposure to heat treatment (Ref 19).
+Furthermore, it shows similar levels of phase stability as
+YSZ (Ref 18). Additionally, dysprosia-stabilized powders
+have shown similar spraying behavior to YSZ; hence,dysprosia-stabilized zirconia (DySZ) coatings can be pro-
+duced using existing equipment and spray knowledge
+(Ref 20,21). The interest in replacements for YSZ as a
+TBC material is mainly driven by the need for lower
+thermal conductivity materials that can operate at higher
+temperatures (Ref 7). There are presently many other
+possible chemistries that are of interest based on per-
+ovskites, pyrochlore, magnetoplumbite structures together
+with interest in variation in doping (Ref 7,22). Generally
+the new chemistries sacriﬁce performance in some areas
+for improvement in stability or thermal properties.
+Previous work has shown that high purity DySZ coat-
+ings give superior thermal properties after heat treatmentwhen compared to a low purity YSZ coating (Ref 23,24).
+However, the exact beneﬁt of the changed dopant and low
+impurity content was masked by large differences inmicrostructure. There are remaining questions over theinﬂuence of powder purity on phase stability and the effect
+of long term stability by changing to dysprosia as a dopingagent. This study aims to quantify and compare the ben-eﬁts of dysprosia doping and purifying of zirconia as used
+for TBCs. Sintering and its impact on the important
+coating qualities have been monitored against heat treat-ment time.
+2. Experimental
+2.1 Coating Production
+Complete TBC systems were air plasma sprayed using
+a F4-MB (Sulzer Metco, Westbury, NY, USA) plasma
+gun. A bond coat approximately 130- lm thick was applied
+with a NiCoCrAlY powder (AMDRY 365-2, SulzerMetco, Westbury, NY, USA) powder onto 1.6-mm thick
+Hastelloy X substrates. Four zirconia-based Hollow Oven
+Spherical (HOSP /C211) powders with modiﬁed chemistries,
+supplied by Sulzer Metco (Westbury, NY, USA), wereused for applying the ceramic layer. Two of the powders
+were yttria-stabilized and the other two were stabilized by
+dysprosia; each pair with varying levels of impurities.Details of the powder dopant and impurity content are
+shown in Table 1. It should be noted that the yttria-sta-
+bilized powders were sourced from commercially availablematerials, while the dysprosia-stabilized materials were
+experimental powders. Due to their experimental nature,
+the low purity DySZ contains a lower level of impuritiescompared to the equivalent YSZ material.
+All the ceramic powders were sprayed using the same
+parameter set previously developed for spraying HOSP /C211
+powder. Powders were chosen partially due to their simi-lar particle size distribution. In spraying with the same
+parameters, it was hoped that similar porosity and
+microstructure would be achieved. The details of sprayedspecimens are listed in Table 2.
+2.2 Heat Treatment
+In line with previous work that suggested separate
+effects occur for short and long heat treatment times,
+Table 1 Dopant and impurity compositions (in wt.%) in the powders with balance ZrO 2
+Sample ID Y 2O3 Dy2O3 Sio2 Al2O3 Tio 2 Fe2O3
+LP Y 7.5 … 0.2 0.2 0.2 0.2
+HP Y 7.5 … 0.05 0.05 0.05 0.05
+LP Dy … 10.1 0.1 0.02 0.1 …
+HP Dy … 10 0.05 0.05 0.05 0.05
+Table 2 Particle size distribution and as-sprayed properties of coatings
+Sample ID d 5-d50-d95,lm Initial porosity, % Topcoat thickness, lm
+LP Y 20-48-93 22.7 ±1.3 905 ±68
+HP Y 24-67-115 24.6 ±1.8 830 ±23
+LP Dy 22-58-119 22.2 ±1.9 980 ±24
+HP Dy 27-67-105 22.5 ±1.5 869 ±19
+Journal of Thermal Spray TechnologyPeer Reviewed
+
+samples in this study were heat-treated over successively
+longer exposures up to 400 h. The samples were heldisothermally at 1150 /C176C and allowed to cool down with the
+furnace before their removal. On air cooling, the tem-
+perature fell below 900 /C176C after 1 h and further cooling,
+though long, was expected to have no effect on coatingproperties as sintering is not believed to be active below
+900/C176C. The reason for 1150 /C176C as a heat treatment tem-
+perature is twofold. First as samples will be treated ascomplete TBC systems, the temperature is kept below
+1200/C176C to prevent rapid degradation of the bond coat and
+substrate. Secondly, YSZ is believed to be phase stable attemperatures below 1200 /C176C (Ref 7); and therefore, sin-
+tering of the microstructure should be the dominant factor
+in any changes in microstructure, porosity, or thermal
+conductivity. The isothermal heat treatment is a simpliﬁ-cation as a real component will experience a thermal
+gradient during service and repeated cycling (Ref 25,26).
+However, it is a useful method of accelerated aging.
+As an additional analysis of phase stability, detached
+ceramic layers were annealed at 1600 /C176C for 100 h. As the
+phase degradation in YSZ is slow at lower temperatures(Ref 13), such a length of time at high temperatures
+should allow time for large detectable phase changes.
+2.3 Image Analysis
+Specimens were sectioned, vacuum mounted in low
+viscosity resin and polished according to standard TBC
+preparation methods that include an 8-min ﬁnal polish
+with colloidal silica. Scanning electron microscopy wasused to collect micrographs at 9800. The micrographs
+were analyzed using the commercial software, Aphelion
+(ADCIS, Paris, France) using an auto-thresholding algo-rithm discussed previously (Ref 19). The method allows
+distinguishing between globular porosity and cracks using
+the area to perimeter ratio. 25 photos of each coatingcondition were taken for averaging to compensate for the
+irregularity of the APS ceramic structure.
+2.4 Mercury Intrusion Porosimetry (MIP)
+Pore size distributions were determined by mercury
+intrusion porosimetry (MIP) carried out on a PoreMaster
+33 GT (Quantachrome Corporation, Boynton Beach, FL).
+For the measurements, coatings were removed from thesubstrates using nitro-hydrochloric acid. Prior to the ana-
+lysis, each sample was treated in a furnace at 120 /C176C for
+45 min to help remove adsorbed water from the innersurfaces. Due to the small sample volumes, blank cell
+correction was applied to increase accuracy of the mea-
+surements. The evolution of the porosity with the sinteringtime was examined on HP YSZ samples; porosity of theﬁnal stage of sintering (400 h) was examined for all coat-
+ings. It should be noted that MIP works with theoretical
+pores shapes—cylinders, i.e., pores of circular opening,thus within the theoretical model diameter of pore open-
+ing is equal to the pore diameter. However, in the
+real materials pores of rather more complicated shapesare usually present. Relating MIP results, pores of‘‘ink-bottle’’ shape are frequently discussed (Ref 27,28);
+this topic might be relevant in the case of sintered samples,where diffusion processes lead to formation of ‘‘bridges’’within pores and in such a case as well as in the case of
+‘‘ink-bottle’’ pore, the pore diameter is not equal to the
+diameter of the pore opening.
+2.5 X-Ray Diffraction and Rietveld Reﬁnement
+DySZ and YSZ powders and coatings in as-sprayed and
+heat-treated states were analyzed by X-ray diffraction(XRD) in order to pinpoint their phase composition and
+compare the lattice parameters. XRD measurements were
+carried out on theta-theta D8 Discover diffractometer(Bruker Corporation, USA) using Cu-K aradiation and
+equipped with 1D LynxEye detector. Rietveld reﬁnement
+of the obtained diffraction patterns was performed with
+TOPAS 4.2 (Bruker Corporation, USA).
+2.6 Evaluation of Thermal Properties
+2.6.1 Thermal Diffusivity. Thermal diffusivity was
+measured using the laser ﬂash technique, which isdescribed in detail elsewhere (Ref 29). A Netzsch LFA
+427 (Netzsch Gera ¨tebau GmbH, Germany) was utilized
+for measurements. Two 10-mm diameter disks per eachcoating condition were cut with water-jet prior to heat
+treatment to avoid spallation. In all cases, the complete
+TBC system was measured for thermal diffusivity data.
+The specimens were coated with a thin layer of graphite
+before testing. The graphite layer is required as zirconia is
+transparent to infrared; the addition of the layer has
+negligible effect on the measured properties. Measure-ments at room temperature were carried out for all the
+coatings—as sprayed and after heat treatment. Thermal
+diffusivities of HP Y and HP Dy samples heat-treated for100 h were additionally measured over complete range of
+temperatures up to 1200 /C176C under a dynamic argon
+atmosphere.
+2.6.2 Heat Capacity. Speciﬁc heat capacity of all four
+powders was measured against sapphire reference using a
+DSC 404C differential scanning calorimeter (NezschGera¨tebau GmbH, Germany). Measurements were per-
+formed from room temperature up to 1200 /C176C. The spe-
+ciﬁc heat capacity was used to later calculate thermal
+conductivity.
+2.6.3 Thermal Conductivity. Thermal conductivity is
+related to thermal diffusivity as shown in the following
+formula (Ref 29):
+k¼a/C1C
+p/C1q;
+where kis thermal conductivity (W/m ÆK),ais thermal
+diffusivity (m2/s),Cpis speciﬁc heat capacity (J/(kg ÆK)),
+andqis the density (kg/m3) of the ceramic. In the case of
+experimental samples, the TBC system is treated as athree layer case in which the properties of the bond coat
+and substrate are known (measured separately). As the
+speciﬁc heat capacity and density of the ceramic layerwere measured; thermal conductivity of the ceramic top-coat can be calculated.
+Journal of Thermal Spray Technology
+Peer Reviewed
+
+3. Results and Discussion
+3.1 Microstructure
+As previously mentioned, microstructure analysis was
+performed on polished cross-sections using the SEM. Themicrostructure for a typical sample is shown in Fig. 1for
+the LP Y case. As is typical with coatings produced from
+HOSP /C211feedstock, the coating contains many lamellar
+pores (labeled A) as well as the more usual globular pores(labeled B). Numerous microcracks (labeled C) are also
+present in the coating. For all coatings, the as-sprayed
+microstructures were relatively similar.
+During heat treatment the microstructure undergoes
+signiﬁcant changes as can be seen in Fig. 2. Compared to
+the as-sprayed structure, there has been signiﬁcant sin-tering of the microstructure. Small features such as thin
+lenticular pores, delaminations, or microcracks have
+experienced bridging due to sintering, leaving behind achain of small spherical pores (illustrated with arrows).Such spheroidized pores occur due to the driving force for
+reduction in free surface energy of the crack or pore. In all
+coatings, the large scale ‘‘globular’’ pores remain rela-tively unaffected by sintering, merely experiencing some
+edge rounding.
+By contrast, the 400-h heat-treated high purity dys-
+prosia coating is shown in Fig. 3. From microstructure
+observations it appears that the high purity coatings (HP
+Y and HP Dy) show lower levels of crack bridgingcompared to their low purity counterparts. Figure 4
+shows the LP Y coating after heat treatment in higher
+magniﬁcation. The generation of rough surfaces on theinterior of pores can be observed (labeled A). Suchroughened surfaces are due to grain growth within
+splats, as reported previously (Ref 23). Spherical pores
+(labeled B) show the location of a previously existentﬁne crack that has bridged in multiple places during
+heat treatment.3.2 Porosity Levels by Image Analysis
+Overall porosity levels measured are shown in Fig. 5.
+The scatter is rather large; standard deviation values for
+each of the points varies between 1.3 and 1.9, but is not
+included on the graph as to not obstruct its clarity. Alinear trend line was plotted in order to identify overallporosity tendency with heat treatment.
+The initial porosity was found to be around 22.5% for
+all samples except for HP Y, which had a little higherporosity of 24.6%. Obtaining similar porosity levels was
+intentional so that the coatings could be reliably compared
+with each other. The somewhat more porous microstruc-ture of HP Y might have resulted in lower thermal con-
+ductivity or affected its sintering behavior.
+In agreement with literature, total porosity values
+underwent slight decline after heat treatment (Ref 30,31).
+This can be attributed to grain boundary diffusion, a den-
+sifying sintering mechanism (Ref 26-29). Simultaneously,
+Fig. 1 Microstructure of LP Y in the as-sprayed state
+ Fig. 2 Microstructure of LP Y after 400 h at 1150 /C176C
+Fig. 3 Microstructure of HP Dy after 400 h heat treatment
+Journal of Thermal Spray TechnologyPeer Reviewed
+
+the pore distribution is believed to change (ﬁne porosity
+disappears at the expense of growth of larger pores) butthis effect cannot be isolated without using additionalmeasurement techniques (Ref 14,32).
+The level of cracks as part of total porosity is plotted
+with a dashed line in Fig. 5. A decrease in crack content is
+observed over the initial 50 h of heat treatment. This
+happens due to a strong driving force for reduction of
+voids and speciﬁc surface area present at elevated tem-peratures (Ref 33). After certain amount of time subjected
+to sintering conditions, any remaining free surfaces are
+physically too far apart for bridging of those interfaces tooccur. This is reﬂected in the crack content stabilization
+after 100 h heat treatment. The resolution of image ana-
+lysis is somewhat limited even when using images gener-ated from an electron microscope. It /C213s possible to detectoverall changes but does not have the resolution to dif-
+ferentiate between the coatings in this study.
+3.3 Pore Size Distribution
+Pore size distribution data for the HP YSZ coating in as
+sprayed and annealed states is shown in Fig. 6(a). The
+distribution of pore sizes within both the as-sprayed andthe annealed states are roughly similar; there being no real
+change in the amount of porosity. However, it is apparent
+that the heat-treated sample shows a slight shift in poresizes to the larger end of the scale. Similar results have
+been reported previously, wherein total porosity remained
+relatively constant with some shift in the average pore size(Ref 34). Additionally there is the appearance of two new
+peaks at small pore sizes on the left of the graph for the
+400-h heat-treated coating. The smaller peak at the ﬁne
+end of the scale may be attributed to the sintering of ﬁnecracks and delaminations within the microstructure that
+after 400 h; incomplete bridging process resulting in con-
+striction of a pore at one or more locations. The larger ofthese peaks has been attributed to rough interior surface
+generated due to sintering and bridging of microcracks.
+The results show the appearance of ﬁner scale pores asdetected in higher resolution microstructure observations.
+These features are not detected using the standard image
+analysis routines for porosity measurement as discussedpreviously.
+Figure 6(b) and (c) shows the pore size distribution of
+the 400 h heat treatment for YSZ and DySZ coatings,
+respectively. The difference in the sintering behaviorobserved between LP and HP YSZ coating (Fig. 6b) is
+apparent in the appearance of a greater number of peaks
+at small pore diameters for the low purity material. Thissuggests a greater number of ﬁne scale pores/cracks have
+been generated in the LP Y due to sintering. This result
+would conﬁrm microstructural observations. Similarly theLP Y coating also shows a narrower distribution of pore
+sizes at a higher average size. This is consistent with the
+enlargement of pores due to coalescence under sinteringconditions. For the DySZ coatings (Fig. 6c) there is a
+much smaller difference in pore size distribution. This
+minor difference may be attributed to the higher purity
+level of the LP Dy coatings relative to the LP Y coatings.
+3.4 Phase Composition and Reﬁnement of Lattice
+Parameters
+Phase analysis of the feedstock powders was performed
+as a basis for further analysis on the produced coatings.
+Analysis revealed only minor presence of cubic Y 2O3
+in the YSZ feedstocks with no traces apparent within
+the DySZ powders. The remaining phase constituentsincluded only monoclinic ZrO
+2, i.e., baddeleyite and
+tetragonal YSZ or DySZ, respectively. Quantitative
+Rietveld reﬁnement gave evidence of similar weightfractions of baddeleyite in both HP powders of around
+33 %, but there was about twice as much baddeleyite in
+LP Dy in comparison to LP Y feedstock; see Table 3.
+While not unusual for feedstock powders to contain large
+Fig. 4 Microstructure of LP Y after 400 h at 1150 /C176C
+Fig. 5 Cracks (dashed line, markers without ﬁll) and total
+porosity plotted against heat treatment time (full markers andlines)
+Journal of Thermal Spray Technology
+Peer Reviewed
+
+fractions of monoclinic phase, the quantitative difference
+between the powders is interesting. High purity powderscontain much higher levels of monoclinic phase comparedto their low purity counterparts. A possible explanation
+for this may be due to the impurity content of the feed-
+stock materials. If the supposition of Tsipas (Ref 18) that
+higher impurity content leads to greater phase stability is
+correct, then the feedstocks used in this study demonstrate
+this behavior. This could be particularly noted in the dif-ference in monoclinic phase content in the two low purity
+powders. The LP Dy feedstock displays almost double the
+amount of monoclinic phase relative to the LP Y feed-stock. The difference in impurity content being half thelevel of alumina, silica and ten times lower levels of titania
+in the LP Dy versus the LP Y feedstocks.
+In the as-sprayed state the level of monoclinic phase in
+all coatings is greatly reduced compared to the feedstock.
+There is a difference in the level of monoclinic phase
+between coatings. Though the differences are small, thetrend is the same as with the feedstock material.
+After the samples /C213400 h heat treatment, the weight
+fraction of monoclinic phase approximately doubled from3-4 to 8-9%. This increase may be signiﬁcant enough to
+promote cracking within the coatings due to the volume
+change associated with monoclinic phase formation. Alsopresent in the YSZ coatings was trace amounts of cubicphase not detected in the DySZ coatings. The XRD trace
+for the HP DySZ sample is shown in Fig. 7as a point of
+reference. It /C213s interesting to note the increase in mono-
+clinic phase in all coatings after heat treatment. It is oftenquoted in literature that YSZ is phase stable below
+1200/C176C. In this case the heat treatment was carried out at
+1150/C176C, though there is some phase degradation after
+400 h. The results show slightly higher levels of monoclinic
+phase in the high purity coatings compared to the low
+purity coatings. While this may not be signiﬁcant for theYSZ coatings; for the DySZ coatings the difference can be
+considered signiﬁcant.
+Comparison of tetragonal YSZ and DySZ reﬁned lat-
+tice parameters in coatings and feedstocks, which is in
+Table 4, shows that the adimension is always smaller for
+DySZ and the cdimension always larger; hence, the DySZ
+lattice is leaner and taller in comparison to YSZ lattice.This greater tetragonality has been reported previously
+(Ref 18). There is also an increase in the tetragonality of
+both the YSZ and DySZ with heat treatment. This isexplained by the formation of additional monoclinic phase
+after heat treatment; the remaining tetragonal phase is
+enriched in yttria leading to the observed change in latticeparameters.
+The results for very high temperature annealing are
+shown in Table 5. It can be seen that after exposure at
+1600/C176C for 100 h, there has been a dramatic increase in
+the proportion of monoclinic phase in all samples. Most
+interesting is that the DySZ coatings show more thantwice the amount of monoclinic phase compared to theYSZ samples. This would appear to demonstrate that
+despite the greater tetragonal nature of DySZ materials,
+they are less phase stable at very high temperatures.Additionally, the difference between high and low purity
+Fig. 6 (a) MIP pore size distribution of HP Y with annealing time, (b) pore size distribution of LP/HP YSZ coatings after 400 h
+annealing, (c) pore size distribution of LP/HP DySZ coatings after 400 h annealing
+Table 3 Results of quantitative Rietveld reﬁnement of the measured diffraction patterns
+Sample IDPowders, wt.% As-prayed coatings, wt.% Heat treated coatings, wt.%
+Monoclinic Tetragonal Cubic Monoclinic Tetragonal Monoclinic Tetragonal Cubic
+LP Y 15.5 83.8 0.7 3.2 96.8 8.1 91.5 0.4
+HP Y 32.3 66.5 1.2 3.8 96.2 8.4 91.3 0.3
+LP Dy 28.3 71.7 0 4.3 95.7 8.3 91.7 0HP Dy 33.4 66.6 0 4.9 95.1 9.3 90.7 0
+Journal of Thermal Spray TechnologyPeer Reviewed
+
+material appears to be slight. It may be that at such
+high temperatures the phase decomposition process is sorapid that the retarding inﬂuence of impurity elements is
+negligible.
+3.5 Thermal Conductivity
+The evolution of thermal conductivity with heat treat-
+ment time is plotted in Fig. 8. Curves for all four coatings
+exhibit a sharp initial rise that soon begins to ﬂatten off.
+Thermal conductivity is linked to microstructure, thus theshapes of the curves can be ascribed to the two-stage
+nature of sintering: fast disappearance of ﬁne porosity and
+improvement of intra-spat bonding in stage 1, followed bymuch slower pore aspect-ratio changes in stage 2. Loga-rithmic dependence on time has been previously suggestedby Cernuschi et al. (Ref 10) for second stage sintering and
+an appropriate trendline has been plotted accordingly.Standard deviation for all the measurements combinedhas not exceeded 0.02 W/m ÆK, thus is omitted in these
+graphs.
+As expected, both dysprosia-stabilized coatings showed
+lower thermal conductivity in the as-sprayed condition, as
+compared to YSZ. Impurity content appears to have
+limited direct effect on thermal conductivity of as-sprayed
+YSZ or DySZ; the same behavior was previously reported
+by Xie et al. (Ref 15). With increasing heat treatment
+time, dysprosia-stabilized coatings maintain their advan-tage over YSZ coatings.
+The purity of the coating material begins to show an
+effect after only 25 h with the high purity coatings giving
+smaller increases in thermal conductivity than their low
+Fig. 7 XRD scan data for High purity DySZ feedstock powder, as-sprayed coating and 400-h heat-treated coating
+Table 4 Reﬁned lattice parameters of tetragonal YSZ and DySZ in coatings and feedstocks
+Sample IDPowders As-prayed coatings Heat treated coatings
+a,A˚ c,A˚ a,A˚ c,A˚ a,A˚ c,A˚
+LP Y 3.61590 ±0.00007 5.1638 ±0.0001 3.6153 ±0.0001 5.1642 ±0.0002 3.6138 ±0.0001 5.1698 ±0.0002
+HP Y 3.61488 ±0.00007 5.1630 ±0.0001 3.6153 ±0.0001 5.1643 ±0.0002 3.6138 ±0.0002 5.1697 ±0.0003
+LP Dy 3.61404 ±0.00008 5.1707 ±0.0002 3.6134 ±0.0001 5.1704 ±0.0002 3.6114 ±0.0001 5.1762 ±0.0002
+HP Dy 3.61412 ±0.00008 5.1699 ±0.0001 3.6139 ±0.0001 5.1701 ±0.0002 3.6125 ±0.0001 5.1765 ±0.0002
+Table 5 Results of quantitative Rietveld reﬁnement for high temperature annealed coatings
+Sample IDAnnealed coatings, wt.%
+Monoclinic Tetragonal Cubic
+LP Y 26.7 73.1 0.3
+HP Y 26.1 73.5 0.4LP Dy 54.1 45.9 0.0
+HP Dy 53.1 46.9 0.0
+Journal of Thermal Spray Technology
+Peer Reviewed
+
+purity counterparts. This effect is then magniﬁed as stage 1
+sintering continues with increasing exposure time. As thecoatings progress to the more stable stage 2 sintering, theperformance beneﬁt of high purity coatings is maintained.
+The relative thermal conductivity increase when compar-
+ing 400 h and as-sprayed is approximately 85% for all thecoatings but HP Y, which underwent a 72% increase
+although this could be a result of higher porosity for that
+coating in the as-sprayed state.
+The dramatic change in thermal properties is under-
+standable when observing the changes in microstructure
+seen earlier. The loss of the high aspect ratio porosity suchas cracks and delaminations dramatically increases ther-mal conductivity despite only a slight reduction in overallporosity. Pore size distribution data conﬁrms a similar
+trend for samples after 400 h heat treatment. Changes inthe pore structure at the LP YSZ coating, i.e., occurrenceof more extensive sintering apparent at the ﬁner end of the
+scale, were reﬂected in the higher thermal conductivity
+value when compared with HP YSZ. There is a lessnoticeable difference between the two dysprosia-stabilized
+coatings due to the smaller difference in impurity content.
+It is expected that the phase decomposition of the coatingsafter heat treatment will lead to an increase in the thermal
+conductivity. However, since the increase in monoclinic
+phase is small and similar for all coatings, it is notexpected to give rise to any signiﬁcant difference betweencoatings.
+Thermal conductivity of HP Y and HP Dy were addi-
+tionally measured over a range of temperatures up to1200/C176C and the results are presented in Fig. 9. It should
+be noted that the HP Y coating exhibited a slightly higher
+level of as-sprayed porosity compared to the other coat-ings; therefore, it may have a slightly lower thermal con-
+ductivity due to this.
+During measurements was an issue with degradation of
+the graphite layer above 800 /C176C for HP Dy; hence,
+inﬂating the values for HP Dy above that temperature.
+Similar problems were avoided for HP Y by optimizingthe test chamber atmosphere. Nonetheless, HP Dy provesto outperform HP Y over complete range of temperatures.
+4. Conclusion
+/C15DySZ has an advantage over YSZ for in terms ofthermal conductivity and would be recommended as areplacement of YSZ for temperatures below 1200 /C176C.
+Above 1200 /C176C there are signs that DySZ is less phase
+Fig. 8 Thermal conductivity evolution against heat treatment
+time
+Fig. 9 Thermal conductivity over a range of temperatures up to 1200 /C176C of HP Y (full lines) and HP Dy (dashed lines) heat treated for
+100 h
+Journal of Thermal Spray TechnologyPeer Reviewed
+
+stable relative to YSZ. This may be due to the greater
+tetragonality of the DySZ material at this dopinglevel. Further work would be required to discover ifthere is a particular onset temperature for the degra-
+dation or if performance steadily reduces.
+/C15High purity ceramics show less sintering when con-
+sidered from the evolution of thermal conductivity
+compared to low purity ceramics. In practical appli-
+cations it may be prudent to choose the purity offeedstock material depending on the operating tem-
+peratures that are expected and the lifetime that the
+TBC system should have. Under less harsh conditionsa low purity material may sufﬁce; however, the highpurity material will give more stable thermal perfor-
+mance overall.
+/C15The dopant effect on sintering is most likely very
+small relative to the inﬂuence of coating purity. One
+study of YSZ reported segregation of yttrium at
+impurity sites as well as its involvement in formationof complex compounds (Ref 35). The ease at which
+similar structures developed with dysprosia would
+depend on its electron energy spectra, thus the energyof bonds formed and would affect the surface diffu-
+sion coefﬁcient for the coating. Furthermore, the lar-
+ger size of dysprosia ions could result in their lowermobility; hence, decreasing the grain boundary diffu-sion coefﬁcient. The impact of these two coefﬁcients
+on sintering rate is known; however, any difference in
+these coefﬁcients in DySZ compared to YSZ remainsto be evaluated.
+/C15Porosity in TBCs is produced intentionally to give thecoating greater insulating properties. The preferredporosity is then the high aspect ratio pores that are
+parallel with the coating interface. If such porosity is
+too ﬁne, sintering will remove the advantage of suchporosity. Optimization of microstructure to maximize
+thermal performance while reducing the susceptibility
+to sintering was not performed here; it should beconsidered for the practical application of TBCs ongas turbines. Previous work had shown coatings with
+high porosity generated by a pore former give much
+improved thermal performance while being morestable under sintering conditions (Ref 20).
+/C15Low purity coatings show indications of being more
+phase stable with increased heat treatment time. Atthe levels shown here, the differences are not enough
+to consider it a performance issue. However, it would
+be prudent to investigate longer exposure times athigh temperature and possibly more realistic cyclingexposures to conﬁrm if this effect becomes a perfor-
+mance limitation.
+Acknowledgments
+Thanks to Jo ¨nko¨ping University for assistance with the
+thermal property evaluation. Thanks to Stefan Bjo ¨rklund
+for spraying of the experimental coatings. Thanks toDr. Radek Musalek for helping to set up the collaboration
+work with IPP Prague.
+References
+1. Z. Mutasim and W. Brentnall, Thermal Barrier Coatings for
+Industrial Gas Turbine Applications: An Industrial Note,J. Therm. Spray Technol. , 1997, 6, p 105-108
+2. D. Sto ¨ver and C. Funke, Directions of the Development of
+Thermal Barrier Coatings in Energy Applications, J. Mater.
+Process. Technol. , 1999, 92-93 , p 195-202
+3. F.O. Soechting, A Design Perspective on Thermal Barrier
+Coatings, J. Therm. Spray Technol. , 1999, 8(4), p 505-511
+4. R. Miller, Thermal Barrier Coatings for Aircraft Engines: History
+and Directions, J. Therm. Spray Technol. , 1997, 6(1), p 35-42
+5. I. Gurrappa and A. Sambasiva Rao, Thermal Barrier Coatings for
+Enhanced Efﬁciency of Gas Turbine Engines, Surf. Coat. Tech-
+nol., 2006, 201(6), p 3016-3029
+6. R. Vaßen, F. Cernuschi, G. Rizzi, A. Scrivani, N. Markocsan, L.
+O¨stergren et al., Recent Activities in the Field of Thermal Barrier
+Coatings Including Burner Rig Testing in the European Union,
+Adv. Eng. Mater. , 2008, 10(10), p 907-921
+7. R. Vassen, A. Stuke, and D. Sto ¨ver, Recent Developments in the
+Field of Thermal Barrier Coatings, J. Therm. Spray Technol. ,
+2009, 18(2), p 181-186
+8. S. Bose and J. DeMasi-Marcin, Thermal Barrier Coating Expe-
+rience in Gas Turbine Engines at Pratt & Whitney, J. Therm.
+Spray Technol. , 1997, 6, p 99-104
+9. A. Bennett, F.C. Roriz, and A.B. Thakker, A Philosophy for
+Thermal Barrier Coating Design and Its Corroboration by 10
+000 h Service Experience on RB211 Nozzle Guide Vanes, Surf.
+Coat. Technol. , 1987, 32(1-4), p 359-375
+10. F. Cernuschi, L. Lorenzoni, S. Ahmaniemi, P. Vuoristo, and T.
+Ma¨ntyla¨, Studies of the Sintering Kinetics of Thick Thermal
+Barrier Coatings by Thermal Diffusivity Measurements, J. Eur.
+Ceram. Soc. , 2005, 25(4), p 393-400
+11. R. Dutton, R. Wheeler, and K.S. Ravichandran, Effect of Heat
+Treatment on the Thermal Conductivity of Plasma-Sprayed
+Thermal Barrier Coatings, J. Therm. Spray Technol. , 2000, 9(2),
+p 204-209
+12. J.A. Thompson and T.W. Clyne, The Effect of Heat Treatment
+on the Stiffness of Zirconia Top Coats in Plasma-Sprayed TBCs,
+Acta Mater. , 2001, 49(9), p 1565-1575
+13. J.R. Brandon and R. Taylor, Phase Stability of Zirconia-Based
+Thermal Barrier Coatings Part I. Zirconia-Yttria Alloys,
+J. Therm. Spray Technol. , 1991, 46(1), p 75-90
+14. S. Paul, A. Cipitria, I.O. Golosnoy, L. Xie, M.R. Dorfman, and
+T.W. Clyne, Effects of Impurity Content on the Sintering Char-
+acteristics of Plasma-Sprayed Zirconia,
+J. Therm. Spray Technol. ,
+2007, 16(5-6), p 798-803
+15. L. Xie, M.R. Dorfman, A. Cipitria, S. Paul, I.O. Golosnoy, and
+T.W. Clyne, Properties and Performance of High-Purity Thermal
+Barrier Coatings, J. Therm. Spray Technol. , 2007, 16(5), p 804-808
+16. R. Vaßen, N. Czech, W. Malle ´ner, W. Stamm, and D. Sto ¨ver,
+Inﬂuence of Impurity Content and Porosity of Plasma-Sprayed
+Yttria-Stabilized Zirconia Layers on the Sintering Behaviour,Surf. Coat. Technol. , 2001, 141(2-3), p 135-140
+17. F. Guo and P. Xiao, Effect of Fe
+2O3Doping on Sintering of
+Yttria-Stabilized Zirconia, J. Eur. Ceram. Soc. , 2012, 32(16),
+p 1464-4157
+18. S.A. Tsipas, Effect of Dopants on the Phase Stability of Zirconia-
+Based Plasma Sprayed Thermal Barrier Coatings, J. Eur. Ceram.
+Soc., 2010, 30(1), p 61-72
+19. N. Curry, N. Markocsan, X.-H. Li, A. Tricoire, and M. Dorfman,
+Next Generation Thermal Barrier Coatings for the Gas Turbine
+Industry, J. Therm. Spray Technol. , 2010, 20(1-2), p 108-115
+20. N. Markocsan, P. Nylen, and J. Wigren, Low Thermal Conduc-
+tivity Coatings for Gas Turbine Applications, J. Therm. Spray
+Technol. , 2007, 16(4), p 498-505
+21. R. Harnacha, P. Fauchais, and F. Nardou, Inﬂuence of Dopant
+on the Thermal Properties of Two Plasma-Sprayed Zirconia
+Journal of Thermal Spray Technology
+Peer Reviewed
+
+Coatings Part I: Relationship Between Powder Characteristics
+and Coating Properties, J. Therm. Spray Technol. , 1996, 5(4),
+p 431-438
+22. C.G. Levi, Emerging Materials and Processes for Thermal Bar-
+rier Systems, Curr. Opin. Solid State Mater. Sci. , 2004, 8, p 77-91
+23. N. Curry and J. Donoghue, Evolution of Thermal Conductivity of
+Dysprosia Stabilised Thermal Barrier Coating Systems During
+Heat Treatment, Surf. Coat. Technol. , 2012, 209, p 38-43
+24. N. Curry, N. Markocsan, L. O ¨stergren, X.-H. Li, and M. Dorf-
+man, Evaluation of the Lifetime and Thermal Conductivity of
+Dysprosia-Stabilized Thermal Barrier Coating Systems, J. Therm.
+Spray Technol. , 2013, 22(1-2), p 864-872
+25. D. Zhu and R. Miller, Thermal Conductivity and Elastic Modulus
+Evolution of Thermal Barrier Coatings Under High Heat Flux
+Conditions, J. Therm. Spray Technol. , 2000, 9(2), p 175-180
+26. S.A. Tsipas, I.O. Golosnoy, R. Damani, and T.W. Clyne, The
+Effect of a High Thermal Gradient on Sintering and Stiffening in
+the Top Coat of a Thermal Barrier Coating System, J. Therm.
+Spray Technol. , 2004, 13(3), p 370-376
+27. D18 Committee, Test Method for Determination of Pore Volume
+and Pore Volume Distribution of Soil and Rock by Mercury
+Intrusion Porosimetry [Internet], ASTM International, 2010,
+Available from http://www.astm.org/Standards/D4404.htm
+28. S. Diamond, Mercury Porosimetry: An Inappropriate Method for
+the Measurement of Pore Size Distributions in Cement-Based
+Materials, Cem. Concr. Res. , 2000, 30(10), p 1517-152529. R.E. Taylor, Thermal Conductivity Determinations of Thermal
+Barrier Coatings, Mater. Sci. Eng. A , 1998, 245(2), p 160-167
+30. S. Paul, A. Cipitria, S.A. Tsipas, and T.W. Clyne, Sintering
+Characteristics of Plasma Sprayed Zirconia Coatings ContainingDifferent Stabilisers, Surf. Coat. Technol. , 2009, 203(8), p 1069-
+1074
+31. A. Cipitria, I.O. Golosnoy, and T.W. Clyne, A Sintering Model
+for Plasma-Sprayed Zirconia TBCs. Part I: Free-Standing Coat-ings, Acta Mater. , 2009, 57(4), p 980-992
+32. S. Paul, I.O. Golosnoy, A. Cipitria, T.W. Clyne, L. Xie, and M.R.
+Dorfman, Effect of Heat Treatment on Pore Architecture andAssociated Property Changes in Plasma Sprayed TBCs. Thermal
+Spray 2007: Global Coating Solutions: Proceedings of the 2007
+International Thermal Spray Conference , 2007, p 414-416
+33. J. Ilavsky, G.G. Long, A.J. Allen, and C.C. Berndt, Evolution of
+the Void Structure in Plasma-Sprayed YSZ Deposits During
+Heating, Mater. Sci. Eng. A , 1999, 272(1), p 215-221
+34. A. Bacciochini, F. Ben-Ettouil, E. Brousse, J. Ilavsky, G. Monta-
+von, A. Denoirjean et al., Quantiﬁcation of Void Networks of
+As-Sprayed and Annealed Nanostructured Yttria-Stabilized Zir-
+conia (YSZ) Deposits Manufactured by Suspension Plasma
+Spraying, Surf. Coat. Technol. , 2010, 205(3), p 683-689
+35. S. Stemmer, J. Vleugels, and O. Van Der Biest, Grain Boundary
+Segregation in High-Purity, Yttria-Stabilized Tetragonal Zirconia
+Polycrystals (Y-TZP),
+J. Eur. Ceram. Soc. , 1998, 18(11), p 1565-
+1570
+Journal of Thermal Spray TechnologyPeer Reviewed
+View publication statsView publication stats

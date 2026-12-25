@@ -1,0 +1,310 @@
+Feasibility of suspension spraying of yttria-stabilized zirconia with
+water-stabilized plasma torch
+Radek Mu šáleka,⁎,G a b r i e l eB e r t o l i s s ia, Jan Med řickýb,J iří Kotlana,Z d e n e kP a l aa,N i c h o l a sC u r r yc
+aInstitute of Plasma Physics AS CR, v.v.i., Department of Materials Engineering, Za Slovankou 3, 182 00 Prague, Czech Republic
+bCzech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Department of Materials, Trojanova 13, 120 00 Prague 2, Czech Republic
+cUniversity West, 461 86 Trollhättan, Sweden
+abstract article info
+Available online xxxx
+Keywords:
+Thermal spray coating
+Suspension spraying
+Thermal barrier coating
+Water-stabilized plasma
+High enthalpy plasmaThermal spraying of suspensions allows preparation of coatings from submicron-sized powders bu t demands a
+source of heat with a high enthalpy in order to provide an appropriate thermal treatment of the liquid fe edstock
+during the in- ﬂight stage so that the solvent may be evaporated, dispersed particles melted and accelerated to-
+wards the substrate to form a coating. Water-stabilized plasma (WSP) torch develop ed at the Institute of
+Plasma Physics AS CR, v.v.i. provides such a heat source with high enthalpy, high velocity of the plasma and,
+when compared to high-enthalpy gas-stabilized plasma (GSP) torches, relatively cheap operation. In this
+study, results of our experiments with suspension spraying of yttria-stabilized zirconia (YSZ) with WSP torch
+are presented and demonstrate that coating deposition with a high feed rate is possible with WSP technology.
+Formation of both columnar “cauliﬂower ”microstructure and segmentation cracks was achieved. Variation of
+the deposition conditions was observed to modify coating microstructure in terms of splat morpholo gy, porosity
+and thickness per pass, which is promising for further coating development.
+© 2014 Elsevier B.V. All rights reserved.
+1. Introduction
+One of the ways to improve functional properties of conventional
+thermal spray coatings is to use ﬁner powders. In this way, e.g. micro-
+structure, porosity, thermal conductivity, etc., of the coating may be
+tailored for a considered application. However, with a decrease of the
+particle size below about 5 μm,ﬂowability of the powders in a gas car-
+rier rapidly decreases resulting in clogging of the feeding lines which
+makes spraying of very ﬁne powders practically impossible. Moreover,
+due to the low momentum of light particles, ability of their proper
+penetration into the plasma core is limited. Both of these problems
+may be solved by injection of suspensions —ﬁne particles dispersed in
+appropriate liquid. Moreover, suspension plasma spraying enables
+preparation of coatings with novel microstructural features (such as
+nanometric pores or vertical cracks) and interesting properties (such
+as low thermal conductivity, high porosity, enhanced thermal shock
+tolerance, etc.) [1–9]. However, the liquid carrier must be evaporated
+prior to the melting of the particles and impact of the molten droplets
+on the substrate, so that the coating may be formed. Due to a relatively
+high content of solvent in the suspension (concentrations about 30 wt.%of solid phase are commonly sprayed) and the high amount of energy
+needed to heat up and evaporate the liquid phase, spraying of suspen-
+sions has been in recent years one of the main driving forces for the
+development of high-power plasma torches, introduction of multiple
+cathodes or axial injection, which should allow for high feed rates of
+100 ml/min or more [10].
+Alternative to modi ﬁcation of traditional gas-stabilized plasma
+(GSP) torches may be employment of water-stabilized plasma torch
+which seems to be very promising for deposition of suspension coatings
+as it has very high plasma enthalpy (up to 272 MJ/kg compared to
+25 MJ/kg for GSP [11]). This provides for conventional plasma spraying
+of powders very high feed rates (tens of kilograms of powders per hour)
+and high throughput ability is expected also for spraying of suspensions.
+WSP torch provides a plasma density lower than GSP plasma
+(0.0027 kg/m3compared to 0.0292 kg/m3) but signi ﬁcantly higher
+velocity (5 to 7 km/s compared to 1 to 2 km/s) [3,11,12] . As the plasma
+momentum and Weber number governing acceleration of the droplets
+and their fragmentation are a function of plasma density and square of
+plasma velocity, WSP torch is very promising to provide plasma param-
+eters not achievable with GSP torches. Moreover, chemistry of the water
+plasma can also promote other effects of using different plasma medi-
+um, such as substantially increased thermal conductivity of water
+plasma when compared to argon-based plasma of GSP torches
+[13–15]. Last but not least, no argon is needed for operation of WSP
+torch, which makes its operation more economical as large volumes of
+argon are usually needed for GSP operation at high power levels.Surface & Coatings Technology xxx (2014) xxx –xxx
+⁎Corresponding author. Tel.: +420 266053077; fax: +420 286586389.
+E-mail addresses: musalek@ipp.cas.cz (R. Mu šálek), gabriele.bertolissi@gmail.com
+(G. Bertolissi), medrijan@gmail.com (J. Med řický), kotlan@ipp.cas.cz (J. Kotlan),
+pala@ipp.cas.cz (Z. Pala), nicholas.curry@treibacher.com (N. Curry).SCT-19606; No of Pages 5
+http://dx.doi.org/10.1016/j.surfcoat.2014.07.069
+0257-8972/© 2014 Elsevier B.V. All rights reserved.
+Contents lists available at ScienceDirect
+Surface & Coatings Technology
+journal homepage: www.elsevier.com/locate/surfcoat
+Please cite this article as: R. Mu šálek, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.07.069
+
+The aim of this study was to con ﬁrm, whether it is possible to exploit
+the beneﬁts of high enthalpy content of WSP torch for suspension
+spraying and attempt to deposit coatings with a selected model materi-
+al. Suspension of yttria-stabilized zirconia (YSZ) was chosen as a typical
+material deposited by suspension plasma spraying and widely used for
+thermal barrier coatings [16].
+2. Materials and methods
+Commercially available stabilized suspension of 8 wt.% YSZ dis-
+persed in ethanol (25 wt.% solids) produced by Treibacher Industrie
+AG (A) was used for deposition. Manufacturer guaranteed mean particle
+size about 40 nm, which was con ﬁrmed by direct observation of dried
+suspension by scanning electron microscope.
+Water-stabilized plasma torch WSP®500 (Institute of Plasma
+Physics AS CR, v.v.i., CZ) with radial injection was used for spraying of
+suspension on static AISI 304 steel substrates (thickness 4 mm)
+attached to the cooling ﬁxture.
+Prior to the deposition, substrates were grit-blasted by alumina grit
+(Ra= 6.28 ± 0.43 μm). Rear sides of the substrates were cooled either
+by air or water. Spray pass design, preheating, number of spraying
+cycles, cooling intensity, etc., were varied in order to achieve different
+deposition conditions, namely spraying distance and sample deposition
+temperature, which was expected to in ﬂuence the coating build-up and
+microstructure [6,17] .
+Within this study, 15 deposition experiments with different
+spraying conditions were carried out. Results obtained for 4 depositions
+with the most distinctive microstructures are presented in this paper.
+Further optimization of the deposition conditions for speci ﬁc applica-
+tions is anticipated.
+Sample cooling system and shape of samples had to be redesigned
+for the higher deposition temperatures (samples C and D) in order to
+prevent local overheating of the samples and sample holder. Trajectory
+of the robot had to be slightly adapted accordingly. Obtained results
+(namely thickness per pass) should be therefore primarily compared
+within two groups of deposition conditions —s a m p l e sAa n dBo rC
+and D.
+A custom-made pneumatic feeding system with separate purging
+liquid (ethanol) and suspension tanks with ultrasonic agitation was
+used for liquid feeding through sapphire nozzle with circular ori ﬁce
+(diameter 0.35 mm) providing a laminar liquid stream. SprayCam sys-
+tem (Control Vision Inc., USA) was used for adjustment of the suspen-
+sion injection and visualization of the liquid stream break-up in the
+plasma jet. Sample temperature was evaluated during deposition by
+K-type thermocouple attached to the rear side of the substrate and by
+thermocamera TIM 160 (Micro-Epsilon, D) surveying the frontal side.
+Materialographic samples were prepared on automatic polishing
+system Tegramin-25 (Struers, DK) to assure identical preparation
+conditions for all samples. Polished cross-sections and free-surfaces
+were observed using EVO MA 15 scanning electron microscope (Carl
+Zeiss SMT, D). Powder X-ray diffractometer D8 Discover (Bruker,
+D) equipped with 1D detector and a copper anode tube was used for
+phase composition evaluation employing standard Bragg –Brentano
+geometry. After phase identi ﬁcation, all the diffraction patterns were
+processed in TOPAS 4.2 software for Rietveld re ﬁnement.
+3. Results and discussion
+Based on preliminary trials and geometry of the WSP torch, injector
+angle was set to 25° and feeding distance to 25 mm. Standard spraying
+distance was set to 100 mm with exception for coating B, where it was
+set to 150 mm ( Table 1 ). Pressure of 2.5 bars in the feeding system pro-
+vided a feed rate of about 5.3 l of suspension per hour and was opti-
+mized with the SprayCam system so that the liquid stream penetrated
+into the core of the plasma jet and effective fragmentation of the stream
+was achieved (see Fig. 1 A).Table 1
+Spraying setup and characteristics of the deposited coatings.
+Sample A B C D
+Spraying distance
+[mm]100 150 100 100
+Nozzle diameter
+[mm]0.35 0.35 0.35 0.35
+Feed rate [ml/min] 92 92 86 86
+Robot speed [mm/s] 500 500 300 300
+Sample shape Rectangular Rectangular Circular Circular
+Cooling medium Water Water Water Air
+Cooling intensity High High Medium Low
+Spray pass design
+(cycles × passes)20 × 2 20 × 2 6 × 6 6 × 6
+Total number of
+spray passes40 40 36 36
+Preheating No No Yes Yes
+ST after preheating
+[°C]26 21 100 260
+Mean ST before
+spray cycle [°C]a35 23 220 361
+Coating thickness
+[μm]132.7 ± 14.5 135.8 ± 14.5 177.8 ± 11.2 109.2 ± 12.6
+Thickness per pass
+[μm/pass]3.32 ± 0.36 3.40 ± 0.36 4.94 ± 0.31 3.03 ± 0.35
+Coating porosity [%] 36.2 ± 3.3 43.3 ± 1.0 16.7 ± 1.4 15.5 ± 1.9
+XRD crystallite size
+[nm]416 ± 15 264 ± 7 252 ± 8 300 ± 14
+Note: ST = Sample temperature as measured from the thermocamera.
+aTarget temperature for the start of the second to the ﬁnal spraying cycle. For the ﬁrst
+spraying cycle see ST after preheating.
+Fig. 1. A) Break-up of the liquid stream in the WSP jet (bright area). B) Temperature his-
+tory for sample D. Drops of the thermocamera reading during deposition are due to obscu-
+ration of the sample by plasma torch.2 R. Mušálek et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: R. Mu šálek, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.07.069
+
+After each deposition cycle (consisting of 2 individual spraying
+passes for sample A and B, 6 for samples C and D), further deposition
+had to be delayed in order to prevent overheating of the substrate and
+thermal damage of the coating. After the sample temperature dropped
+to the target value, the deposition process was resumed with another
+cycle. Thermal history of sample D is illustrated in Fig. 1 B. Difference be-
+tween temperatures recorded by thermocamera on the frontal face of
+the sample (where the coating was deposited) and by the thermocouple
+on the rear-side (where the cooling was taking place) may be noted.
+Using this technique, it was possible to achieve a good reproducibility
+of the deposition process for each spraying cycle.
+Free-surfaces and microstructures of the deposited coatings are pre-
+sented in Figs. 2 and 3 . In all cases, deposition was successful and pro-
+vided coatings with considerable thickness which could be increased
+by addition of more deposition cycles. Despite a rather high velocity of
+the relative movement of the sprayed surface and the torch, a consider-
+able thickness per one spraying pass of about 3 to 5 μm was achieved.
+Droplets formed during fragmentation of the suspension stream in
+the plasma jet commonly contained numerous nanometric particles
+which readily agglomerated before melting and impact on the substrate.
+The size of deposited dense splats was therefore substantially higher than
+the size of particles in the original suspension and ranged from several
+hundred nanometers to several micrometers. This phenomenon is com-
+monly observed also for suspension spraying with GSP torches [18].
+However, carried out deposition provided microstructures with splats
+muchﬁner than the ones which are typical for conventional plasma
+spraying with powder feedstock. Some amount of nanometric deposits
+was also locally observed, typically in voids between dense splats, but it
+was not possible to identify whether this material emanated from the
+original nanometric particles or condensation of vaporized feedstock.
+Free-surfaces of all coatings may be characterized by presence of co-
+lumnar “cauliﬂower ”microstructure and also segmentation cracks.
+However, some differences may be observed within the deposited coat-
+ings. The presence of the segmentation cracks is most apparent for free-
+surfaces of coatings C and D with higher deposition temperatures. For
+coatings A and B, segmentation cracks were probably hindered byincreased coating surface roughness. Indeed, segmentation cracks
+were observed on the cross-sections of all coatings. In the case of sample
+B with spraying distance prolonged by 50% to 150 mm, the highest
+amount of ﬁne resolidi ﬁed spherical particles was deposited, which
+was combined with the highest porosity among the deposited coatings.
+On the contrary, coating porosity was signi ﬁcantly reduced by about
+50% for coatings C and D which may be explained by a combination of
+higher deposition temperature and more spraying passes in one
+spraying cycle (6 compared with 2 used for coatings A and B).
+X-ray diffraction complemented with Rietveld analysis showed that
+none of the coatings contained any amorphous phase and that only
+tetragonal YSZ was present, although about 11 wt.% of monoclinic
+Baddeleyite was present in the original suspension feedstock ( Fig. 4 ).
+The monoclinic phase from the suspension feedstock was hence trans-
+formed during deposition into tetragonal phase analogically to forma-
+tion of single phase YSZ during conventional spraying of powder
+feedstocks [19]. From the broadening of the diffraction maxima, mean
+crystallite size (i.e. size of coherently scattering domains) was evaluat-
+ed. Obtained values con ﬁrmed agglomeration and sintering of the
+sprayed particles. Crystallite size of the original liquid feedstock was
+substantially increased from 17.2 ± 0.1 nm to several hundreds of nano-
+meters for prepared deposits ( Table 1 ) which is comparable to crystal-
+lite size of conventional TBC coatings sprayed from powders.
+Although deposition of the thick coatings on the smooth substrates
+(i.e. without grit-blasting) was reported by several authors, coating
+thicknesses above 80 μm were not achieved in this study ( Fig. 5 ), prob-
+ably due to mismatch between the thermal expansion coef ﬁcient of the
+coating and the substrate combined with relatively high coating stiff-
+ness leading to a high level of evolving internal stresses, which eventu-
+ally led to delamination of the coating during spraying when critical
+coating thickness was achieved.
+4. Conclusions
+Experiments demonstrated that high enthalpy water-stabilized
+plasma torch, even though much different in principle of operation
+Fig. 2. Free-surface of the coatings. Lower magni ﬁcation SE mode (left) and higher magni ﬁcation BSE mode (right).3 R. Mušálek et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: R. Mu šálek, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.07.069
+
+when compared to GSP torches, may be used for effective high-
+throughput deposition of coatings from suspensions providing a novel
+type of coating microstructures for this technology. For industrial appli-
+cations, a feed rate of about 50 ml/min and more is typically used for
+standard GSP torches and considered as industrially relevant. In this
+study, almost double feed rate was successfully achieved and high en-
+thalpy content of the WSP plasma promises to provide even substantial-
+ly higher throughput. Coating features (namely splats and pores) are
+about two orders of magnitude smaller than for coatings sprayed by
+conventional plasma spraying of micrometric powders, which opensnew possibilities for WSP technology. Due to a content of monoclinic
+phase in the deposits below the detection limit of the XRD method, for-
+mation of columnar “cauliﬂower ”microstructure and segmentation
+cracks, deposited coatings are promising e.g. for future development
+of large-area thermal barrier coatings, where a high feed rate, thermal
+stability, low thermal conductivity, and strain tolerance are desirable.
+More extensive study of physical processes taking place during sus-
+pension spraying with WSP and optimization of the deposition condi-
+tions with focus on tailored properties of the coatings will be one of
+the aims of the following research.
+Fig. 3. Microstructures of the deposited coatings. Overall view (above), detail (below). BSE mode.4 R. Mušálek et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: R. Mu šálek, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.07.069
+
+Acknowledgments
+This study was supported by the Grant No. P108/12/P552 (Czech
+Science Foundation).
+References
+[1]P. Fauchais, G. Montavon, R.S. Lima, B.R. Marple, J. Phys. D 44 (9) (2011) 1 –53.
+[2]O. Marchand, L. Girardot, M.P. Planche, P. Bertrand, Y. Bailly, G. Bertrand, J. Therm.
+Spray Technol. 20 (6) (2011) 1310 –1320.
+[3]L. Pawlowski, Surf. Coat. Technol. 203 (19) (2009) 2807 –2829.
+[4]A. Killinger, R. Gadow, G. Mauer, A. Guignard, R. Vaen, D. Stöver, J. Therm. Spray
+Technol. 20 (4) (2011) 677 –695.
+[5]E. Meillot, R. Vert, C. Caruyer, D. Damiani, M. Vardelle, J. Phys. D 44 (19) (2011) 1 –8.
+[6]K. Vanevery, M.J.M. Krane, R.W. Trice, H. Wang, W. Porter, M. Besser, D. Sordelet, J.
+Ilavsky, J. Almer, J. Therm. Spray Technol. 20 (4) (2011) 817 –828.
+[7]P. Fauchais, V. Rat, J. Coudert, R. Etchart-Salas, G. Montavon, Surf. Coat. Technol. 202
+(18) (2008) 4309 –4317.
+[8]A. Bacciochini, F. Ben-Ettouil, E. Brousse, J. Ilavsky, G. Montavon, A. Denoirjean, S.
+Valette, P. Fauchais, Surf. Coat. Technol. 205 (3) (2010) 683 –689.
+[9]A. Bacciochini, G. Montavon, J. Ilavsky, A. Denoirjean, P. Fauchais, J. Therm. Spray
+Technol. 19 (1 –2) (2010) 198 –206.
+[10] P. Fauchais, G. Montavon, J. Therm. Spray Technol. 19 (1 –2) (2010) 226 –239.
+[11] M. Hrabovsky, Pure Appl. Chem. 70 (6) (1998) 1157 –1162.
+[12] M. Hrabovsky, Open Plasma Phys. J. 2 (2009) 99 –104.
+[13] T. Kavka, A. Ma šláni, M. Hrabovský, P. K řenek, T. Stehrer, H. Pauser, J. Phys. D 46 (22)
+(2013) 1 –13.
+[14] P. K řenek, Plasma Chem. Plasma Process. 28 (1) (2008) 107 –122.
+[15] B. Pateyron, N. Calve, L. Paw łowski, Surf. Coat. Technol. 220 (2013) 257 –260.
+[16] R. Vassen, H. Kaner, G. Mauer, D. Stöver, J. Therm. Spray Technol. 19 (1 –2) (2010)
+219–225.
+[17] K. VanEvery, M.J.M. Krane, R.W. Trice, Surf. Coat. Technol. 206 (8 –9) (2012)
+2464 –2473.
+[18] L. Latka, S.B. Goryachev, S. Kozerski, L. Pawlowski, Materials 3 (7) (2010)
+3845 –3866.
+[19] N. Curry, W. Janikowski, Z. Pala, M. Vilémová, N. Markocsan, J. Therm. Spray Technol.
+23 (1 –2) (2014) 160 –169.
+Fig. 4. Diffraction patterns of coatings and feedstock suspension. Vertical shift was applied
+for clarity.
+Fig. 5. Coating on non-blasted surface ( Ra= 1.86 ± 0.18 μm). Deposition conditions as for
+sample D.5 R. Mušálek et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: R. Mu šálek, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.07.069

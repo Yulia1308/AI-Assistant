@@ -1,0 +1,618 @@
+510
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+ISSN 2278 – 0149 www.ijmerr.com
+V ol. 3, No. 2, April, 2014
+© 2014 IJMERR. All Rights Reserved
+Review Article
+THERMAL BARRIER COATINGS MATERIAL
+SELECTION, METHOD OF PREPARATION AND
+APPLICATIONS - REVIEW
+Vishnu Sankar
+1
+*
+*Corresponding Author: Vishnu Sankar,  /envelopeback vishnusankar369@gmail.com
+The desire to reach higher efficiencies, lower specific fuel consumption and reduced emissions
+in modern engines has become the primary focus of engine researches and manufacturers
+over the past three decades. Ceramic coating is a solution to such problems as they provide
+good thermal barrier properties for designers. In the design of adiabatic engines, reducing in-
+cylinder heat rejection requires very special thermal barrier coatings on the engine combustion
+chamber. Partial Thermal barrier coating (TBC) on the top surface of the piston is considered as
+a solution for reduction of unburned Hydrocarbon (HC) emission produced by incomplete
+combustion with respect to crevice volume when engines start. The TBC on the top piston
+surface decreases the thermal conductivity and increases the unburned charge oxidation, so
+that the metallic substrates will be exposed to lower peak temperature thereby reducing the
+thermal stress in engine components. Also thermal barrier coatings on other elements of
+combustion chamber of internal combustion engine offer advantages including fuel efficiency,
+multifuel capacity and high power density. Therefore, thermal barrier coating (TBC) technology
+is successfully applied to the internal combustion engines, in particular to the combustion chamber
+[1].
+Keywords: Thermal Barrier Coatings, Yttria Stabilized Zirconia, Electrostatic Spray
+Assisted Vapour Deposition, Hot corrosion, High Velocity Oxygen Fuel process.
+INTRODUCTION
+General
+Heat engines are based on considering
+various factors such as durability, perfor-
+mance and efficiency with the objective of
+minimizing the life cycle cost. For example,
+the turbine inlet temperature of a gas turbine
+having advanced air cooling and improved
+component materials is about 1500°C.
+1
+M.Tech., Thermal Engineering [Department of Mechanical Engineering] Toc H Institute of Science and Technology, Arakkunnam,
+Ernakulam - 682 313.
+Metallic coatings were introduced to sustain
+these high temperatures. The trend for the
+most efficient gas turbines is to exploit more
+recent advances in material and cooling
+technology by going to engine operating
+cycles which employ a large fraction of the
+maximum turbine inlet temperature capability
+for the entire operating cycle (A Parlak and
+V Ayhan, 2007).
+
+511
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+Thermal Barrier Coatings, as the name
+suggests are coatings which provide a barrier
+to the flow of heat. Thermal Barrier Coatings
+(TBC) performs the important function of
+insulating components such as gas turbine
+and aero engine parts operating at elevated
+temperatures. Thermal barrier coatings
+(TBC) are layer systems deposited on
+thermally highly loaded metallic components,
+as for instance in gas turbines. TBC’s are
+characterized by their low thermal conduc-
+tivity, the coating bearing a large temperature
+gradient when exposed to heat flow. The most
+commonly used TBC material is Yttrium
+Stabilized Zirconia (YSZ), which exhibits
+resistance to thermal shock and thermal
+fatigue up to 1150°C. YSZ is generally
+deposited by plasma spraying and electron
+beam physical vapour deposition (EBPVD)
+processes. It can also be deposited by HVOF
+spraying for applications such as blade tip
+wear prevention, where the wear resistant
+properties of this material can also be used.
+The use of the TBC raises the process
+temperature and thus increases the
+efficiency.
+Structure of TBC
+Modern TBC’s are required to not only limit
+heat transfer through the coating but to also
+protect engine components from oxidation
+and hot corrosion. No single coating com-
+position appears able to satisfy these multi-
+functional requirements. As a result, a coating
+system is being used (Bose S, 2007).
+Researchers have led to a preferred coating
+system consisting of three separate layers
+to achieve long term effectiveness in the high
+temperature, oxidative and corrosive use
+environment for which they are intended to
+function.First, a thermally protective TBC layer with
+a low thermal conductivity is required as the
+outer layer to maximize the thermal drop
+across the thickness of the coating. This layer
+is also called the top coat. This coating is
+likely to have a thermal expansion coefficient
+that differs from the component to which it is
+applied. This layer should therefore have a
+high in-plane compliance to accommodate
+the thermal expansion mismatch between the
+TBC and the underlying nickel super alloy
+component. In addition, it must be able to
+retain this property and its low thermal
+conductivity during prolonged environmental
+exposure. A porous, columnar, 100-200 µm
+thick, yttria stabilized zirconia (YSZ) layer is
+currently preferred for this function.
+Second, an oxidation and hot corrosion
+resistant layer is required to protect the
+underlying turbine blade from environmental
+degradation. This layer is required to remain
+relatively stress free and stable during long
+term exposure and remain adherent to the
+substrate to avoid premature failure of the
+TBC system. It is important that it also provide
+an adherent surface for the TBC top coat.
+Normally, the thin (< 1 µm), protective
+aluminium rich oxide which is thermally grown
+upon the bond coat is utilized for this purpose
+(M Cerit et al., 2011.)
+ Since the aluminium content of modern
+nickel based super alloy is not typically high
+enough to form a fully protective alumina
+scale, an aluminium rich layer (bond coat) is
+applied onto which the thermally grown oxide
+may get deposited. A ~100µm thick layer of
+either a low sulphur platinum aluminide or
+MCrAlY (where M is Ni or Co) is utilized for
+this purpose. Either low pressure plasma
+spray (LPPS) or pack cementations are used
+to apply the bond coat.
+
+512
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+The thermally generated oxide layer is re-
+quired to protect the substrate from oxidation
+and hot corrosion. The choice of base mate-
+rial (Co or Ni) is dependent on the primary
+corrosion mechanism, but as engine tempe-
+ratures increase, the trend is towards
+CoNiCrAlY compositions. Cr and Al are
+present in the MCrAlY composition because
+they form highly tenacious protective oxide
+scales, whilst Y promotes formation of these
+stable oxides. MCrAlY coatings may be
+applied by a number of processes including:
+ Physical vapour deposition (PVD) [8].
+ Low pressure (LPPS), vacuum plasma
+(VPS) or air plasma spraying (APS).
+ High velocity oxy-fuel (HVOF) spraying.
+PVD and VPS offer high quality in terms
+of minimal oxidation of the coating during the
+deposition process, but are the most
+expensive. Approvals have been granted for
+the use of APS and HVOF coatings on certain
+components with significant cost savings. It
+is common for MCrAlY coatings to be
+deposited onto components pre-coated with
+Al, PtAl or Cr, which have been produced by
+vapour deposition techniques or diffusion
+processes.
+Characteristics of TBC
+There are certain characteristics that a good
+Thermal Barrier Coating should satisfy. They
+are listed as follows: High melting point: The coating should
+be having high melting point so that it
+can withstand high operating
+temperatures without melting away.
+ Low thermal conductivity: The coating
+should have very low thermal
+conductivity so that it produces a
+considerable drop in temperature
+across the coating.
+ Low density: The coating material
+should be having low density and weight
+in order to reduce the payload.
+ High thermal shock resistance [4].
+ Resistance to oxidation and chemical
+environment: The coating material
+should protect the underlying metal
+from oxidation and corrosion.
+ High surface emissivity: The coating
+should have high emissivity so that a
+major portion of the incident heat is
+emitted away.
+ Resistance to mechanical erosion: The
+coating should provide resistance
+towards the mechanical erosion caused
+due to the various particles present in
+the exhaust gas coming from the
+combustion chamber.
+ High coefficient of thermal expansion:
+The coating material should have a
+coefficient of thermal expansion which
+is higher than that of the substrate so
+that it will not crack or fail when it is
+subjected to high temperatures.
+Design Options for TBC
+Some of the innumerable design options with
+regard to TBC are given below:
+Fuel Flexibility
+Corrosion resistance [5]
+Alternative fuels
+No derating for heavy fuels
+Figure 1: Layer Structure of Thermal
+Barrier Coating on a Turbine Blade
+
+
+513
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+Availability and Reliability
+Corrosion / Erosion resistance
+Lower metal temperature
+Lower transient thermal stress
+Efficiency
+Reduce coolant flow
+Increase the turbine inlet temperature
+Capital cost
+Easily cast super alloy
+Simplified cooling
+The options stressed above depend on the
+application of TBC. For aircraft turbines,
+emphasis has been placed on efficiency,
+durability and capital cost. For example,
+calculations have shown that the application
+of 1 mm oxide coating to the first two stages
+of an aircraft gas turbine can reduce cooling
+air consumption by 6.1% yielding a net thrust
+specific fuel consumption improvement of
+1.3%. Alternatively, metal temperature and
+transient thermal stresses can be reduced
+significantly with more than a four-fold
+improvement in blade life.
+For stationary gas turbines and diesel en-
+gines, emphasis has been placed on fuel
+flexibility and durability. In some cases,
+ceramics are more corrosion resistant than
+potential metallic coated materials, thus
+permitting firing with minimally processed
+fuels. They also result in lower metal
+temperatures; improve creep and thermal
+fatigue resistance of the substrate metal.
+For small aircraft and land vehicles on IC
+engines, efficiency improvement has been
+emphasized.
+Material Selection
+Yttria stabilized zirconia has become the
+preferred TBC layer material for gas turbine
+engine applications because of its lowthermal conductivity, k and its relatively high
+thermal coefficient of expansion (compared
+to many other ceramics). This reduces the
+thermal expansion mismatch with the high
+thermal expansion coefficient metals to which
+it is applied. It also has good erosion
+resistance which is important because of the
+entrainment of high velocity particles in the
+engine gases. The low thermal conductivity
+of bulk YSZ results from the low intrinsic
+thermal conductivity of zirconia and phonon
+scattering defects introduced by the addition
+of yttria. These defects are introduced
+because yttria addition requires the creation
+of O²? vacancies to maintain the electrical
+neutrality of the ionic lattice. Since both the
+yttrium solutes and the O²
+–
+ vacancies are
+effective phonon scattering sites the thermal
+conductivity is decreased as the yttria content
+is increased. YSZ has a room temperature,
+grain size dependent, thermal conductivity of
+2.2-2.6 W/mK in the densest form. Adding
+porosity further reduces k and can improve
+the in-plane compliance (Parlak A, et al .,
+2003; Chan  S,  H, 2001; Srinivasan K K,
+2010; Uzun A, 1999; Taymaz I, 2005; Chan
+S H and Khor K A, 2000; Buyukkaya E et al.,
+2006; Barbezat G, 2006).
+METHODS TO PRODUCE TBC
+As stated earlier the Thermal Barrier Coatings
+can be produced in industries by the following
+methods:
+(i) Air Plasma Spray (APS)
+(ii)Electron Beam Physical Vapour
+Deposition (EBPVD)
+(iii) High Velocity Oxygen Fuel (HVOF)
+(iv)Electrostatic Spray Assisted Vapour
+Deposition (ESAVD) and
+(v) Direct Vapour Deposition (DVD)
+The EBPVD and APS processes are widely
+used in industries whereas HVOF, ESAVD
+
+514
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+and DVD processes are less frequently used.
+Two processes are explained below.
+Electrostatic Spray Assisted
+Vapour Deposition (ESAVD)
+Principle
+ESAVD is the process of producing coating
+on a heated substrate by spraying chemical
+precursors through an electric field. It is a
+non- line-of-sight-process. The electric field
+helps to direct the chemicals on to the
+substrate and initiate the chemical reaction.
+This leads to the formation of an adherent
+coating with the correct chemical and physical
+characteristics, together with the desired
+microstructure.
+Process
+The ESAVD process involves the spraying
+of atomized, charged droplets containing
+carefully formulated mixtures of coating
+precursor material through an electric field,
+in an otherwise ambient environment,
+towards a mildly heated substrate. Careful
+control of process conditions in the spray
+reaction zone (i.e. zone between spray
+nozzle and substrate) allows the appropriate
+chemical reactions to occur. These include
+evaporation/decomposition of aerosol
+droplets and formation of intermediate
+reactants that undergo chemical reactions in
+the vicinity of the heated surface of the
+substrate. This leads to the formation of an
+adherent coating with the correct chemical
+and physical characteristics, together with the
+desired microstructure. ESAVD enables the
+use of a simple aerosol type precursor
+delivery system to be combined with the
+vapour phase based coating of Chemical
+Vapour Deposition. ESAVD is a non-line-of-
+sight process, and therefore able to coat
+complex geometries, the electric field helps
+to ensure that a very high proportion of the
+precursor ends up on the substrate via
+electrostatic attraction. (Boehman A L, 1997).The unique spray reaction zone is a dis-
+tinct environment that enables the chemical
+vapour deposition to occur unhindered. This
+means that coatings normally applied in dedi-
+cated reactors using moderate to high vacu-
+ums, and hence expensive vacuum systems,
+can now be applied in open atmosphere. The
+resulting deposition equipment is simple to
+construct and can be maintained easily with
+minimum equipment downtime, requiring a
+relatively low capital investment.
+Features
+ The equipment is simple to construct
+and can be maintained easily with mini-
+mum equipment downtime, requiring a
+relatively low capital investment.
+ This coatings which were normally ap-
+plied in dedicated reactors using mod-
+erate to high vacuums, and hence ex-
+pensive vacuum systems, can be ap-
+plied in open atmosphere.
+ The use of electrostatics also ensures
+that ESAVD is a ‘non-line-of-sight’ pro-
+cess and can therefore be used to coat
+either flat surfaces or complex 3D ge-
+ometries, e.g. hip implants, engine com-
+ponents and curved windscreens.
+ Produces coatings with variable thick-
+ness at variable deposition rates de-
+pending on the conditions.
+Figure 2: Schematic of ESAVD Process
+
+515
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+ Uniformity and microstructure can be
+precisely controlled to produce very
+high standard coatings, whether involv-
+ing a dense coating onto a porous sub-
+strate or a porous coating onto a dense
+substrate.
+ The electric field directs the precursor
+to the substrate, thereby minimizing
+losses to the surroundings, unlike other
+Chemical Vapour Deposition process.
+When ESAVD is optimized over 90%
+of the precursor will end up on the sub-
+strate.
+High Velocity Oxygen - Fuel (HVOF)
+Principle
+The High Velocity Oxygen Fuel (HVOF) pro-
+cess is a subset of flame spray process.
+There are two distinct differences between
+conventional flame spray and HVOF. HVOF
+utilizes confined combustion and an extended
+nozzle to heat and accelerate the powdered
+coating material. Typical HVOF devices op-
+erate at hypersonic gas velocities, greater
+than MACH 5. The extreme velocities pro-
+vide kinetic energy which help produce coat-
+ings that are very dense and very well ad-
+hered in the as-sprayed condition.
+Figure 3: Cross Section of an HVOF Gun
+Equipment
+The HVOF gun has three different inlets for
+the fuel gas, ceramic powder and for oxy-
+gen. The three components are mixed in themixing chamber and subjected to combus-
+tion in the combustion chamber. This com-
+bustion product is made to flow through a
+nozzle and directed on to the substrate to
+form the coating.
+Process
+In High Velocity Oxygen Fuel process, oxy-
+gen and a suitable fuel (acetylene, propylene,
+propane or hydrogen) is fed into a gun where
+it undergoes combustion to produce a high
+pressure flame. Ceramic powder is also fed
+into it axially. This melts the powder, which is
+then passed through a nozzle to increase it's
+velocity. This process produces dense strong
+coatings.
+Features
+HVOF is commonly used to produce very
+wear resistant coatings such as cermets (ce-
+ramic and metal mixes) like tungsten-carbide
+cobalt. Coatings of this type have wear re-
+sistance similar to sintered carbide materi-
+als. Since HVOF produces very dense coat-
+ings (porosity levels less than 0.5%), it can
+be used to produce very good corrosion re-
+sistant coatings from materials such as
+Inconel, Stellite, stainless steel and ceram-
+ics.
+Applications
+HVOF coatings can be incorporated into the
+design of complex components such as high-
+tech medical devices used for performing
+complex surgeries, to simple components
+such as bolts used in agricultural combines.
+Combines process incredible amounts of
+crops during harvesting. The wear created
+by the crop going through the machine can
+be extreme and in those cases the bolts that
+are used to attach critical internal compo-
+nents are coated with carbide materials to
+greatly extend the life of the bolt. The im-
+proved bolt assures the component that the
+bolt is holding remains attached.
+
+516
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+APPLICATIONS OF TBC
+Direct vapour deposition is mainly used for
+producing coatings on complex surfaces. It
+is capable of producing coatings on internal
+surfaces of machine parts which cannot be
+attained by other methods.
+Turbine Blade Applications
+Thermal barrier coatings have been exten-
+sively used to protect the internal surfaces
+of the combustion chambers in aircraft gas
+turbines (Ekrem Buyukkaya et al., 2006). Due
+to their low absorptivity and low thermal con-
+ductivity, such coatings yield a substantial re-
+duction in metal temperature.
+In turbines, the demands placed on TBC
+are far more stringent than in the combustor.
+The high convective heat fluxes encountered
+in the turbine results in large thermo mechani-
+cal stress in ceramic coatings under both
+transient and steady state conditions. The
+average and high metal temperature on the
+hot spots of the turbine range from 50 to
+100°C higher than in the combustor. This
+places great demand on the environmental
+resistance of the bond coat. At these high
+surface temperatures, plasma sprayed coat-
+ings are subjected to process such as sin-
+tering and phase changes.
+Earlier, thermal barrier coatings for turbine
+blade applications involved calcia and mag-
+nesia stabilized Zirconia and nichrome (Ni-
+20Cr) bond coats (all compositions are in
+weight percent). The first major advance was
+the identification of ZrO
+2-
+12Y
+2
+O
+3
+ / Ni-16Cr-
+6Al-0.6Y system (Felicia M Pitek and Carlos
+G Levi, 2007. This new generation TBC of-
+fered superior durability compared to the ox-
+ide coat mentioned above. The bond coat
+operating temperature limit for this system is
+850 to 900°C a significant improvement at-
+tributed to the improved environmental resis-
+tance of NiCrAlY.CONCLUSION
+Thermal barrier coating is actually a ceramic
+coating, which is having a layer structure. It
+not only reduces thermal fatigue but also pro-
+tects the underlying metal from oxidation and
+corrosion. It helps to increase the operating
+temperature and also improves the engine
+performance. The life of the coated part is
+increased to a great extent.
+The currently used coating material (yttria
+stabilized zirconia) is capable of providing
+considerable protection for the existing en-
+gines, but in future, more powerful engines
+will be developed and there is a need for a
+better coating material (Chan S H and Khor
+K A, 2000).
+Various methods like plasma spray tech-
+nology, electron beam physical vapour depo-
+sition etc. have significantly improved the re-
+liability of TBC turbines, diesel engines and
+other heat engines. Processing improvement
+in the control and development of TBC are
+required. Further study on the mechanisms
+controlling coating adherence and degrada-
+tion in clean and dirty environments, the ef-
+fects of coating composition and structure on
+coating properties and correlation of models
+of engine tests are necessary to obtain ther-
+mal barrier coating that have even better tol-
+erance to high temperature and thermo-
+mechanical stresses.
+REFERENCES
+1. A Parlak and V Ayhan (2007), “The ef-
+fects of using a piston with a thermal bar-
+rier layer in S.I engines”. J. Energy Inst. ,
+Vol. 80, No. 5, pp. 223-228.
+2. Barbezat G (2006), “Application of ther-
+mal spraying in the automobile industry”,
+Surface and Coatings Technology , Vol.
+201, pp. 2028-2031.
+
+517
+Int. J. Mech. Eng. & Rob. Res. 2014 Vishnu Sankar, 2014
+3. Boehman A L, Vittal M, Borek J A, Marks
+D A and Bentz A P (1997), “The effects of
+thermal barrier coatings on diesel engine
+emissions”, ASME ICE -Vol. 29-3, pp. 25-
+32.
+4. Bose S (2007), “High temperature coat-
+ings”, J. Appl. Thermal Engineering ., Vol.
+9, No. 1, pp. 150-155.
+5. Buyukkaya E, Engin T and Cerit M
+(2006), “Effects of thermal barrier coat-
+ing on gas emissions and performance
+of a LHR engine with different injection
+timings and valve adjustments”, Energy
+Conversion and Management , Vol. 47,
+pp. 1298-1310.
+6. Chan S H (2001), “Performance and
+emissions characteristics of a partially in-
+sulated gasoline engine”, International
+Journal of Thermal Sciences , 40, 255-
+251.
+7. Chan S H and Khor K A (2000), “The ef-
+fect of thermal barrier coated piston
+crown on engine characteristics”, Jour-
+nal of Materials Engineering and Perfor-
+mance , Vol. 9, No.1, pp. 103-109.
+8. Chan S H and Khor K A (2000), “The ef-
+fect of thermal barrier coated piston
+crown on engine characteristics”, J. Mater
+Eng Perform . Vol. 9, No. 6, pp. 103-109.
+9. Ekrem Buyukkaya, Tahsin Engin and
+Muhammet Cerit (2006), “Effects of ther-
+mal barrier coating on gas emissions and
+performance of a LHR engine with differ-
+ent injection timings and valve adjust-
+ments Thermodynamic Analysis”, J. En-
+ergy Conversion and Management ., Vol.
+47, No. 6, pp. 1298-1310.
+10. Felicia M Pitek and Carlos G Levi (2007),
+“Opportunities for TBCs in the ZrO2-
+YO1.5-TaO2.5 system”, Surface & Coat-
+ings Technology., Vol. 31, No. 5, pp. 6044-
+6050.11. Ilker Turgut Yilmaz (2010), “Thermal bar-
+rier coatings for diesel engines”, Proc.
+10th International Scientific Conference ,
+Gabrovo, 2, pp. 173-77.
+12. M Cerit, V Ayhan, A Parlak and H Yasar
+(2011), “Thermal analysis of a partially
+ceramic coated piston: effect on cold start
+HC emission in a spark ignition engine”,
+J. Appl. Thermal Engineering ., Vol. 31,
+No. 5, pp. 336-341.
+13. Parlak A, Ya ªar H. and ªahin B (2003),
+“Performance and exhaust emission
+characteristics of a lower compression
+ratio LHR diesel engine”, Energy Conver-
+sion and Management , 44, pp. 163-175.
+14. Saint-Ramond B (2001), “High insulation
+thermal barrier coating systems”, Air &
+Space Europe , 3, 3/4.
+15. Serdar Salman, Ramazan Kose, Levent
+Urtekin and Fehim Findik (2006), “An in-
+vestigation of different ceramic coating
+thermal properties”, J. Materials and De-
+sign, Vol. 27, No. 6, pp. 585-590.
+16. Srinivasan, K K, Mago P J and Krishnan
+S R (2010), “Analysis of exhaust waste
+heat recovery from a dual fuel low tem-
+perature combustion engine using an
+Organic Rankine Cycle”, Energy , Vol. 35,
+pp. 2387-2399.
+17. Taymaz I., Caklr K and Mimaro?lu A
+(2005), “Experimental study of effective
+efficiency in a ceramic coated diesel en-
+gine”, Surface and Coatings Technology ,
+Vol. 200, pp. 1182-1185.
+18. Uzun A, Çevik l and Akçil M (1999), “Ef-
+fects of thermal barrier coating on a tur-
+bocharged diesel engine performance”,
+Surface and Coating Technology .

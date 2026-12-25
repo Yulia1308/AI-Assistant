@@ -1,0 +1,196 @@
+{% extends "base.html" %}
+{% block title %}Моделирование — FF Pro{% endblock %}
+{% block content %}
+
+<!-- Заголовок раздела -->
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Моделирование</h2>
+        <p class="page-subtitle">Конечно-элементный анализ: газодинамика, температурные поля, механические напряжения</p>
+    </div>
+    <div class="header-actions">
+        <a href="/initial-conditions" class="btn-secondary">Начальные условия</a>
+    </div>
+</div>
+
+<!-- ================= ФОРМА НОВОГО РАСЧЁТА ================= -->
+<div class="card">
+    <div class="card-header">
+        <h3>Параметры расчёта</h3>
+        <p class="card-hint">Заполните обязательные поля и выберите задачи для запуска</p>
+    </div>
+
+    <form id="simForm" onsubmit="createSimulation(event)">
+        <div style="padding: 20px 24px;">
+
+            <!-- Название расчёта -->
+            <div class="form-group">
+                <label for="simName">Название расчёта <span style="color:var(--status-err)">*</span></label>
+                <input type="text" id="simName" name="name" placeholder="Например: Ступень РНД, режим 1" required
+                       style="font-family:var(--font-mono);">
+            </div>
+
+            <!-- Задачи расчёта -->
+            <div class="form-group">
+                <label>Физическая задача</label>
+                <div class="task-cards task-cards-grid" id="taskCardsContainer">
+                    <label class="task-card" data-value="task1">
+                        <input type="radio" name="task_type" value="task1"
+                               data-requires="potential_flow,boundaries,construction,blade_chord" checked>
+                        <div class="task-info">
+                            <strong>1. Моделирование газодинамики и параметров поверхности лопатки</strong>
+                            <small>только лопатка</small>
+                        </div>
+                    </label>
+                    <label class="task-card" data-value="task2">
+                        <input type="radio" name="task_type" value="task2"
+                               data-requires="time_parameters,initial_temps,construction,blade_chord">
+                        <div class="task-info">
+                            <strong>2. Моделирование теплового поля на поверхности лопатки</strong>
+                            <small>только объединение</small>
+                        </div>
+                    </label>
+                    <label class="task-card" data-value="task3">
+                        <input type="radio" name="task_type" value="task3"
+                               data-requires="time_parameters,initial_temps,elasticity,stress_output,construction,blade_chord">
+                        <div class="task-info">
+                            <strong>3. Моделирование распределения напряжений на поверхности лопатки</strong>
+                            <small>только объединение</small>
+                        </div>
+                    </label>
+                    <label class="task-card" data-value="task4">
+                        <input type="radio" name="task_type" value="task4"
+                               data-requires="time_parameters,initial_temps,construction,blade_chord">
+                        <div class="task-info">
+                            <strong>4. Моделирование переходных тепловых процессов в тонких криволинейных покрытиях лопаток ГТД</strong>
+                            <small>только объединение</small>
+                        </div>
+                    </label>
+                </div>
+                <div id="taskHelpText" class="card-hint" style="margin-top: 12px; padding: 10px; background: #f8fafc; border-left: 3px solid var(--accent);">
+                    Выберите задачу, чтобы увидеть требования к начальным условиям.
+                </div>
+            </div>
+
+            <!-- Выбор геометрии: лопатка ИЛИ объединение -->
+            <div class="form-group">
+                <label>Лопатка / Объединение</label>
+                <div class="form-group">
+                    <select id="objectSelect" name="object_id" required>
+                        <option value="" disabled selected>Загрузка списка...</option>
+                    </select>
+                    <small id="objectHint"></small>
+                </div>
+            </div>
+
+            <!-- Начальные условия -->
+            <div class="form-group">
+                <label for="initial_conditions_id">Начальные условия <span style="color:var(--status-err)">*</span></label>
+                <div class="input-with-action">
+                    <select id="initial_conditions_id" name="initial_conditions_id" required>
+                        <option value="" disabled selected>Загрузка наборов...</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Материалы -->
+            <div class="form-group">
+                <label>Материалы <span style="color:var(--status-err)">*</span></label>
+                <small style="margin-bottom:8px; display:block;">Выберите один или несколько материалов для расчёта</small>
+                <div class="checkbox-scroll-box" id="materialCheckboxes">
+                    <div class="status-message">⏳ Загрузка библиотеки материалов...</div>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="submitBtn" class="btn-primary btn-lg" style="min-width:240px;">
+                    <span class="btn-text">▶ Запустить моделирование</span>
+                    <span class="btn-loader" style="display:none;">⏳ Выполняется...</span>
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<!-- ================= ИСТОРИЯ РАСЧЁТОВ ================= -->
+<div class="card history-card">
+    <div class="card-header history-card-header">
+        <div>
+            <h3>История расчётов</h3>
+            <p class="card-hint">Все запущенные задачи моделирования</p>
+        </div>
+        <div class="header-actions">
+            <button class="btn-outline" onclick="cleanFailedSimulations()">Очистить неудачные</button>
+            <button class="btn-secondary" onclick="refreshSimulationsList()">↻ Обновить</button>
+        </div>
+    </div>
+    <div class="table-wrapper" style="margin-bottom:0; border:none; border-radius:0;">
+        <table class="data-table history-table">
+            <thead>
+                <tr>
+                    <th style="width:52px">ID</th>
+                    <th>Название</th>
+                    <th style="width:56px; text-align:center">Задача</th>
+                    <th>Объект</th>
+                    <th style="width:110px">Статус</th>
+                    <th style="text-align:right">Действия</th>
+                </tr>
+            </thead>
+            <tbody id="simulations-table-body">
+                <tr><td colspan="6" class="status-message">Загрузка истории...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Статус-панель -->
+<div id="simulationStatusPanel" class="card" style="display:none;">
+    <div class="card-header">
+        <h3>Статус текущего расчёта</h3>
+    </div>
+    <div style="padding:16px 24px; display:flex; align-items:center; gap:16px;">
+        <div style="flex:1;">
+            <strong id="statusSimName">—</strong>
+            <p class="card-hint" style="margin:4px 0 0;">ID: <code id="statusSimId" class="id-badge">—</code></p>
+        </div>
+        <span id="statusBadge" class="badge badge-secondary">Ожидание</span>
+        <div style="width:200px;">
+            <div style="height:6px; background:#e2e8f0; border-radius:3px; overflow:hidden;">
+                <div id="statusProgress" style="height:100%; width:0%; background:var(--accent); transition:width 0.3s;"></div>
+            </div>
+            <small id="statusText" style="display:block; margin-top:4px; color:var(--text-muted);">—</small>
+        </div>
+    </div>
+</div>
+<!-- Модальное окно прогресса -->
+<div id="progressModal" class="modal-overlay">
+    <div class="modal modal-lg" style="max-width: 500px;">
+        <h3>Выполняется расчёт</h3>
+        <div style="margin: 20px 0;">
+            <div id="progressStatusBadge" class="badge badge-secondary">⏳ Ожидание</div>
+            <div style="margin: 12px 0;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                    <span>Прогресс:</span>
+                    <span id="progressPercent">0%</span>
+                </div>
+                <div style="height: 8px; background: #e2e8f0; border-radius: 4px; overflow: hidden;">
+                    <div id="progressFill" style="width: 0%; height: 100%; background: var(--accent); transition: width 0.3s;"></div>
+                </div>
+            </div>
+            <div id="progressMessage" style="font-size: 0.875rem; color: var(--text-muted);">Подготовка...</div>
+            <div id="progressError" style="display: none; margin-top: 12px; padding: 8px; background: #fef2f2; border-left: 3px solid var(--status-err); font-size: 0.8125rem;"></div>
+            <div style="margin-top: 16px; text-align: center;">
+                <button id="progressShowLogBtn" class="btn-secondary btn-sm" style="display: none;" onclick="fetchAndShowLog(currentSimId)">Показать лог</button>
+            </div>
+        </div>
+        <div class="modal-actions">
+            <button class="btn-secondary" onclick="closeProgressModal()">Закрыть</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/simulation.js') }}"></script>
+<script src="{{ url_for('static', filename='js/material_marks.js') }}"></script>
+{% endblock %}

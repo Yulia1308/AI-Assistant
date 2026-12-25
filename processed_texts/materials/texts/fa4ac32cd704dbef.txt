@@ -1,0 +1,561 @@
+Comparative study of suspension plasma sprayed and suspension high
+velocity oxy-fuel sprayed YSZ thermal barrier coatings
+Ashish Ganvira,⁎, Nicholas Currya,N i c o l a i eM a r k o c s a na, Per Nyléna, Filofteia-Laura Tomab
+aUniversity West, 46186 Trollhättan, Sweden
+bFraunhofer Institute for Material and Beam Technology, Dresden, Germany
+abstract article info
+Available online xxxx
+Keywords:
+Suspension plasma spraying
+Thermal barrier coatings
+Suspension high velocity oxy-fuel spraying
+Vertical cracks
+Thermal conductivitySuspension Thermal Spraying is a relatively new thermal spaying technique to produce advanced therma l barrier
+coatings. This technique enables the production of much different performance thermal barrier coatings than
+conventional thermal spraying which uses solid powder as a feedstock material. In this work a comparative
+study is performed on four different types of thermal barrier coatings sprayed with two different thermal sp ay
+processes, suspension high velocity oxy-fuel spraying (SHVOF) and suspension plasma spraying (SPS) using
+two different water-based suspensions. Tests carried out include microstructural analysis with SEM, porosity
+analysis using weight difference by water in ﬁltration, thermal conductivity measurements using laser ﬂash
+analysis and lifetime assessment using thermo-cyclic fatigue tests. The results showed that SPS coatings were
+much porous and hence showed lower thermal conductivity than SHVOF coatings produced with the same
+suspension. From the thermo-cycling tests it was observed that the SPS coatings showed a higher lifetime than
+the SHVOF ones.
+© 2014 Elsevier B.V. All rights reserved.
+1. Introduction
+The conventional route for making ceramic thermal barrier coatings
+(TBCs) by the thermal spraying technique is to use powder feedstock
+with powder particles of several micrometers. Decreasing the powder
+size to few micrometers has shown improvement in the properties of
+TBCs [1]. But there is a problem with the ﬁne powder particles less
+than 5 μm in spraying due to their poor ﬂowability and dif ﬁcult injection
+in the plasma stream [2]. There is a need of some other technique which
+can overcome this and thermal spraying with suspensions can solve
+this problem. Suspension plasma spraying (SPS) and suspension high
+velocity oxy-fuel spraying (SHVOF) are relatively recent coating deposi-
+tion technologies which use ﬁnely grained, nanometer, sub-micrometer
+and micrometric sized powder suspension (slurry) as a feedstock to
+form the coatings [3,4] . The slurry is injected into the plasma jet or
+ﬂame where it atomizes and the liquid component evaporates rapidly.
+The solid particles left now may melt and impact the substrate to
+build up a coating.
+There are several advantages of spraying with suspensions over
+other traditional spraying methods. The unique coating morphology
+created by suspension spraying offers a microstructure with ﬁne grains,higher strength, durability, and small sized porosity. Thermal barrier
+coatings (TBCs) obtained by SPS may exhibit lower thermal conductiv-
+ity and higher thermal shock resistance without substantially varying
+the hardness or elastic modulus due to higher segmentation crack den-
+sities [5–7]. Literature also shows that TBCs obtained by SPS usually dis-
+play a lower thermal conductivity than other types of TBCs allowing
+coatings with lower thickness and similar thermal resistance [8].A
+drawback of SPS is the low deposition rate so it is not so convenient to
+spray thick TBCs. Use of SHVOF to produce TBCs is less studied.
+In this work, four different types of TBCs were produced with the
+same bond coats sprayed by Atmospheric Plasma Spraying (APS) on
+the same substrates, but with different top coats, produced with SPS
+and SHVOF, for each type using aqueous suspensions of micrometric
+powder. Microstructure, porosity, thermal conductivity and thermo cy-
+clic fatigue (TCF) life of the coatings have been evaluated. The objective
+of the work was to perform a comparative study on all these samples
+and to discuss the abovementioned properties of the coatings.
+2. Experimental
+2.1. Sample production
+Samples produced for this investigation involved in total four types
+of samples; two sprayed by SHVOF and two sprayed by SPS. The bond
+coat for all four types was sprayed using a NiCoCrAlY (Amperit®
+410.429) powder and a F4-MB APS plasma gun on Hastelloy®X
+substrates. The bond coat thickness was 200 μm. The top coats wereSurface & Coatings Technology xxx (2014) xxx –xxx
+⁎Corresponding author at: Department of Engineering Science, University West,
+Trollhättan 46186, Sweden. Tel.: +46 520223347 (Direct), +46 767822713 (Mobile).
+E-mail addresses: ashish.ganvir@hv.se (A. Ganvir), curry.nicholas@hv.se (N. Curry),
+nicolaie.markocsan@hv.se (N. Markocsan), per.nylen@hv.se (P. Nylén),
+Filofteia-Laura.Toma@iws.fraunhofer.de (F.-L. Toma).SCT-19915; No of Pages 7
+http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+0257-8972/© 2014 Elsevier B.V. All rights reserved.
+Contents lists available at ScienceDirect
+Surface & Coatings Technology
+journal homepage: www.elsevier.com/locate/surfcoat
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+
+sprayed to a thickness of 300 –400μm using two aqueous suspensions of
+93% ZrO 2–7% Y 2O3(H.C. Starck GmbH, Germany) with a D 50ofb10μm
+or D 50ofb3μm (speciﬁed in Table 1 ) and with a solid content of 30
+wt.%; all the details about the samples produced are summarized in
+Table 1 . The suspensions were water-based and no-alcohol is used,
+and it has lower costs when compared to alcoholic suspensions. But it
+can't be always considered as an advantage due to the extra power re-
+quired to burn water compare to ethanol. The suspensions were stable
+with low sedimentation rate, low viscosity and could re-disperse very
+well after settling even several months. Top coats were deposited by
+the SHVOF and SPS techniques respectively using an F6 plasma booth
+(GTV Verschleißschutz GmbH, Luckenbach) with a nozzle of diameter
+of 6 mm and Ar –H2plasma gas mixture and a gas fuel HVOF TopGun
+(GTV) system with a nozzle of diameter of 8 mm and ethylene as fuel
+gas, respectively (Fraunhofer IWS, Dresden). The suspensions were
+fed from a pressurized vessel using the laboratory setup as described
+elsewhere [9]. The pressure in the reservoir, between 0.4 and 0.5 MPa
+was chosen in such a way that good penetration of the liquid feedstock
+into the plasma plume and the HVOF ﬂame, respectively, was ensured.
+In the case of SPS spraying, the suspension was radially injected through
+an injector with a diameter of about 0.2 mm ﬁxed at the anode exit of
+the plasma torch. In the case of SHVOF spraying, a modi ﬁed combustion
+chamber allowing axial injection of the liquid feedstock was adapted to
+the HVOF gun. For each spray process, the parameters were chosen in
+such a way that YSZ coatings with thickness up to 500 μmw i t hh i g hp r o -
+cess stability and acceptable coating deposition rates (8 –12μm/pass)
+could be produced. During suspension spraying the samples were
+cooled with air jets situated in the front of coatings.
+2.2. Microstructure
+Samples produced for microstructure analysis were sectioned using
+a diamond cutting blade and the cross-sectioned specimens mounted in
+low viscosity epoxy resin. Polishing of samples was carried out semi-
+automatically using a Buehler PowerPro 5000 (Buehler, USA) and a
+TBC polishing program. Samples were investigated using optical and
+scanning electron microscopy.
+2.3. Porosity measurement
+Since suspension sprayed coatings are much porous with a pore size
+of around few microns to nanometers the image analysis may not be able
+to detect these very small pores and hence cannot measure the correct
+porosity. Therefore for this work the porosity measurement was carried
+out with weight difference by the water in ﬁltration method. Firstly,
+coatings were removed from the substrate prior to the experiment by
+placing the sample in aqua regia, a highly corrosive mixture of acids,
+the recipe comes originally from Volvo Aero (Trollhättan, Sweden).
+The samples were kept there for about 6 to 12 h depending on when
+the top coats got separated. Separated top coats were soon then removed
+from the aqua-regia to reduce the over etching of coatings which may
+otherwise affect the additional increasing of nanoporosity. Each coating
+was then cleaned with alcohol and well dried to weigh them. Coatings
+were then placed in a beaker containing water and kept in a vacuum
+for 10 min to force the water into the pores. All the wet samples then
+were weighed one by one with the help of an electronic balance.The calculation of porosity has been done using the following math-
+ematical relation:
+Porosity ¼VV
+VT¼WH2O
+ρH2O
+Wdry
+ρYSZþWH2O
+ρH2O"#8
+>>>><
+>>>>:9
+>>>>=
+>>>>;where ;WH2O¼Wwet−Wdry:
+Here, VV;VT;WH2O;Wwet;Wdry;ρYSZ&ρH2Oare the volume of voids/
+pores, total volume, weight of water droplets present in the pores,
+weight of wet sample, weight of dry sample, density of 7 wt.% YSZ and
+density of water respectively. All the parameters were measured in
+the CGS unit system. Density of water was assumed to be 1 g/cm3.
+2.4. Thermal conductivity
+All the samples used in this study were evaluated using a Laser Flash
+Analysis (LFA) technique. A Netzsch Laser Flash Apparatus LFA 427 sys-
+tem (Netzsch Gerätebau GmbH, Germany) was used to measure the dif-
+fusivity of the TBC at room temperature and at higher temperatures in
+air and dynamic argon atmosphere respectively. Thermal conductivity
+was mathematically calculated using the following formula [10]:
+λ¼ρ/C1α/C1Cp
+where αis the thermal diffusivity, C Pis the speci ﬁc heat capacity
+(measured experimentally in this study), ρis the density and λis the
+thermal conductivity.
+Experimental sample preparation for laser ﬂash experiment was
+done by cutting the coated plates with the complete TBC system into a
+disc of 10 mm diameter using water jet cutting. As the coating is rela-
+tively transparent to the wavelength used in the laser ﬂash experiment,
+all the samples were coated with a layer of graphite to prevent the laser
+pulse from traveling through the zirconia layer.
+During the laser ﬂash experiment a laser pulse is ﬁred at the sub-
+strate face of the sample, the heat pulse travels through the sample
+and the resulting temperature increase is measured with an InSb
+infra-red detector. The signal is normalized and thermal diffusivity is
+calculated from the following formula [10]:
+α¼0:1388L2/C16/C17
+=t0:5ðÞ
+where αis thermal diffusivity, L is the thickness of the sample and t (0.5)
+is the time taken for the rear face temperature to reach one-half of its
+maximum rise. An average of ﬁve laser shots was made for each mea-
+surement when the sample is at a steady state condition. Thickness of
+the layers under investigation was measured from experimental calcu-
+lation with the help of an optical microscope.
+All SPS and SHVOF generated samples in this investigation were
+measured in a multilayer case; so that the complete coating plus sub-
+strate system is measured for thermal diffusivity. Samples of substrate
+and substrate plus bond coat were measured for thermal diffusivity
+and speciﬁc heat capacity separately in order to have data on the
+inﬂuence of each. By using the measured properties and the known
+Table 1
+Spray speci ﬁcations for all coatings.
+This table shows all the necessary speci ﬁcations used during spraying all four top coats, including the type of plasma gun, injection of suspen sion into the gun, D 50used to prepare the
+aqueous suspension and the ﬁnal thickness produced after spraying.
+Sample name Particle size in suspension D 50(inμm) Spray system Coating thickness (in μm) Injection mode
+SHVOFb10μmb10 HVOF TopGun (GTV); with ethylene as combustion fuel 349 ± 17 Stream (axial)
+SHVOFb3μm b3 380 ± 17 Stream (axial)
+SPSb10μm b10 F6 (GTV) plasma booth; with Ar/H2 plasma gas mixture 356 ± 17 Stream (radial)
+SPSb3μm b3 402 ± 17 Stream (radial)2 A. Ganvir et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+
+thickness for each layer, the diffusivity of the ceramic in the system can
+be calculated.
+2.5. Thermo-cyclic fatigue
+Thermo-cyclic fatigue (TCF) testing is one of the standard lifetime as-
+sessment tests performed on TBCs. Oxidation of the bond coat and the
+subsequent growth of the thermally grown oxide (TGO) layer are fre-
+quently the main reasons of failure in TCF testing. The ceramic layer
+is subjected to high temperature sintering and must also demonstrate
+resistance to the stress induced by the growing TGO and the thermal mis-
+match during cooling cycles. In TCF testing samples are heated in a
+furnace to 1100 °C for a period of 1 h followed by rapid cooling using
+compressed air to approximately 100 °C within 10 min. Samples are re-
+peatedly cycled in this fashion until failure. After each cycle a visual record
+of the samples surface is made which allows crack evolution to be ob-
+served and cycles to failure to be calc ulated. The TCF test was performed
+using a commercial TCF machine (EN TECH ECF 14/16 ÄNGELHOLM-SWE-
+DEN). The criterion for failure in TCF testing is when the coatings show
+more than 20% spallation of the coating surface. In this test, four samples
+for SHVOF b3μma n dS P S b10μm, three for SHVOF b10μma n dt w of o r
+SPSb3μm were produced for the experiment.
+3. Results & discussion
+3.1. Microstructure
+Fig. 1 shows the microstructure images taken by SEM for the
+produced TBCs, i.e. SHVOF b10μm, SHVOF b3μm, SPSb10μma n dSPSb3μm respectively. It can be seen that bond coats for all four differ-
+ent samples are similar since they are sprayed under similar conditions
+whereas all of them possesses very different top coats. In Fig. 1 (a) and
+(b) it can be seen that the microstructure of the SHVOF b10μma n d
+SHVOFb3μm respectively is a vertically spaced cracked microstructure.
+The distance between two adjacent vertical cracks have been observed
+with the help of an optical micrograph at 50× magni ﬁcation for both
+samples and it is noted that the results are very much similar for both.
+Vertical cracks in TBCs are known to increase the coatings' ability to
+tolerate the thermal strain generated during thermal cycling [11].
+Formation of this type of dense vertical cracks (DVC) with the
+conventional APS technique was ﬁrst shown by Taylor [12].S p l a t s
+with high amount of micro-cracks are the main characteristics of
+APS coatings and vertical cracks in APS are generated through the align-
+ment of these micro-vertical cracks produced in each splat layer due
+to shrinkage of the deposited splat [12]. A reduced amount of these
+micro-cracks is observed in SPS coatings while splat cooling compared
+to conventional APS coatings [13]. It is because SPS generates splats
+which are very much smaller than the splats generated in APS and
+hence decreases the cooling rate for SPS splats. Decreased cooling
+rate cannot allow suf ﬁcient energy for micro-crack propagation. The
+presence of these micro-cracks minimizes the tensile stresses present
+in the coating. It is because of the distribution of the tensile stress
+along these micro cracks. In order to generate these segmented vertical
+cracks, tensile stress acts as a driving force to propagate the crack from
+the substrate asperity through the whole coating in to the surrounding.
+Hence SPS coatings can form these vertical cracks more easily [13].
+These cracks seem to go through the entire thickness of the top coat
+starting to grow near the top coat –bond coat interface and ending up to
+a) b)      
+c) d)Interpass porosity band
+Columnar FeaturesVer/g415cal cracksHorizontal cracks
+Columnar FeaturesInterpass porosity band
+Fig. 1. Cross section SEM microstructures for (a) SHVOF b10μm, (b) SHVOF b3μm, (c) SPS b10μma n d( d )S P S b3μm.3 A. Ganvir et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+
+the surrounding. These types of cracks are evidencing stresses gener-
+ated in the coating probably due to the differences of the volumetric
+expansion of the system substrate-coating and by the temperature
+gradients occurring during the spraying process and also a good fusion
+between the overlapped particles coming from each deposition pass.
+Vertical cracks are desirable in the coatings because they help in mini-
+mizing the thermal expansion mismatch between the substrate and a
+coating. These cracks expand or open up in the transverse direction
+due to thermal stresses and hence the coating will not undergo high
+tensile and compressive stresses under the cyclic temperature varia-
+tions. But branching with these vertical cracks being horizontal cracks
+is not desirable since the thermal stresses can open them up very fast
+which may lead to the failure of the coating.
+Apart from these vertical cracks which are normal to the substrate
+surface; horizontal cracks which are parallel to the substrate surface
+were also observed in both SHVOF b10μma n dS H V O F b3μm. However
+there are very few horizontal cracks in SHVOF b10μm(Fig. 1 (a)) com-
+pared to the SHVOF b3μm(Fig. 1 (b)). These cracks grow parallel to the
+substrate. The horizontal cracks are the most undesired defects because
+they can induce delamination failures in coatings [14,15] .
+The formation of the coating depends very much on the droplet size
+formed in the plasma or ﬂame during the suspension spray. Berghaus
+et al. has discussed the dependence of droplet trajectory depending on
+the droplet size [16],a n d Fig. 2 explains this theory. Just before the
+ﬁnal impact on the substrate, the plasma plum slows down and widens
+which then may also go along the substrate. In this region (see Fig. 2 )i t
+can be seen that the plasma gas may signi ﬁcantly inﬂuence the smaller
+droplets of size 1 μm and they may follow the plasma path whereas the
+larger one of size 3 μm and higher may have less in ﬂuence due to the
+plasma gas and hence may not deviate largely [16].
+Because of the variation in the droplet impact trajectory, the parallel
+and normal component of its velocity leads to a well-known shadowing
+effect. Depending on the different impact trajectories of droplets the
+droplet will have a different velocity, whether it is completely parallel
+or normal to the substrate or intermediary it will have a different impact
+on the substrate asperity in the end which is shown in Fig. 3 .A si tc a nb e
+seen the largest droplet does not have a parallel component and has a
+direct impact on the substrate hence with the help of Fig. 2 it can be
+said that the impact trajectory of this droplet is not in ﬂuenced very
+much by the plasma gas. As the droplet size is decreasing in Fig. 3 the
+parallel component is increasing that is the impact trajectory of a drop-
+let is getting signi ﬁcantly inﬂuenced by the plasma gas and it can be
+seen that the smallest droplet has the highest parallel component show-
+ing the maximum in ﬂuence on the impact trajectory of that droplet.
+Using two of the abovementioned concepts VanEvery et al. have
+classiﬁed the three different types of SPS microstructures with sub-
+micrometric and micrometric powder suspensions [8].Fig. 1 (c) and (d) shows the microstructure of SPS b10μma n db3μm
+respectively and it can be seen that both are much different than
+SHVOFb10μma n dS H V O F b3μm. This microstructure looks like an in-
+termediate between types of microstructures which VanEvery et al. has
+explained which are columnar/cauli ﬂower and lamellar [8].I tw a s
+found that a suspension with sub-micrometric powder sized particles
+can produce the columnar/cauli ﬂower microstructure depending on
+other properties of the suspension; whereas suspension of micrometric
+sized powder particles can produce a lamellar structure similar to
+the normal powder feedstock APS microstructure. Since in this work a
+suspension with powder sizes of b3μm andb10μm is used which is
+in between the sizes of what VanEvery et al. has used [8], it can be con-
+cluded that this type of microstructure is an intermediary microstruc-
+ture with few structures resembling as a column which we can see
+from both Fig. 1 (c) and (d). Inter-pass porosity band can also be ob-
+served in both samples as shown in Fig. 1 (c) and (d) which can also in-
+ﬂuence the failure lifetime of coating. Interpass porosity is a weak link in
+the coating which can lead to faster failure due to rapid propagation of a
+horizontal crack.
+The difference between microstructures of SHVOF b10μm,
+SHVOFb3μm and SPS b10μm, SPSb3μm is due to the different ther-
+mal spray processes used to produce them. As discussed earlier, the in-
+ﬂuence of impact trajectory on coating formation in SPS is signi ﬁcant
+but the same cannot be true in the case of SHVOF since the SHVOF pro-
+cess has higher velocity than SPS hence impact trajectory is normal to
+the substrate in all cases. Whereas, with SPS the velocity of the particles
+is lower so they can be in ﬂuenced by the plasma gas boundary layer on
+the sample surface. This can result in shallow impact trajectory if the
+particles are small enough. Moreover the injection in the two processes
+is different i.e. radial in SPS and axial in SHVOF which may also have an
+inﬂuence on the trajectory of the particles.
+Fig. 2. Numerical simulation results replotted from [8]showing how the large diameter
+zirconia particles deviate from the plasma gas.
+Fig. 3. Dependence of droplet impact on substrate asperity on droplet momentum.
+(Different impact of droplets on the substrate asperity depending on their different impact
+trajectories and hence the resultant droplet momentum/velocity. Largest droplet showing
+the steep impact angle whereas shallower impact angles for smaller droplets. This is also
+the cause for the well-known shadowing effect.)
+051015202530354045
+SHVOF<10µm SHVOF<3µm SPS<10µm SPS<3µmPorosity In (%)
+Fig. 4. Porosity results measured by Archimedes principle for all four samples.4 A. Ganvir et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+
+3.2. Porosity analysis
+All porosity results measured using weight difference by the
+water inﬁltration method are presented in Fig. 4 . It can be seen that
+SHVOFb10μm has the least open porosity (20 ± 6%) whereas
+SPSb3μm has the highest (41 ± 2%) with a porosity of almost double
+than of SHVOF b10μm. SHVOF b3μm and SPS b10μm on the other
+hand have almost the same porosity (of about 30 ± 5%). The porosity
+results obtained are in accordance with the literature [17,18] . Com-
+paring SHVOF b10μma n db3μm it is very much clear from the micro-
+structure ( Fig. 1 (a) and (b)) that the higher porosity of SHVOF b3μm
+is due to the horizontal cracks present in it whereas there are very
+few horizontal cracks in SHVOF b10μm. Large standard deviation can
+be because of randomly present horizontal cracks.
+As discussed in the previous section that the formation of coating de-
+pends on the droplet size and Fig. 5 shows those different features. In
+Fig. 5 (a) and (b) we can see all these features, spherical shaped droplets
+are well treated but arrived cold, splat shaped droplets are well treated
+and arrived hot whereas the shapes other than these two are not
+well treated. Comparing SPS b10μma n db3μm it can be seen from
+Fig. 4 that SPSb3μm has higher porosity than SPS b10μm and also
+SPSb3μm has more splats than SPS b10μm(Fig. 5 ). Large standard
+deviation in SPS b10μm can be because of the randomly oriented
+interpass porosity bands.
+The possible reasons for the higher porosity in SPS b3μmt h a n
+SPSb10μm can be the presence of too many inter- and intra-splat
+cracks which also can be seen in Fig. 5 (b). Since the droplet size isﬂoating around few micrometers we can expect that the splats formed
+are of the same size. Most of the splats formed are around few microme-
+ters (1 μmt o3 μm) but few of them are relatively large which can be
+seen in Fig. 5 (b). Larger splats are formed because of the agglomeration
+and some of the cracks which seem like inter-splat cracks ( Fig. 5 (b)) can
+be due to the partial agglomeration of two large splats. The intra-splat
+cracks are due to the shrinkage.
+Comparing SHVOF b10μm, SHVOF b3μm and SPS b10μm,
+SPSb3μm it can be seen from Fig. 4 that the latter ones have much
+higher porosity. Since SHVOF b10μm and SHVOF b3μm are sprayed
+with HVOF in which the particle speed is very much higher than in
+APS, the impact of particles on substrate will be much rapid than
+SPSb10μm, andb3μm which are sprayed with APS. Rapid impact
+leads to more splat formation and also the high speed manages to re-
+strict the particles from deviation so that they can also be well treated.
+This explains why samples sprayed with SPS result in more porous
+structure than those sprayed with SHVOF.
+3.3. Thermal conductivity analysis
+Thermal conductivity is one of the important characteristics which
+drive the performance of any type of TBC. In general thermal conduc-
+tivity has an inverse effect on it due to porosity present in the coatings.
+Because of the presence of air inside the pores which is a very bad
+conductor of heat the overall thermal conductivity of the coating
+decreases. Also phonon scattering by pores and other defects plays a
+large role in in ﬂuencing the thermal conductivity at N800 °C. Thermal
+conductivity results at room temperature for coatings as-sprayed and
+after one cycle are shown in Fig. 6 . One cycle in this experiment is
+a) b)Well treated but arrived cold
+Well treated and arrived hot (splats) Well treated and 
+arrived hot (splats) Inter splat cracks
+Intra splat cracks
+Fig. 5. Surface morphology of (a) SPS b10μma n d( b )S P S b3μm by SEM at very high magni ﬁcation.
+1.29
+0.86
+0.90
+0.562.09
+1.131.80
+1.30
+00.511.522.5
+SHVOF<10µm SHVOF<3µm SPS<10µm SPS<3µmThermal Conductivity  (W/(m*K)) 
+Fig. 6. Thermal conductivity at room temperature for coatings as-sprayed (blue) and after
+one cycle (red). (For interpretation of the references to color in this ﬁgure legend, the
+reader is referred to the web version of this article.)00.511.522.5
+0 200 400 600 800 1000 1200Thermal Conductivity (W/(m*K))
+Temperature(°C)SHVOF<10µm
+SHVOF<3µm
+SPS<10µm
+SPS<3µm
+Fig. 7. Thermal conductivity of all coatings during one cycle.5 A. Ganvir et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+
+the time taken in bringing the sample temperature to 1190 °C from
+room temperature which is around 4 h.
+All the conductivity results are exactly consistent with the porosity
+results which we can see from Fig. 6 ,S P Sb3μm showing the least
+conductivity (0.56 ± 0.1 W/m·K) and SHVOF b10μm with the highest
+one (1.29 ± 0.19 W/m·K). Whereas SHVOF b3μma n dS P S b10μma r e
+nearly the same with a slightly lower value for SHVOF b3μm( 0 . 8 6±
+0.18 W/m·K) compared to SPS b10μm (0.90 ± 0.05 W/m·K). All
+these values are at room temperature. The increase in all the coatings
+after one cycle which can also be seen in Fig. 6 can be due to sintering,
+however the results after one cycle show the same trend as for as-
+sprayed coatings at room temperature.
+Fig. 7 shows the variation of the thermal conductivity during one
+cycle. It can be seen from Fig. 7 that conductivity for all the coatings
+is increasing with the temperature. This increase can be due to the
+sintering in the coatings. A steep jump in the conductivity plots can
+be seen after 1000 °C for all coatings. This jump can be because of the
+dominance of the effect of heat transport by radiation on overall thermal
+conductivity of the coating which is only pronounced at temperatures
+greater than 1000 K [19].An interesting behavior can be seen in Fig. 7 for the SHVOF coatings
+which show a more abrupt increase of the thermal conductivity under
+the investigated temperature range. More investigation is needed to
+better understand this behavior but it probably can be the effect of a
+higher content of very small cracks which fuse during thermal cycling.
+3.4. Thermo-cyclic fatigue analysis
+All lifetime results measured using thermo-cyclic fatigue test are
+presented in Fig. 8 . Comparing SHVOF b10μm and SHVOF b3μmi t
+can be seen in Fig. 8 that the lifetime for both of them is almost similar;
+(230 ± 38) cycles for SHVOF b10μm and (226 ± 78) for SHVOF b3μm.
+The slightly lower lifetime of SHVOF b3μm is due to the presence of
+many horizontal cracks in it compared to the other one. The presence
+of these horizontal cracks creates a low energy path for crack propaga-
+tion which results in propagating the crack very fast and hence the
+failure of the coating will be faster. Again the standard deviation
+w h i c hi sv e r ym u c hh i g hi nS H V O F b3μm can be because of randomly
+presented horizontal cracks.
+Comparing SPS b10μma n dS P S b3μm, on average SPS b10μmh a sa
+higher lifetime which is (323 ± 15) cycles than SPS b3μmw h i c hi s
+(263 ± 86) cycles. It is due to the presence of many interpass porosity
+bands in SPS b3μm than SPS b10μm. These porosity bands can lead
+to faster crack propagation and hence faster failure of the coating.
+It has to be noted that high deviation is due to the limited number of
+experiments on SPS b3μm. Therefore no clear statistically signi ﬁcant ef-
+fect can thus be seen while comparing SPS b3μm with SPS b10μm.
+However, comparing the microstructure from Fig. 9 (c & d) it can be
+seen that horizontal interpass porosity bands in SPS b3μma r er a n d o m -
+ly oriented and looks wider than SPS b10μm. This can also be a possible
+explanation behind the huge deviation in SPS b3μm and it can be then
+said that SPS b10μm may show a better lifetime than SPS b3μm. Com-
+paring SHVOF b10μm, SHVOF b3μm and SPS b10μm, SPSb3μmi tc a n
+be seen from Fig. 8 that the latter ones have the higher lifetime.
+SEM microstructures after TCF for all samples can be seen in Fig. 9 .
+Fig. 9 (b) shows that SHVOF b3μm has more horizontal cracks than
+SHVOFb10μm(Fig. 9 (a)). Similarly the presence of more interpass po-
+rosity bands can be seen in SPS b3μm(Fig. 9 (d)) than SPS b10μm
+(Fig. 9 (c)). The failure is occurring near the TGO in SHVOF b10μm050100150200250300350400
+SHVOF<10µm SHVOF<3µm SPS<10µm SPS<3µmLifetime (number of cycles)
+Fig. 8. Lifetime measured by thermal cyclic fatigue test.
+Fig. 9. Cross section SEM microstructure after TCF testing for a) SHVOF b10μm, b) SHVOF b3μm, c) SPS b10μm and d) SPS b3μm.6 A. Ganvir et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054
+
+andb3μm which can be seen in Fig. 9 (a) and (b) that the cracks are
+starting to propagate near TGO. Similar to SHVOF b10μm andb3μm
+the failure for SPS b10μm andb3μm is also occurring near the TGO
+which can be seen from Fig. 9 (c) and (d).
+Since the oxidation behavior is the same in all the samples which
+can also be observed from Fig. 8 , the only factor responsible for the dif-
+ferent lifetimes of these two different processes is strain tolerance of the
+coatings. Hence the possible explanation for this trend can be that the
+SPS coatings are more strain tolerant than SHVOF. Because the former
+one has a more columnar oriented microstructure whereas the latter
+one has aﬂat and vertically cracked microstructure and it can also be
+observed from Figs. 1 and 9 .Aﬂat and vertically cracked microstructure
+can provide lower energy path for crack propagation than the columnar
+oriented microstructure and therefore SPS samples have a longer life-
+time than SHVOF samples.
+Since all coatings started failing at the bond coat –top coat interface
+(see Fig. 9 (a–d)) and no spallation in the coatings, it can be said
+that bond coat plays a crucial role in the TCF lifetime of the SPS TBCs.
+Lifetime of the SPS TBCs can be dependent on the roughness of the
+bond coat [17]. Further improvement in the bond coat is required to im-
+prove the lifetime and alter the microstructure.
+4. Conclusion
+Four different types of thermal barrier coatings sprayed with two
+different processes, SHVOF and SPS with b3μma n db10μm size pow-
+der aqueous suspensions for each process are compared with each
+other in this work. It was shown that the SHVOF process produces a ver-
+tically cracked microstructure with more horizontal cracks for b3μm
+thanb10μm powder size suspension whereas the SPS process produces
+an intermediary between columnar/cauli ﬂower and laminar with few
+column like structures for both b3μma n db10μm powder size suspen-
+sions. SPS with b3μm powder suspension has generated the most po-
+rous coating (41 ± 2% open porosity) and least thermal conductivity
+(0.56 ± 0.1 W/m·K) whereas SHVOF with b10μm powder suspension
+has generated the least porous (20 ± 6% open porosity) and highest
+thermal conductivity (1.29 ± 0.19 W/m·K). SPS coating with b10μm
+powder size suspension has shown the longest lifetime whereas
+SHVOF coating with b3μm powder suspension has shown the lowest
+lifetime in TCF analysis. From the whole discussion it can be concludedthat SPS produces highly porous, lower thermal conductivity thermal
+barrier coatings with a longer lifetime than the SHVOF process with
+aqueous suspension of powder size (D 50)i nm i c r o m e t e rr a n g e .
+Acknowledgments
+The authors would like to acknowledge Dr. Benno Gries from H.C.
+Starck for providing the YSZ suspensions. Toni Bogdanoff from
+Jönköping University is also acknowledged for helping with the LFA
+experiment.
+References
+[1]O. Tingaud, A. Bacciochini, G. Montavon, A. Denoirjean, P. Fauchais, Surf. Coat .
+Technol. 203 (15) (May 2009) 2157 –2161.
+[2] Z. Tang, H. Kim, I. Yaroslavski, G. Masindo, Z. Celler, and D. Ellsworth, presented at
+the S2TS, Tours, France, 10-Apr-2011.
+[3]L. Pawlowski, Surf. Coat. Technol. 203 (19) (Jun. 2009) 2807 –2829.
+[4]P. Fauchais, G. Montavon, J. Therm. Spray Technol. 19 (1 –2) (Jan. 2010) 226 –239.
+[5]H. Kassner, R. Siegert, D. Hathiramani, R. Vassen, D. Stoever, J. Therm. Spray Technol.
+17 (1) (Mar. 2008) 115 –123.
+[6]L. Latka, A. Cattini, L. Pawlowski, S. Valette, B. Pateyron, J.-P. Lecompte, R. Kumar,
+A. Denoirjean, Surf. Coat. Technol. 208 (Sep. 2012) 87 –91.
+[7]E. Meillot, R. Vert, C. Caruyer, D. Damiani, M. Vardelle, J. Phys. Appl. Phys. 44 (19)
+(May 2011) 194008.
+[8]K. VanEvery, M.J.M. Krane, R.W. Trice, H. Wang, W. Porter, M. Besser, D. Sordelet,
+J. Ilavsky, J. Almer, J. Therm. Spray Technol. 20 (4) (Jun. 2011) 817 –828.
+[9]F.-L. Toma, L.-M. Berger, T. Naumann, S. Langner, Surf. Coat. Technol. 202 (18)
+(Jun. 2008) 4343 –4348.
+[10] R. Taylor, Mater. Sci. Eng. A 245 (1998) 160.
+[11] A.G. Evans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, F.S. Pettit, Prog. Mater. Sci. 46
+(5) (2001) 505 –553.
+[12] T.A. Taylor, Thermal barrier coating for substrates and process for producing it
+(1991) 5073433.
+[13] R. Vassen, H. Kassner, G. Mauer, D. Stöver, J. Therm. Spray Technol. 19 (1 –2)
+(Jan. 2010) 219 –225.
+[14] G. Di Girolamo, F. Marra, C. Blasi, E. Serra, T. Valente, Ceram. Int. 37 (7) (Sep. 2011)
+2711 –2717.
+[15] M. Karger, R. Vassen, D. Stöver, Surf. Coat. Technol. 206 (1) (Oct. 2011) 16 –23.
+[16] J. Oberste-Berghaus, S. Bouaricha, J.-G. Legoux, C. Moreau, I. des materiaux
+industriels (Canada) (Industrial Materials Institute (Canada)), Injection Conditions
+and In-ﬂight Particle States in Suspension Plasma Spraying of Alumina and Zirconia
+Nano-ceramics, National Research Council Canada, Industrial Materials Institute,
+Boucherville, Quebec, 2004.
+[17] Z.N. Curry, Z. Tang, N. Markocsan, P. Nylén, Surf. Coat. Technol. (2014).
+[18] N. Curry, K. VanEvery, T. Snyder, N. Markocsan, Coatings 4 (3) (Aug. 2014) 630 –650.
+[19] I.O. Golosnoy, S.A. Tsipas, T.W. Clyne, J. Therm. Spray Technol. 14 (2) (Jun. 2005)
+205–214.7 A. Ganvir et al. / Surface & Coatings Technology xxx (2014) xxx –xxx
+Please cite this article as: A. Ganvir, et al., Surf. Coat. Technol. (2014), http://dx.doi.org/10.1016/j.surfcoat.2014.11.054

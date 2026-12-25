@@ -1,0 +1,831 @@
+Accepted Manuscript
+Finite element analysis of the effect of thermal cycles and ageing
+on the interface delamination of plasma sprayed thermal barrier
+coatings
+Maryam Mohammadi, Esmaeil Poursaeidi, Kaveh Torkashvand
+PII: S0257-8972(19)30716-9
+DOI: https://doi.org/10.1016/j.surfcoat.2019.06.093
+Reference: SCT 24773
+To appear in: Surface & Coatings Technology
+Received date: 29 January 2019
+Revised date: 10 May 2019
+Accepted date: 29 June 2019
+Please cite this article as: M. Mohammadi, E. Poursaeidi and K. Torkashvand, Finite
+element analysis of the effect of thermal cycles and ageing on the interface delamina tion of
+plasma sprayed thermal barrier coatings, Surface & Coatings Technology, https://doi.org/
+10.1016/j.surfcoat.2019.06.093
+This is a PDF file of an unedited manuscript that has been accepted for publication. As
+a service to our customers we are providing this early version of the manuscript. The
+manuscript will undergo copyediting, typesetting, and review of the resulting proof before
+it is published in its final form. Please note that during the production process errors may
+be discovered which could affect the content, and all legal disclaimers that apply to the
+journal pertain.
+
+ACCEPTED MANUSCRIPT
+1 
+ Finite Element Analysis of the Effect of Thermal Cycles and Ageing on the Interface 
+Delamination of Plasma Sprayed Thermal Barrier Coatings 
+Maryam Mohammadi1, Esmaeil Poursaeidi21, Kaveh Torkashvand3 
+1 PhD student, Mechanical Engineering Department, Faculty of Engineering, University of Zanjan, 
+Zanjan, Iran 
+maryam.mohammadi@znu.ac.ir 
+2 Professor, Mechanical Engineering Department, Faculty of Engineering, University of Zanjan, 
+Zanjan, Iran 
+epsaeidi@znu.ac.ir 
+3 MSc, Mechanical Engineering Department, Faculty of Engineering, University of Zanjan, Zanjan, 
+Iran 
+k.torkashvand@znu.ac.ir 
+ 
+ This research did not receive any specific grant from funding agencies in the public, 
+commercial, or not-for-profit sectors. 
+  
+                                                           
+1 Corresponding author. 
+Tel.: +98 91 22133496; E-mail addresses: epsaeidi@znu.ac.ir  
+ ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+2 
+ Finite Element Analysis of the Effect of Thermal Cycles and Ageing on the Interface 
+Delamination of Plasma Sprayed Thermal Barrier Coatings 
+Abstract  
+The present study provides a numerical simulation of the interface crack development in thermal 
+barrier coatings, deposited using plasma spray method. The proposed model benefited from the SEM 
+image obtained from our previous experimental studies so that the geometry was placed in a model 
+with the dimensions of the tested specimens. In this study, the longitudinal and lateral growth effects of 
+TGO, the creep effect of all coating layers, and the effect of thermal mismatch between layers were 
+investigated on the stress distribution of the coating. The results obtained from previous experimental 
+observations revealed that the separation occurs in the TC/TGO interface. Therefore, in the numerical 
+study, it was defined as the cohesive layer. The separation of cohesive layer in various thermal ageing 
+periods was further explored alongside the cooling-heating thermal cycles. The results obtained by the 
+finite element analysis indicated that as the thermal ageing period increased, the interface separation 
+was enlarged and cracks started to nucleate from other points of the interface. Separation behavior of 
+TC/TGO interface was evaluated once increasing ageing period and thermal cycles.  
+Keywords: Thermal barrier coatings, finite element, cohesive zone model, interface separation 
+1. Introduction  
+Thermal barrier coatings (TBC) are multi-layer coatings employed for protecting the parts exposed to 
+high temperatures, by lowering the temperature of the compon ents’ surface beneath the layer [1,2]. Air 
+plasma spray (APS) method is one of the prevalent techniques to implement such systems of coatings. 
+A typical TBC system involves two layers on the substrate, including metal bond coat (BC) and upper ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+3 
+ ceramic top coat (TC). The substrate, which is usually nickel-based super alloys, is supposed to tolerate 
+mechanical loads. The function of the bond coat – usually made of NiCoCrAlY or NiCrAlY – is to 
+stick the ceramic layer to the substrate, so as to avoid its oxidation and corrosion. 
+The major role of the top coat – formed by ZrO 2 and stabilized by Y 2O3 – is thermal insulation. In a 
+high temperature environment, aluminum in the BC layer penetrates into the BC/TC interface. 
+Subsequently, it is oxidized leading to the formation of a layer, called thermally grown oxide (TGO) 
+between BC and TC. The main compound of this layer is Al 2O3 – the major factor in the failure of these 
+coatings – whose thickness depends on the loading history usually under 10 microns [3]. Failure 
+mechanisms of coating are complicated due to the discrete thermal, mechanical, and physical properties 
+available in these layers and also presence of the interface with a non-uniform and irregular profil e.  
+In recent years, studying stress distribution and failure mechanisms of thermal barrier coating by finite 
+element methods (FEM) has captured the interest of  many researchers. In the FEM models, the stress 
+distribution [4–6] and failure behaviors of coatings in the TGO/TC and BC/TGO interfaces [7,8] are 
+examined under various types of thermal [9] and mechanical loadings [10]. The obtained results 
+suggest that the stress and failure states of these coatings are highly dependent on the applied loading 
+rate – as an outcome of oxide layer’s growth –  and unloading rate due to the stress release by creep 
+[11]. The oxide layer is a result of BC oxidation, which grows in thickness as its life passes and, 
+therefore; it is considered one of the main factors involved in the coatings’ life [12]. 
+Failure of TBCs usually is initiated with crack nucleation in the interface and evolves with the 
+propagation of the cracks. The failure positions are determined by the value and location of the 
+maximum principal stress. The crack propagation path can be simulated using FEM techniques, namely ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+4 
+ virtual crack closure technique (VCCT), extended finite element method (XFEM) and cohesive zone 
+model (CZM) [13].  
+The separation between layers can be calculated using a method that provides a direct relationship 
+between stress and separation. This method, called CZM, uses critical fracture energy as the energy 
+needed to separate the layers. Moreover, it is also applied to simulate crack propagation in 
+homogeneous material as well as interfacial delamination along with the interface between two 
+materials [13]. 
+In the FEM models used for studying stress distribution and failure mechanisms of coatings, three ways 
+are employed to explain the morphology of the interface surface. The first is assuming the interface as 
+to be plain, such as sine or cosine and circle or half-circle curves [5,14 –18]. The second way, which is 
+the modified version of the first way, is to explain the interface with complex sine or cosine curves 
+with their amplitudes gradually increasing [19]. Finally, the third way is to employ the measured 
+parameters from the real interface [20 –22]. However, similar to the models of the first group, there are 
+some simplifications of their boundary conditions.  
+When TBC system is cooled down from high temperatures to the room temperature, complicated 
+residual stresses are formed because of the mismatch between coefficient of thermal expansion (CTE) 
+and elastic parameters [23,24]. Due to the irregular growth of the TGO layer, evaluating the stress 
+distribution in the thermal barrier coating is very complex and burdensome at high temperatures. 
+Furthermore, the stress in the TBC system is influenced by the morphology of the interface between 
+TC and BC. When the interface is plain and smooth, the vertical stresses are zero but the real interface 
+profile is highly complex. However, since the coating process is not uniform and th e interface is ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+5 
+ irregular, the vertical stresses are not zero. Therefore, many researchers have studied the stress state in 
+the interface in order to provide an acceptable explanation for the failure in TBC [5,9,25 –27]. 
+Simplifying the TGO profile as a half-circle sine model, Ranjbar-F ar et al. [9] evaluated the stress 
+distribution resulting from the thermal cycles in a thermal barrier coatings system. Their results 
+demonstrated that the stress at the roughness peak is compressive where the coating undergoes 
+buckling. Zhu et al. [26] investigated the effect of TGO morphology on stress distribution in turbine 
+blades with thermal barrier coating under a cyclic thermal loading by a 3D finite element mod el, with 
+considering the coating process, high-temperature creep, and elastic-plastic behavior. Their results 
+revealed that during the cooling phase, the tensile and compressive stresses occur at the peak and valley 
+of the interface between TGO and BC, respectively. As the thickness and amplitude of TGO are 
+elevated, both tensile and compressive stresses increase. In addition, the stress distribution becomes 
+more sensitive to thickness than to amplitude. Yu and He [19] applied the 2D finite element model in 
+the cooling phase to assess the stress in the TBC system with interface morphology and complex cosine 
+curve with increasing amplitude. In order to simplify the behavior of TGO layers, they assumed TC and 
+substrate to be elastic and BC to be perfect elas tic-plastic. Their results suggested that the substrate’s 
+properties have a complicated effect on the stress in the layers during the cooling phase. Baker [27] 
+studied crack propagation in the coating system through a 2D finite element model with sine interface. 
+He found that the cracks starting from the valley usually have a higher energy release rate in 
+comparison to those starting from the peak. In all of the aforementioned studies, simplified morphology 
+has been used for the layers’ interface. Furthermore, assessing stress distribution a nd finding the areas 
+under tension, the possibility of crack initiation has been investigated.  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+6 
+ Although, so far, previous studies have provided good results, these methods have not been able to 
+provide close- to-reality conditions for modeling the coatings. However, there are simplifications in the 
+finite element model or boundary conditions to make the studies’ simulations get close to reality. The 
+TC/TGO separation is due to an increase in the stresses in response to two factors, namely, the 
+coefficient thermal expansion mismatch, lateral and perpendicular growth of the TGO. The thermal 
+stresses lead to the initiation and propagation of the cracks. The coalescence of cracks leads to TBC 
+separation, yielding the detachment of a vast portion of the coating and its failure as a result. To 
+increase the strength and safety of substrate and structure, TBC failure mechanisms have attracted 
+researchers’ attention . Karlsson and Evans [28] studied the morphology of TGO roughness as the major 
+source of TBC sy stems’ failure. The result of their simulations showed that system re-heating by 
+thermal cycles, leads to failure. Bialas [4] performed a numerical simulation of crack development in 
+the APS TBC systems through a 2D finite element model with half-circle interface morphology and 
+cohesive elements. His results demonstrated that, in response to cracks propagation in interfaces, 
+micro-cracks are formed within the TBC. When these micro-cracks of interface are connect ed with 
+each other in TGO and TC, coating separation occurs. In a finite element model with sine interface and 
+certain amplitude and wavelength between BC and TC, Wang et al. [29] studied the effect of vertical 
+and horizontal cracks on stress distribution around TGO during cyclic thermal loading. Their results 
+revealed that the stress concentration in TC depends on the vertical and horizontal cracks. In addition, 
+the location of cracks has a specific effect on the maximum stress distribution. Ranjbar-Far et al. [7] 
+studied crack initiation across TC and TGO as well as TGO and BC interfaces. They found that crack 
+initiation is high ly dependen on TGO thickness and roughness of the interface. 
+The result of these studies has illuminated the hidden angles of failure behavior in thermal barrier 
+coatings under various thermal loadings. Given the numerical nature of the aforementioned studies, ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+7 
+ there have applied simplified geometries or boundary conditions. Even in cases where comparisons 
+have been made with experimental results, there are still simplifications in the model, boundary 
+conditions, or choosing simplified material properties.  
+In the present study, a finite element model is developed based on the images obtained from the 
+experimental specimens by scanning electron microscopy (SEM). The boundary conditions are set to 
+that they resemble reality as much as possible, providing a good agreement with results obtained from 
+the tests [30]. The coating is subjected to thermal cyclic and thermal shock loadings. During the cyclic 
+loading, TGO is assumed to grow in both lateral and perpendicular directions. During the thermal 
+shock loading, TGO growth is assumed to be negligible. The elastic, thermal, and creep properties for 
+all layers of TC, TGO, and BC are considered dependent on temperature. Having acquired stress 
+distribution in the coating under shock and cyclic loadings, the coating separation is investigated using 
+CZM method.  
+2. Failure mechanisms under thermal loading  
+The most important factor in the failure of TBCs is TGO growth during working conditions [31]. 
+During the cooling phase, the mismatch between the coefficients of thermal expansion of TGO and BC 
+yields significant thermal residual stresses in TGO, reaching its maximum value at ambient temperature 
+[32,33]. 
+Fig. 1 shows four failure mechanisms in plasma sprayed TBC induced by the out-of-plane stresses. 
+Stresses in the interface of TC and TGO at the peak and valley of roughness were tensile and 
+compressive, respectively. As TGO thickened, the tensile stress in the BC and TGO interface increased, 
+leading to crack initiation in this interface (Mechanism I) [34]. The thermal expansion mismatch ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+8 
+ between the TC and the BC or BC and substrate caused the TC to be subjected to compression at 
+ambient temperature. Nonetheless, these stresses were not as high as residual stresses in TGO since the 
+cracks and porosities in TC were far more complicated than TGO and TC has a lower CTE mismatch 
+with BC. In addition, TGO’s elasticity module was higher than TC’s. On the other hand, due to the 
+non-homogenous nature of the geometry of metal and ceramic interface, out-of-plane stresses were 
+induced adjacent to the TGO and TC interface so that tension occured at the peak while compression 
+happens in the valley. Tensile stress led to failure of TGO and TC interface at the peak (Mechanism II) 
+[35] and cracking in TC in vicinity of the peak (Mechanism III) [36,37]. As TGO thickened, this layer 
+embraced a small portion of BC. Therefore, thermal stresses from CTE mismatch between BC and 
+TGO dominated the stresses originating from CTE mismatch between BC and TC at some points. At a 
+certain thickness of TGO, the thermal expansion coefficient of the BC-TGO compound was lower than 
+that of single-layers of TC and BC, changing TC stresses from compressive to tensile. This stress 
+reversal led to cracking in TC in the valley close to the peak (Mechanism IV) [36]. 
+In addition to the above mechanisms, the crack formed in mechanism II could propagate such that it 
+would penetrate TC, entitled “Mechanism V”.  Also, mechanism II might be formed from valley [30]. 
+3. Numerical Modeling  
+3.1. Geometry and Materials Behavior  
+Fig. 2  demonstrates the geometry used in this part which was already obtained by SEM [30]. Using 
+computer-aided design (CAD) software, the profile of the TGO layer was extracted. The reason for 
+choosing this geometry was two peaks lying next to each other, where the effects of two peaks and 
+valleys in the roughness of the interface on the coating failure can be investigated. It should be noted ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+9 
+ that due to excessive complexity, the effect of defects within the TC layer (island oxides and micro-
+cracks) were neglected during numerical simulation [27,38,39]. 
+In order to apply correct and realistic boundary conditions, the formed part was added to the overall 
+geometry of the specimen, assuming that in the rest of the interface TGO was uniform.  
+When isothermal loading was applied, the TGO layer grew in both lateral and perpendicular directions. 
+The value for the ratio of lateral to perpendicular growths can be extracted from equation (1) [40,41].  
+(1)      
+     
+Where     and     are the strain rates of TGO in thickness and lateral directions, respectively. Here   is 
+assumed to be 10 [28]. 
+The behavior of TC, TGO, and BC layers was considered viscoelastic while the sub-layer was elastic 
+and dependent on temperature. The properties are listed in Table 1 and 2.  
+For all the layers, Norton power law was used: 
+(2)           
+Where,      is the strain rate, A is pre- factor, σ is stress, and n is the power-law creep. Coefficients B 
+and n are also dependent on temperature and are represented in the table 3. In our previous study [42], 
+the effect of creep pre-factor on stress distribution was investigated for values of             to 
+           in TBC and            to            in TGO. The values employed for coating 
+layers are shown in Table 3. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+10 
+ 3.2. Loading 
+Loading history in the simulation was the same as the loading in the Ref. [30]. Two different thermal 
+loadings were employed in simulations. The first type of loading, called thermal shock cycle, consisted 
+of two steps, where one of which was comprised of three parts. The parts included heating from 25 º C 
+to 1070 ºC in 1800 s, exposure at this temperature for 12,24,48,72 and 120 hours, and cooling from this 
+temperature to 25 ºC occurring in 1800 s. In order to study the stress distribution and TC separation for 
+all loadings, 50 cycles were addressed. Loading cycles included two parts, namely heating from 25 to 
+1070 ºC in 180 s, and cooling from that temperature to 25 ºC in 120 s. The second step of loading, 
+called thermal cycle, was about applying thermal shock cycles, i.e. heating from 25 to 1070 ºC in 900 s, 
+where exposure at this temperature lasted for 1800 s and cooling from this temperature to 25 ºC was 
+applied in 900 s. These loadings are shown in Fig. 3. 
+3.3. Element Introduction and Finite Element Mesh  
+The element used was 8-node plane strain thermally coupled quadrilateral, biquadratic displacement, 
+with bilinear temperature and reduced integration. In order to obtain accurate and stable results, 
+meshing near TGO layer was carried out with elements of the order of       . The applied mesh is 
+demonstrated in Fig. 4.  
+3.4. Separation Modeling  
+According to the experimental observations of the previous study [30], separation occured in the 
+interface of TGO and TC. Therefore, for simulating the initation and propagation of the separation in 
+this interface, the cohesive zone model was used. Further, the separation model of Coanho and Davila 
+[43] in Abaqus [44] was employed. The defect initiation criterion is presented in expression (3): ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+11 
+ (3)         
+       
+         
+Where,     and      are the critical stresses of opening and sliding modes, respectively. Assessment of 
+the linear defect for modeling the traction separation relationship is depicted in Fig. 5. Expression (3) 
+provides the criterion that explains the relationship of fracture toughness in the combined mode. 
+(4)   
+       
+        
+Where,     and      are critical energy release rates for modes I and II. It was assumed that the cohesive 
+surfaces were not damaged under the pure pressure. According to the experiments, the value of fracture 
+toughness was obtained equal to 233 J/m2    ,      ,    and      ware set to 175.84 J/m2, 152.86 J/m2 ,8.1 
+MPa and 9 MPa respectively [45,46]. 
+4. Results  
+This section presents the results of finite element calculations. In subsection 4-1, not considering the 
+cohesive layer, the results of stress analysis at the end of the ageing process are explained. In 
+subsection 4-2, again, not considering the cohesive layer, the results of stress analysis at the end of the 
+50th cycle after the ageing process is explained. In subsection 4-3, considering the cohesive layer, the 
+stress analysis results at the end of the ageing process is provided. In subsection 4-4, considering the 
+cohesive layer, the results of stress analysis and TC/TGO interface separation at the end of the 50th 
+cycle after the ageing process are stated. In the former section, the first type of loading is considered 
+but the second type is taken into account in subsection 4-5, in which the separation results are presented 
+with applying 50 cycles and considering the cohesive layer in TC/TGO interface.  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+12 
+ 4.1. Results of Stress Analysis at the End of the Thermal Ageing Process without Considering the 
+Cohesive Layer  
+Figure 6 (A) to (C ) illustrate σ22 at the end of the cooling process after thermal ageing for 12, 48 and 
+120 hours, respectively. Karlsson et al. [47] provided five required conditions for separation, namely 
+thermal cyclic loading, the thermal expansion missmatch, the BC and TGO yields, BC oxidation, and 
+the presence of geometric defects in the interface. According to the studies of Evans and Taylor [48], as 
+shown in Fig. 6, tensile wings were located between the peak and valley of the interface where the 
+tensile stress was significantly raised over thermal ageing. As the interface cracking was not considered 
+in this section, the magnitude of these tensile stresses was very high, while micro-cracks were already 
+formed and stress was released in reality before reaching this value. According to the measurements 
+done by Portinha et al., [49] the residual stress near the interface for a specimen undergoing 100 hours 
+of thermal ageing time was -400 MPa, which was in good agreement with the previous results obtained 
+from simulations.  
+According to the tests in Ref. [30], thermal ageing had a positive impact on the specimens’ life until 48 
+hours. As we got past 48 hours, the positive impact was no longer there and the specimens underwent 
+thermal shock, resulting in a lower lifetime. The specimens with 24 and 48 hours of thermal ageing 
+tolerated 239 and 267 cycles, respectively. These numbers for 72 and 120 hours of thermal ageing were 
+75 and 98 cycles, respectively. However, it should be noted that in some cases (such as 120 hours of 
+ageing), when the stresses became tensile, less pressure was applied to the interface, improving the 
+specimens’ life. But as the thermal agein g period increased, the interface toughness decreases, resulting 
+in a lower lifetime.  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+13 
+ As can be observed in Fig. 7 the stress state for point 9 (showed in Fig. 1 ) became more compressive as 
+the ageing period increased. The same change applied to the other tensile wings. Further, in the tensile 
+wings as the thermal ageing time increased, the stress change from tensile to compressive was almost 
+evident and the area under tensile shrank. It is worth noting that this was not due to cracking since with 
+an increase in the thermal ageing time, the maximum stresses rose where the interface weakened and 
+cracking increased. Therefore, the morphology of interface roughness alongside TGO growth layer had 
+a significant impact on the value and the direction of stress. As expected, the separation from tensile 
+wings would be due to the tensile nature of stress in these areas.  
+4.2. Results of Stress Analysis at the End of 50 Cycles After the Thermal Ageing Process without 
+Considering the Cohesive Layer  
+Figs. 8 (A) to (C ) show σ22 at the end of 50 cycles after 12, 48, and 120 hours of thermal ageing. As 
+can be observed, tensile stress still exists in the tensile wings and stress value significantly increased 
+over the thermal ageing time. According to F ig. 9, regardless of applying or not applying the thermal 
+cycle within 12 hours of ageing, the stress value remained the same, but it was augmented when the 
+thermal ageing time was lengthened and the thermal cycles were applied. This led to a fewer number of 
+applied cycles until fracture. As can be observed, points 2, 4, and 7 were the most critical points of the 
+investigated geometry. Zhu et al., [26] showed that the effect of thermal cycles on stress values is 
+negligible when the number of cycles is less than 50. However, Song et al [50],  in their study on the 
+stress distribution in thermal cycles with different dwell times found that the stress value rises as the 
+dwell time increases. According to the results obtained from the simulations of this paper, it was 
+concluded that in the stress area at the end of thermal ageing aside from the critical points, there was a 
+negligible difference between the two scenarios of applying 50 cycles and not applying them. Hence, in ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+14 
+ the applied shok cycles, only cooling and heating occurred and the exposure at high temperature was 
+not addressed. Therefore, in these cycles, there was no TGO growth and, thus; no stress was produced.   
+4.3. Results of TC/TGO Interface Separation at the End of Thermal Ageing Process whil e 
+Considering Cohesive Layer  
+Fig. 10 (a) depicts the extent of interface separation and contact opening (COPEN) for various thermal 
+ageing times from 12 to 120 hours. The separation magnitude was in direct proportion to the increase in 
+thermal ageing hours. In addition, as thermal ageing increased, separation in new points of the interface 
+was observed. Over thermal ageing time, TGO grew and consequently weakened TC/TGO interface by 
+reducing fracture toughness. Therefore, in addition to increasing the separation of the already separated 
+points, new separation points occurred. Separation in the valleys was maximum and expanded from 
+point 10 to point 9 and from point 6 to points 4 and 7 as thermal ageing time increased. Since stress at 
+the peaks was compressive, no separation occurred in those areas.  
+4.4. Results of Stress Analysis and TC/TGO Interface Separation at the End of 50 Cycles afte r 
+Ageing while Considering the Cohesive Layer 
+Fig. 10 (b) illustrates the separation magnitude of TC/TGO interface when thermal ageing did not occur 
+and the specimen was directly under 50 cooling-heating thermal cycles. The results were drawn for 10, 
+20, 30, 40, and 50 cycles. Separation increased as the number of cycles grew from 10 to 20 which was 
+far greater for the left bump. However, with an increase in the number of cycles from 20 to 50, the 
+extent of separation decreased and even reached zero at some points. As the number of cycles rose, the 
+pressure on the interface from the TC side increased because of the compressive nature of the stress in 
+TC. Hence, some opening points were closed again. Figs. 10 (c) and (d) illustrate TC/TGO interface ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+15 
+ separation for 12 and 24 hours of thermal ageing, respectively. Increasing the number of cycles did not 
+lead to a separation behavior similar to a specimen that had not undergone thermal exposure since the 
+major part of the separation occurred in thermal ageing. Increasing the number of cycles did not make 
+any difference in the interlayer separation. This trend was also evident over the thermal ageing hours. 
+Based on the investigations, having applied cooling-heating cycles after ageing, the magnitude of 
+interlayer separation in the separated points remained invariant. Also, no separation occurred in a new 
+area of the interface. Fig. 12 demonstrates the interface separation behavior in the TC/TGO interface 
+subjected to 120 hours of thermal ageing.  
+4.5. Results of TC/TGO Interface Separation at the End of 50 Cycles with Second Type of 
+Loading  
+In the previous sections, the simulation results were presented for the first type of loading. In this 
+section, the results of TC/TGO interface separation will be presented for the second type. Fig. 10 (e) 
+displays the extent of separation for 10, 20, to 50 thermal cycles with 1800 s dwell time at high 
+temperatures (second type loading, Fig. 3). As can be observed, the magnitude of separation increased 
+as the number of cycles was elevated. Also, according to the experimental results of the previous article 
+[30], at the end of the 96th cycle, the specimen became failed from TC/TGO interface. Figs. 12 and 13 
+demonstrate TC/TGO interface separation after 10 and 50 thermal cycles, respectively.  
+5. Conclusion and Summary  
+The present paper investigated the creep effects on coating layers, oxidation process, thermal mismatch 
+between layers, and TC/TGO interlayer roughness on the propagation of interlayer crack. Based on the 
+observations made in the previous work [30], the interlayer crack grew only in TC/TGO interface and, ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+16 
+ thus; the cohesive layer was used only in this interface. The simulations of the previous studies 
+indicated that crack propagates in the valley [27] since the coating undergoes tension in the valley and 
+pressure at the peak in the presence of TGO [12]. The simulation results of the current study also 
+revealed the interlayer crack propagation in the tensile area of the valley and in the tensile roughness 
+wings (points 2, 4, 6, 7, 9, 10, and 11 of Fig. 1). Furth ermore, the criterions considered for layers’ creep 
+were in agreement with the observations made in a previous work [30]. The fracture toughness 
+parameter was substituted in the preformed tests. The finite element results indicated that as thermal 
+ageing hours passed, the TGO layer grew and the separation magnitude increased. In addition, with 
+movement from valley to peak (to 3 and 8 points from both sides), the length of the delaminated area 
+increased. The simulation results suggested that cooling-heating thermal cycles (with no exposure at 
+high temperature) had no effect on the extent of interlayer stresses and the separated points of the 
+interface when thermal ageing period increased. On the other hand, thermal cycles with exposure at 
+high temperature had a significant effect on the extent of interface separation. Finally, the proposed 
+model in this study agreed well with the experimental results.  
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+17 
+ References: 
+[1] S. Bose, High temperature coatings, Butterworth-Heinemann, 2017. 
+[2] C.U. Hardwicke, Y.C. Lau, Advances in thermal spray coatings for gas turbines and energy 
+generation: A review, J. Therm. Spray Technol. 22 (2013) 564 –576. doi:10.1007/s11666-013-
+9904-0. 
+[3] N.P. Padture, M. Gell, E.H. Jordan, Thermal barrier coatings for gas-turbine engine applications, 
+Science (80-. ). 296 (2002) 280 –284. 
+[4] M. Białas, Finite element analysis of stress distribution in thermal barrier coatings, Surf. 
+Coatings Technol. 202 (2008) 6002 –6010. doi:10.1016/j.surfcoat.2008.06.178. 
+[5] M. Ranjbar-Far, J. Absi, G. Mariaux, F. Dubois, Simulation of the effect of material properties 
+and interface roughness on the stress distribution in thermal barrier coatings using finite element 
+method, Mater. Des. 31 (2010) 772 –781. doi:10.1016/j.matdes.2009.08.005. 
+[6] A. Moridi, M. Azadi, G.H. Farrahi, Thermo-mechanical stress analysis of thermal barrier coating 
+system considering thickness and roughness effects, Surf. Coatings Technol. 243 (2014) 91 –99. 
+doi:10.1016/j.surfcoat.2012.02.019. 
+[7] M. Ranjbar-far, J. Absi, G. Mariaux, D.S. Smith, Crack propagation modeling on the interfaces 
+of thermal barrier coating system with different thickness of the oxide layer and different 
+interface morphologies, Mater. Des. 32 (2011) 4961 –4969. doi:10.1016/j.matdes.2011.05.039. 
+[8] M. Ranjbar-Far, J. Absi, G. Mariaux, Finite element modeling of the different failure 
+mechanisms of a plasma sprayed thermal barrier coatings system, J. Therm. Spray Technol. 21 
+(2012) 1234 –1244. doi:10.1007/s11666-012-9814-6. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+18 
+ [9] M. Ranjbar-Far, J. Absi, S. Shahidi, G. Mariaux, Impact of the non-homogenous temperature 
+distribution and the coatings process modeling on the thermal barrier coatings system, Mater. 
+Des. 32 (2011) 728 –735. doi:10.1016/j.matdes.2010.07.034. 
+[10] H. Ebrahimi, S. Nakhodchi, Thermal fatigue testing and simulation of an APS TBC system in 
+presence of a constant bending load, Int. J. Fatigue. 96 (2017) 1 –9. 
+doi:10.1016/j.ijfatigue.2016.11.008. 
+[11] M. Baker, J. Rosler, M. Volgmann, Stress State and Failure Mechanisms of Thermal Barrier 
+Coatings : Role of Creep in Thermally, 49 (2001) 3659– 3670. 
+[12] A.M. Freborg, B.L. Ferguson, W.J. Brindley, G.J. Petrus, Modeling oxidation induced stresses 
+in thermal barrier coatings, Mater. Sci. Eng. A. 245 (1998) 182 –190. 
+[13] L. Wang, D.C. Li, J.S. Yang, F. Shao, X.H. Zhong, H.Y. Zhao, K. Yang, S.Y. Tao, Y. Wang, 
+Modeling of thermal properties and failure of thermal barrier coatings with the use of finite 
+element methods: A review, J. Eur. Ceram. Soc. 36 (2016) 1313 –1331. 
+doi:10.1016/j.jeurceramsoc.2015.12.038. 
+[14] W.G. Mao, J.P. Jiang, Y.C. Zhou, C. Lu, Effects of substrate curvature radius, deposition 
+temperature and coating thickness on the residual stress field of cylindrical thermal barrier 
+coatings, Surf. Coatings Technol. 205 (2011) 3093 –3102. doi:10.1016/j.surfcoat.2010.11.020. 
+[15] M.-J. Pindera, J. Aboudi, S.M. Arnold, The effect of interface roughness and oxide film 
+thickness on the inelastic response of thermal barrier coatings to thermal cycling, Mater. Sci. 
+Eng. A. 284 (2000) 158 –175. doi:10.1016/S0921-5093(00)00750-4. 
+[16] W.X. Zhang, X.L. Fan, T.J. Wang, The surface cracking behavior in air plasma sprayed thermal 
+barrier coating system incorporating interface roughness effect, Appl. Surf. Sci. 258 (2011) 811 –ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+19 
+ 817. doi:10.1016/j.apsusc.2011.08.103. 
+[17] M. Ahrens, R. Vaßen, D. Stöver, Stress distributions in plasma-sprayed thermal barrier coatings 
+as a function of interface roughness and oxide scale thickness, Surf. Coatings Technol. 161 
+(2002) 26 –35. doi:10.1016/S0257-8972(02)00359-6. 
+[18] R. Eriksson, S. Sjöström, H. Brodin, S. Johansson, L. Östergren, X.H. Li, TBC bond coat-top 
+coat interface roughness: Influence on fatigue life and modelling aspects, Surf. Coatings 
+Technol. 236 (2013) 230 –238. doi:10.1016/j.surfcoat.2013.09.051. 
+[19] Q.M. Yu, Q. He, Effect of material properties on residual stress distribution in thermal barrier 
+coatings, Ceram. Int. 44 (2018) 3371 –3380. doi:10.1016/j.ceramint.2017.11.127. 
+[20] N. Nayebpashaee, S.H. Seyedein, M.R. Aboutalebi, H. Sarpoolaky, S.M.M. Hadavi, Finite 
+element simulation of residual stress and failure mechanism in plasma sprayed thermal barrier 
+coatings using actual microstructure as the representative volume, Elsevier B.V., 2016. 
+doi:10.1016/j.surfcoat.2016.02.028. 
+[21] M. Gupta, K. Skogsberg, P. Nylén, Influence of topcoat-bondcoat interface roughness on 
+stresses and lifetime in thermal barrier coatings, J. Therm. Spray Technol. 23 (2014) 170 –181. 
+doi:10.1007/s11666-013-0022-9. 
+[22] C. Hsueh, J. a Haynes, M.J. Lance, P.F. Becher, M.K. Ferber, E.R. Fuller, S. a Langer, W.C . 
+Carter, W.R. Cannon, Effects of Interface Roughness on Residual Stresses in Thermal Barrier 
+Coatings, J. Am. Ceram. Soc. 82 (1999) 1073 –1075. doi:10.1111/j.1151-2916.1999.tb01878.x. 
+[23] V. Teixeira, M. Andritschky, W. Fischer, H.. Buchkremer, D. Stöver, Analysis of residual 
+stresses in thermal barrier coatings, J. Mater. Process. Technol. 92 (1999) 209 –216. 
+doi:10.1016/S0924-0136(99)00157-0. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+20 
+ [24] G. Qian, T. Nakamura, C.C. Berndt, Effects of thermal gradient and residual stresses on thermal 
+barrier coating fracture, Mech. Mater. 27 (1998) 91 –110. doi:10.1016/S0167-6636(97)00042-2. 
+[25] K. Sfar, J. Aktaa, D. Munz, Numerical investigation of residual stress fields and crack behavior 
+in TBC systems, Mater. Sci. Eng. A. 333 (2002) 351 –360. doi:10.1016/S0921-5093(01)01859-7. 
+[26] W. Zhu, M. Cai, L. Yang, J.W. Guo, Y.C. Zhou, C. Lu, The effect of morphology of thermally 
+grown oxide on the stress field in a turbine blade with thermal barrier coatings, Surf. Coatings 
+Technol. 276 (2015) 160 –167. doi:10.1016/j.surfcoat.2015.06.061. 
+[27] M. Bäker, Finite element simulation of interface cracks in thermal barrier coatings, Comput. 
+Mater. Sci. 64 (2012) 79 –83. doi:10.1016/j.commatsci.2012.02.044. 
+[28] A.M. Karlsson, A.G. Evans, A numerical model for the cyclic instability of thermally grown 
+oxides in thermal barrier systems, Acta Mater. 49 (2001) 1793 –1804. doi:10.1016/S1359-
+6454(01)00073-8. 
+[29] X. Wang, C. Wang, A. Atkinson, Interface fracture toughness in thermal barrier coatings by 
+cross-sectional indentation, Acta Mater. 60 (2012) 6152 –6163. 
+doi:10.1016/j.actamat.2012.07.058. 
+[30] K. Torkashvand, E. Poursaeidi, M. Mohammadi, Effect of TGO thickness on the thermal barrier 
+coatings life under thermal shock and thermal cycle loading, Ceram. Int. 44 (2018) 9283 –9293. 
+doi:10.1016/j.ceramint.2018.02.140. 
+[31] E. Schumann, C. Sarioglu, J.R. Blachere, F.S. Pettit, G.H. Meier, High-Temperature Stress 
+Measurements During the Oxidation of NiAl, Oxid. Met. 53 (2000) 259 –272. 
+[32] D.M. and Lipkin, D.R. Clarke, Measurement of the stress in oxide scales formed by oxidation of 
+alumina-forming alloys, Oxid. Met. 45 (1996) 267 –280. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+21 
+ [33] K.W. Schlichting, K. Vaidyanathan, Y.H. Sohn, E.H. Jordan, M. Gell, N.P. Padture, Application 
+of Cr3+ photoluminescence piezo-spectroscopy to plasma-sprayed thermal barrier coatings for 
+residual stress measurement, Mater. Sci. Eng. A. 291 (2000) 68 –77. 
+[34] D.R. Clarke, W. Pompe, Critical radius for interface separation of a compressively stressed film 
+from a rough surface, Acta Mater. 47 (1999) 1749 –1756. 
+[35] C.H. Hsueh, P.F. Becher, E.R. Fuller, S.A. Langer, W.C. Carter, Surface-roughness induced 
+residual stresses in thermal barrier coatings: computer simulations, in: Mater. Sci. Forum, Trans 
+Tech Publ, 1999: pp. 442 –449. 
+[36] K.W. Schlichting, N.P. Padture, E.H. Jordan, M. Gell, Failure modes in plasma-sprayed thermal 
+barrier coatings, Mater. Sci. Eng. A. 342 (2003) 120 –130. 
+[37] A. Rabiei, A.G. Evans, Failure mechanisms associated with the thermally grown oxide in 
+plasma-sprayed thermal barrier coatings, Acta Mater. 48 (2000) 3963 –3976. doi:10.1016/S1359-
+6454(00)00171-3. 
+[38] M. Ranjbar-far, J. Absi, G. Mariaux, D.S. Smith, Crack propagation modeling on the interfaces 
+of thermal barrier coating system with different thickness of the oxide layer and different 
+interface morphologies, Mater. Des. 32 (2011) 4961 –4969. doi:10.1016/j.matdes.2011.05.039. 
+[39] J. Song, S. Li, X. Yang, D. Shi, H. Qi, Numerical study on the competitive cracking behavior in 
+TC and interface for thermal barrier coatings under thermal cycle fatigue loading, Surf. Coatings 
+Technol. 358 (2019) 850 –857. 
+[40] A.G. Evans, D.R. Mumm, J.W. Hutchinson, Mechanisms controlling the durability of thermal 
+barrier coatings, Prog. Mater. Sci. 46 (2001) 505 –553. 
+[41] J. Rösler, M. Bäker, K. Aufzug, A parametric study of the stress state of thermal barrier ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+22 
+ coatings: Part I: creep relaxation, Acta Mater. 52 (2004) 4809 –4817. 
+[42] K. Torkashvand, E. Poursaeidi, Effect of temperature and ceramic bonding on BC oxidation 
+behavior in plasma-sprayed thermal barrier coatings, Surf. Coatings Technol. (2018). 
+[43] P.P. Camanho, C.G. Dávila, Mixed-mode decohesion finite elements for the simulation of 
+delamination in composite materials, 2002. 
+[44] ABAQUS User Documentation, Version 2018, Dassault Syst. (2018). 
+[45] A. Heydarian, Determination of interlayer fracture toughness for thermal barrier coatings with 
+four point bending test and investigating the effect of ageing on its value, Zanjan University, 
+1396. 
+[46] L. Zhang, P. Gao, D. Li, A New Methodology to Obtain the Exact Solutions of Orthotropic 
+Plane Beam Subjected to Arbitrary Loads, J. Eng. Mech. (2012). doi:10.1061/(ASCE)EM.1943-
+7889.0000438. 
+[47] A.M. Karlsson, J.W. Hutchinson, A.G. Evans, A fundamental model of cyclic instabilities in 
+thermal barrier systems, J. Mech. Phys. Solids. 50 (2002) 1565 –1589. 
+[48] H.E. Evans, M.P. Taylor, Delamination Processes in Thermal Barrier Coating Systems, Corros. 
+Sci. 6 (2003). 
+[49] A. Portinha, V. Teixeira, J. Carneiro, M.G. Beghi, C.E. Bottani, N. Franco, R. Vassen, D. 
+Stoever, A.D. Sequeira, Residual stresses and elastic modulus of thermal barrier coatings graded 
+in porosity, Surf. Coatings Technol. 188 (2004) 120 –128. 
+[50] J. Song, S. Li, X. Yang, H. Qi, D. Shi, Numerical investigation on the cracking behaviors of 
+thermal barrier coating system under different thermal cycle loading waveforms, Surf. Coatings 
+Technol. (2018). ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+23 
+ [51] S. Widjaja, A.M. Limarga, T.H. Yip, Oxidation behavior of a plasma-sprayed functionally 
+graded ZrO2/Al2O3 thermal barrier coating, Mater. Lett. 57 (2002) 628 –634. 
+ 
+ 
+Figure 1: Cracking Mechanisms in APS TBC [3,30] 
+ 
+ 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+24 
+  
+(a) 
+ 
+(c)  
+ 
+(b) 
+Figure 2. The geometry used for numerical modeling: (a) SEM image used for numerical geometry, (b) 
+the schematic shape of geometry and the studied element; (c) the geometry of the TGO extracted 
+according to the SEM image and Nomenclature of some points to study stress distribution and 
+separation 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+25 
+  
+ 
+(a)  
+(b) 
+Figure  3. (a) Thermal history (ageing with shock cycles) used in FEM simulation, (b) Thermal cycle 
+(heating, dwell time, cooling) 
+ 
+ 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+26 
+  
+ 
+  
+Figure  4. Finite element meshing of the calculation domain 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+27 
+  
+Figure  5. Pure mode constitutive equations 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+28 
+  
+ 
+(A) 
+ 
+(B) 
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+29 
+  
+(C) 
+Figure  6. The stresses     at ambient temperature for (A) 12, (B) 48, and (C) 120 hours dwell time 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+30 
+  
+ 
+Figure 7. The stresses     at point 9 
+  0 0.1 0.2 0.3 0.4 0.5 0.6 
+0 20 40 60 80 100 120 140 σ22 at point 9 (GPa) 
+Ageing time (h) ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+31 
+  
+(A) 
+ 
+(B) 
+ 
+(C) 
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+32 
+ Figure 8. The stresses     at ambient temperature for (A) 12, (B) 48 and (C) 120 hours dwell time and 
+50 cycles 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+33 
+  
+Figure  9. Stresses     at points 2, 4, and 7 after different ageing times with and without 50 cycles 
+  0.00E+00 5.00E+08 1.00E+09 1.50E+09 2.00E+09 2.50E+09 3.00E+09 3.50E+09 4.00E+09 
+0 20 40 60 80 100 120 140 S22 (Pa) 
+Agieng time (h) point 2 without cycles 
+point 2 with cycles 
+point 4 whiout cycles 
+point 4 with cycles 
+point 7 whiout cycles 
+point 7 with cycles ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+34 
+  
+ 
+ 
+ 
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+35 
+  
+ 
+ 
+Figure  10. Separation values for (a) TC/TGO interface from 12 to 120 h ageing time, (b) 0 h ageing 
+time with 10 to 50 cycles, (c) 12 h ageing time with 10 to 50 cycles, (d) 24 h ageing time with 10 to 
+50 cycles, (e) 10 to 50 cycles with 1800 s dwell time at 1070 ℃. 
+  
+ 
+ 
+ 
+ 
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+36 
+  
+ 
+ 
+ 
+  
+ 
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+37 
+ Figure 11. Modelling the crack development at TC/TGO interface  
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+38 
+  
+ 
+ 
+ 
+ 
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+39 
+ Figure 12. Separation at TC/TGO interface after 10 cycles ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+40 
+  
+Figure 13. Separation at TC/TGO interface after 50 cycles 
+ 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+41 
+ Table  1. Young's modulus, Poisson's ratio, and the thermal expansion coefficient of substrate and 
+coating layers dependent on the temperature [32] 
+Temp
+eratur
+e T 
+(℃) Top Coat (ZrO 2-
+8%wtY 2O3 (YSZ)) TGO (  -Al2O3) Bond Coat 
+(NiCoCrAlY) Substrate 
+Youn
+g's 
+modu
+lus 
+(GPa
+) Poiss
+on's 
+ratio 
+v Ther
+mal 
+expa
+nsion 
+coeffi
+cient 
+  
+     ℃   Youn
+g's 
+modu
+lus 
+(GPa
+) Poiss
+on's 
+ratio 
+v Ther
+mal 
+expa
+nsion 
+coeffi
+cient 
+  
+     ℃   Youn
+g's 
+modu
+lus 
+(GPa
+) Poiss
+on's 
+ratio 
+v Ther
+mal 
+expa
+nsion 
+coeffi
+cient 
+  
+     ℃   Youn
+g's 
+modu
+lus 
+(GPa
+) Poiss
+on's 
+ratio 
+v Ther
+mal 
+expa
+nsion 
+coeffi
+cient 
+  
+     ℃   
+20 48 0.10 9.0 400 0.23 8.0 200 0.30 13.6 184 0.30 12.6 
+200 47 0.10 9.2 390 0.23 8.2 190 0.30 14.2 184 0.30 13.2 
+400 44 0.10 9.6 380 0.24 8.4 175 0.31 14.6 184 0.30 13.9 
+600 40 0.11 10.1 370 0.24 8.7 160 0.31 15.2 184 0.30 14.6 
+800 34 0.11 18.8 355 0.25 9.0 145 0.32 16.1 184 0.30 15.3 
+1000 26 0.12 11.7 325 0.25 9.3 120 0.33 17.2 184 0.30 16.3 
+1100 22 0.12 12.2 320 0.25 9.6 110 0.33 17.6 184 0.30 16.3 
+ 
+Table  2. Thermal conductivity, specific heat, and density of substrate as well as coating layers [51] 
+ Thermal conductivity 
+K(W/m K) Specific heat 
+C (J/kg K) Density 
+  (kg/m3) 
+TBC 1.05 437 5200 
+TGO 25 857 3978 
+BC 4.3 501 7320 
+Substrate 26 450 7800 
+ 
+Table  3 Creep data for substrate and coating layers [42] 
+ T (℃  A (s-1 MPa-n) n 
+TBC (Y 2O3-ZrO 2) 20           2 
+1100             2 
+TGO (Al 2O3) 20            2 
+1100            2 
+BC (MCrAlY) 20            2.45 
+1000             3 
+ ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT
+42 
+  
+Highlights 
+ 
+ Effect of thermal cycles and ageing on stress distribution are evaluated. 
+ Effect of thermal cycles (with and without dwell time at high temperature) and ageing on 
+TC/TGO interface delamination are evaluated. 
+ By performing FE simulations the effect of thermal loading on interface delamination is 
+explained. ACCEPTED MANUSCRIPT

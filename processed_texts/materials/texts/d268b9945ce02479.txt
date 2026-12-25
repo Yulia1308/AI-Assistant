@@ -1,0 +1,666 @@
+See	discussions,	stats,	and	author	profiles	for	thi s	publication	at:	 https://www.researchgate.net/publication/24291444
+Effect	of	Layer-Graded	Bond	Coats	on	Edge
+Stress	Concentration	and	Oxidation	Behavior	of
+Thermal	Barrier	Coatings
+Article	·	December	1998
+Source:	NTRS
+CITATIONS
+3READS
+34
+3	authors ,	including:
+Dongming	Zhu
+NASA
+123	PUBLICATIONS 			1,842	CITATIONS			
+SEE	PROFILE
+Louis	J.	Ghosn
+NASA
+81	PUBLICATIONS 			544	CITATIONS			
+SEE	PROFILE
+All	content	following	this	page	was	uploaded	by	 Dongming	Zhu 	on	10	February	2014.
+The	user	has	requested	enhancement	of	the	downloade d	file.
+
+Dongming Zhu
+Ohio Aerospace Institute, Cleveland, Ohio
+Louis J. Ghosn
+Case Western Reserve University, Cleveland, Ohio
+Robert A. Miller
+Lewis Research Center, Cleveland, OhioEffect of Layer-Graded Bond Coats on
+Edge Stress Concentration and Oxidation
+Behavior of Thermal Barrier CoatingsNASA/TM—1998-208505
+November 1998
+
+The NASA STI Program Office . . . in Profile
+Since its founding, NASA has been dedicated to
+the advancement of aeronautics and space
+science. The NASA Scientific and Technical
+Information (STI) Program Office plays a key part
+in helping NASA maintain this important role.
+The NASA STI Program Office is operated by
+Langley Research Center, the Lead Center for
+NASA’s scientific and technical information. The
+NASA STI Program Office provides access to the
+NASA STI Database, the largest collection of
+aeronautical and space science STI in the world.
+The Program Office is also NASA’s institutional
+mechanism for disseminating the results of its
+research and development activities. These results
+are published by NASA in the NASA STI Report
+Series, which includes the following report types:
+•TECHNICAL PUBLICATION. Reports of
+completed research or a major significant
+phase of research that present the results of
+NASA programs and include extensive data
+or theoretical analysis. Includes compilations
+of significant scientific and technical data and
+information deemed to be of continuing
+reference value. NASA’s counterpart of peer-
+reviewed formal professional papers but
+has less stringent limitations on manuscript
+length and extent of graphic presentations.
+•TECHNICAL MEMORANDUM. Scientific
+and technical findings that are preliminary or
+of specialized interest, e.g., quick release
+reports, working papers, and bibliographies
+that contain minimal annotation. Does not
+contain extensive analysis.
+•CONTRACTOR REPORT. Scientific and
+technical findings by NASA-sponsored
+contractors and grantees.•CONFERENCE PUBLICATION. Collected
+papers from scientific and technical
+conferences, symposia, seminars, or other
+meetings sponsored or cosponsored by
+NASA.
+•SPECIAL PUBLICATION. Scientific,
+technical, or historical information from
+NASA programs, projects, and missions,
+often concerned with subjects having
+substantial public interest.
+•TECHNICAL TRANSLATION. English-
+language translations of foreign scientific
+and technical material pertinent to NASA’s
+mission.
+Specialized services that complement the STI
+Program Office’s diverse offerings include
+creating custom thesauri, building customized
+data bases, organizing and publishing research
+results . . . even providing videos.
+For more information about the NASA STI
+Program Office, see the following:
+•Access the NASA STI Program Home Page
+at http://www.sti.nasa.gov
+•E-mail your question via the Internet to
+help@sti.nasa.gov
+•Fax your question to the NASA Access
+Help Desk at (301) 621-0134
+•Telephone the NASA Access Help Desk at
+(301) 621-0390
+•Write to:
+           NASA Access Help Desk
+           NASA Center for AeroSpace Information
+           7121 Standard Drive
+           Hanover, MD 21076
+
+Dongming Zhu
+Ohio Aerospace Institute, Cleveland, Ohio
+Louis J. Ghosn
+Case Western Reserve University, Cleveland, Ohio
+Robert A. Miller
+Lewis Research Center, Cleveland, OhioEffect of Layer-Graded Bond Coats on
+Edge Stress Concentration and Oxidation
+Behavior of Thermal Barrier CoatingsNASA/TM—1998-208505
+November 1998National Aeronautics and
+Space Administration
+Lewis Research CenterPrepared for the
+193rd Meeting of the Electrochemical Society,
+Symposium on High Temperature Corrosion and Materials Chemistry
+sponsored by the Electrochemical Society
+San Diego, California, May 3–8, 1998
+
+Acknowledgments
+The authors are grateful to G.W. Leissler and D.L. Humphrey for their assistance
+in the preparation of TBC coatings and TGA experiments, respectively.
+Available from
+NASA Center for Aerospace Information
+7121 Standard Drive
+Hanover, MD 21076
+Price Code: A03National Technical Information Service
+5287 Port Royal Road
+Springfield, VA 22100
+Price Code: A03
+
+NASA/TM—1998-208505 1EFFECT  OF  LAYER-GRADED  BOND  COATS  ON  EDGE
+STRESS  CONCENTRATION  AND  OXIDATION  BEHAVIOR
+OF  THERMAL  BARRIER  COATINGS
+Dongming Zhu *,  Louis J. Ghosn,  Robert A. Miller
+NASA Lewis Research Center
+21000 Brookpark Road, Cleveland, OH 44135
+ 
+ABSTRACT
+Thermal barrier coating (TBC) durability is closely related to design,
+processing and microstructure of the coating systems. Two important
+issues that must be considered during the design of a thermal barrier coating
+are thermal expansion and modulus mismatch between the substrate and the
+ceramic layer, and substrate oxidation. In many cases, both of these issues
+may be best addressed through the selection of an appropriate bond coat
+system. In this study, a low thermal expansion and layer-graded bond coat
+system, that consists of plasma-sprayed FeCoNiCrAl and FeCrAlY
+coatings and a high velocity oxyfuel (HVOF) sprayed FeCrAlY coating, is
+developed to minimize the thermal stresses and provide oxidation
+resistance. The thermal expansion and oxidation behavior of the coating
+system are also characterized, and the strain isolation effect of the bond coat
+system is analyzed using the finite element method (FEM). Experiments
+and finite element results show that the layer-graded bond coat system
+possesses lower interfacial stresses, better strain isolation and excellent
+oxidation resistance, thus significantly improving the coating performance
+and durability.
+I. INTRODUCTION
+Ceramic thermal barrier coatings (TBC) have been developed for advanced gas
+turbine [1, 2]  and diesel engine applications [3-5]  to improve engine durability and fuel
+efficiency. However, durability issues of these thermal barrier coatings under high
+temperature cyclic conditions are still of major concern. The coating delamination failure is
+closely related to thermal stresses in the coating systems, and oxidation of bond coats and
+substrate [6-9] . Coating shrinkage and through-thickness cracking resulting from ceramic
+sintering and creep at high temperatures [10] , will further accelerate the coating failure
+process due to edge stress concentration effects along the coating interfaces. The coating
+reliability can be greatly improved through the development of an appropriate bond coat
+                                                
+* Research Scientist, Ohio Aerospace Institute at NASA Lewis Research Center.
+  Keywords : Thermal barrier coatings, High temperature oxidation, Laser thermal gradient cycling,
+Edge effect, Finite element method
+
+NASA/TM—1998-208505 2system. The bond coat system should not only be oxidation resistant, but also be tailored to
+grade the thermal expansion differences (provide strain isolation for the ceramic coating)
+and protect the substrate from oxidation. Thus, the stress arising from thermal expansion
+can be minimized and interfacial strength can be maintained. The strain isolation provided
+by a graded bond coat is especially beneficial for coating edges that exist due to component
+geometry, or due to through-thickness cracking resulting from ceramic sintering and creep
+at high temperatures. This layer-graded bond coat concept was proposed in earlier
+work where thermal fatigue testing of graded bond coat systems showed improved
+performance [11] . In the present study, the thermal expansion and oxidation behavior of a
+low thermal expansion, three-layer-graded bond coat system are investigated. This coating
+system is comprised of plasma-sprayed FeCoNiCrAl, and FeCrAlY coatings and a high
+velocity oxyfuel (HVOF) sprayed FeCrAlY coating, as shown in Figure 1. The strain
+isolation effect of the bond coat system and the interfacial elastic stresses are analyzed
+using dilatometry and the finite element method (FEM). The influence of bond coat
+thickness on coating interface delaminations is evaluated based on thermal expansion
+behavior of the TBC system and the ceramic/metal interface microstructure characterization
+after thermal cycling experiments.
+ZrO2-8wt%Y2O3
+4140 SteelLow expansion FeCoNiCrAl
+Plasma sprayed FeCrAlY
+Dense HVOF FeCrAlYLayer graded 
+bond coat system
+Fig. 1 Schematic diagram showing a layer-graded thermal barrier coating system that
+consists of a plasma-sprayed ZrO 2-8%Y2O3 top coat, and a plasma-sprayed
+FeCoNiCrAl, FeCrAlY and thin HVOF sprayed FeCrAlY bond coat system.
+II. EXPERIMENTAL METHODS AND MATERIALS
+The oxidation kinetics of air plasma-sprayed Fe-28Co-24Ni-5Cr-4Al and Fe-25Cr-
+5Al-0.5Y bond coats were determined by thermogravimetric analysis (TGA) in flowing
+air, using the free-standing bond coat coupons (specimen dimension 25.4×12.7×1 mm).
+The oxidation kinetics of 4140 steel were determined by TGA for the uncoated 4140
+specimens, and by measurements of the oxide scale thicknesses from the cross-sections of
+the coated diameter 12.7 mm disk specimens, respectively.
+
+NASA/TM—1998-208505 3Thermal expansion experiments were carried out on free-standing ceramic and
+bond coat materials in air using a dilatometer system. Thermal expansion response of the
+TBC system was conducted on the ceramic coatings attached to the substrate in high purity
+argon using dilatometery, as shown in Figure 2. The specimen length was 25.4 mm, and a
+platinum standard specimen was used as reference. The thickness of the ceramic coating
+was 1.5 mm, and thicknesses of the bond coats were chosen as 0.1-0.5 mm. The 4140
+steel substrate was 12.7 mm in thickness to ensure no significant bending during the
+experiments.
+Gas  inletWater  inletGas  outletWater  outletCeramic coating
+Pt  referencePush  RodsThermocouple
+Fig. 2 The dilatometer system used for the measurement of thermal expansion behavior
+of thermal barrier coating systems.
+In order to investigate the bond coat type on edge crack initiation and propagation,
+segmented thermal barrier coating systems (1.5 mm thick ceramic coating on
+25.4×12.7×12.7 mm steel substrate with various bond coat thicknesses) were tested up to
+50 cycles (5 minute heating and 3 minute cooling) under laser thermal gradient cyclic
+conditions. Before each test, the ceramic coating was segmented with a diamond saw, so
+through-thickness, parallel notches were formed in the ceramic coating. The coating
+segment length (the spacing between notches) and the notch width were approximately 5
+mm and 0.28 mm, respectively, as shown in Figure 3 (a). These notch edges near the
+ceramic/bond coat interface were used to simulate the coating sintering segmentation
+induced edges. The segmented TBC specimens were then thermally cycled using a rotating
+laser rig, with the uniform laser beam heating the entire ceramic coating surface. The
+substrate backside air cooling was used to establish the temperature gradients across the
+coating system. During these tests, the maximum ceramic surface and back side metal
+temperatures were maintained at about 850 °C and 400 °C, respectively. The typical heating
+and cooling temperature profiles are illustrated in Figure 3 (b).
+
+NASA/TM—1998-208505 4Bond  coatCera
+mic
+Substr
+ate1.5 mm
+12.7 mmlaser
+SubstrateBond  coat5 mm
+12.7 mm0.28  mm
+Ceramic
+25.4 mm
+(a)
+0.0200.0400.0600.0800.01000.01200.0
+0.0 10.0 20.0 30.0 40.0 50.0Tceramic surface
+Tmetal backsideTemperature, °C
+Time, minutes
+(b)
+Fig. 3Laser thermal gradient cycling experiments of thermal barrier coatings. (a)
+Segmented ceramic coating specimen configuration for laser testing; (b) Typical
+heating and cooling cycles for the thermal barrier coating systems under laser
+thermal cycling conditions.
+
+NASA/TM—1998-208505 5III. STRESS ANALYSIS PROCEDURE
+The analytical procedure implemented in this study is the Finite Element Methods
+(FEM). Two-dimensional FEM meshes were generated for various specimen lengths and
+various bond coat systems. A typical FEM mesh is shown in Figure 4 (a) for a half TBC
+specimen length of 12.7 mm. The metal substrate is 12.7 mm high and the ceramic coating
+is around 1.5 mm. Two bond coat layers are sandwiched in between. The bond coat layer
+thicknesses were in the range of 0.1 to 0.5 mm. The mesh consisted of a total of 1024
+eight-noded quadrilateral elements with 3201 nodes. The element sizes decreased
+approaching the free edge (the right hand-side) as well as  the sandwiched bond coats to
+capture the sharp stress gradients at these locations. A total of 32 unequal elements span the
+length of the specimen with a higher element density at the free edge. While the steel
+substrate is meshed by 16x32 layers, the ceramic coating is layer by 8x32 elements since
+the ceramic coating is much smaller than the steel substrate. The two bond coat layers have
+4x32 elements each. The use of only four layers for each bond coat is deemed appropriate
+given the parabolic variation in displacement and stresses formulated in the eight-noded
+element used.
+The numerical analyses were implemented in the ABAQUS general purpose finite
+code [12] . Only elastic stress analyses were considered in this study. The material
+properties assumed in the analyses are given in Table 1. In this analysis, the stress free
+temperature is assumed to be at room temperature. The effect of the residual stress built up
+from the plasma spraying of the bond coat systems is ignored. For constant temperature
+simulations only a stress analysis is required, but for the through thickness simulations, a
+steady state heat transfer analysis is required to determine the nodal temperature followed
+by the elastic stress analysis. A typical mesh of the segmented TBC specimen is shown in
+Figure 4 (b).
+Table 1  Physical and mechanical properties of the thermal barrier coating systems used in
+the FEM stress calculations [11]
+Materials Properties Plasma Sprayed
+ZrO2-8wt%Y 2O34140 steel Plasma
+Sprayed
+FeCrAlYPlasma
+Sprayed
+FeCoNiCrAl
+Thermal Conductivity
+k, W/m K0.9 46.7 11 11
+Thermal Expansion
+Coefficient α , m/m K10.8×10−614.2×10−612.5×10−611.0×10−6
+Density ρ, kg/m3 5236 7850 6500 6500
+Heat Capacity c, J/kg K 582 456.4 575 575
+Young's modulus E, GPa 27.6 207 137.9 100
+
+NASA/TM—1998-208505 6Fig. 4 Typical FEM meshes used in the stress analysis. (a) A FEM mesh for a half TBC
+specimen length of 12.7 mm. (b) A FEM mesh for a half segment TBC specimen length
+of 2.5 mm.
+
+
+NASA/TM—1998-208505 7IV. RESULTS AND DISCUSSION
+The air plasma-sprayed bond coats exhibited a complicated transient oxidation
+behavior due to its relatively high porosity, as has been reported previously [7] . Figure 5
+shows the Arrhenius plots of apparent oxidation parabolic rate constants of the plasma-
+sprayed FeCoCrNiAl and FeCrAlY bond coats. As compared to the commonly used Ni-
+36Cr-5Al-Y bond coat, the FeCrAlY bond coat showed a faster oxidation rate mainly at
+the lower temperatures. The FeCoCrNiAl showed the fastest oxidation rate. X-ray
+diffraction results suggested that the plasma sprayed FeCrAlY and FeCoCrNiAl bond
+coats sometimes can form non-protective Fe-containing oxides at low oxidation
+temperatures. Air plasma-sprayed FeCrAlY bond coat could not effectively prevent the
+4140 steel substrates from oxidation due to its relatively high porosity in the coating [7] .
+However, the denser HVOF sprayed FeCrAlY bond coat provided a higher bond strength,
+and showed better oxidation protection for the substrate. Figure 6 shows typical
+microstructures of the plasma-sprayed FeCrAlY bond coat after oxidation at 800 °C for 50
+hours.
+Figure 7 shows the experimentally measured thermal expansion behavior of the
+free-standing ceramic coating, bond coat and steel substrate materials used in the TBC
+systems. As have been determined in an early study [7] , the 4140 steel and ZrO 2-8%Y2O3
+ceramic possess the highest and the lowest thermal expansion coefficients, respectively,
+while the air-plasma-sprayed FeCrAlY bond coat shows an intermediate thermal
+expansion coefficient. The low thermal expansion bond coat and FeCrNiCoAl has a similar
+coefficient of thermal expansion to the ceramic coating at temperatures below 600 °C.
+Due to the thermal expansion mismatch in the ceramic coating and substrate,
+thermal stresses are generated in the coating system under thermal cycling conditions.
+Stress concentrations near the coating edges due to the temperature change can lead to
+coating cracking and delamination along the ceramic/metal interfaces. Figure 8 shows
+typical stress distributions predicted by FEM in thermal barrier coating systems with the
+finite length specimen geometries under the condition of uniform temperature variation
+from 25 to 700 °C. The stress distributions near the coating edges in this uniform heating
+case are characterized by the essentially very low normal in-plane stress component σxx,
+the high normal tensile stress component σyy perpendicular to the interfaces and shear
+stress component σxy along the ceramic/bond coat and the bond coat/substrate interfaces.
+The tensile strength of the ceramic coatings varies from 30 to 50 MPa, the large tensile
+stress component σyy  developed during the heating cycle near the coating edges can be an
+important factor for coating delamination. The shear strength of the ceramic coating parallel
+to the bond coat is approximately 10 to 14 MPa [13] , delamination cracks can also be easily
+initiated at coating edges near the ceramic/bond coat interface where the highest shear stress
+σxy is expected. However, as will be discussed later, the coating shear delamination
+becomes a predominant mechanism under thermal gradient conditions, because the tensile
+stress component σyy near the coating edge can be significantly lowered or even be slightly
+compressive for the non-uniform heating case. Oxidation of the bond coat and substrate
+will complicate this process, and in general facilitate the coating delamination.
+
+NASA/TM—1998-208505 8-14.00-13.00-12.00-11.00-10.00-9.00-8.00
+8.0 9.0 10.0 11.0 12.0 13.0ln Kp, FeCoNiCrAl
+ln Kp, FeCrAlY
+ln Kp, NiCrAlYln kp, mg2/cm4·sec.
+1/T·104, K-1500 600 700 800900
+FeCoCrNiAl: ln Kp = -1.0595 - 9068.1 (1/T)
+FeCrAlY: ln Kp = -3.4919 - 7047 (1/T)
+NiCrAlY: ln Kp = -1.3297 - 9361.5 (1/T)Temperature, °C
+(a)
+-35-33-31-29-27-25
+-14-13-12-11-10
+11.0 11.5 12.0 12.5 13.0 13.5 14.0 14.5 15.0Temperature, °Cln kp', cm2/sec.
+ln kp, mg2/cm4·sec
+1/T·104, K-1Air plasma FeCrAlY coated 4140:
+lnkp'(cm2/sec.) = -14.604 - 86083/RT4140 without coating (TGA):
+lnkp'(cm2/sec.) = -12.908 - 89043/RT 400 600 550 500 450
+HVOF FeCrAlY coated 4140:
+lnkp'(cm2/sec.) = -5.9019 - 177928/RT
+(b)
+Fig. 5 Arrhenius plots of the parabolic rate constants of the plasma sprayed bond coats
+and the 4140 steel substrate. (a) ln kp (in mg2/cm4·sec) - 1/T relations for the free
+standing FeCoNiCrAl, FeCrAlY and NiCrAlY specimens by TGA
+measurements; (b) ln kp' (in cm2/sec) - 1/T relation for 4140 steel specimens with
+and without FeCrAlY bond coat by scale thickness measurements.
+
+NASA/TM—1998-208505 9(a)
+ (b)
+Fig. 6Typical microstructures of the plasma-sprayed FeCrAlY bond coat after
+oxidation at 800 °C. (a) Optical micograph of the coating section parallel to the
+ceramic/bond coat interface; (b) Transmission electron micrograph of the coating
+showing the Al 2O3 scales grown on the FeCrAlY grains.
+
+
+NASA/TM—1998-208505 100.000.200.400.600.801.00
+0 100 200 300 400 500 600 700 8004140
+NiCrAlY
+FeCrAlY
+FeCoNiCrAl
+ZrO2-Y2O3Thermal expansion, %
+Temperature, °C
+Fig. 7 Experimentally measured thermal expansion behavior of the free-standing
+ceramic coating, bond coat and substrate materials.
+Oxidation resistant and thermal expansion-graded bond coat systems can help
+minimize shear crack initiation and propagation by improving the stress distributions near
+the interfaces and the interface adhesion. The FEM calculation results shown in Figure 8
+demonstrate that the two layer-graded bond coat system can reduce the both shear and
+tensile stress concentrations near the ceramic/metal interface, and shift the peak stress away
+from the edge, compared with no bond coat or only the FeCrAlY bond coat case. In
+addition, with the two layer low expansion bond coat system, the overall stress levels are
+lowered and the high stress region is shifted to the bond coat/substrate interface.
+The stress concentrations in TBC systems are also closely related to the bond coat
+thickness and specimen size. Figure 9 illustrates the influence of the bond coat thickness
+and the specimen length on shear stress distribution. For specimens of various lengths, the
+edge stress concentration increases with decreasing total bond coat thickness. In addition,
+the high shear stress regions occupy a larger portion of the ceramic/metal interface area for
+a shorter segment length, thus increasing the trend to delaminate the coating by the shear
+mechanism near the interface.
+
+NASA/TM—1998-208505 11(a)
+Fig. 8 FEM stress distributions in thermal barrier coating systems under the condition of
+uniform temperature variation from 25 to 700 °C. (a) Normal and shear stress
+distributions of a coating system without bond coats; (b) Normal and shear stress
+distributions of a coating system with two layer bond coats; (c) Influence of the
+bond coat type on edge shear stress distributions in the ceramic coating at the
+ceramic/bond coat interface.
+
+
+NASA/TM—1998-20850512 (b)
+Fig. 8 (Continued) FEM stress distributions in thermal barrier coating systems under
+the condition of uniform temperature variation from 25 to 700 °C. (a) Normal and
+shear stress distributions of a coating system without bond coats; (b) Normal and
+shear stress distributions of a coating system with two layer bond coats; (c)
+Influence of the bond coat type on edge shear stress distributions in the ceramic
+coating at the ceramic/bond coat interface.
+
+
+NASA/TM—1998-20850513-60.00-40.00-20.000.0020.0040.0060.00
+-2.5 -2.0 -1.5 -1.0 -0.5 0.0 0.5 1.0 1.5 2.0 2.5ZrO2/FeCoNiCrAl/FeCrAlY/4140
+ZrO2/FeCrAlY/4140
+ZrO2/4140Shear stress, MPa
+Distance from specimen center, mmTotal coating thickness 1.0 mm
+(c)
+Fig. 8 (Continued) FEM stress distributions in thermal barrier coating systems under
+the condition of uniform temperature variation from 25 to 700 °C. (a) Normal and
+shear stress distributions of a coating system without bond coats; (b) Normal and
+shear stress distributions of a coating system with two layer bond coats; (c)
+Influence of the bond coat type on edge shear stress distributions in the ceramic
+coating at the ceramic/bond coat interface.
+-40.0-30.0-20.0-10.00.010.020.030.040.0
+-15.00 -10.00 -5.00 0.00 5.00 10.00 15.000.25mm FeCoNiCrAl
++ 0.25mm FeCrAlY
+0.5mm FeCoNiCrAl
++0.5mm FeCrAlYShear stress, MPa
+Distance from specimen center, mm
+Fig. 9Influence of bond coat thickness and specimen length on edge shear stress
+distributions in the ceramic coating at the ceramic/bond coat interface under the
+condition of uniform temperature variation from 25 to 700 °C.
+
+NASA/TM—1998-20850514It has been realized that sintering-segmentation-enhanced delamination can be an
+important failure mechanism for a thermal barrier coating system during thermal cycling [9]
+. The through-thickness cracks generated can create numerous edges in the ceramic coating
+systems. The modulus of the ceramic coating can also be significantly increased due to the
+sintering densification process. Figure 10 shows the shear stress distributions at the
+ceramic/bond coat and the bond coat/substrate interfaces for two effective ceramic modulus
+values (27.6 GPa and 100 GPa) to simulate the densification effect. It can be seen that the
+shear stresses at both interfaces increase with increasing the modulus of the ceramic
+coating. The increased stress concentrations due to sintering and oxidation of the bond coat
+and substrate can further accelerate the coating delamination process. The densification and
+oxidation processes in the coating systems increase the driving force for crack initiation and
+propagation, and reduce the coating adhesion. The graded bond coat systems proposed in
+this study can have beneficial effects in improving the coating performance.
+In order to evaluate the stress concentrations in sintering segmentation ceramic
+coatings under thermal gradient heating conditions, FEM has been used to obtain the stress
+distributions of the segmented, through-thickness notch specimens described above. The
+stress distributions for a ceramic, two layer bond coat and 4140 substrate TBC system are
+illustrated in Figure 11. Since the notch width is wide enough, an edge stress concentration
+effect similar to the free edge case described above are expected near the ceramic/bond coat
+and the bond coat/substrate interfaces. However, under the present thermal gradient heating
+and low interfacial temperature conditions, a compressive (instead of a tensile) stress
+component σyy is developed. Therefore, in this case, shear induced cracking at the
+interfaces becomes a major mechanism for delamination crack initiation.
+Experimental work has been performed to confirm several aspects of the coating
+edge effects predicted by the finite element analysis. The strain isolation of the bond coat
+system was studied by measuring the displacements in the ceramic coating attached to the
+substrate with various bond coat systems under the condition of uniform temperature
+variation from 25 to 700 °C, and compared with the FEM calculations. The results are
+shown in Figure 12. Figure 12 (a) shows the effect of bond coat type on strain isolation. A
+lower thermal expansion bond coat gives a better strain isolation effect. It should be
+mentioned that although the one-layer FeCoCrNiAl bond coat appears to have the best
+strain isolation for the ceramic coating, it can generate significantly higher stresses at the
+bond coat/steel substrate interface as compared with the other bond coat systems. Figure 12
+(b) shows the effect of bond coat thickness on strain isolation. The improved strain
+isolation effect by a thicker, multilayer, graded bond coat system suggest a reduced stress
+concentration at the ceramic/bond coat interface. Although discrepancies are observed
+between the experimental data and the FEM calculations, the strain isolation effects of the
+various bond coats obtained by both methods are similar and consistent. It should be noted
+that the FEM solutions did not consider any interfacial sliding and substrate plasticity or the
+possibility of low coating modulus near the interface regions.
+
+NASA/TM—1998-20850515-100.00-50.000.0050.00100.00
+-15.00 -10.00 -5.00 0.00 5.00 10.00 15.00Ceramic modulus 100 GPa
+Ceramic modulus 27.6 GPaShear stress, MPa
+Distance from specimen center, mmTotal bond coat thickness 1.0 mm
+(a)
+-100.00-50.000.0050.00100.00
+-15.00 -10.00 -5.00 0.00 5.00 10.00 15.00Ceramic modulus 100 GPa
+Ceramic modulus 27.6 GPaShear stress, MPa
+Distance from specimen center, mmTotal bond coat thickness 1.0 mm 
+(b)
+Fig. 10 Influence of increased ceramic elastic modulus on shear stress distributions in the
+ceramic/FeCoNiCrAlY/FeCrAlY/4140 system under the condition of uniform
+temperature variation from 25 to 700 °C. (a) At the ceramic/bond coat interface;
+(b) At the bond coat/substrate interface.
+
+NASA/TM—1998-20850516Fig. 11FEM stress distributions near a notch edge for a ceramic, two layer bond coat and
+4140 substrate TBC system under thermal gradient conditions. Ceramic surface
+temperature and 4140 substrate backside temperature are 850°C and 400 °C,
+respectively.
+
+
+NASA/TM—1998-208505170.30 0.35 0.40 0.45 0.500.0
+1.0
+2.0
+3.0
+4.0
+5.04140
+ZrO2/4140,FEM
+ZrO2/FeCrAlY/4140,FEM
+ZrO2/FeCoNiCrAl/FeCrAlY/4140,FEM
+ZrO2/FeCoCrNiAl/4140,FEM
+ZrO2/FeCrAlY/4140,measured
+ZrO2/FeCoCrNiAl/FeCrAlY/4140,measured
+ZrO2/FeCoNiCrAl/4140,measured
+Thermal strain ∆L/2L, %Distance from specimen surface, mm
+-0.50 0.00 0.500.0
+5.0
+10.0
+15.0
+Thermal strain ±∆L/2L, %Distance from specimen surface, mmTotal bond coat thickness 0.5 mm
+specimen length 25.4 mm
+∆T=675°C
+(a)
+0.40 0.42 0.44 0.46 0.48 0.500.0
+1.0
+2.0
+3.0
+4.0
+5.04140
+0.25 mm, FEM
+0.5 mm, FEM
+0.76 mm, FEM
+1.0 mm, FEM
+0.5 mm, measured
+1.0 mm, measured
+Thermal strain ∆L/2L,%Distance from specimen surface, mmTotal Bond coat thickness
+-0.50 0.00 0.500.0
+5.0
+10.0
+15.0
+Thermal strain,%Distance from specimen surface, mmZrO2/FeCoNiCrAl/FeCrAlY/4140
+Specimen length 25.4 mm
+∆T=675°C
+(b)
+Fig. 12 Determination of strain isolation effect by dilatometry and FEM for thermal
+barrier coating systems under the condition of uniform temperature variation
+from 25 to 700 °C (specimen center as the reference point). (a) The effect of bond
+coat type on strain isolation; (b) The effect of bond coat thickness on strain
+isolation.
+
+NASA/TM—1998-20850518Laser thermal cycling experiments of segmented thermal barrier systems have also
+demonstrated that cracks are always initiated at the coating edges. As shown in Figure 13
+(a), for a thin single layer FeCrAlY bond coat, the crack initiated and propagated in the
+ceramic coatings near the ceramic/bond coat interface. However, as shown in Figure 13
+(b), for a thick single layer FeCrAlY coating, delaminations were observed at both the
+ceramic/bond coat and the bond coat/substrate interfaces. This is because the increase in
+FeCrAlY bond coat thickness can effectively shift the high stress concentration region
+from the ceramic/bond coat interface to the bond coat/substrate interface. For the
+segmented specimens, the long delamination cracks were observed near the through-
+thickness machined notch edges for the single layer bond coat systems, as shown in Figure
+14 (a). The two-layer graded bond coat system in Figure 14 (b) showed a much better
+performance in resisting edge crack initiation and propagation under thermal cycling
+conditions at both the ceramic/bond coat and the bond coat/substrate interfaces, due to the
+improved bond coat strain isolation at both interfaces.
+V. CONCLUDING REMARKS
+A low thermal expansion and layer-graded bond coat system, that consists of
+plasma-sprayed FeCoNiCrAl and FeCrAlY coatings and a high velocity oxyfuel (HVOF)
+sprayed FeCrAlY coating, was developed for minimizing the thermal stresses and
+providing excellent oxidation resistance. Experimental results and finite element analysis
+show that the layer-graded bond coat system possesses lower interfacial stresses, better
+strain isolation and oxidation resistance in the thermal barrier coating system, which will
+lead to improved coating performance and durability.
+
+NASA/TM—1998-20850519(a)
+(b)
+Fig. 13 Edge crack initiation and propagation in single layer FeCrAlY bond coat thermal
+barrier coating systems after 50 laser thermal cycles. (a) Bond coat thickness
+0.127 mm; (b) Bond coat thickness 0.5 mm.
+
+
+NASA/TM—1998-20850520(a)
+(b)
+Fig. 14 Delamination crack initiation and propagation near the vertical machined notch
+edges for the thermal barrier coating systems after 50 laser thermal gradient
+cycles. (a) Single layer FeCrAlY bond coat thickness 0.127 mm; (b) Two-layer
+FeCoNiCrAl - FeCrAlY bond coat total bond coat thickness 0.5 mm (each layer
+0.25 mm).
+
+
+NASA/TM—1998-20850521REFERENCES
+[1] Miller, R. A., Surface and Coatings Technology , 30, 1 (1987).
+[2] Miller, R. A., Journal of Thermal Spray Technology, 6, 35 (1995).
+[3] Miller, R. A., NASA TM-103130, DOE/NASA/21794-1 , May 1990.
+[4] Yonushonis, T. M., NASA CR-187111 , 1991.
+[5] Beardsley, M. B. and Larson, H. J., DOE/NASA/0332-1, NASA CR - 190759,
+1992.
+[6] Miller, R. A., Journal of the American Ceramic Society , 67, 517 (1984).
+[7] Zhu, D. and Miller, R. A., in Fundamental Aspects of High Temperature
+Corrosion   (eds. Shores, D. A., Rapp, R. A. and Hou, P. Y.), PV 96-26 , 289
+(1997). NASA TM-107360 , Army Research Laboratory Technical Report ARL-
+TR-1254, November 1996.
+[8] Zhu, D. and Miller, R. A., Surface and Coatings Technology , 94-95, 94 (1997).
+[9] Zhu, D. and Miller, R. A., Materials Science and Engineering , A245, 212 (1998).
+Also NASA TM-206633 , February 1998.
+[10] Zhu, D. and Miller, R. A., Journal of Materials Research , in press.
+[11] Miller, R. A., Zhu, D., Goedjen, J. G. and Cruse, T. A., NASA TM, to be published
+(1998).
+[12] "MSC/ABAQUS User's Manuel, Version 5.5", The MacNeal-Schwendler
+Corporation, Los Angeles, California (1996).
+[13] Cruse, T. A., Dommarco, R. C. and Bastias, P. C., Mechanical Testing Program
+for Thermal Barrier Coating Development, Final Report (Vanderbilt University),
+NASA Cooperative Agreement NCC3-187  (1996).
+
+This publication is available from the NASA Center for AeroSpace Information, (301) 621–0390.REPORT DOCUMENTATION PAGE
+2. REPORT DATE
+19. SECURITY CLASSIFICATION
+ OF ABSTRACT18. SECURITY CLASSIFICATION
+ OF THIS PAGEPublic reporting burden for this collection of information is estimated to average 1 hour per response, including the time for reviewing instructions, searching existing data sources,
+gathering and maintaining the data needed, and completing and reviewing the collection of information.  Send comments regarding this burden estimate or any other aspect of this
+collection of information, including suggestions for reducing this burden, to Washington Headquarters Services, Directorate for Information Operations and Reports, 1215 Jefferson
+Davis Highway, Suite 1204, Arlington, VA  22202-4302, and to the Office of Management and Budget, Paperwork Reduction Project (0704-0188), Washington, DC  20503.
+NSN 7540-01-280-5500 Standard Form 298 (Rev. 2-89)
+Prescribed by ANSI Std. Z39-18
+298-102Form Approved
+OMB No. 0704-0188
+12b. DISTRIBUTION CODE8. PERFORMING ORGANIZATION
+ REPORT NUMBER5. FUNDING NUMBERS3. REPORT TYPE AND DATES COVERED
+4. TITLE AND SUBTITLE
+6. AUTHOR(S)
+7. PERFORMING ORGANIZATION NAME(S) AND ADDRESS(ES)
+11. SUPPLEMENTARY NOTES
+12a. DISTRIBUTION/AVAILABILITY STATEMENT
+13. ABSTRACT (Maximum 200 words)
+14. SUBJECT TERMS
+17. SECURITY CLASSIFICATION
+ OF REPORT16. PRICE CODE15. NUMBER OF PAGES
+20. LIMITATION OF ABSTRACT
+Unclassified UnclassifiedTechnical Memorandum
+UnclassifiedNational Aeronautics and Space Administration
+Lewis Research Center
+Cleveland, Ohio  44135–31911. AGENCY USE ONLY  (Leave blank )
+10. SPONSORING/MONITORING
+ AGENCY REPORT NUMBER9. SPONSORING/MONITORING AGENCY NAME(S) AND ADDRESS(ES)
+National Aeronautics and Space Administration
+Washington, DC  20546–0001November 1998
+NASA TM—1998-208505E–11331WU–523–23–2U–00
+27
+A03Effect of Layer-Graded Bond Coats on Edge Stress Concentration and
+Oxidation Behavior of Thermal Barrier Coatings
+Dongming Zhu, Louis J. Ghosn, and Robert A. Miller
+Thermal barrier coatings; High temperature oxidation; Laser thermal gradient cycling;
+Edge effect; Finite element methodUnclassified-Unlimited
+Subject Category: 23, 26, and 27 Distribution:   NonstandardPrepared for the 193rd Meeting of the Electrochemical Society, Symposium on High Temperature Corrosion and Materi-
+als Chemistry sponsored by the Electrochemical Society, San Diego, California, May 3–8, 1998.  Dongming Zhu, Ohio
+Aerospace Institute, Cleveland, Ohio; Louis J. Ghosn, Case Western Reserve University, Cleveland, Ohio; and Robert A.
+Miller, NASA Lewis Research Center.  Responsible person, Dongming Zhu, organization code 5160, (216) 433–5422.
+Thermal barrier coating (TBC) durability is closely related to design, processing and microstructure of the coating
+systems. Two important issues that must be considered during the design of a thermal barrier coating are thermal expan-
+sion and modulus mismatch between the substrate and the ceramic layer, and substrate oxidation. In many cases, both of
+these issues may be best addressed through the selection of an appropriate bond coat system. In this study, a low thermal
+expansion and layer-graded bond coat system, that consists of plasma-sprayed FeCoNiCrAl and FeCrAlY coatings and a
+high velocity oxyfuel (HVOF) sprayed FeCrAlY coating, is developed to minimize the thermal stresses and provide
+oxidation resistance. The thermal expansion and oxidation behavior of the coating system are also characterized, and the
+strain isolation effect of the bond coat system is analyzed using the finite element method (FEM). Experiments and finite
+element results show that the layer-graded bond coat system possesses lower interfacial stresses, better strain isolation and
+excellent oxidation resistance, thus significantly improving the coating performance and durability.
+View publication statsView publication stats

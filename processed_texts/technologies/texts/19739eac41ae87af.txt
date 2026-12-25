@@ -1,0 +1,672 @@
+Explanation of the effect of rapid cycling on oxidation, rumpling,
+microcracking and lifetime of air plasma sprayed thermal
+barrier coatings
+Shayan Ahmadian ⁎,E r i cH .J o r d a n
+Mechanical Engineering Department, University of Connecticut, Storrs, CT, United States
+abstract article info
+Article history:
+Received 11 November 2013
+Accepted in revised form 24 January 2014
+Available online 4 February 2014
+Keywords:
+Thermal barrier coating (TBC)
+Air plasma sprayed (APS)
+Cycle duration effect
+Microcracking
+Oxidation kinetics
+RumplingThe effect of cycle duration on thermally grown oxide (TGO) growth kinetics, bond coat rumpling kinetics,
+microcracking and failure life was examined by cyclic furnace tests at three dwell times and at three tempera-
+tures for an air plasma sprayed (APS) thermal barrier coating (TBC) samples with 7 wt.% yttria stabiliz ed zirconia
+(YSZ) top coat and an APS NiCoCrAlY bond coat. Total hot time to failure decreased with increasing cyclic rate,
+resulting in lower TGO thickness at failure for higher cycling rates. The TBC interface experienced progressive
+shape changes for the NiCoCrAlY bond coat. The activation energy for TGO growth and the rumpling rate were
+determined and neither was affected by cyclic rates. Hence the in ﬂuence of cycling on rumpling and TGO growth
+does not provide an explanation for the observed effect of cycling on hot time to failure. Data collecte d from scan-
+ning electron microscopy (SEM) images showed that the failure induced in cyclic furnace test was cause d by pro-
+gressive cracking in the top coat. Using over 1000 micrographs, crack length, crack density and crack opening
+statistics as a function of dwell time and hot time were collected. Average crack length and averag e crack density
+were approximately a single valued function of life fraction despite the 33X variation of failu re lives in these tests.
+Crack density decreased and crack length increased after approximately half life, indicating a transition to a crack
+linking dominated phase. Linear elastic fracture mechanics (LEFM) calculation based on the measured crack
+opening displacement versus crack length relationship predicted stresses that are impossibly large, indicating
+that there must be very signi ﬁcant inelasticity present in crack formation and crack growth in TBC.
+Published by Elsevier B.V.
+1. Introduction
+Thermal barrier coatings (TBCs) are used to increase the perfor-
+mance and durability in the hot section of gas turbines by insulating
+the metallic components from high temperatures permitting a combi-
+nation of better durability and higher ﬁring temperatures leading to
+higher thermodynamic ef ﬁciency [1–3]. TBC systems consist of four
+layers. The top coat is a ceramic commonly made of yttria stabilized zir-
+conia (YSZ). The next layer is a metallic bond coat that serves as an alu-
+minum reservoir for the thermally grown oxide (TGO) layer located
+between the top coat and bond coat. The fourth layer is the substrate,
+a metallic component that is to be insulated, and it is generally com-
+posed of a γ–γ′nickel based superalloy [3–5].W i t hm o d e r nc o o l i n ga p -
+proaches, the TBCs can decrease the temperature experienced by the
+substrate by as much as 300 °C [5–7].
+YSZ TBC systems differ from each other primarily by the method
+used for applying the coatings. The most common methods used are
+air plasma spraying and electron beam-physical vapor deposition (EB-
+PVD) [2]. The scope of this study is limited to the study of a particularset of air plasma sprayed (APS) TBC samples which are described in
+Section 2 . Unfortunately all TBCs eventually fail by spallation with the
+failure location [5–8]within the multi-layer system and the failure
+mechanism varies depending on the type of TBC, bond coat and process-
+ing details. The present paper is concerned with the failure behavior of a
+speciﬁc coating system consisting of an APS top coat with a MCrAlY (M
+for Fe, Ni, Co or both Ni and Co) APS bond coat on a single crystal super-
+alloy substrate which fails predominately in the ceramic TBC about
+25μm above the TGO to TBC interface. It is noted that APS bond coats
+are less dense and exhibit more internal oxidation as compared to that
+of the low pressure plasma sprayed (LPPS) MCrAlY which partially con-
+tributed to the induced failure of top coat in this study.
+In general, the top coat in TBCs suffers imposed strains during any
+temperature excursion due to the lower thermal expansion of the
+TBCs compared to the metal to which they are attached. In addition to
+this strain, both oxide growth and bond coat shape change (rumpling)
+can impose additional strains. The APS TBC studied here experiences se-
+vere rumpling in which the average asperity height of bond coat in-
+creases substantially during the cyclic life. Thus, it is important to
+characterize rumpling experimentally and include it in modeling.
+Commercial aircraft experiences a wide range of different ﬂight du-
+rations leading to various durations of time at elevated temperature
+(hot time) for the engines between cool down cycles. It is therefore ofSurface & Coatings Technology 244 (2014) 109 –116
+⁎Corresponding author at: 191 Auditorium Road, unit 3139, Storrs, CT 06269 –3139,
+United States. Tel.: +1 860 834 3783.
+E-mail address: Sha06001@engr.uconn.edu (S. Ahmadian).
+0257-8972/$ –see front matter. Published by Elsevier B.V.
+http://dx.doi.org/10.1016/j.surfcoat.2014.01.044
+Contents lists available at ScienceDirect
+Surface & Coatings Technology
+journal homepage: www.elsevier.com/locate/surfcoat
+
+practical interest to understand the effect of cycle duration on total hot
+time to failure of TBCs. It is known that the hot time to failure for TBCs
+decreases as soak temperature increases while at 1038 °C and below
+hot time to failure is long [9]. There have been a number of experimental
+studies on the effect of cycle duration on life of TBCs [10–19], four of
+which are for APS TBCs [15,17 –19]. In all studies it has been shown
+that generally the number of cycles to failure increases as the cycle du-
+ration decreases, but the total hot time to failure decreases with shorter
+cycle duration as well. However no de ﬁnite explanation of the cause of
+the effect of cycle duration and frequency has been given. This work
+constitutes a comprehensive attempt to look at cycle duration effects
+experimentally at three cycle durations and temperatures. Since oxida-
+tion kinetics and rumpling affect failure, we have determined experi-
+mentally the oxidation growth kinetics and its activation energy as
+well as the rumpling kinetics for the speci ﬁc system tested. Although
+microcracking of TBC has been investigated previously [15,17,20 –23],
+none has been done at multiple temperatures and cycle durations. In
+this study, number of cracks, crack length statistics and crack opening
+as a function of cycle were carried out for all furnace tests. Some have
+tried to apply linear elastic fracture mechanics (LEFM) to predict failure
+[15,21,24,25] , but fracture mechanics approach is questioned based on
+theﬁndings of this study and previous ones [9,26] because of the evi-
+dence on TBCs extensive inelastic behavior for which a linear elastic ap-
+proximation is likely to be inadequate [27,28] .
+2. Experimental
+2.1. Type of samples
+The samples were supplied by an engine original equipment manu-
+facturer (OEM) under the requirement that the exact composition and
+absolute cyclic lives not be presented. Therefore all cyclic lives have
+been normalized by dividing the failure life by the longest life, i.e. the
+life for the test with a 10-hour dwell time at 1066 °C. The samples
+used in this study are discs of diameter 2.54 cm fabricated by an indus-
+trial supplier. The top coat is 0.254 mm nominal thickness, APS 7 wt.%
+YSZ coating. The bond coat is NiCoCrAlY also APS with a nominal thick-
+ness of 0.1905 mm. The substrate is a γ–γ′nickel based superalloy of
+3.175 mm nominal thickness. All samples came from the same produc-
+tion batch.
+2.2. Testing procedure
+All tests were done in an elevator type furnace, bottom loader 1700,
+manufactured by CM Furnaces, Inc (Bloom ﬁeld, NJ). Three samples per
+furnace test were used. A total of 7 furnace tests were run. The test ma-
+trix is shown in Table 1 . In order to capture the effect of cycle duration,
+three furnace tests with dwell times of 10 h, 2 h and 0.5 h at soak tem-
+perature of 1149 °C were conducted. In addition it is of interest to inves-
+tigate the effect of cycle duration at different temperatures. Therefore
+cyclic furnace tests were also done at 1121 °C and 1066 °C with two
+dwell times of 10 h and 0.5 h. In order to make sure the effect of the
+thermal transient is small during the heat up an extensive effort was
+made for tuning the PID controller to reduce the heat up time to
+5 min with no overshoot. The control thermocouple was welded to
+one of the three samples to ensure that the samples reach the soak tem-
+perature without an overshoot, and not just the furnace. The seal aroundthe furnace tray was rebuilt to prevent heat leak. To ensure temperature
+gradient across the furnace sample holder/tray stays at a minimum, 1
+thermocouple was mounted on each corner of the tray. The tempera-
+ture on each corner was monitored to be within 5 °C of the control ther-
+mocouple which was mounted in the center of the tray to the actual test
+sample. The standard rapid cooling time was such that sample would
+reach about 40 °C in 5 min. Throughout the test one of the three samples
+was taken out periodically and a small slab of sample was sectioned by a
+low speed high precision diamond blade saw, TechCut 4, manufactured
+by Allied High Tech Products, Inc (Rancho Dominguez, CA). The remain-
+der of the sample was put back in the furnace to continue the furnace
+test. The small slab was mounted in a low shrinkage clear cold mount
+epoxy, EpoxySet, manufactured by Allied High Tech Products, Inc (Ran-
+cho Dominguez, CA). Then the mounted sample was ground and
+polished using a Beta-Vertex automatic polisher manufactured by
+Buehler, Inc (Lake Bluff, IL) to a ﬁnal surface ﬁnish of ½ μm using the
+standard metallography procedure for SEM imaging of TBC interfaces.
+The sample sectioned for this purpose showed identical durability with-
+in the tests scatter compared to the other two samples that were not
+sectioned.
+2.3. Failure mechanism, TGO growth and bond coat rumpling
+To identify the failure kinetics for the TBC samples and also the ki-
+netics of bond coat oxidation and rumpling SEM imaging was per-
+formed on the polished samples using a FEI Quanta 250 FEG ﬁeld
+emission microscope (manufactured by FEI Company in Hillsboro, OR)
+with high and low vacuum capabilities as well as an integrated ener-
+gy-dispersive X-ray spectroscopy (EDS ). When using the high vacuum
+mode for better image quality, a gold coating was applied using 20 s at
+20 mA current on a Desk V HP sputter coater manufactured by Denton
+Vacuum (Moorestown, NJ) to make the ceramic coating conductive.
+EDS was used to con ﬁrm the failure plane (by seeing if the material ex-
+posed after spallation was YSZ, TGO or bond coat).
+The TGO thickness measurement was done along at least 10 mm of
+interface, where in each image, magni ﬁcation was at 3500×. A mini-
+mum of 3 TGO thickness measurements were made at a minimum of
+20 locations roughly evenly spaced along 1 cm of the interface yielding
+60+ measurements to determine each average TGO thickness. The TGO
+thickness measurement was done by a built in tool in FEI Quanta. TGO
+thickness was measured on segments with uniform alpha oxide growth.
+Note that the areas with excessive TGO growth due to fast growing non-
+alpha oxide, breakaway oxidation and regions with high bond coat cur-
+vature were avoided. These precautions were taken to circumvent large
+variation of TGO thickness measurement. It was understood that subse-
+quent modeling would only utilize the measurement of uniform oxide
+growth and ignore the regions with sporadic excessive oxide growth.
+Failure was not observed to preferentially occur in such excessive
+growth regions. Also as will be shown in the Results section, damage
+in the form of microcracks in YSZ is well distributed across the entire
+sample followed by the crack linking phase. The extensive nature of
+YSZ cracking suggests that typical rather than the extreme oxidation be-
+havior is the most important in this particular case.
+In this study, rumpling was characterized by tortuosity, de ﬁned as
+the ratio of the TGO/bond coat interface length to its projected straight
+line length. The tortuosity measurements were performed using the
+MATLAB image processing toolbox on interface micrographs 10 mm
+long. A curve was drawn along the bond coat/TGO interface, and the
+number of pixels along the curve was compared to the number of pixels
+on the corresponding straight line. Since the measurement was not
+done at the same interface (sample was sectioned periodically), the pro-
+gression of tortuosity measurements here is average and approximate.
+In characterizing tortuosity a minimum of 10 mm of interfaces utilizing
+up to 15 micrographs were measured for each given value.
+It should be noted that there is a lot of scatter associated with oxide
+thickness and rumpling measurements in this system. So to ﬁndTable 1
+Test matrix.
+0.5 h dwell 2 h dwell 10 h dwell
+1066 °C 3 samples X 3 samples
+1121 °C 3 samples X 3 samples
+1149 °C 3 samples 3 samples 3 samples
+Note: X indicates that no test is done.110 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116
+
+consistent trends it is necessary to average the data taken from many
+measurements. Therefore comparison of TGO thickness and rumpling
+must be done by collecting data on a reasonably long section of interface
+which we choose to be 10 mm. In this work each test condition required
+a minimum of 50 micrographs to get the data needed. Consequently the
+averaged data are smoother than typical only because of the bene ﬁts of
+averaging a large number of data points and by not including non-alpha
+oxide thicknesses.
+2.4. Crack survey
+From 1050 micrographs generated at magni ﬁcations of 270×
+(10 mm continuous interface), 750× and 2000 –3000× (higher magni-
+ﬁcation for regions of interest) for a consistent continuous 10 mm of in-
+terface, the number of cracks, crack length and also crack opening at the
+center of the crack has been recorded at ﬁve life fractions (fractions of
+total test time to failure) for the TBC for all furnace tests. In order to
+make the crack survey method as objective as possible, the procedure
+for measuring the crack data, as described in details below, was used.
+An example of such a measurement is shown in Fig. 1 (a), an interface
+micrograph for 2-hour dwell time test at 1149 °C at about 60% of life
+of the TBC. As mentioned previously the failure plane was about
+25μm above the TGO; therefore the number of cracks observed in this
+band has been turned into linear crack density by dividing the number
+of cracks by 10 mm. Crack survey data were collected within a 50 μmband centered at 25 μm above the interface. The interface was de ﬁned
+as a line across the highest TGO covered bond coat peaks. Data were col-
+lected only for delamination crack; splat boundaries were not treated as
+cracks. Splat boundaries usually have a lighter gray contrast, are
+smoother and have very small opening, and they are about 50 –
+60μmin length. Cracking was observed to happen within TGO at areas
+with excessive oxide growth and with high local interface curvature
+(some peaks) and was not counted since these were relatively rare
+and not observed as a signi ﬁcant fraction of the interface at ﬁnal failure.
+Measurement of crack length was done along a projected straight line
+rather than the somewhat irregular crack pro ﬁle for simplicity. Most
+cracks were reasonably straight while some cracks (about 30%) showed
+a curved shape. No consistent relation between the curved crack shape,
+the crack location and the locally curved interface shape was observed.
+The crack opening was measured at mid crack span in the direction of
+normal to the crack plane. In some cases based on the pro ﬁle on
+opposite sides of the crack, TBC material was lost during sample prepa-
+ration. Accordingly the crack opening is probably overestimated in
+those cases.
+3. Results
+3.1. Normalized life
+The normalized failure lives from the test run are shown in Table 2
+and are all consistent with the fact that more rapid cycling always de-
+creases the total hot time to failure. Note that the lives in these samples
+had unusually small scatter. There is no obvious complete explanation
+for this low scatter. The small scatter was partly due to the fact that
+the samples were tested in the same furnace at the same time, reducing
+the potential variation in the test condition as much as possible. Also, all
+samples were from a single batch made with what must have been a
+very good quality control by the engine OEM leading to a maximum de-
+viation of the life of any sample from the average of the batch of less
+than 5%. Failure was de ﬁned as complete spallation of the entire top
+coat which was how every sample failed with no signi ﬁcant partial fail-
+ure except for the minor edge chipping previously described.
+3.2. Micrographs of interface and mechanism of failure
+Micrographs of the interface for the 2-hour dwell time at 1149 °C at
+about 60% of life of the TBC are shown in Fig. 1 .I nFig. 1 (a) 3 microcracks
+can be seen above the TGO interface prior to linkage. On the other hand,
+Fig. 1 (b) is the micrograph of interface at failure, where the YSZ is
+completely delaminated. In Fig. 1 it is also demonstrated how crack sur-
+vey data were collected. This ﬁgure is representative of progressive
+microcracking which occurred consistently in this study regardless of
+temperature and cycle duration.
+More than 90% (length of failure zone in YSZ divided by total length
+of interface in the micrograph multiplied by 100) of microcracking
+occurred in the YSZ about 25 μm above TGO. Occasionally, there was a
+Epoxy
+SubstrateBond Coat TGOTop Coat(a)
+(b)
+Fig. 1. Micrographs of TBC interface: (a) at 60% failure demonstrating 3 large cracks before
+linkage and (b) at failure showing complete delamination that happened within the top
+coat.Table 2
+The normalized (by 10-hour cycle at 1066 °C) life for each furnace test.
+Temperature Dwell time Normalized hot
+time to failure, h/h
+1066 °C
+0.5 h 0.141 ± 0.002
+10 h 1.000 ± 0.017
+1121 °C
+0.5 h 0.039 ± 0.0005
+10 h 0.361 ± 0.0056
+1149 °C
+0.5 h 0.031 ± 0.0005
+2h 0.089 ± 0.004
+10 h 0.189 ± 0.0000111 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116
+
+location where portions of TGO spalled by cracking parallel to the inter-
+face within the TGO. TGO cracking was observed only at some sharp
+peak regions with excessive oxide growth. Therefore failure is due to al-
+most exclusively cracking in the YSZ. Also, the length of TGO cracking
+w a sa tm o s tl e s st h a n1 0 0 μmin length which is much shorter than
+cracks found in the TBC. Therefore TGO cracking is not the primary
+mode of failure for this type of APS TBC. The samples showed very
+early near edge delamination, less than 2 mm long, then almost no
+change was observed in the edge delamination until the whole top
+coat came off as a single piece. At failure, top coat showed no bowing
+as expected for spallation bucking failures.
+3.3. Crack characteristics
+Number of cracks, crack length and crack opening within the top
+coat have been measured for 10 mm of interface at each life fraction
+for all furnace tests. Histograms of each individual sample were created.
+The dynamic range of crack lengths, spanned only about a factor of 2 –3.
+No consistent distribution pattern in histograms was identi ﬁed, proba-
+bly due to the fact that only up to 70 and as low as 4 cracks per histo-
+gram (depending on life fraction) were available to plot during the
+lifetime of TBC. As an example the histogram for the 10-hour dwell
+time at 1149 °C test for multiple life fractions is shown in Fig. 2 .T h e
+crack length versus life fraction of TBC for all 7 tests is plotted in
+Fig. 3 (a). In Fig. 3 (b) the crack density versus life fraction for all tests
+is plotted along with the curve ﬁt of the crack length versus life fraction
+taken from Fig. 3 (a). As it can be seen the average crack length increases
+to about 80 μm at 20% of life fraction after which the crack growth rate
+decreases rapidly until approximately 50% of life, beyond which it starts
+to grow rapidly. Other studies have reported similar trend of crack
+growth versus life fraction [29]. Remarkably, both the crack density
+and crack length fall roughly on a single line for all tests. This is surpris-
+ing considering that the temperature varies from 1066 °C –1149 °C,dwell time from 0.5 h to 10 h and hot time to failure varies by a factor
+of 33. Consequently the percentage of linear interface delamination (de-
+ﬁned as number of cracks multiplied by average crack length divided by
+10 mm length of interface inspected) also follows the same trend for all
+test conditions within the scatter ( Fig. 4 ). More interesting, in Fig. 4 it
+can be seen after 50% life fraction, the percent interface fracture curve
+plotted becomes nearly ﬂat which suggests that nearly pure crack link-
+age dominated fracture. Note that in preparing Fig. 4 , the total crack
+length is divided by the interface length even though the cracks are
+not generally collinear, so that even a crack fraction of 1 would not nec-
+essarily correspond to delamination. As it can be seen from Fig. 3 (a),
+cracks do propagate above or below each other without connecting,
+causing “crack isolation ”rather than linkage in some cases.
+InFig. 3 (b), despite the scatter it can be seen that ﬁrst both the num-
+ber of cracks and the crack length increase for about the ﬁrst 40 –50% of
+the spallation life, followed by a decrease in number of cracks and an in-
+crease in the length of the cracks. This behavior is consistent with the
+idea that cracks reach a threshold density of about 6 cracks per millime-
+ter with an average length of 50 μm (30% of the interface length) beyond
+which cracks start to interlink, increasing the crack length and simulta-
+neously decreasing the crack density. Comparable result has been found
+in thermographic monitoring of crack evolution for APS TBC [30]where
+crack density is seen to decrease at about 30 –50% of life fraction; how-
+ever average crack length is reported to be nearly the same throughout
+the thermal cycling which is surprising. Also, similar studies on
+microcracking of APS TBCs [17,31] have been done where the crack
+length was reported to increase linearly with TGO thickening regardless
+of cycle duration effect.
+Crack opening has been measured at the center of each crack as seen
+in the cross-section micrographs and this has been plotted versus crack
+length in Fig. 5 . Because the crack opening is measured in a 2D section, it
+is not in general the center of the overall crack since the section not nec-
+essarily run through the center of any disk like crack. This is discussed
+Fig. 2. Histograms of crack length at multiple life fractions for the 10-hour dwell time at 1149 °C test.112 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116
+
+y = 1772.5x3 - 1771.6x2 + 615.79x
+R² = 0.9125
+0100200300400500600700
+0% 20% 40% 60% 80% 100%Crack length, µm 
+Life fractionCrack Length 10 hr @ 1149°C
+Crack Length 2 hr @ 1149°C
+Crack Length 0.5 hr @ 1149°C
+Crack Length 10 hr @ 1121°C
+Crack Length 0.5 hr @ 1121°C
+Crack Length 10 hr @ 1066°C
+Crack Length 0.5 hr @ 1066°C
+y = -24.995x2+ 23.869x
+R² = 0.867
+0100200300400500600
+012345678
+0% 25% 50% 75% 100%
+Crack Length, µmCrack Density, N/10mm
+Life fractionCrack density 10 hr @ 1149°C
+Crack density 2 hr @ 1149°C
+Crack density 0.5 hr @ 1149°C
+Crack density 10 hr @ 1121°C
+Crack density 0.5 hr @ 1121°C
+Crack density 10 hr @ 1066°C
+Crack density 0.5 hr @ 1066°C
+y = 1772.5x3- 1771.6x2+ 615.79x(a)
+(b)
+Fig. 3. (a) Crack length at various life fractions for all furnace tests. (b) Number of cracks versus lifetime of TBC with overlaid curve for crack density for all furnace tests.
+0%50%100%150%200%250%
+0% 20% 40% 60% 80% 100%Linear interface delamination, %
+Life fraction, %10 hr @ 1149°C
+10 hr @ 1121°C
+10 hr @ 1066°C
+2 hr @ 1149°C
+0.5 hr @ 1149°C
+0.5 hr @ 1121°C
+0.5 hr @ 1066°C
+Fig. 4. Percentage of linear interface delamination at multiple life fractions for all tests.012345678
+0 100 200 300 400 500 600Crack opening, µm
+Crack length, µm Crack Opening vs. Crack Length
+Crack Opening 10 hr @ 1149°C
+Crack Opening 2 hr @ 1149°C
+Crack Opening 0.5 hr @ 1149°C
+Crack Opening 10 hr @ 1121°C
+Crack Opening 0.5 hr @ 1121°C
+Crack Opening 10 hr @ 1066°C
+Crack Opening 0.5 hr @ 1066°C
+Fig. 5. Crack opening at the center vs. crack length at various life fractions for all tests.113 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116
+
+further in Section 4.2 . As it can be seen from Fig. 5 , the ratio of crack
+opening versus crack length remains roughly constant and equal for
+all tests.
+3.4. TGO growth and bond coat rumpling
+The measurement for TGO growth was done based on the procedure
+described in Section 2 for all tests and the average TGO thickness (based
+on 60 measurements per point) is shown in Fig. 6 . The maximum stan-
+dard deviation in measuring TGO thickness was less than 0.5 μm. This is
+in part due to not measuring TGO thickness in regions with breakaway
+oxidation forming non-alpha alumina that occurred which would in-
+crease the variability greatly. The average TGO thickness values were
+ﬁt to an Arrhenius form except for the ﬁrst 50 h when transient oxida-
+tion occurred and parabolic behavior was not observed. The growth
+data for the ﬁrst 50 h were ﬁt to a linear function and after 50 h were
+ﬁt to a parabolic growth law.
+ht;TðÞ ¼1
+50aT−b−h0 ðÞ tþh0for t≤50
+ht;TðÞ ¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+Kpot−50ðÞ /C3exp−Q
+RT/C18/C19s
+þh50for tN50ð1Þ
+In order to see whether rapid cycling has an effect on TGO growth,
+TGO growth for each cycle duration was ﬁt to the Arrhenius equation
+separately to obtain the activation energy, Q. The change in activation
+energy for different cycle durations was negligible (±5 kJ/mol) and
+fell within one standard deviation. The constant for this equation can
+be found in Table 3 . The activation energy for this NiCoCrAlY bond
+coat was found to be 208.5 kJ/mol. In comparison to a previous study
+on a similar APS NiCoCrAlY bond coat, the activation energy was
+found to be (206.3 kJ/mol) [9].
+It is important to mention that the ﬁnal TGO thickness at failure was
+not a constant with the typical variation, nearly by a factor of 2. The
+thickness at failure varies approximately linearly with square root of
+cycle duration which is plotted in Fig. 7 . This result is different from a
+previous study [16]which found a constant thickness at failure for dif-
+ferent dwell times. This variable TGO thickness at failure can be expect-
+ed, since TGO thickness only depends on hot time and time to failure
+depends on dwell time. If the heating or cooling times are not small
+compared to the hold time the results in Fig. 7 would be different be-
+cause the relative in ﬂuence of the transient will be larger at shorter
+hold times. It is also noted that the ﬁnal TGO thickness varies linearly
+with square root of cycle duration ( Fig. 7 ). The bond coat rumpling mea-
+surements showed that tortuosity increases with hot time. Fig. 8 is a plot
+of tortuosity versus normalized TGO thickness (normalized by TGO
+thickness at failure for the 10-hour dwell time at 1121 °C) for all 7test conditions. Note that the values shown in Fig. 8 are averaged ap-
+proximately over 10 mm of interface length using the experimental pro-
+cedure outlined in Section 2 . Despite the scatter it can be seen that
+tortuosity increases approximately linearly with TGO thickness.
+Initial bond coat porosity for this APS NiCoCrAlY bond coat was 10%
+by volume while 20 –30% of internal oxidation formed in the bond coat
+at failure as determined by the MATLAB image processing toolbox. This
+extensive internal oxidation may possibly change the bond coat surface
+shape and may at least be partially responsible for the observed rum-
+pling. However, without serial sectioning, and from only one micro-
+graph of TBC cross-section, it cannot be determined whether internal
+oxidation causes amplitude increase, because it is not clear what is be-
+hind peaks and valleys shown in any given 2D cross-section micro-
+graph. The in-plane compression stress in the TGO can also produce
+tension at bond coat peaks and compression at valleys [11] that can
+drive rumpling in some cases. This is the second possible explanation
+for the trend in Fig. 8 . For the case of rumpling driven either by internal
+oxidation or by stresses on the bond coat exerted by the highly stressed
+TGO a relation between rumpling and TGO growth would be expected
+as seen in Fig. 8 . Regardless of explanation of the exact cause of rum-
+pling, interface shape changes have been measured as a function of
+time, temperature and cycle duration which can be imposed on TBC in-
+terface as a strain ﬁeld for modeling purposes.
+4. Discussion
+4.1. Lifetime of TBC
+As indicated in the Results section, rapid cycling reduced the total
+hot time to failure. This has been previously shown [17,19,32,33] in
+which only one temperature was tested. However one study did not
+see this reduction [33]. In the present study the effect of cycle duration
+has been investigated at three temperatures, 1149 °C for the 10-, 2- and
+0.5-hour dwell time, 1121 °C for the 10- and 0.5-hour dwell time and
+1066 °C for the 10- and 0.5-hour dwell time. Hot time to failure for
+three cyclic rates at 1149 °C varies linearly with square root of dwell
+Fig. 6. Normalized TGO thickness vs. normalized hot time for all tests.Table 3
+Constants for TGO growth model in Eq. (1).
+Model parameter Value
+Q 208.506 kJ/mol
+Kpo 2.01434 × 106
+μm2
+/h
+R 8.314472 J (mol K)−1
+a 0.0114
+b 14.1365
+y = 0.2006x + 0.3267
+R² = 0.9707
+0.000.200.400.600.801.001.20
+0.00 1.00 2.00 3.00 4.00Normalized TGO thickness at failure, µm/µm1066°C
+1121°C
+1149°C
+Fig. 7. Normalized ﬁnal TGO thickness for all tests.114 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116
+
+time ( Fig. 9 ). It is interesting that both TGO growth and rumpling
+growth also follow a square root of time functional form.
+4.2. Characteristics of TBC cracking
+A remarkable result is shown in Fig. 3 which indicates that indepen-
+dent of temperature, dwell time and a 33X variation in lifetime, the pro-
+gression of cracking damage vs. life fraction is roughly constant. Thus a
+change in cracking mode is not a likely explanation of the cycle duration
+effects; instead the results suggest that more rapid cycling shortens life
+by accelerating crack growth. The second intriguing feature of the crack
+data is the nearly constant ratio of crack opening displacement to crack
+length. Here we seek to ﬁnd some rational for this by treating the cracks
+using LEFM and by assuming that the cracks are penny-shaped.
+S n e d d o ni n1 9 4 6 [34]found the solution for penny-shaped crack in an
+inﬁnite plate subjected to hydrostatic traction P which by superposition
+is identical to the solution for a crack in a uniform remote tension ﬁeld
+where σ= P. The displacement is given as:
+W¼21−υðÞ σR
+πGﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+1−r
+R/C16/C172r
+or¼21−υðÞ σ
+πGﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ ﬃ
+R2−r2p
+ð2Þ
+Where Wis the crack opening displacement, Ris the crack radius
+andris the radial location where the opening displacement Wis deter-
+mined. Crack opening displacement at the center of the crack, i.e. r=0 ,is written more conveniently in terms of the Young's modulus, E, and
+the Poisson ratio, ν.
+σ¼π
+41−ν2/C0/C1δ
+RE ð3Þ
+Where δis the crack opening displacement at the center of the crack
+andσis the traction. Note that the above equation predicts a constant
+value ofδ
+Rfor a given stress, which is consistent with the plot in Fig. 5
+if the remote stress is a constant. Therefore the opening stress can be es-
+timated from the crack opening under the assumption of reversible
+elastic stress. A complication arises in taking a random section through
+a circular crack; the section could be located at any redial position from
+the center to the edge. A remarkable feature of the Sneddon solution,
+readily proven, is that the expression for the crack opening along any se-
+cant line is the same as for that on the center line. Thus under the as-
+sumption of circular crack, the above expression can be used to
+estimate the residual elastic stress for crack opening.
+To estimate the stress responsible for opening we take Eas a conser-
+vative low value of 15 GPa (Tension) and ν= 0.1 [27]. Theδ
+Ris mea-
+sured to be constant, 0.02 μm/μmf r o m Fig. 5 .T h e σcalculated for
+such a penny-shaped crack with the assumed elastic properties is
+about, 240 MPa. Note that using a higher value for modulus, E,a s
+some have measured [35] would result in even a higher estimate of
+the stress producing the opening and hence it can be argued more force-
+fully that inelastic strain must occur. Treatment of the crack opening as
+elastic has predicted a residual tensile stress (240 MPa) that is much
+larger than the largest tensile stress found (30 MPa) in extensive exper-
+iment done on APS TBCs [28,36] and much larger than stress measured
+in APS coatings by Raman methods [10](less than 50 MPa ). Therefore
+LEFM predicts stresses that are impossibly large compared to the
+known strength of this material. It is evident that APS TBCs are not
+modeled well as linear elastic materials. Other porous oxide materials
+like concrete [21,37,38] and lime stone [39] also exhibit similar non-
+elastic behavior at higher stress. Accordingly past analysis based on
+liner elastic assumption is unlikely to be very predictive.
+4.3. Effect of rapid cycling on oxidation and rumpling
+The experimental results of this study shown in Figs. 6 and 8 demon-
+strate that both kinetics of TGO growth and bond coat rumpling are un-
+affected by rapid cycling and hence are not a cause of cycle duration
+effects on lifetime of TBC in the present case. The cycle rate effects
+here are of the same general type as observed in [10–19]but in addition
+to showing this known trend we can now see that neither the effect of
+cycle rate on TGO growth nor rumpling is likely a cause. Because the
+TGO growth rate and rumpling rate are not affected by cycle duration,
+the long duration cycles having longer total hot time to failure will
+have thicker TGO and greater rumpling at failure than the samples cy-
+cled with shorter cycle duration. As an example, at 1121 °C the oxide
+thickness at failure for the 10-hour dwell time is 2.5× thicker than for
+half hour dwell time and consequently the rumpling amplitude is also
+2.5× greater.
+5. Conclusion
+This study showed that rapid cycling has a signi ﬁcant effect on life of
+TBC decreasing the hot time to failure consistent with most previous
+studies. It was discovered that for the samples used in this study hot
+time to failure varies approximately linearly with the square root of
+cycle duration. Unlike hot time to failure, the kinetics of TGO growth
+and bond coat rumpling are unaffected by the rapid cycling and there-
+fore not a source of explanation for the cycle rate effects. The result of
+this study revealed that the ﬁnal TGO thickness at failure is not a con-
+stant for different cycle durations at a given temperature. An extensive
+microcracking survey on number of cracks, crack length and crack1.001.101.201.301.401.501.601.70
+0.00 0.20 0.40 0.60 0.80 1.00Tortuosity
+Normalized TGO thickness
+Fig. 8. Plot of tortuosity vs. normalized TGO thickness at different temperatures and dwell
+times.
+y = 0.0631x - 0.0084 y = 0.1312x - 0.0539 y = 0.3501x - 0.107
+0.0000.2000.4000.6000.8001.0001.200
+01234Normalized Hot Time to Failure, h/hr1066°C
+1149°C1121°C
+Fig. 9. Normalized hot time to failure at 1149 °C for the 10-, 2- and 1/2-hour dwell time.115 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116
+
+opening showed that these three characteristic of cracks are the nearly
+the same at a given life fraction regardless of temperature, cycle dura-
+tion, and even including a 33X variation in spallation life. Change in
+cracking pattern is also not a likely explanation of the cycle duration ef-
+fect. These results show a remarkable consistence of cracking damage as
+a function of life fraction. The crack density increased for about 50% of
+the life and then crack density began to decrease and crack length in-
+crease rate accelerated indicating a transition to a phase dominated by
+crack linking. The ratio of measured crack opening versus measured
+crack length had a constant slope. Using an LEFM approach the residual
+stress predicted from the observed crack opening was 240 MPa which is
+impossibly large and contrary to measured experimental values [10,28]
+of the room temperature tensile strength of these coatings which is
+around 30 MPa. These results strongly suggest that there is a substantial
+inelasticity involved in opening of these cracks and also in their forma-
+tion and propagation, casting doubt on failure predictions based on
+LEFM. It is recommended that an effort to calculate the inelastic strain
+for these coatings be made.
+References
+[1]R.A. Miller, J. Am. Ceram. Soc. 67 (1984) 517 –521.
+[2]R.A. Miller, J. Therm, Spray Technol. 6 (1997) 35 –42.
+[3]A. Rabiei, A.G. Evans, Acta Mater. 48 (2000) 3963 –3976.
+[4]A.G. Evans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, F.S. Pettit, Prog. Mater. Sci. 46
+(2001) 505 –553.
+[5]N.P. Padture, M. Gell, E.H. Jordan, Science 296 (2002) 280 –284.
+[6]K.W. Schlichting, N.P. Padture, E.H. Jordan, M. Gell, Mater. Sci. Eng. Struct. Mater.
+Prop. Microstruct. Process. 342 (2003) 120 –130.
+[7]R.L. Jones, D. Mess, Surf. Coat. Technol. 86 (1996) 94 –101.
+[8]J.H. Perepezko, Science 326 (2009) 1068 –1069.
+[9]S. Ahmadian, C. Thistle, E.H. Jordan, J. Am. Ceram. Soc. 96 (2013) 3210 –3217.
+[10] A.M. Limarga, R. Vaßen, D.R. Clarke, J. Appl. Mech. 78 (2011) (011003-1-011003-9).
+[11] A.M. Karlsson, J.W. Hutchinson, A.G. Evans, Mater. Sci. Eng. A 351 (2003) 244 –257.
+[12] S. Sridharan, L. Xie, E.H. Jordan, M. Gell, Surf. Coat. Technol. 179 (2004) 286 –296.[13] D. Mumm, Acta Mater. 52 (2004) 1123 –1131.
+[14] S. Sridharan, L. Xie, E.H. Jordan, M. Gell, K.S. Murphy, Mater. Sci. Eng. A 393 (2005)
+51–62.
+[15] T. Beck, R. Herzog, O. Trunova, M. Offermann, R.W. Steinbrech, L. Singheiser, Surf.
+Coat. Technol. 202 (2008) 5901 –5908.
+[16] Z. Lu, S.W. Myoung, H.S. Kim, M.S. Kim, J.H. Lee, Y.G. Jung, J.C. Jang, U. Paik, J. Therm.
+Spray Technol. 22 (2013) 671 –679.
+[17] R. Chen, X. Wu, D. Dudzinski, J. Therm Spray Technol. 21 (2012) 1294 –1299.
+[18] R. Eriksson, H. Brodin, S. Johansson, L. Ostergren, X.H. Li, Surf. Coat. Technol. 205
+(2011) 5422 –5429.
+[19] N.M. Yanar, M. Helminiak, G.H. Meier, F.S. Pettit, Metall. Mater. Trans. A 42 (2011)
+905–921.
+[20] M. Ahrens, R. Vassen, D. Stover, Surf. Coat. Technol. 161 (2002) 26 –35.
+[21] K. Chaimoon, M.M. Attard, F. Tin-Loi, Comput. Methods Appl. Mech. Eng. 197 (2008)
+1938 –1952.
+[22] H. Echsler, V. Shemet, M. Schutze, L. Singheiser, W.J. Quadakkers, J. Mater. Sci. 41
+(2006) 1047 –1058.
+[23] M. Jinnestrand, S. Sjostrom, Surf. Coat. Technol. 135 (2001) 188 –195.
+[24] X. Chen, J.W. Hutchinson, M.Y. He, A.G. Evans, Acta Mater. 51 (2003) 2017 –2030.
+[25] J. Aktaa, K. Sfar, D. Munz, Acta Mater. 53 (2005) 4399 –4413.
+[26] W. Xie, E. Jordan, M. Gell, Mater. Sci. Eng. A 419 (2006) 50 –58.
+[27] W .X i e ,K . P .W a l k e r ,E . H .J o r d a n ,M .G e l l ,J .E n g .M a t e r .T e c h n o l .1 2 5( 2 0 0 3 )
+200 –207.
+[28] J.T. DeMasi, K.D. Shef ﬂer, M. Ortiz, NASA Contractor Report Cleveland, Ohio, 1989.
+[29] C. Bargraser, P. Mohan, K. Lee, B. Yang, J. Suk, S. Choe, Y.H. Sohn, Mater. Sci. Eng. A
+549 (2012) 76 –81.
+[30] F. Cernuschi, S. Capelli, P. Bison, S. Marinetti, L. Lorenzoni, E. Campagnoli, C. Giolli,
+Acta Mater. 59 (2011) 6351 –6361.
+[31] W.R. Chen, R. Archer, X. Huang, B.R. Marple, J. Therm. Spray Technol. 17 (2008)
+858–864.
+[32] O. Trunova, T. Beck, R. Herzog, R.W. Steinbrech, L. Singheiser, Surf. Coat. Technol. 202
+(2008) 5027 –5032.
+[33] G.M. Kim, N.M. Yanar, E.N. Hewitt, F.S. Pettit, G.H. Meier, Scr. Mater. 46 (2002)
+489–495.
+[34] J.C. Jaeger, N.G.W. Cook, R.W. Zimmerman, Fundamentals of Rock Mechanics,
+Blackwell, Malden, 2007.
+[35] R.W. Steinbrech, D. Basu, Trans. Indian Ceram. Soc. 62 (2003) 192 –199.
+[36] C. Petorak, R.W. Trice, Surf. Coat. Technol. 205 (2011) 3211 –3217.
+[37] N. Challamel, C. Lanos, C. Casandjian, Eur. J. Mech. A. Solids 24 (2005) 593 –613.
+[38] N. Challamel, C. Lanos, C. Casandjian, Mech. Time-Depend. Mater. 10 (2006) 35 –50.
+[39] H. Molladavoodi, A. Mortazavi, Finite Elem. Anal. Des. 47 (2011) 991 –1003.116 S. Ahmadian, E.H. Jordan / Surface & Coatings Technology 244 (2014) 109 –116

@@ -1,0 +1,690 @@
+coatings
+Article
+Optimization of Plasma Spraying for VW75 Rare
+Earth Magnesium Alloy Based on Orthogonal
+Experiments and Research on Its Performances
+Bingtao Lin1,2,3,4, Baohong Zhang4, Minglong Ma1,2,3,*, Kui Zhang1,2,3,*, Yongjun Li1,2,3,
+Zehua Chen1,2,3and Yanhui Liu1,2,3
+1State Key Laboratory of Non-Ferrous Metals and Processes, GRINM Co., Ltd., Beijing 100088, China;
+13811168768@139.com (B.L.); lyj@grinm.com (Y .L.); 18811501509@139.com (Z.C.); liuyanhuiLYH1016@163.com (Y .L. )
+2GRIMAT Engineering Institute Co., Ltd., Beijing 101407, China
+3General Research Institute for Non-Ferrous Metals, Beijing 100088, China
+4Advanced Technology & Materials Co., Ltd., Beijing 100081, China; 13466654451@139.com
+*Correspondence: maminglong@grinm.com (M.M.); zhkui@grinm.com (K.Z.)
+Received: 23 October 2020; Accepted: 10 November 2020; Published: 12 November 2020
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045 /gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Abstract: In this study, the e ects of the six technological parameters of atmospheric plasma spraying
+(including spraying current, spraying distance, main gas ﬂow, auxiliary gas ﬂow, spraying speed,
+and powder feeding rate) on the microhardness, density, and rate of deposition of nanoparticle
+cluster-oxidized yttria partially stabilized zirconia (YSZ) powder-ceramic coating were investigated
+through an orthogonal experiment. The structures of the powder and coating were observed by a
+scanning electron microscope. The hardness measurements were carried out on the samples, and the
+cross-section experimental results were analyzed by combining the structure of the coating and range
+analysis method, thereby obtaining the optimized technological parameters. The results show that
+the coating was primarily composed of melted ZrO 2, and the coating section was a characteristic of
+concave–convex occlusions. Mechanical bonding played the dominant role. Main gas ﬂow was the
+primary inﬂuencing parameter of performances of the atmospheric plasma spraying ZrO 2coating,
+followed by spraying current, auxiliary gas ﬂow, powder feed rate, spraying speed, and spraying
+distance, successively. The optimal technological parameters for atmospheric plasma spraying
+ZrO 2coating were 75 standard cubic foot per hour (SCFH) of main gas ﬂow, 875 A of spraying
+current, 45 SCFH of auxiliary gas ﬂow, 30 g /min of powder feed rate, 400 mm /s of spraying speed,
+and 85 mm of spraying distance. The bonding microhardness, density, and rate of deposition of
+the prepared coating were HV388, 5.25 g /cm3, and 31.58%, respectively. The electrode potential
+and corrosion resistance of the prepared coating increased remarkably compared with that of the
+substrate, whereas the corrosion current decreased signiﬁcantly.
+Keywords: orthogonal experiment; rare earth magnesium alloy; plasma spraying; microhardness
+1. Introduction
+Magnesium alloy is an ideal and practical light structural material in high-tech ﬁelds (e.g., aviation,
+astronavigation, and electronics) and pillar industries (e.g., tra c transportation). It possesses potential
+application prospects in aerospace [ 1–5]. Magnesium alloy can be used as light shells and components
+of the damping system of aircrafts and spacecrafts. It can also be used to manufacture the gear case of
+a helicopter, accessories of a horizontal rotor wing, the landing wheel of a plane, and a gear box cover.
+However, the service environment becomes increasingly tough with the development of new systems.
+At present, although magnesium alloy is widely used as an engineering structural material because
+Coatings 2020 ,10, 1085; doi:10.3390 /coatings10111085 www.mdpi.com /journal /coatings
+
+Coatings 2020 ,10, 1085 2 of 11
+of its outstanding mechanical properties, the magnesium alloy parts easily fail because of di erent
+temperature, corrosion, and wearing resistances of substrate metals. Preparing a protective coating
+on the magnesium alloy surface is an e ective way to prolong the service life [ 6–8]. The common
+surface treatment methods of magnesium alloy include micro-arc oxidation, chemical conversion,
+and plasma spraying. Among the methods, plasma spraying can increase surface strength and hardness
+simultaneously, and it is one of the research directions on the surface processing of magnesium alloy.
+Studies concerning plasma spraying on magnesium alloy are limited because of two reasons.
+On the one hand, magnesium (Mg), which is a type of active metal, has potential safety hazards because
+it may generate considerable sparks upon improper control when the temperature of spraying heat
+source is too high. On the other hand, internal stress easily occurs in the coating because magnesium
+alloy has great di erences in mechanical and physical properties with spraying metals or substrate
+metals, which are widely used in thermal spraying, thereby weakening the bonding strength between
+magnesium alloy and the coating. These shortages restrict the applications of plasma spraying
+technology in magnesium alloy industries. Feng et al. [ 9] prepared Al 65Cu23Fe12coatings on the AZ31
+magnesium alloy surface by plasma spraying, which increased surface hardness and corrosion resistance
+accordingly. Ye et al. [ 10] prepared a Al 2O3+3 wt.%TiO 2nano ceramic coating on the magnesium alloy
+surface by using the ordinary plasma spraying technology (substrate surface preprocessing–plasma
+spraying–thermal processing of coating), which increased surface hardness. Wang Dongsheng et al. [ 11]
+prepared Al 2O3-13 wt.%TiO 2ceramic coatings by plasma spraying, which has high microhardness and
+good wear resistance. Daroonparvar et al. [ 12] sprayed triplex NiCrAlY /nano Al 2O3-13 wt.%TiO 2/nano
+TiO 2coatings on the magnesium alloy surface through atmospheric plasma spraying, which could
+improve corrosion resistance of magnesium alloy. Bakhsheshirad et al. [ 13] deposited a triple-layer
+NiCrAlY /nano-yttria partially stabilized zirconia (YSZ) /polycaprolactone (PCL) coating on Mg–Ca
+alloy by novel combination of atmospheric plasma spraying (APS) and dip coating methods, and found
+the corrosion resistance of Mg alloy was signiﬁcantly improved. Plasma spraying can signiﬁcantly
+increase surface hardness, wearing resistance, and corrosion resistance of alloy.
+With the development of aerospace weapons, the demands for new oxidation-resisting magnesium
+alloy under high temperature are increasing every day. The traditional rare earth magnesium alloy,
+which can resist high temperatures, cannot meet the demands. Therefore, adding a thermal barrier
+coating is an e ective way to achieve heat resistance of magnesium alloy in the future. Consequently,
+a layer of YSZ thermal barrier coating was prepared on the VW75 magnesium alloy surface through
+plasma spraying, and the rank of technical parameters that inﬂuenced the performances of the coating
+was obtained through an orthogonal experiment. Finally, appropriate plasma spraying parameters
+were optimized to prepare for follow-up services of the coating.
+2. Experimental Method
+2.1. Coating Materials
+Mg–6.85Gd–4.52Y–1.15Nd–0.55Zr (VW75) magnesium alloy was selected as the substrate.
+We purify magnesium alloy melts by solvent coating and ceramic sheet ﬁltration. The bond coat
+was made of NiCrAlY alloy powder which is homemade, and the relevant ingredients are listed in
+Table 1. The grain size d(0.5) of NiCrAlY alloy powder was 78.5 m with a range from 50–100 m.
+The morphologies of the NiCrAlY alloy powder are shown in Figure 1.
+Table 1. Chemical composition of NiCrAlY alloy powder for bond coat.
+Elements Ni Cr Al Y Co Fe Si
+Mass /% Bal. 24.51 8.1 0.42 <0.5 <0.25 <0.2
+
+Coatings 2020 ,10, 1085 3 of 11
+Coatings 2020 , 10, x FOR PEER REVIEW  3 of 11 
+ 
+Figure 1.  Morphology of NiCrAlY alloy powder : (a) 100× ; (b) 500×.  
+The top coat  is made of nanoparticle cluster- oxidized YSZ powder  which is homemade , and the 
+ingredients are listed in Table 2. The grain size d(0.5) of the powder is 53.0 μm  with a range from 
+30–80 μm, and its morphology is shown in Figure 2. 
+Table 2.  Chemical composition of nano -yttria partially stabilized zirconia ( YSZ) powder as a surface 
+material . 
+Compound s ZrO 2 Y2O3 HfO 2 Fe2O3 SiO 2 SiO 2 Al2O3 
+Mass/%  Bal. 7.34 1.53 <0.01 <0.01 <0.01 <0.01 
+ 
+Figure 2.  Morphology of YSZ powder : (a) 100× ; (b) 500× . 
+2.2. Preparation and Technological Process of the Coating  
+First, the surface of the magnesium alloy substrate  was pre -processed. Abrasive blasting pre-
+processing was performed with an AMS9080P sand -blasting machine after oil dirt on the surface was 
+cleaned by acetone. The surface roughness of the substrates after sand- blasting was in the range 5–7 μm. 
+In this pro cess, gas pressure, spraying distance, and spraying angle were set to 0.5 MPa, 50 –70 mm, 
+and 60 –80°, respectively. Gravel or dust, which adhered on the coarse surface, was blown away by 
+compressed drying gas  to prevent oxidation and pollution of the rough surface after abrasive 
+blasting. Coating should be sprayed on the samples for 3 h after abrasive blasting to increase the 
+bonding strength between the coating and substrate . In this experiment, the 7700 plasma spraying 
+system (Praxair Company, Danbury , CT, USA) was used, and the arm -and-hand system (ABB 
+Company, Zurich, Switzerland) was selected as the spraying gun to control the uniformity of the 
+coating on VW75 magnesium alloy samples.  
+The plasma spraying equipment has many technological parameters than can be adjusted, such 
+as spraying current, spraying distance, main  gas flow, auxiliary gas  flow, spraying speed, powder 
+feed rate, spraying voltage, diameter of the W pole, and cone angle. This experimental design 
+excluded the technological parameters that  have less effect to increase experimental efficiency. The 
+first six parameters were used as technological factors that affect the quality of coating, which were 
+recorded as A , B, C, D, E, and F . Each factor selected five experimental levels, which were denoted as 
+1, 2, 3, 4, and 5. Hence, the six -factor and five -level orthogonal experiments were constructed (Table 3).  
+Figure 1. Morphology of NiCrAlY alloy powder: ( a) 100; (b) 500.
+The top coat is made of nanoparticle cluster-oxidized YSZ powder which is homemade, and the
+ingredients are listed in Table 2. The grain size d(0.5) of the powder is 53.0 m with a range from
+30–80 m, and its morphology is shown in Figure 2.
+Table 2. Chemical composition of nano-yttria partially stabilized zirconia (YSZ) powder as a
+surface material.
+Compounds ZrO 2 Y2O3 HfO 2 Fe2O3 SiO 2 SiO 2 Al2O3
+Mass /% Bal. 7.34 1.53 <0.01 <0.01 <0.01 <0.01
+Coatings 2020 , 10, x FOR PEER REVIEW  3 of 11 
+ 
+Figure 1.  Morphology of NiCrAlY alloy powder : (a) 100× ; (b) 500×.  
+The top coat  is made of nanoparticle cluster- oxidized YSZ powder  which is homemade , and the 
+ingredients are listed in Table 2. The grain size d(0.5) of the powder is 53.0 μm  with a range from 
+30–80 μm, and its morphology is shown in Figure 2. 
+Table 2.  Chemical composition of nano -yttria partially stabilized zirconia ( YSZ) powder as a surface 
+material . 
+Compound s ZrO 2 Y2O3 HfO 2 Fe2O3 SiO 2 SiO 2 Al2O3 
+Mass/%  Bal. 7.34 1.53 <0.01 <0.01 <0.01 <0.01 
+ 
+Figure 2.  Morphology of YSZ powder : (a) 100× ; (b) 500× . 
+2.2. Preparation and Technological Process of the Coating  
+First, the surface of the magnesium alloy substrate  was pre -processed. Abrasive blasting pre-
+processing was performed with an AMS9080P sand -blasting machine after oil dirt on the surface was 
+cleaned by acetone. The surface roughness of the substrates after sand- blasting was in the range 5–7 μm. 
+In this pro cess, gas pressure, spraying distance, and spraying angle were set to 0.5 MPa, 50 –70 mm, 
+and 60 –80°, respectively. Gravel or dust, which adhered on the coarse surface, was blown away by 
+compressed drying gas  to prevent oxidation and pollution of the rough surface after abrasive 
+blasting. Coating should be sprayed on the samples for 3 h after abrasive blasting to increase the 
+bonding strength between the coating and substrate . In this experiment, the 7700 plasma spraying 
+system (Praxair Company, Danbury , CT, USA) was used, and the arm -and-hand system (ABB 
+Company, Zurich, Switzerland) was selected as the spraying gun to control the uniformity of the 
+coating on VW75 magnesium alloy samples.  
+The plasma spraying equipment has many technological parameters than can be adjusted, such 
+as spraying current, spraying distance, main  gas flow, auxiliary gas  flow, spraying speed, powder 
+feed rate, spraying voltage, diameter of the W pole, and cone angle. This experimental design 
+excluded the technological parameters that  have less effect to increase experimental efficiency. The 
+first six parameters were used as technological factors that affect the quality of coating, which were 
+recorded as A , B, C, D, E, and F . Each factor selected five experimental levels, which were denoted as 
+1, 2, 3, 4, and 5. Hence, the six -factor and five -level orthogonal experiments were constructed (Table 3).  
+Figure 2. Morphology of YSZ powder: ( a) 100; (b) 500.
+2.2. Preparation and Technological Process of the Coating
+First, the surface of the magnesium alloy substrate was pre-processed. Abrasive blasting
+pre-processing was performed with an AMS9080P sand-blasting machine after oil dirt on the surface
+was cleaned by acetone. The surface roughness of the substrates after sand-blasting was in the range
+5–7m. In this process, gas pressure, spraying distance, and spraying angle were set to 0.5 MPa,
+50–70 mm, and 60–80, respectively. Gravel or dust, which adhered on the coarse surface, was blown
+away by compressed drying gas to prevent oxidation and pollution of the rough surface after abrasive
+blasting. Coating should be sprayed on the samples for 3 h after abrasive blasting to increase the
+bonding strength between the coating and substrate. In this experiment, the 7700 plasma spraying
+system (Praxair Company, Danbury, CT, USA) was used, and the arm-and-hand system (ABB Company,
+Zurich, Switzerland) was selected as the spraying gun to control the uniformity of the coating on VW75
+magnesium alloy samples.
+The plasma spraying equipment has many technological parameters than can be adjusted, such as
+spraying current, spraying distance, main gas ﬂow, auxiliary gas ﬂow, spraying speed, powder feed
+rate, spraying voltage, diameter of the W pole, and cone angle. This experimental design excluded
+the technological parameters that have less e ect to increase experimental e ciency. The ﬁrst six
+parameters were used as technological factors that a ect the quality of coating, which were recorded
+
+Coatings 2020 ,10, 1085 4 of 11
+asA,B,C,D,E, and F. Each factor selected ﬁve experimental levels, which were denoted as 1, 2, 3, 4,
+and 5. Hence, the six-factor and ﬁve-level orthogonal experiments were constructed (Table 3).
+Table 3. Horizontal distribution table of orthogonal experimental factors of plasma spraying
+process parameters.
+Factors /Levels 1 2 3 4 5
+Aspraying current /A 750 800 850 875 900
+Bspraying distance /mm 75 80 85 90 95
+Cmain gas ﬂow (Helium) /SCFH 70 75 80 85 90
+Dauxiliary gas ﬂow (Argon) /SCFH 35 40 45 50 55
+Espraying speed /mm/s 300 350 400 450 500
+Fpowder feed rate /g/min 20 25 30 35 40
+2.3. Performance Characterization
+In this study, the quality of coating was assessed by microhardness and density, whereas the rate of
+deposition was used as the reference to the technological parameters of the coating. The comprehensive
+evaluation results of microhardness, density, and rate of deposition were used as the comprehensive
+evaluation of the coating. The microhardness of the coating was tested on the ground and polished
+section by using a FUTURE-TECH FM-700 microhardness meter (Future-Tech Company, Tokyo, Japan)
+in accordance with chinese national standard (GB) 9790-1988 [ 14] under 25 g of head load and 15 s
+of loading time. The mean of the ﬁve microhardness testing results was calculated. The density was
+measured using the drainage method by coating Vaseline onto the coating surface. The electrochemical
+results were collected by PARSTAT4000A using a classical three-electrode cell. The VW75 magnesium
+alloys served as the working electrode, the platinum foil was the counter electrode, and the saturated
+calomel electrode (SCE) was the reference electrode. The anodic materials with an area of 1 cm 2,
+was tested at room temperature (298 K). The electrochemical impedance spectra (EIS) were measured
+with the steady value of open circuit potential (OCP). The scanned frequency range was 100 kHz to
+100 mHz and the voltage amplitude was 5 mV . The Tafel curves were obtained with a scan rate of
+1 mV s 1from cathodic potentials to anodic potentials. The slope of the Tafel lines was determined by
+strong polarization region of Tafel curve. To ensure repeatability, at least ﬁve replicates were carried
+out for each test. The obtained EIS curves were ﬁtted using ZSimpView 3.60 software.
+X-ray di raction (XRD) was obtained by a polycrystal di ractometer (PANalytical Company,
+Almelo, The Netherland). Cu-K radiation was used for the X-ray source at 40 kV , =0.154 nm and
+40 mA. All scans were performed from 10–90(2) at a speed of 2/min. The rate of deposition was
+tested by mass measurement, and its calculation formula was as follows: G=M2 M1
+M100% , where M1
+is the mass of the substrate before coating; M2 is the mass of the sample after coating, and Mis the
+cumulative powder consumption during spraying. M1 and M2 were measured by an electronic balance
+with a precision of 0.01 g.
+3. Research Results and Analysis
+The orthogonal experimental results of microhardness, rate of deposition, and density of the
+coating under di erent factor levels are shown in Table 4.
+The calculated results of level “1”, level “2”, level “3”, level “4”, and level “5” of the jth factor
+(j represents A–F) were expressed by I j, IIj, III j, IV jand V j, respectively. The means of I j, IIj, III j, IV j,
+and V jindicated the ﬁve e ects of the corresponding levels of the jth factor and independent e ect of
+each level of the other ﬁve factors except for the jth factor. For example, the mean I Aindicates the ﬁve
+eects of level “1” of factor Aand the independent e ect of each level (1–5) of factors B,C,D,E, and F.
+Therefore, the di erences among mean I j, mean II j, mean III j, mean IV j, and mean V jcan be viewed as
+the result of the ﬁve levels of the jth factor, and they generally indicate the inﬂuences of the ﬁve levels
+of the jth factor on indexes.
+
+Coatings 2020 ,10, 1085 5 of 11
+Table 4. L25 (56) orthogonal experiment table with six factors and ﬁve levels.
+No.A
+Spraying
+Current /AB
+Spraying
+Distance /mmC
+Main Gas
+Flow /SCFHD
+Auxiliary Gas
+Flow /SCFHE
+Spraying
+Speed /mm /sF
+Powder Feed
+Rate /(g/min)Density /(g/cm3)Micro-
+Hardness /HVRate of
+Deposition /%
+1 750.00 75.00 70.00 35.00 300.00 20.00 4.20 415.10 30.76
+2 750.00 80.00 75.00 40.00 350.00 25.00 4.07 367.80 31.12
+3 750.00 85.00 80.00 45.00 400.00 30.00 4.14 393.90 34.50
+4 750.00 90.00 85.00 50.00 450.00 35.00 3.60 205.80 21.32
+5 750.00 95.00 90.00 55.00 500.00 40.00 3.20 341.20 23.20
+6 800.00 75.00 75.00 45.00 450.00 40.00 4.81 392.40 26.86
+7 800.00 80.00 80.00 50.00 500.00 20.00 5.37 300.00 33.60
+8 800.00 85.00 85.00 55.00 300.00 25.00 3.87 277.00 27.20
+9 800.00 90.00 90.00 35.00 350.00 3.000 3.42 320.40 41.00
+10 800.00 95.00 70.00 40.00 400.00 35.00 4.20 365.60 21.96
+11 850.00 75.00 80.00 55.00 350.00 35.00 4.01 222.70 25.82
+12 850.00 80.00 85.00 35.00 400.00 40.00 4.95 279.80 32.32
+13 850.00 85.00 90.00 40.00 450.00 20.00 3.92 312.20 36.77
+14 850.00 90.00 70.00 45.00 500.00 25.00 2.89 398.70 30.28
+15 850.00 95.00 75.00 50.00 300.00 30.00 5.22 360.60 32.12
+16 875.00 75.00 85.00 40.00 500.00 30.00 4.84 368.00 33.28
+17 875.00 80.00 90.00 45.00 300.00 35.00 4.57 384.40 23.62
+18 875.00 85.00 70.00 50.00 350.00 40.00 5.27 399.90 26.64
+19 875.00 90.00 75.00 55.00 400.00 20.00 4.82 458.90 38.00
+20 875.00 95.00 80.00 35.00 450.00 25.00 4.59 399.90 36.16
+21 900.00 75.00 90.00 50.00 400.00 25.00 3.17 374.64 24.64
+22 900.00 80.00 70.00 55.00 450.00 30.00 4.68 375.60 25.38
+23 900.00 85.00 75.00 35.00 500.00 35.00 5.14 417.60 20.58
+24 900.00 90.00 80.00 40.00 300.00 40.00 4.90 386.50 22.14
+25 900.00 95.00 85.00 45.00 350.00 20.00 2.17 301.70 20.58
+Range analysis data about the e ects of single factor on density are listed in Table 5. According to
+the range ( Rj) data in Table 5, the sequence of RjisRC>RA>RF>RB>RD>RE. The high value of Rj
+indicates the strong e ects of the factor on density. Therefore, C(main gas ﬂow) is the main inﬂuencing
+factor of density, followed by A(spraying current), F(powder feed rate), and B(spraying distance),
+successively. However, D(auxiliary gas ﬂow) and E(spraying speed) slightly a ect the density.
+The corresponding optimal combination of the technological parameters is A4B2C2D4E1F5.
+Table 5. Data table of density range analysis (density /g/cm3).
+No. A B C D E F
+Ij 19.21 21.04 21.25 22.29 22.76 20.48
+IIj 21.67 23.62 24.06 21.93 18.93 18.59
+IIIj 20.98 22.34 23.00 18.58 21.27 22.29
+IVj 24.09 19.63 19.43 22.63 21.60 21.52
+Vj 20.05 19.38 18.27 20.58 21.44 23.13
+Rj 0.98 0.85 1.16 0.81 0.76 0.91
+The microhardness range analysis data are shown in Table 6. According to the range ( Rj) data in
+Table 6, the sequence of RjisRC>RA>RE>RD>RF>RB. Therefore, C(main gas ﬂow) is the main
+inﬂuencing factor of density, followed by A(spraying current), E(spraying speed), D(auxiliary gas
+ﬂow), successively. However, F(powder feed rate) and B(spraying distance) slightly a ect the density.
+The corresponding optimal combination of technological parameters is A4B3C2D3E3F3.
+Table 6. Microhardness Range Analysis Data Sheet (Microhardness /HV).
+No. A B C D E F
+Ij 1723.80 1772.84 1954.90 1832.80 1823.60 1787.90
+IIj 1655.40 1707.60 1997.30 1800.10 1612.50 1818.04
+IIIj 1574.00 1800.60 1703.00 1871.10 1872.84 1818.50
+IVj 2011.10 1770.30 1432.30 1640.94 1685.90 1596.10
+Vj 1856.04 1769.00 1732.84 1675.40 1825.50 1799.80
+Rj 87.42 18.60 113.00 46.03 52.07 44.48
+
+Coatings 2020 ,10, 1085 6 of 11
+The range analysis results of the rate of deposition are shown in Table 7. The sequence of Rj
+isRF>RA>RD>RB>RC>RE. Therefore, F(powder feed rate) is the primary inﬂuencing factor
+of the rate of deposition, followed by A(spraying current) and D(auxiliary gas ﬂow), successively.
+B(spraying distance), C(main gas ﬂow), and E(spraying speed) slightly a ect the rate of deposition.
+The corresponding optimal combination of the technological parameters is A4B4C3D1E3F3.
+Table 7. Data table of deposition e ciency range analysis (deposition e ciency /%).
+No. A B C D E F
+Ij 140.90 141.36 135.02 160.82 135.84 159.71
+IIj 150.62 146.04 148.68 145.27 145.16 149.40
+IIIj 157.31 145.69 152.22 135.84 151.42 166.28
+IVj 157.70 152.74 134.70 138.32 146.49 113.30
+Vj 113.32 134.02 149.23 139.60 140.94 131.16
+Rj 8.88 3.74 3.50 5.00 3.12 10.60
+With regard to the single index, the high hardness of materials is accompanied with high density
+of the coating. Higher rate of deposition of the powder is preferable. However, contradictions among
+dierent indexes are found in the multi-index experimental design. In this experiment, comprehensive
+performances of the coating were analyzed by weighted comprehensive scores. Considering that
+density, microhardness, and rate of deposition inﬂuenced the experimental results to di erent degrees,
+their weights ( Wi) to the experimental objective were given according to practice experiences and
+analysis. In particular, the weights of density, microhardness, and rate of deposition were W1=0.4,
+W2=0.4, and W3=0.2, respectively. The sum of the weights of density, microhardness, and rate of
+deposition was 1.
+The weighted sums of each experimental scheme were calculated. The comprehensive evaluations
+are shown in Table 8. As shown in Table 8, the sequence of RjisRC>RA>RE>RF>RD>RB.
+Therefore, C(main gas ﬂow) is the primary inﬂuencing factor of the comprehensive scores, followed by
+A(spraying current), E(spraying speed), and F(powder feed rate), successively. D(auxiliary gas ﬂow)
+andB(spraying distance) slightly a ect the comprehensive score. Therefore, the optimal combination
+of the technological parameters is A4B3C2D3E3F3. This result indicates the following spraying
+parameters: 875 A of spraying current, 85 mm of spraying distance, 75 SCHF of main gas ﬂow, 45 SCFH
+of auxiliary gas ﬂow, 400 mm /s of spraying speed, and 30 g /min of powder feed rate.
+Based on the above-mentioned analysis, the main gas ﬂow is the primary inﬂuencing factor of the
+comprehensive performances of plasma spraying YSZ, including the density, microhardness, and rate
+of deposition. Considering that the main gas ﬂow inﬂuences the enthalpy and ﬂow rate of plasma
+ﬂame ﬂow, and it can inﬂuence the working e ciency of spraying and the density of coating, its e ect
+on the quality of coating cannot be ignored. When the main gas ﬂow is too high, the melted particle
+concentration decreases, and considerable heat is carried away by plasma ﬂame ﬂow. Temperature
+drops, and enthalpy decreases, ﬁnally leading to the uneven and incomplete melting of powder.
+Consequently, the working e ciency of spraying decreases, and the coating has loose and low-density
+structures. On the contrary, the working pressure of the plasma gun and deﬂection of the plasma ﬂame
+ﬂow drop when the main gas ﬂow is too small, which causes ablation of the nozzle. Spraying current
+determines the enthalpy value of the plasma arc. Excessive spraying current can cause gasiﬁcation and
+oxidization of spraying powder, particularly in spraying powder with a low melting point. Hence,
+the temperature on the magnesium alloy substrate increases, which may cause burn damages to the
+nozzle of the plasma gun. Inadequate spraying current may lead to unstable combustion of the plasma
+arc, and spraying ﬂuctuates signiﬁcantly, resulting in the uneven and incomplete melting of spraying
+powder. Hence, the interlayer bonding of the coating is poor, whereas the bonding strength between the
+coating and magnesium alloy substrate decreases signiﬁcantly. Spraying speed refers to the transverse
+swing speed of the plasma gun on the magnesium alloy surface. Considering that magnesium alloy
+
+Coatings 2020 ,10, 1085 7 of 11
+has a low melting point, the swing speed is too low. This e ect not only makes the magnesium alloy
+substrate too hot, but also causes the stacking of melted particles. However, the magnesium alloy
+substrate may obtain inadequate heat when the swing speed of the plasma gun is too high, which leads
+to the low bonding strength between the coating and substrate. The powder feed rate determines
+the molding quality of coating. The working e ciency of spraying declines signiﬁcantly when the
+powder feed rate is too small, but uneven melting of YZS composite powder or increased number
+of unmelted particles can easily occur when the powder feed rate is too high, ﬁnally decreasing the
+density of the coating. Moreover, the enthalpy value of plasma ﬂame ﬂow is decreased, so that powder
+is heated unevenly or has inadequate heat supply. Hence, the quality of coating is di cult to guarantee.
+Auxiliary gas ﬂow changes within a small range, and it lightly inﬂuences the whole spraying process.
+In this experiment, the applied plasma spraying device has low voltage and high current. When the
+spraying current is selected, the adjustment range of voltage is small. Considering that the auxiliary
+gas ﬂow primarily determines the spraying voltage, it can slightly inﬂuence the spraying quality.
+Spraying distance determines the ﬂying distance of melted particles and the ﬂying time of melted
+particles in gas. Long spraying distance may cause two situations. On the one hand, melted particles
+may be frozen because of the temperature drop before arriving at the surface of the magnesium alloy
+substrate. On the other hand, melted particles have signiﬁcantly inadequate kinetic energy to impact
+on the substrate surface because the spraying speed has been declined dramatically when they are
+approaching the substrate surface, thereby resulting in the low bonding strength between the coating
+and substrate. Some powder particles may be unmelted, whereas the magnesium alloy substrate is
+melted, oxidized, or burned when the spraying distance is too short.
+Table 8. Data table of comprehensive score range analysis.
+No. A B C D E F Comprehensive Evaluations
+1 750.00 75.00 70.00 35.00 300.00 20.00 173.87
+2 750.00 80.00 75.00 40.00 350.00 25.00 154.97
+3 750.00 85.00 80.00 45.00 400.00 30.00 166.11
+4 750.00 90.00 85.00 50.00 450.00 35.00 88.03
+5 750.00 95.00 90.00 55.00 500.00 40.00 142.40
+6 800.00 75.00 75.00 45.00 450.00 40.00 164.26
+7 800.00 80.00 80.00 50.00 500.00 20.00 128.87
+8 800.00 85.00 85.00 55.00 300.00 25.00 117.79
+9 800.00 90.00 90.00 35.00 350.00 30.00 137.73
+10 800.00 95.00 70.00 40.00 400.00 35.00 152.31
+11 850.00 75.00 80.00 55.00 350.00 35.00 95.85
+12 850.00 80.00 85.00 35.00 400.00 40.00 120.36
+13 850.00 85.00 90.00 40.00 450.00 20.00 133.80
+14 850.00 90.00 70.00 45.00 500.00 25.00 166.69
+15 850.00 95.00 75.00 50.00 300.00 30.00 152.75
+16 875.00 75.00 85.00 40.00 500.00 30.00 155.79
+17 875.00 80.00 90.00 45.00 300.00 35.00 160.31
+18 875.00 85.00 70.00 50.00 350.00 40.00 167.40
+19 875.00 90.00 75.00 55.00 400.00 20.00 193.09
+20 875.00 95.00 80.00 35.00 450.00 25.00 169.03
+21 900.00 75.00 90.00 50.00 400.00 25.00 156.05
+22 900.00 80.00 70.00 55.00 450.00 30.00 157.19
+23 900.00 85.00 75.00 35.00 500.00 35.00 173.21
+24 900.00 90.00 80.00 40.00 300.00 40.00 160.99
+25 900.00 95.00 85.00 45.00 350.00 20.00 125.66
+Ij 725.38 745.82 817.46 774.20 765.71 755.29 -
+IIj 700.95 721.70 838.28 757.87 681.61 764.53 -
+IIIj 669.45 758.31 720.84 783.04 787.93 769.57 -
+IVj 845.62 746.52 607.63 693.09 712.30 669.71 -
+Vj 773.10 742.16 730.29 706.31 766.97 755.41 -
+Average I j 145.08 149.16 163.49 154.84 153.14 151.06 -
+Average II j 140.19 144.34 167.66 151.57 136.32 152.91 -
+Average III j 133.89 151.66 144.17 156.61 157.59 153.91 -
+Average IV j 169.12 149.30 121.53 138.62 142.46 133.94 -
+Average V j 154.62 148.43 146.06 141.26 153.39 151.08 -
+Rj 35.23 7.32 46.13 17.99 21.26 19.97 -
+Optimal combination A4 B3 C2 D3 E3 F3 -
+
+Coatings 2020 ,10, 1085 8 of 11
+Spraying current, spraying distance, main gas ﬂow, auxiliary gas ﬂow, spraying speed, and powder
+feed rate are optimized to 875 A, 85 mm, 75 CHF, 45 SCFH, 400 mm /s, and 30 g /min to guarantee the
+high density, microhardness, and rate of deposition of the coating. The corresponding microhardness
+(HV), density, and rate of deposition are 388, 5.25 g /cm3, and 31.58%, respectively.
+The microstructure and XRD spectrum after plasma spraying under the optimal conditions are
+shown in Figure 3. The interface after plasma spraying is divided into three typical layers, which are
+the substrate layer, bond coat, and ceramic layer. No evident thermally grown oxide (TGO) layer is
+found. Except for the bond coat, the rare earth element Y has even distributions on the ceramic layer
+and substrate, without evident segregation. Some pores are found in the ceramic layer, indicating that
+achieving complete densiﬁcation of the coating even under the optimal technological conditions is
+feasible. Based on the XRD results, the coating is all composed of tetragonal ZrO 2(ICDD: 050-1089),
+and no other special compounds are found.
+Coatings 2020 , 10, x FOR PEER REVIEW  8 of 11 
+effect not only makes the magnesium alloy substrate  too hot, but also causes the stacking of melted 
+particles. However, the magnesium alloy substrate  may obtain inadequate heat when the swing 
+speed of the plasma gun is too high, which leads to the low bonding strength between the coating 
+and substrate . The powder feed rate determines the molding quality of coating. The working 
+efficiency of spraying de clines significantly when the powder feed rate is too small, but uneven 
+melting of YZS composite powder or increased number of unmelted particles can easily occur when 
+the powder feed rate is too high, finally decreasing the density of the coating. Moreover, the enthalpy 
+value of plasma flame flow is decreased, so that powder is heated unevenly or has inadequate heat 
+supply. Hence, the quality of coating is difficult to guarantee. Auxiliary gas  flow changes within a 
+small range, and it lightly influences th e whole spraying process. In this experiment, the applied 
+plasma spraying device has low voltage and high current. When the spraying current is selected, the 
+adjustment range of voltage is small. Considering that the auxiliary gas  flow primarily determines  
+the spraying voltage, it can slightly influence the spraying quality. Spraying distance determines the 
+flying distance of melted particles and  the flying time of melted particles in gas. Long spraying 
+distance may cause two situations. On the one hand, me lted particles may be frozen because of the 
+temperature drop before arriving at the surface of the magnesium alloy substrate . On the other hand, 
+melted particles have significantly inadequate kinetic energy to impact on the substrate  surface 
+because the sp raying speed has been declined dramatically when they are approaching the substrate  
+surface, thereby resulting in the low bonding strength between the coating and substrate . Some 
+powder particles may be unmelted, whereas the magnesium alloy substrate  is me lted, oxidized, or 
+burned when the spraying distance is too short.  
+Spraying current, spraying distance, main gas flow, auxiliary gas flow, spraying speed, and 
+powder feed rate are optimized to 875 A, 85 mm, 75 CHF, 45 SCFH, 400 mm/s, and 30 g/min to 
+guaran tee the high density, microhardness, and rate of deposition of the coating. The corresponding 
+microhardness (HV), density, and rate of deposition are 388, 5.25 g/cm3, and 31.58%, respectively. 
+The microstructure and XRD spectrum after plasma spraying under the optimal conditions are 
+shown in Figure 3. The interface after plasma spraying is divided into three typical layers, which are 
+the substrate  layer, bond coat , and ceramic layer. No evident thermally grown oxide (TGO) layer is 
+found. Except for the bond  coat, the rare earth element Y has even distributions on the ceramic layer 
+and substrate , without evident segregation. Some pores are found in the ceramic layer, indicating 
+that achieving complete densification of the coating even under the optimal technological conditions 
+is feasible. Based on the XRD results, the coating is all composed of t etragonal ZrO 2(ICDD: 050 -1089) , 
+and no other special compounds are found.  
+  
+(a) (b) 
+Figure 3.  Morphology and XRD results of plasma spraying coating . (a) Morphology ; (b) XRD results . 
+The Tafel  curves before and after plasma spraying on VW75 magnesium alloy are shown in 
+Figure 4. The negative polarity regions of curves under these two states have similar shapes, but the 
+positive polarity curve of VW75 after plasma spraying is passivated signific antly, accompanied with 
+an increase in the overall electrode potentials and a sharp reduction in the corrosion current. The 
+lowest self -corrosion potential of the VW75 magnesium alloy substrate  is only − 1.7351 V, and the 
+0 20 40 60 80 100010002000300040005000
+♦Intensity/(a.u.)
+2θ/(°)♦ ZrO2
+♦♦
+♦
+♦ ♦♦♦(011)
+(110)
+(002)(112)
+(013)(121)
+(202)♦ (220)
+(004)(123)
+(114)
+Figure 3. Morphology and XRD results of plasma spraying coating. ( a) Morphology; ( b) XRD results.
+The Tafel curves before and after plasma spraying on VW75 magnesium alloy are shown in
+Figure 4. The negative polarity regions of curves under these two states have similar shapes, but the
+positive polarity curve of VW75 after plasma spraying is passivated signiﬁcantly, accompanied with an
+increase in the overall electrode potentials and a sharp reduction in the corrosion current. The lowest
+self-corrosion potential of the VW75 magnesium alloy substrate is only  1.7351 V , and the highest
+self-corrosion current density is 5.04 10 4A/cm2. The self-corrosion potential and self-corrosion
+current density of the ceramic layer are  1.1343 V and 9.55 10 5A/cm2, respectively. Therefore,
+the self-corrosion potential of the ceramic layer sample is increased by 601 mV , but the self-corrosion
+current is dropped by one order of magnitude. Although a small di erence is found on the slope of
+negative polarity curves before and after plasma spraying, the slope of the positive polarity curve
+after plasma spraying is increased by nearly two orders of magnitude compared with that of the
+substrate. This result indicates that under the same apparent current density, the electrochemical
+process of VW75 after plasma spraying requires high overpotential, which conforms to the analysis
+results of polarization resistance of the ceramic layer. Hence, the ceramic layer e ectively decelerates
+the corrosion of samples and provides an e ective protection to magnesium alloy.
+The alternative current impedance spectrum of the testing coating in 3.5 wt.% of NaCl solution
+is shown in Figure 5. The impedance curve of the VW75 substrate is composed of a high-frequency
+capacitive reactance arc and a low-frequency capacitive reactance arc. Meanwhile, an equivalent circuit
+of the physical model was constructed (Figure 6). RsandRtare the solution resistance and charge
+transfer resistance. Q dlis a two-layer capacitor. Y0andnare the two parameters that describe the
+functions of the capacitor. In the second capacitance loop, RfandCfare the ﬁlm resistances, which are
+corresponding to the ceramic layer and bond coat, respectively. According to the Table 9, the circuit is
+proven highly reliable by a 2signiﬁcance test.
+
+Coatings 2020 ,10, 1085 9 of 11
+Coatings 2020 , 10, x FOR PEER REVIEW  9 of 11 
+highest self -corrosion current density is 5.04  × 10−4A/cm2. The self -corrosion potential and self -
+corrosion current density of the ceramic layer are −1.1343 V and 9.55  × 10−5 A/cm2, respectively. 
+Therefore, the self -corrosion potential of the ceramic layer sample is increased by 601 mV, but the 
+self-corrosion current is dropped by one order of magnitude. Although a small difference is found 
+on the slope of negative polarity curves before and after plasma spraying, the slope of the positive 
+polarity curve after plasma spraying is increased by nearly two orders of magnitude compared with 
+that of the substrate . This result indicates that under the same apparent current density, the 
+electrochemical process of VW75 after plasma spraying requires high overpotential, which conforms 
+to the analys is results of polarization resistance of the ceramic layer. Hence, the ceramic layer 
+effectively decelerates the corrosion of samples and provides an effective protection to magnesium 
+alloy.  
+ 
+Figure 4. Tafel curves of the  substrate  and ceramic layer of VW 75 magnesium alloy . 
+The alternative current impedance spectrum of the testing coating in 3.5 wt.% of NaCl solution 
+is shown in Figure 5. The impedance curve of the VW75 substrate  is composed of a high -frequency 
+capacitive reactance arc and a low -frequency capacitive reactance arc. Meanwhile, an equivalent 
+circuit of the physical model was constructed ( Figure 6). Rs and Rt are the solution resistance and 
+charge transfer resistance. Qdl is a two -layer capacitor. Y 0 and n are the two parameters that describe 
+the functions of the capacitor. In the second capacitance loop, R f and Cf are the film resistances, which 
+are corresponding to the ceramic layer and bond coat , respectively. Accor ding to the Table  9, the 
+circuit is proven highly reliable by a χ2 significance test.  
+  
+(a) (b) 
+Figure  5. Alternative current impedance spectra and bode diagrams of the VW75 substrate and 
+plasma spraying ceramic layer.  (a) Nyquist plots; ( b) Bode plots . 
+Figure 4. Tafel curves of the substrate and ceramic layer of VW75 magnesium alloy.
+Coatings 2020 , 10, x FOR PEER REVIEW  9 of 11 
+highest self -corrosion current density is 5.04  × 10−4A/cm2. The self -corrosion potential and self -
+corrosion current density of the ceramic layer are −1.1343 V and 9.55  × 10−5 A/cm2, respectively. 
+Therefore, the self -corrosion potential of the ceramic layer sample is increased by 601 mV, but the 
+self-corrosion current is dropped by one order of magnitude. Although a small difference is found 
+on the slope of negative polarity curves before and after plasma spraying, the slope of the positive 
+polarity curve after plasma spraying is increased by nearly two orders of magnitude compared with 
+that of the substrate . This result indicates that under the same apparent current density, the 
+electrochemical process of VW75 after plasma spraying requires high overpotential, which conforms 
+to the analys is results of polarization resistance of the ceramic layer. Hence, the ceramic layer 
+effectively decelerates the corrosion of samples and provides an effective protection to magnesium 
+alloy.  
+ 
+Figure 4. Tafel curves of the  substrate  and ceramic layer of VW 75 magnesium alloy . 
+The alternative current impedance spectrum of the testing coating in 3.5 wt.% of NaCl solution 
+is shown in Figure 5. The impedance curve of the VW75 substrate  is composed of a high -frequency 
+capacitive reactance arc and a low -frequency capacitive reactance arc. Meanwhile, an equivalent 
+circuit of the physical model was constructed ( Figure 6). Rs and Rt are the solution resistance and 
+charge transfer resistance. Qdl is a two -layer capacitor. Y 0 and n are the two parameters that describe 
+the functions of the capacitor. In the second capacitance loop, R f and Cf are the film resistances, which 
+are corresponding to the ceramic layer and bond coat , respectively. Accor ding to the Table  9, the 
+circuit is proven highly reliable by a χ2 significance test.  
+  
+(a) (b) 
+Figure  5. Alternative current impedance spectra and bode diagrams of the VW75 substrate and 
+plasma spraying ceramic layer.  (a) Nyquist plots; ( b) Bode plots . 
+Figure 5. Alternative current impedance spectra and bode diagrams of the VW75 substrate and plasma
+spraying ceramic layer. ( a) Nyquist plots; ( b) Bode plots.
+Coatings 2020 , 10, x FOR PEER REVIEW  10 of 11 
+ 
+Figure 6. Equivalent circuit of the alternative current impedance spectrum . 
+Table 9. Fitting  results of the equivalent circuit of the alternative current impedance spectra of the 
+substrate  and plasma spraying coating . 
+No. Rs/(Ω 
+cm2) Rt/(Ω 
+cm2) Qdl 
+Rf/(Ω 
+cm2) Qf 
+χ2 Ydl/ 
+(Ω−1 cm−2 
+sn) ndl Yf/ 
+(Ω−1 cm−2 
+sn) nf 
+Plasma 
+Spraying  117.2  204.26  1.0824 × 
+10−5 0.72267  33398  6.1051  × 
+10−5 0.8920  4.0883  × 
+10−4 
+Substrate  2.9162  219.53  2.5793  × 
+10−5 0.90964  101.46  3.0278  × 
+10−3 0.8047  1.0524  × 
+10−4 
+Based on the fitting results, the radii of the two capacitive reactance arcs of VW75 after plasma 
+spraying, particularly the film resistances, are higher than that of the magnesium alloy substrate . This 
+result indicates the presence of barriers against pen etration of solution ions into the film layer in the 
+experiment, thereby resulting in the slow migration of solution ions in the dense ceramic layer and 
+bond coat . This process controls the whole electrochemical process and inhibits the increase in the 
+response speed of the anodic reaction. This result is consistent with the Tafel curves.  
+4. Conclusions  
+The six -factor and five -level orthogonal experimental table is applied, and the experiments are 
+arranged according to the data in the table. The experimenta l results are calculated and analyzed by 
+the range analysis method. In this study, the main gas  flow is the primary influencing factor of the 
+coating performance, followed by spraying current, spraying speed, powder feed rate, and auxiliary 
+gas flow , successively. However, spraying distance slightly influences the coating performance. The 
+optimal technological parameters are as follows: 875 A of spraying current, 85 mm of spraying 
+distance, 75 SCFH of main gas flow, 45 SCFH of auxiliary gas  flow, 400 mm/s of spraying speed, and 
+30 g/min of powder feed rate. The corresponding HV, density, and rate of deposition are 388, 
+5.25 g/cm3, and 31.58%, respectively. 
+The section structure of the plasma spraying coating under optimal conditions is divided into 
+the base layer, bond coat , and ceramic layer. The XRD results indicate that the surface coating is 
+composed of ZrO 2. 
+The electrode potential of magnesium alloy is increased generally after plasma spraying, 
+accompanied with a sharp reduction in the corrosion c urrent. Coating increases the corrosion 
+resistance of the alloy. The EIS results are consistent with the Tafel curves. The corrosion resistance 
+of the magnesium alloy is increased significantly after plasma spraying.  
+Figure 6. Equivalent circuit of the alternative current impedance spectrum.
+
+Coatings 2020 ,10, 1085 10 of 11
+Table 9. Fitting results of the equivalent circuit of the alternative current impedance spectra of the
+substrate and plasma spraying coating.
+No. Rs/(Wcm2)Rt/(Wcm2)QdlRf/(Wcm2)Qf2
+Ydl/(W 1cm 2sn) ndl Yf/(W 1cm 2sn) nf
+Plasma
+Spraying117.2 204.26 1.0824 10 50.72267 33398 6.1051 10 50.8920 4.0883 10 4
+Substrate 2.9162 219.53 2.5793 10 50.90964 101.46 3.0278 10 30.8047 1.0524 10 4
+Based on the ﬁtting results, the radii of the two capacitive reactance arcs of VW75 after plasma
+spraying, particularly the ﬁlm resistances, are higher than that of the magnesium alloy substrate.
+This result indicates the presence of barriers against penetration of solution ions into the ﬁlm layer in
+the experiment, thereby resulting in the slow migration of solution ions in the dense ceramic layer and
+bond coat. This process controls the whole electrochemical process and inhibits the increase in the
+response speed of the anodic reaction. This result is consistent with the Tafel curves.
+4. Conclusions
+The six-factor and ﬁve-level orthogonal experimental table is applied, and the experiments are
+arranged according to the data in the table. The experimental results are calculated and analyzed by the
+range analysis method. In this study, the main gas ﬂow is the primary inﬂuencing factor of the coating
+performance, followed by spraying current, spraying speed, powder feed rate, and auxiliary gas ﬂow,
+successively. However, spraying distance slightly inﬂuences the coating performance. The optimal
+technological parameters are as follows: 875 A of spraying current, 85 mm of spraying distance,
+75 SCFH of main gas ﬂow, 45 SCFH of auxiliary gas ﬂow, 400 mm /s of spraying speed, and 30 g /min
+of powder feed rate. The corresponding HV , density, and rate of deposition are 388, 5.25 g /cm3,
+and 31.58%, respectively.
+The section structure of the plasma spraying coating under optimal conditions is divided into the
+base layer, bond coat, and ceramic layer. The XRD results indicate that the surface coating is composed
+of ZrO 2.
+The electrode potential of magnesium alloy is increased generally after plasma spraying,
+accompanied with a sharp reduction in the corrosion current. Coating increases the corrosion
+resistance of the alloy. The EIS results are consistent with the Tafel curves. The corrosion resistance of
+the magnesium alloy is increased signiﬁcantly after plasma spraying.
+Author Contributions: B.L. the ﬁrst author and the main writer of the paper, is fully responsible for the design
+and development of the paper; B.Z. carrying out and proofreading some experiments; M.M. experimental
+design and data analysis; K.Z. analysis in the research process; Y.L. (Yongjun Li) Analysis of research process;
+Z.C. development and reinspection of some experiments; Y.L. (Yanhui Liu) proofreading and format modiﬁcation
+of the article. All authors have read and agreed to the published version of the manuscript.
+Funding: This research was funded by [Achievements Transformation in Jiangsu Province] grant number
+[BA2017044].
+Conﬂicts of Interest: There is no conﬂict of interest of the submitted paper.
+References
+1. Aghion, E.; Bronﬁn, B. Magnesium alloys development towards the 21st century. In Materials Science Forum ;
+Trans Tech Publications Ltd.: Freienbach, Switzerland, 2000; Volume 350, pp. 19–30.
+2. Makhlouf, A.S.H.; Gajarla, Y. Advances in smart coatings for magnesium alloys and their applications
+in industry. In Advances in Smart Coatings and Thin Films for Future Industrial and Biomedical Engineering
+Applications ; Elsevier: Amsterdam, The Netherlands, 2020; pp. 245–261.
+3. Song, J.F.; She, J.; Chen, D.L.; Pan, F. Latest research advances on magnesium and magnesium alloys
+worldwide. J. Magnes. Alloy. 2020 ,8, 1–41. [CrossRef]
+4. Mathaudhu, S.N.; Nyberg, E.A. Magnesium Alloys in U.S. Military Applications: Past, Current and Future
+Solutions. In Essential Readings in Magnesium Technology ; Springer: Cham, Switzerland, 2016; pp. 71–76.
+
+Coatings 2020 ,10, 1085 11 of 11
+5. Aghion, E.; Bronﬁn, B.; Eliezer, D. The ROLE of the magnesium industry in protecting the environment.
+J. Mater. Process. Technol. 2001 ,117, 381–385. [CrossRef]
+6. García-Rodr íguez, S.; L ópez, A.J.; Bonache, V .; Torres, B.; Rams, J. Fabrication, wear, and corrosion resistance
+of HVOF sprayed WC–12Co on ZE41 magnesium alloy. Coatings 2020 ,10, 502. [CrossRef]
+7. Jonda, E.; Atka, L.; Pakiea, W. Microstructure and selected properties of Cr 3C2–NiCr coatings obtained by
+HVOF on magnesium alloy substrates. Materials 2020 ,13, 2775. [CrossRef] [PubMed]
+8. Yao, H.L.; Hu, X.Z.; Wang, H.T.; Chen, Q.Y.; Bai, X.B.; Zhang, M.X.; Ji, G.C. Microstructure and corrosion
+behavior of thermal-sprayed hydroxyapatite /magnesium composite coating on the surface of AZ91D
+magnesium alloy. J. Therm. Spray Technol. 2019 ,28, 495–503. [CrossRef]
+9. Feng, Y.R.; Zhang, Z.M.; Xu, C.J.; GUO, X. Study of Al 65Cu23Fe12coatings on AZ31 magnesium alloy by
+plasma spraying. Foundry Technol. 2006 ,27, 160–162.
+10. Ye, H.; Zhang, J.; Sun, Z.F.; Yang, H.; Zhan, J. Research on plasma spraying nano Al 2O3+3% TiO 2ceramics
+onto surface of magnesium alloy. J. Wuhan Univ. Technol. 2004 ,4, 9–11.
+11. Wang, D.; Tian, Z.; Shen, L.; Liu, Z.; Hunag, Y. Preparation and characterization of nanostructured
+Al2O3–13wt.%TiO 2ceramic coatings by plasma spraying. Rare Met. 2009 ,28, 465–470. [CrossRef]
+12. Mohammadreza, D.; Yajid, M.A.M.; Yusof, N.M.; Bakhsheshi-Rad, H.R. Fabrication and properties of triplex
+NiCrAlY /nano Al 2O3–13%TiO 2/nano TiO 2coatings on a magnesium alloy by atmospheric plasma spraying
+method. J. Alloys Compd. 2015 ,645, 450–466.
+13. Bakhsheshirad, H.R.; Hamzah, E.; Ismail, A.F.; Daroonparvar, M.; Yajid, M.A.M.; Medraj, M. Preparation and
+characterization of NiCrAlY /nano-YSZ /PCL composite coatings obtained by combination of atmospheric
+plasma spraying and dip coating on Mg–Ca alloy. J. Alloys Compd. 2016 ,658, 440–452. [CrossRef]
+14. Metallic and Related Coatings-Vickers and Knoop Microhardness Tests ; Chinese National Standard (GB 9790-1988);
+Standardization Administration of China: Beijing, China, 1988; pp. 1–16.
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional
+aliations.
+©2020 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+article distributed under the terms and conditions of the Creative Commons Attribution
+(CC BY) license (http: //creativecommons.org /licenses /by/4.0/).

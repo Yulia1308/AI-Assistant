@@ -1,0 +1,371 @@
+See	discussions,	stats,	and	author	profiles	for	thi s	publication	at:	 https://www.researchgate.net/publication/246548646
+Correlation	of	thermal	conductivity	of
+suspension	plasma	sprayed	yttria	stabilized
+zirconia	coatings	with	some	microstructural
+effects
+ARTICLE		in		MATERIALS	LETTERS	·	JULY	2013
+Impact	Factor:	2.49	·	DOI:	10.1016/j.matlet.2013.06 .051
+CITATIONS
+5READS
+96
+8	AUTHORS ,	INCLUDING:
+Quentin	Blochet
+MINES	ParisTech
+3	PUBLICATIONS 			9	CITATIONS			
+SEE	PROFILE
+Bernard	Pateyron
+University	of	Limoges
+220	PUBLICATIONS 			878	CITATIONS			
+SEE	PROFILE
+M.	D.	Salvador
+Universitat	Politècnica	de	València
+142	PUBLICATIONS 			642	CITATIONS			
+SEE	PROFILE
+A.	Borrell
+Universitat	Politècnica	de	València
+57	PUBLICATIONS 			203	CITATIONS			
+SEE	PROFILE
+All	in-text	references	 underlined	in	blue 	are	linked	to	publications	on	ResearchGate,
+letting	you	access	and	read	them	immediately.Available	from:	Lech	Pawlowski
+Retrieved	on:	04	February	2016
+
+This article appeared in a journal published by Elsevier. The attached
+copy is furnished to the author for internal non-commercial research
+and education use, including for instruction at the authors institution
+and sharing with colleagues.
+Other uses, including reproduction and distribution, or selling or
+licensing copies, or posting to personal, institutional or third party
+websites are prohibited.
+In most cases authors are permitted to post their version of the
+article (e.g. in Word or Tex form) to their personal website or
+institutional repository. Authors requiring further information
+regarding Elsevier’s archiving and manuscript policies are
+encouraged to visit:
+http://www.elsevier.com/authorsrights
+
+
+Author's personal copy
+Correlation of thermal conductivity of suspension plasma sprayed
+yttria stabilized zirconia coatings with some microstructural effects
+Pablo Carpioa,n, Quentin Blochetb, Bernard Pateyronb, Lech Paw łowskib,
+María Dolores Salvadorc, Amparo Borrellc, Enrique Sáncheza
+aInstituto de Tecnología Cerámica (ITC), Universitat Jaume I, Castellón, Spain
+bScience des Procédés Céramiques et de Traitements de Surface (SPCTS, UMR CNRS 7315), Université de Limoges, Limoges, France
+cInstituto de Tecnología de Materiales (ITM), Universidad Politécnica de Valencia, Valencia, Spain
+article info
+Article history:
+Received 24 January 2013
+Accepted 16 June 2013
+Available online 21 June 2013
+Keywords:
+Thermal barrier coatings
+Suspension plasma spraying
+Thermal conductivity
+Coating microstructureabstract
+Yttria-stabilized zirconia (3YSZ) coatings were successfully obtained by suspension plasma spraying. The
+coatings present generally two-zones-microstructure comprising nanostructured zones contributed by
+unmolten, partially sintered nanoparticles surrounded by lamellar splats formed from molten and
+agglomerated in- ﬂightﬁne solids. In addition, different types of cracks inside the coating microstructure
+were classi ﬁed and quanti ﬁed by image analysis such as e.g. inner microcracks and segmentation cracks
+associated with quenching process as well as horizontal interlamellar cracks. Thermophysical properties
+of sprayed coatings were tested with a thermal diffusivity set up basing onto light ﬂash principle.
+Subsequently, the thermal conductivity was determined with the use of literature data of density and
+speciﬁc heat. The calculations showed very low thermal conductivities values. The values did not
+correlate with coatings porosity data. Consequently, the analysis of variance (ANOVA) test allowed
+evaluating the possible impact of the various types of cracks on thermal conductivity. By this analysis, a
+good correlation between vertical cracks, which include microcracks and segmentation cracks, and
+thermal conductivity was found. The ﬁndings also con ﬁrmed the increase of thermal conductivity
+associated with this type of cracks.
+&2013 Elsevier B.V. All rights reserved.
+1. Introduction
+Thermal barrier coatings (TBCs) are employed to protect the
+metallic components against corrosion and oxidation at high
+temperature. Atmospheric plasma spraying (APS) is one of the
+most popular technologies to obtain TBCs because of its ﬂexibility
+and low cost [1]. The material of TBCs is currently yttria-stabilized
+zirconia (YSZ) due to its low thermal conductivity, relativity low
+coefﬁcient of thermal expansion, phase stability and high corro-
+sion resistance [2]. The increase in the operational temperature of
+gas turbines resulted in the demand to ﬁnd coatings enabling
+better thermal isolation [3]. Consequently, an intense research
+activity has started to reduce the thermal conductivity of TBCs
+[4–6]. In general, high porosity associated with cracks in the
+coating results in low thermal conductivity, but the shape of pores
+and cracks and their size distribution may also in ﬂuence consider-
+ably this parameter.More recent research has focused on the use of nanostructured
+feedstocks [7]and they has demonstrated that the nanostructured
+coatings have lower thermal conductivity than that of their
+conventional counterparts, basically due to the presence of
+unmolten and porous nano-zones.
+One way of obtaining nanostructured coatings consists of using a
+carrier liquid to inject a suspension of nanoparticles inside the
+plasma instead of dry powder. This process, known as suspension
+plasma spraying (SPS), has undergone extensive development in
+the last years due to the fact that the feedstock preparation process
+is much easier than that of agglomeration of nanostructured solids
+by spray-drying. SPS coatings with improved properties, in compar-
+ison with those of coatings obtained from conventional (micro-
+structured) APS feedstocks, have been reported [8]. The previous
+research has also shown that TBCs obtained by SPS exhibit very
+low thermal conductivity and higher thermal shock resistance
+without substantially varying the hardness or elastic modulus [9].
+However there are only very few studies which investigate qualita-
+tively the relationship between microstructure and thermal con-
+ductivity [10].
+From the above it can be deduced that nanostructured YSZ
+coatings obtained with the use of SPS process have the potential to
+become part of the next generation of TBCs. Nevertheless, there isContents lists available at SciVerse ScienceDirect
+journal homepage: www.elsevier.com/locate/matletMaterials Letters
+0167-577X/$ - see front matter &2013 Elsevier B.V. All rights reserved.
+http://dx.doi.org/10.1016/j.matlet.2013.06.051
+nCorrespondence to: Instituto de Tecnología Cerámica (ITC), Universitat Jaume I,
+Campus Universitario Riu Sec. Av. Sos Baynat s/n, 12006, Castellón, Spain.
+Tel.:+34 964 342424; fax: +34 964 342425.
+E-mail address: pablo.carpio@itc.uji.es (P. Carpio) .Materials Letters 107 (2013) 370 –373
+
+Author's personal copy
+a need to quantitatively assess the relationship between micro-
+structure and thermal conductivity by modeling important micro-
+structural features. Thus the present research addresses a ﬁrst
+attempt to present a simple, quanti ﬁed correlation between the
+cracks present in YSZ SPS coatings and thermal conductivity. The
+coatings described in this work were obtained and characterized
+in our previous study [11].
+2. Experimental
+A commercial aqueous suspension of 3 mol% yttria-stabilized
+zirconia (YSZ) nanoparticles (MELox Nanosize 3Y, Mel Chemicals,
+United Kingdom) was deposited on AISI 304 stainless steel sub-
+strates by suspension plasma spraying (SPS). The coatings were
+obtained in a set of experiments following a factorial model which
+aimed to addressing the effect of the operational spray parameters
+on microstructure and mechanical properties of the sprayed coat-
+ings. The studied parameters are displayed in Table 1 and
+procedure details can be viewed at [11].
+The coating cross-sections were characterized by ﬁeld emission
+scanning electron microscopy (FEG-SEM, S-4800, Hitachi, SCSIE of
+the University of Valencia). In addition, the different types of
+cracks present in the coatings were identi ﬁed and quanti ﬁed by
+image analyzer (Visilog 5.3, Noesis S.A.). In order to obtain a
+representative, complete scan of the entire cross-sectional area, 10
+FEG-SEM backscattered electron micrographs were analyzed
+(1000 /C2magniﬁcation) for each sample. Phase identi ﬁcation by
+X-ray diffraction as well as mechanical properties (hardness and
+elastic modulus) by nanoindentation are described elsewhere [11].
+Thermal conductivity was calculated from the following equa-
+tion:
+λðTÞ¼αðTÞ/C1cpðTÞ/C1ρ ð1Þ
+where λis thermal conductivity in W/(m K), αis thermal diffusiv-
+ity in m2/s,cpis speciﬁc heat in J/(kg K) and ρis apparent density
+of the coating at room temperature in kg/m3. The speci ﬁc heat was
+calculated by differential calorimetric technique following the
+equation:
+cpðTÞ¼1
+mgΔH
+ΔTð2Þ
+whereΔH is the enthalpy in J,ΔT is the temperature variation in K
+and mgis the amount of free-standing coating in kg.
+The coating porosity, which was also determined from the
+image analysis procedure set out above, was taken into account in
+order to determine the coating density. The coating density was
+calculated from the following expression:
+ρ¼ρ0/C1ð1−PÞ: ð3Þ
+where ρ0is the non-porous material density of YSZ which was
+estimated on 5890 kg/m3[12] and Pis the porosity.
+The thermal diffusivity measurements were performed by lamp
+ﬂash method using LFA 447 NanoFlash©Flash Lamp System
+(Netzsch, Germany). The setup enables measurements in thetemperature range from room temperature to 573 K in air. Three
+measurements for each of the ﬁve samples were performed.
+The possible impact of the various types of cracks on thermal
+conductivity was studied. The correlations were rati ﬁed by the
+analysis of variance (ANOVA) method. Test F was performed in
+which critical F value means the probability to exist a signi ﬁcant
+inﬂuence between the thermal conductivity and the considered
+parameters. When critical F value is lower than 0.05 the correla-
+tion is valid. In contrast, when critical F exceeds 0.05, the
+correlation is not valid and the number of parameters must be
+changed in order to reduce critical F.
+3. Results and discussion
+Cross-sectional FEG-SEM images of one of the as-sprayed
+coatings is shown in Fig. 1 . Theﬁgure reveals the two-zone
+microstructure which consists of nanostructured zones formed
+by unmolten nanoparticles (marked U in Fig. 1 ) surrounded by
+lamellar (splats), molten powder matrix (marked M in this ﬁgure).
+Similar microstructures were observed in the rest of the coatings
+which correspond to those reported in the literature for SPS-YSZ
+coatings [7].
+The arrows in Fig. 2 show that different types of cracks can be
+distinguished in the coatings as reported elsewhere [4,13]. On the
+one hand, several microcracks are produced in the direction
+normal to the substrate. These intra-splas cracks appearing
+through coating 's thickness could have been generated during
+splat quenching ( inner cracks ). Some of them grow from the bond
+coat-top coat interface to surface top coat ( segmentation cracks )
+and may affect the mechanical and thermal properties [14]. On the
+other hand, the third type of cracks evolves parallel to the
+substrate at the molten grains boundaries (inter-splats) indicating
+somehow poor lamellae cohesion ( horizontal cracks ). This crack
+morphology is depicted in Fig. 2 together with the original
+micrograph where the actual cracks come from. The percentage
+Table 1
+Spray parameters, cracks percentage and thermal conductivity of the coatings (samples reference from [11]).
+Sample Spray parameters Type of cracks (%) Thermal conductivity (W/(m K))
+Linear speed (mm/s) Injection pressure (bar) Segmentation Inner Horizontal T¼323 K T¼573 K
+1 250 1.5 2.16 3.18 3.63 1.3 ±0.1 1.3 ±0.1
+2 3.5 – 2.33 2.33 0.7 ±0.1 0.6 ±0.1
+3 300 2 – 1.38 3.70 0.5 ±0.1 0.4 ±0.1
+4 350 1.5 – 1.72 1.98 0.6 ±0.1 0.5 ±0.1
+5 3.5 2.74 2.34 4.36 0.9 ±0.1 0.9 ±0.1
+Fig. 1. FEG-SEM cross section micrographs (sample 2 from reference [11]).P. Carpio et al. / Materials Letters 107 (2013) 370 –373 371
+
+Author's personal copy
+of each type of crack assessed by image analysis is shown in
+Table 1 .
+Thermal diffusivity at different temperatures as well as speci ﬁc
+heat and porosity were measured in order to calculate the thermal
+conductivity, which is also showed in Table 1 .
+As previously mentioned, the TBCs coatings obtained by SPS
+process exhibit very low thermal conductivities (typically 0.6 –
+0.8 W/m /C1K) being lower than those of the coatings obtained by
+conventional atmospheric plasma spray (APS) process (usually
+between 0.8 and 1.1 W/m /C1K at room temperature [3]). According
+toTable 1 , the samples 2, 3 and 4 had the smallest thermal
+conductivity. The sample 3 displayed an extremely low thermal
+conductivity of λ¼0.4 W/m /C1K at 573 K. The explication of such
+low thermal conductivity in YSZ SPS coatings can be the peculiar
+pore network architecture mainly made up of nanometric-sized
+pores [15]. In addition, this pore network is dif ﬁcult to quantify
+using conventional techniques due to their low resolution. In the
+present research porosity values (determined from FEG-SEM
+images) ranged from 6% 71t o8 %71 which correspond to typical
+SPS coatings. Despite the dif ﬁculty in quantifying this porosity, the
+signiﬁcant differences in thermal conductivity among the coatings
+conﬁrm the strong dependence of this characteristic with the
+coatings microstructural features.
+Different correlations for the all ﬁve samples data according to
+the types of cracks set out in Fig. 2 were attempted. Correlation
+coefﬁcient ( R2) and critical F, which are detailed in Table 2 , change
+according to the kind of crack that are considered.
+First, in case 1, each type of crack ( inner ,segmentation and
+horizontal ) was analyzed separately. Although correlation coef ﬁcient
+is higher than 0.9, critical F value exceeds 0.05 therefore the
+correlation is invalid. This is because only one degree of freedom is
+taken into account. For this reason, the number of parameters was
+reduced in order to increase the degrees of freedom.For this purpose, in case 2, inner and segmentation cracks were
+linked in the same type of crack now called vertical cracks. In fact
+as reported elsewhere segmentation cracks develop from inner
+cracks when a low energy release rate is promoted during splat
+quenching [16]. Thus SPS coatings form easily segmentation cracks
+due to the low energy release rate associated with their thinner
+splats [14]. Critical F was still higher than 0.05 but lower than that
+of theﬁrst case. Moreover, relative error as worked out from
+correlation coef ﬁcients was very high, in particular the contribu-
+tion to this error by horizontal cracks.
+Finally, in case 3, only vertical cracks (sum of inner and
+segmentation cracks) were considered. In spite of a R2value little
+lower than that of the other cases, critical Fvalue was lower than
+0.05 with an acceptable error which indicates that a correlation
+between vertical cracks and thermal conductivity does exist. A
+positive correlation number means that a higher vertical cracks
+density gives rise to an increase of thermal conductivity. Although
+it is widely accepted that defected microstructure made up of
+pores and cracks contribute substantially to the reduced thermal
+conductivity of YSZ TBC coatings, vertical and in particular
+Fig. 2. Different types of cracks identi ﬁed by image analysis from the original micrograph of sample 5 (reference [11]).
+Table 2
+Correlation coef ﬁcients and results of the ANOVA test.
+Case Degree of
+freedomCritical F Variables
+(type of cracks)Coefﬁcients Error (%) R2
+1 1 0.37 Segmentation 0.048 401 0.91
+Inner 0.392 65
+Horizontal 0.046 429
+2 2 0.14 Vertical 0.193 33 0.86
+Horizontal −0.070 173
+3 3 0.03 Vertical 0.170 26 0.83P. Carpio et al. / Materials Letters 107 (2013) 370 –373 372
+
+Author's personal copy
+segmentation cracks are extensively reported to produce the
+opposite effect. In fact, the thermal conductivity of coatings with
+high segmentation cracks density can rise up to 50% [16]. This is
+because the contribution of the ﬂow of high temperature gas into
+the pores to heat transfer makes more signi ﬁcant [13]. Recent FEM
+modeling of TBCs has also con ﬁrmed the dominant role of the
+longest transverse crack to the thermal conductivity of the coating
+when compared with any individual defect [17].
+Theﬁndings obtained allow con ﬁrming some of the previous
+research carried out with YSZ TBC coatings obtained by APS
+processes which have been extensively treated in the literature
+due to their industrial applications. However further research is
+still necessary so as to better understand the correlation between
+microstructure and thermal properties in SPS coatings since as
+widely recognized nanostructured YSZ coatings show clear poten-
+tial to become part of the next generation of TBCs.
+4. Conclusions
+3YSZ coatings were obtained by SPS from an aqueous commer-
+cial suspension. Thermal diffusivity was measured using commer-
+cial NanoFlash system in the temperature range from room
+temperature to 573 K. Thermal conductivity was then calculated
+from thermal diffusivity measurements. The different types of
+cracks were identi ﬁed by SEM inside the coating microstructure
+namely inner microcracks and segmentation cracks associated with
+splat quenching process and horizontal interlamellae cracks.
+Very low thermal conductivities values were obtained which
+did not correlate with coatings porosity data. ANOVA test was
+performed to try to relate these types of cracks identi ﬁed in the
+coatings with thermal conductivity values. A good correlation
+between vertical cracks which include inner microcracks and
+segmentation cracks and thermal conductivity was found. The
+ﬁndings also con ﬁrmed the increase of thermal conductivity
+associated with this type of cracks as reported in the literature.
+Acknowledgments
+This work has been supported by the Spanish Ministry of
+Science and Innovation (project MAT2009-14144-C03) and theResearch Promotion Plan of the Universitat Jaume I, action 2.1 (ref.
+E-2011-05) and action 3.1 (ref. PREDOC/2009/10).
+References
+[1]Padture NP, Gell M, Jordan EH. Thermal barrier coatings for gas-turbine engine
+applications. Science 2002;296:280 –4.
+[2]Tian YS, Chen CZ, Wang DY, JI Q. Recent developments in zirconia thermal
+barrier coatings. Surf Rev Lett 2005;12:369 –78.
+[3]Curry N, Markocsan N, Li XH, Tricoire A, Dorfman M. Next generation thermal
+barrier coatings for the gas turbine industry. J Therm Spray Technol 2011;11:
+108–15.
+[4]Wang Y, Wu W, Zheng X, Zeng Y, Ding M, Zhang C. Relationship between the
+microstructure and thermal conductivity of plasma-sprayed ZrO 2coatings. J
+Therm Spray Technol 2011;20:1177 –82.
+[5]Tan Y, Sriniwasan V, Nakamura T, Sampath S, Bertrand P, Bertrand G.
+Optimizing compliance and thermal conductivity of plasma sprayed thermal
+barrier coatings via controlled powders and processing strategies. J Therm
+Spray Technol 2012;21:950 –62.
+[6]Pawłowski L, Fauchais P. Thermal transport properties of thermally sprayed
+coatings. Int Mater Rev 1992;37:271 –89.
+[7]Fauchais P, Montavon G, Lima RS, Marple BR. Engineering a new class of
+thermal spray nano-based microstructures from agglomerated nanostructured
+particles, suspensions and solutions: an invited review. J Phys D Appl Phys
+2011;44:093001 .
+[8]Pawłowski L. Suspension and solution thermal spray coatings. Surf Coat
+Technol 2009;203:2807 –29.
+[9]Kassner H, Siegert R, Hathiramani D, Vassen R, Stoever D. Application of
+suspension plasma spraying (SPS) for manufacture of ceramic coatings. J
+Therm Spray Technol 2008;17:115 –23.
+[10] VanEvery K, Krane JM, Trice RW, Wang H, Porter W, Besser M, et al. Column
+formation in suspension plasma-sprayed coatings and resultant thermal
+properties. J Therm Spray Technol 2011;20:817 –28.
+[11] Carpio P, Rayón E, Paw łowski L, Cattini A, Benavente R, Bannier E, et al.
+Microstructure and indentation mechanical properties of YSZ nanostructured
+coatings obtained by suspension plasma spraying. Surf Coat Technol 2013;220:
+237–43.
+[12] Lide DR. CRC handbook of chemistry and physics. Boca Raton: CRC; 2008 .
+[13] Golosnoy IO, Cipitria A, Clyne TW. Heat transfer through plasma-sprayed
+thermal barrier coatings in gas turbines: a review of recent work. J Therm
+Spray Technol 2009;18:809 –21.
+[14] Vassen R, Kassner H, Mauer G, Stoever D. Suspension plasma spraying: process
+characteristics and applications. J Therm Spray Technol 2010;19:219 –25.
+[15] Bacciochini A, Ben-Ettouil F, Brousse E, Ilavsky J, Montavon G, Denoirjean A,
+et al. Quanti ﬁcation of void networks of as-sprayed and annealed nanos-
+tructured yttria-stabilized zirconia (YSZ) deposits manufactured by suspen-
+sion plasma spraying. Surf Coat Technol 2010;205:683 –9.
+[16] Hongbo G, Kuroda S, Murakami H. Microstructured and properties of plasma-
+sprayed segmented thermal barrier coatings. J Am Ceram Soc 2006;89:1432 –9.
+[17] Wei S, Fu-chi W, Qun-bo F, Zhuang M. Effects of defects on the effective
+thermal conductivity of thermal barrier coatings. Appl Math Modelling
+2012;36:1995 –2002 .P. Carpio et al. / Materials Letters 107 (2013) 370 –373 373

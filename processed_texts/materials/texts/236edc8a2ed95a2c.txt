@@ -1,0 +1,1229 @@
+PEER REVIEWED
+Controlling Microstructure of Yttria-Stabilized Zirconia
+Prepared from Suspensions and Solutions by Plasma Spraying
+with High Feed Rates
+Radek Musalek1•Jan Medricky1•Tomas Tesar1•Jiri Kotlan1•Zdenek Pala1•
+Frantisek Lukac1•Ksenia Illkova1•Michal Hlina1•Tomas Chraska1•
+Pawel Sokolowski2•Nicholas Curry3
+Submitted: 23 May 2017 / in revised form: 30 July 2017
+/C211ASM International 2017
+Abstract Introduction of suspension and solution plasma
+spraying led to a breakthrough in the deposition of yttria-
+stabilized zirconia (YSZ) coatings and enabled preparation
+of new types of layers. However, their deposition with high
+feed rates needed, for example, for the deposition of
+thermal barrier coatings (TBCs) on large-scale compo-
+nents, is still challenging. In this study, possibility of high-
+throughput plasma spraying of YSZ coatings is demon-
+strated for the latest generation of high-enthalpy hybrid
+water-stabilized plasma (WSP-H) torch technology. The
+results show that microstructure of the coatings prepared
+by WSP-H may be tailored for speciﬁc applications by the
+choice of deposition conditions, in particular formulation
+of the liquid feedstock. Porous and columnar coatings with
+low thermal conductivity (0.5-0.6 W/mK) were prepared
+from commercial ethanol-based suspension. Dense verti-
+cally cracked coatings with higher thermal conductivity
+but also higher internal cohesion were deposited from
+suspension containing ethanol/water mixture and coarser
+YSZ particles. Spraying of solution formulated from
+diluted zirconium acetate and yttrium nitrate hexahydrate
+led also to the successful deposition of YSZ coatingcombining regions of porous and denser microstructure
+and providing both low thermal conductivity and improved
+cohesion of the coating. Enthalpy content, liquid-plasma
+interaction and coating buildup mechanisms are also
+discussed.
+Keywords hybrid plasma torch /C1microstructure /C1solution
+precursor spraying /C1suspension spraying /C1thermal barrier
+coatings (TBCs) /C1water-stabilized plasma /C1yttria-
+stabilized zirconia (YSZ)
+Introduction
+Use of Liquid Feedstocks
+Concept of plasma spraying of liquid feedstocks, i.e., sus-
+pensions (slurries) or solutions, has proven to be a viable
+alternative to the conventional plasma spraying, and it opens
+possibility for the preparation of new class of diverse coat-
+ings with enhanced properties (Ref 1-16).
+In principle, coarse dry powders, well established for the
+conventional thermal spraying (with typical mean particle
+size in tens of micrometers), are in the case of the liquid
+feedstock spraying replaced (i) by ﬁne powders (size in
+tens of nanometers to several micrometers) introduced into
+liquid carrier, or (ii) by solution (precursor(s) dissolved in
+appropriate solvent). Standard powder feeder is in both
+cases replaced by the liquid injection unit which delivers
+the liquid in the form of laminar stream or pre-atomized
+droplets into the plasma jet, where further fragmentation
+and acceleration of the liquid take place. Heat of the
+plasma is used for thermal treatment of the droplets, in
+particular evaporation of the solvent and melting of the
+solid phase, which must be in the case of the solution
+&Radek Musalek
+musalek@ipp.cas.cz
+1Department of Materials Engineering, Institute of Plasma
+Physics CAS, v.v.i, Za Slovankou 3, 182 00 Praha 8, Czech
+Republic
+2Faculty of Mechanical Engineering, Wroclaw University of
+Science and Technology, Ul. Lukasiewicza 5,
+50371 Wroclaw, Poland
+3Treibacher Industrie AG, Auer-von-Welsbach-Straße 1,
+9330 Althofen, Austria
+123J Therm Spray Tech
+DOI 10.1007/s11666-017-0622-x
+
+spraying ﬁrst formed from the precursor(s). Material is then
+deposited onto the component surface in the form of splats,
+unprocessed original feedstock or condensates formed from
+the evaporated material.
+Droplets of the fragmented liquid typically contain
+numerous solid particles which readily agglomerate during
+the melting phase. Size of the deposited splats is therefore
+signiﬁcantly larger than the size of the original feedstock
+particles but still up to two orders of magnitude smaller
+than in the case of the conventional spraying. Finer
+microstructure is responsible for quantitative or even
+qualitative changes in the properties of the coatings
+deposited from liquid feedstocks when compared to the
+conventional coatings sprayed from dry powders. This may
+be utilized in the new strategies to develop, e.g., dense
+wear-resistant coatings, strain-tolerant TBCs with low
+thermal conductivity, layers adhering to the smooth sub-
+strates, photocatalytic and medical coatings with improved
+phase composition, functionally graded coatings, etc. (Ref
+1-5,7).
+Due to the low mass and hence low momentum of the
+molten droplets, their velocity and trajectory may be easily
+altered as they tend to follow the ﬂow of the plasma and
+gas stream deﬂected near the component surface. Smallest
+particles may be deﬂected by the gas/plasma ﬂowing along
+the surface of the coated component up to the degree when
+their deposition on the side of the surface asperities
+becomes dominant, forming typical porous and columnar
+cauliﬂower-like microstructure (Ref 10,17). Rather short
+standoff distance is therefore preferred in order to retain
+high velocity of the impacting particles which is necessary
+for the high deposition efﬁciency, but at the same time, this
+may be challenging for the design of the component
+cooling during the deposition, especially for high-power
+plasma torches, and for the components with complex
+geometry.
+Above-mentioned selected phenomena only illustrate
+complexity and challenges of the plasma spraying with
+liquid feedstock. Liquid-plasma interaction as well as
+coating buildup mechanisms and deposition efﬁciency
+are strongly inﬂuenced also by the properties of the
+injected liquid (including its viscosity, density, surface
+tension), liquid chemical composition, properties of the
+generated plasma, technological parameters (e.g., pre-
+heating, relative trajectory and speed of the coated sur-
+face and plasma torch) and many others. Many aspects
+are still not fully understood, but it is obvious that the
+introduction of liquid feedstock into the plasma spraying
+and optimization of the deposition conditions may pro-
+vide plasma sprayed coatings not only with unique
+microstructures but more notably with improved prop-
+erties making them potentially applicable for previously
+unthinkable applications.YSZ as a Model Material
+YSZ is still a primary material of choice for many thermal
+spray applications (Ref 17-19), in particular in thermal
+barrier coatings (TBCs) for various hot sections of jet
+engines and land-based gas turbines for electricity gener-
+ation. The reason why YSZ has been so widely used in
+TBCs is a combination of high melting point, low thermal
+conductivity, good thermal stability, resistance to sintering
+and decades of industrial experience (Ref 20). Due to the
+similar vapor pressure of zirconia and yttria, YSZ retains
+its chemical composition when heated above the melting
+temperature, which is also important to prevent selective
+evaporation during the plasma spraying (Ref 21-23).
+Another example of emerging YSZ application is fabrica-
+tion of electrolyte in the solid oxide fuel cells (SOFCs)
+(Ref 24-26).
+One of the biggest advantages of thermal spraying of
+YSZ is that microstructure and properties of the deposited
+coatings may be to a wide extend individually optimized
+for various applications by deliberate choice of feedstock
+type, deposition method and spraying parameters. For
+example, thermal conductivity of YSZ is strongly depen-
+dent not only on the overall porosity but also on the size,
+morphology and spatial distribution of the voids (pores and
+cracks). Family of achievable YSZ coatings prepared by
+plasma spraying now includes not only conventional
+coatings with lamellar microstructure but also dense ver-
+tically cracked (DVC) coatings, columnar porous coatings
+typically sprayed from suspensions, coatings with interpass
+porosity bands sprayed from solutions or even dense
+coatings (Ref 11,24,25,27-29).
+Suspension Spraying with WSP-H Torch
+For high-throughput spraying of suspensions and solutions,
+high-power torches are preferred as high-enthalpy content
+is a necessary prerequisite for the proper thermal treatment
+of the injected liquids.
+In our previous study (Ref 30), we have demonstrated
+that plasma torches with a so-called water stabilization
+(WSP) principle may be used for efﬁcient deposition of
+YSZ coating from suspensions with feed rate of at least 100
+mL/min. WSP technology was recently upgraded through
+introduction of so-called hybrid concept (WSP-H), which
+was also already successfully used for the deposition of
+various ceramics (including YSZ, yttria-ceria-stabilized
+zirconia, alumina, yttrium aluminum garnet (YAG) and
+CaTiO 3) with diverse microstructures (Ref 31-37).
+In WSP-H torch, plasma is generated ﬁrst in the gas-
+stabilized plasma (GSP) section with non-consumable
+cathode and then enters the water-stabilized plasma section
+where water surrounding plasma is evaporated and ionizedJ Therm Spray Tech
+123
+
+and plasma enthalpy is thus substantially increased. Ther-
+mal characteristics of the WSP-H plasma are therefore
+comparable to those of WSP plasma, i.e., high enthalpy
+enabling high throughput is retained (Ref 38,39). More-
+over, introduction of argon as a primary plasma forming
+gas increases plasma density, which is beneﬁcial for the
+liquid stream fragmentation, droplet acceleration and
+coating deposition efﬁciency. In terms of overall economy
+of the WSP-H deposition process, the argon ﬂow (typically
+about 15 slpm) is relatively low when compared to the
+conventional high-enthalpy GSP torches commonly con-
+suming hundreds of slpm of costly plasma forming gasses.
+Another beneﬁt of using WSP-H torch is the high length
+of the generated plasma jet (typically about 10 cm), which
+provides efﬁcient droplet acceleration along most of the
+droplet trajectory from the point of injection toward the
+component surface even when a rather long standoff dis-
+tance is used [current standard for WSP-H spraying with
+liquid feedstock is 100 mm (Ref 32)].
+More details on hybrid WSP-H technology and gener-
+ated high-enthalpy plasma may be found in (Ref 38-43).
+Due to the substantial difference in the arc stabilization
+principle, plasma generated by WSP and WSP-H plasma
+torches is different from that provided by the conventional
+plasma torches with gas stabilization, in particular in its
+chemical composition, temperature, mass ﬂow rate, den-
+sity, velocity and available enthalpy. As mentioned above,
+all these characteristics are expected to signiﬁcantly
+inﬂuence the deposition process.
+Aim of the Paper
+The primary aim of this study was to expand our previous
+experiments with spraying of YSZ from liquid feedstock
+with WSP-H torch (Ref 32-35) and attempt to prepare and
+characterize YSZ coatings with tailored microstructures
+and thickness of about 150-250 micrometers. Ideally, two
+distinctive microstructures were desired, i.e., highly porous
+columnar coating (with low thermal conductivity preferred,
+e.g., for TBCs) and dense coating (attractive for applica-
+tions where low porosity and enhanced coating cohesion
+are desirable, e.g., for SOFCs). During the recent experi-
+ments with spraying of solutions, coating combining both
+of these features was prepared and it was therefore also
+included in this study for comparison.
+The secondary aim was to identify the governing factors
+inﬂuencing the coating microstructure and, in general,
+expand fundamental understanding of the liquid feedstock
+plasma spraying with WSP-H process. Also, sensitivity to
+the change in the injection point position (feeding distance)
+and suspension concentration were evaluated. Variations in
+these two process variables may be potentially detrimental
+for the repeatability of the deposition as the former isresponsible for difference in the droplet dwell time in the
+plasma jet (controlling thermal treatment of the injected
+liquid) and the latter may occur typically due to the sus-
+pension sedimentation in the feeding system.
+Materials and Methods
+Liquid Feedstock Formulation
+Two different suspensions and one solution were used for
+the spraying experiments (see Table 1). Suspension labeled
+as ‘‘A’’ was a commercial ready-to-spray suspension of
+8 wt.% yttria-stabilized zirconia (YSZ) in ethanol (EtOH)
+produced by Treibacher Industrie AG (Austria) with solid
+load of 25 wt.% and mean particle size D50=0.58lm.
+Suspension ‘‘B’’ was an experimental suspension prepared
+in-house from conventional 8 wt.% YSZ powder Metco
+204NS (Oerlikon Metco, Switzerland) which was ball-
+milled in order to decrease its mean particle size to ﬁnal
+D50=0.99lm. Then, suspension was prepared by mixing
+of appropriate amount of powder with 50:50 wt.% ethanol/
+water mixture to achieve 10 and 20 wt.% solid load con-
+centration. In order to reduce the suspension agglomera-
+tion, a stabilizer Beycostat C213 (CECA, France) was
+added. More details on experiments with spraying of this
+suspension are provided in (Ref 33,34). Difference in the
+size distribution of both original feedstock powders is also
+obvious from the comparison in Fig. 1.
+Alternatively, solution labeled as ‘‘C’’ was prepared for
+spraying by dissolution of 5.5 g of yttrium (III) nitrate
+hexahydrate 99.9% (Alfa Aesar, USA) in 100 g of zirco-
+nium acetate solution in dilute acetic acid (Sigma Aldrich,
+Germany). This formulation was used in order to provide
+Y/Zr ratio appropriate to form 7 wt.% YSZ. When ideally
+processed, about 21 g of solid YSZ can be formed from
+100 g of such solution.
+Viscosity of the liquid feedstocks was measured by
+viscometer DV2TLV (Brookﬁeld, USA) using coaxial
+cylinder-cylinder geometry with UL adapter for low-vis-
+cosity liquids and the highest available rotational speed of
+the spindle (100 RPM).
+Coatings Deposition
+Spraying was carried out using hybrid water-argon plasma
+torch WSP /C210-H 500 (ProjectSoft HK a.s., Czech Republic)
+operated at 500 A ( *150 kW) with argon ﬂow set to
+15 slpm. The torch was mounted to a robotic arm assuring
+repeatable torch trajectory. Standoff (spraying) distance
+was in all cases set to 100 mm.
+In-house developed pneumatic suspension/solution fee-
+der with integrated feed rate monitoring and continuousJ Therm Spray Tech
+123
+
+mechanical stirring was used to deliver the liquid into the
+plasma jet radially through a sapphire nozzle with the
+calibrated circular oriﬁce (0.35 mm in diameter). Liquid
+injection angle was set to ?65 degrees (measured from
+horizontal axis, see Fig. 2). Downstream injection was
+previously found out to provide both effective liquid pen-
+etration and its fragmentation into droplets (Ref 31,32).
+Injection pressure was optimized using the shadowgra-
+phy system SprayCam (Control Vision Inc., USA) allowing
+also evaluation of the fragmentation of the injected liquid.
+Injection pressure was increased until the mean droplet
+trajectory was identical with the plasma jet axis. The
+injection feed rate (around 100 mL/min) was determined
+by the injection pressure (3-4 bars depending on the liquid
+properties and feeding distance—see Table 2). Further
+details on the injection optimization procedure are pro-
+vided in (Ref 31).
+Coatings were deposited on AISI 304 stainless steel
+substrates (20 93092.5 mm3), which were grit-blasted
+by alumina grit ( Ra*6lm), degreased in acetone in
+ultrasonic bath and mounted to the rotating carousel withintegrated cooling by compressed air. Relative speed
+between the torch and the sample surface was 650 mm/s.
+Thermal history of the samples was evaluated by the
+integrated temperature monitoring by K-type thermocouple
+attached to the backside of one of the samples mounted to
+the carousel.
+First, samples were exposed to the plasma jet in order to
+preheat the sample surface. The liquid injection was then
+activated, and deposition cycles were carried out (i.e., each
+‘‘deposition cycle’’ consisted of 3 up and down robot
+strokes=6 ‘‘deposition passes’’) followed by the cooling
+periods in order to prevent excessive heat buildup. Depo-
+sition cycles were repeated until the preselected number of
+deposition passes was achieved or until all available liquid
+was spent (experiment ‘‘B2’’).
+For both suspensions, two deposition experiments were
+carried out. Deposition conditions are summarized in
+Table 2. Feeding distance (distance of the liquid injection
+point from the plasma torch nozzle—see Fig. 2) was for
+both suspensions initially set to 30 mm (experiments ‘‘A1’’
+and ‘‘B1’’). In order to evaluate the possible sensitivity ofTable 1 Properties of the
+feedstocks used for sprayingLiquid A B C
+Type Suspension Suspension Solution
+Manufacturer Treibacher AG In-house In-house
+Solvent EtOH EtOH/H 2O mixture 1:1 …
+Powder particle size, lm
+D10 0.23(a) 0.52(b) …
+D50 0.58(b) 0.99(b) …
+D90 1.38(a) 2.07(b) …
+Solid load, wt.% 25 20 10 22(c)
+Viscosity, mPa.s 1.6 2.1 1.9 6.6
+Experiment/sample notation A1, A2 B1 B2 C
+(a) Value provided by manufacturer
+(b) Measured by LA-950V (Horiba, Japan)
+(c) Equivalent of YSZ content in solution
+Fig. 1 Dried powders used for preparation of suspensions ‘‘A’’ and ‘‘B’’J Therm Spray Tech
+123
+
+the YSZ suspension spraying on the deposition conditions,
+two additional experiments were carried out. In experiment
+‘‘A2’’, the feeding distance was decreased to 20 mm. In
+experiment ‘‘B2’’, solvent was added to the suspension to
+decrease the solid load content to 10%.
+For the solution spraying, a shorter feeding distance of
+20 mm was used in order to provide a longer dwell time of
+the liquid in the plasma jet.
+Coatings Evaluation
+Coating cross sections were prepared by standardized
+metallographic procedure using semiautomatic polishing
+system Tegramin-25 (Struers, Denmark). Micrographs ofthe cross sections and free-surfaces were acquired with
+SEM microscope EVO MA 15 (Carl Zeiss, Germany) using
+back-scattered electron detection. Image analysis software
+ImageJ 1.49v (National Institute of Health, USA) was used
+for the evaluation of the coating thickness and porosity.
+The porosity was for each coating evaluated from the series
+of cross section SEM micrographs acquired at four nominal
+magniﬁcations 300 9, 5009, 10009, and 30009, thus
+taking into account both micrometric and nanometric-sized
+voids (pores and cracks).
+Deposition rate (DR) for the mutual comparison of the
+deposition setups was evaluated in terms of thickness
+increase per deposition pass.
+Fig. 2 Scheme and photograph
+of the deposition setup. 1—
+external rotating anode, 2—
+injector, 3—rotating carousel
+with mounted samples.
+FD=feeding distance (20 or
+30 mm). SD=spraying
+(standoff) distance
+Table 2 Deposition conditions
+Liquid A B C
+Experiment A1 A2 B1 B2 C
+Liquid type Suspension Suspension Suspension Suspension Solution
+Solid load, wt.% 25 25 20 10 …
+Feeding distance, mm 30 20 30 30 20
+Feeding pressure, bar 3 4 3.2 3.2 4
+Feed rate, mL/min 98 112 97 98 98
+Number of deposition cycles 15 15 40 47 10
+Total number of deposition passes 90 90 240 282 60
+Maximum deposition temperature, /C176C 760 760 350 350 530
+Interpass cooling temperature, /C176C 300 300 250 250 300
+Temperature increase during deposition cycle, /C176C 460 460 100 100 230
+Coating thickness, lm 168 ±12 182 ±24 235 ±13 85 ±6 165 ±7J Therm Spray Tech
+123
+
+Phase composition of the deposits was evaluated by
+x-ray diffraction (XRD) analysis by D8 Discover diffrac-
+tometer (Bruker AXS, Germany) using Cu Karadiation.
+Quantitative Rietveld analysis aimed at determination of
+the monoclinic phase content and calculation of coherently
+diffracting domain (CDD) average size was carried out in
+TOPAS V5 software (Bruker AXS, Germany). Chemical
+composition of the feedstock powders and as-sprayed
+deposits was evaluated by wavelength-dispersive x-ray
+ﬂuorescence (XRF) device AXIOS (PANalytical, Nether-
+lands) using standardless analysis.
+Coating microhardness was evaluated from 12 indents
+carried out randomly on the polished cross sections using
+Nexus 4504 (Innovatest, NL) hardness tester with the
+Vickers indenter and 300 g load.
+Thermal conductivity of the coatings was calculated
+from the measurements of the thermal diffusivity, density
+and heat capacity. Thermal diffusivity of the deposits on
+substrates was measured by laser ﬂash apparatus LFA
+1000 (Linseis, Germany). The measurements were always
+taken for two samples which were sprayed with colloidal
+graphite to ensure complete and uniform absorption of the
+laser pulse and similar surface radiative characteristics for
+all samples. Five thermal diffusivity measurements (‘‘laser
+shots’’) were taken at 100, 200, 400, 600 and 800 /C176C.
+Conventionally used Parker’s method calculates thermal
+diffusivity from the half-rise-time value and assumes that
+heat diffusion occurs across a uniform and isotropic
+material (Ref 44). Therefore, it could not be applied for
+our non-uniform samples consisting of a porous coating
+layer bonded on to a dense substrate. Thermal conduc-
+tivity of each coating at the testing temperature was thus
+evaluated according to model (Ref 45) by solving
+equation:
+t2
+D¼t2
+s
+Ds1þqcCpctc
+qsCpsts1þ3
+2tc=Cond c
+ts=Cond s/C18/C19 /C20/C212
+ðEq 1 Þ
+using no subscript for the whole sample and subscripts
+sandcfor the substrate and the coating, respectively. t,ts,
+tcare thicknesses, D,Ds,Dcare thermal diffusivities, qs,qc
+are densities, Cp s,C p care speciﬁc heats, and Cond sand
+Cond care thermal conductivities. The speciﬁc heat values
+for YSZ were taken from (Ref 46). Speciﬁc heat of the
+substrate was determined from the additional measure-
+ments on the uniform steel samples by LFA in a
+calorimetry mode with Inconel 600 as a reference material.
+For each sample, thickness of the substrate and the coating
+was measured by SEM after the thermal conductivity test
+in several positions on the polished sample cross sec-
+tion. Additionally, image analysis was used to evaluate
+porosity of each individual sample at several spots using 4
+different magniﬁcations (see above). Porosity values werethen applied for the estimation of the coating density value
+from the known density of bulk YSZ.
+Results
+Coatings Deposition
+Deposition of the coatings on the substrates mounted onto
+the rotating carousel is illustrated in Fig. 2. Successful
+fragmentation of the injected liquid in the plasma jet was
+conﬁrmed by the shadowgraphy camera (Fig. 3). The ﬁnest
+droplets were produced in experiments ‘‘A1’’ and ‘‘A2’’
+(with ethanol-based suspension) followed by experiments
+‘‘B1’’ and ‘‘B2’’ (with mixed ethanol-/water-based sus-
+pension). The biggest size of the droplets was observed in
+the case of experiment ‘‘C’’ (solution).
+Deposition of thick and uniform white-colored coating
+was achieved in all experiments on the frontal side of the
+samples exposed to the plasma jet (Fig. 4). It should be
+noted that the backside of the samples as well as most of
+the carousel was covered with a white deposit which could
+be, unlike the coating on the frontal side, easily removed
+with compressed air. Before further analyses, possible
+residues of this layer containing loosely bonded conden-
+sates and rebound droplets were washed off from the
+samples by rinsing in water.
+Temperature history proﬁles of the samples during
+deposition are illustrated in Fig. 5. No major differences
+were observed between experiments ‘‘A1’’ and ‘‘A2’’ as
+well as ‘‘B1’’ and ‘‘B2’’. It is obvious that after the pre-
+heating cycle, repeatable deposition conditions with neg-
+ligible differences in the interpass temperature were
+achieved. Due to a relatively short standoff distance (100
+mm in all cases), samples were rapidly heated during the
+14 seconds of each deposition cycle despite intensive
+cooling (see Fig. 5and Table 2). The heating was most
+intensive for the ethanol-based suspensions where the
+sample temperature was increased during the deposition
+cycle by almost 500 /C176C, reaching the peak temperature of
+about 750 /C176C. Heating was least intensive for the suspen-
+sion with ethanol/water mixture with the temperature rise
+by about 100 /C176C up to the maximum temperature of about
+350/C176C. In all experiments, the deposition period had to be
+therefore followed by a much longer cooling period in
+order to avoid overheating of the substrates and to keep the
+target interpass temperature at the preselected value (see
+Table 2).
+Coatings Microstructure
+Cross sections and free-surfaces micrographs of the coat-
+ings revealed distinctive differences between the coatingsJ Therm Spray Tech
+123
+
+(Fig. 6and 7). Deposition of ethanol-based suspension
+‘‘A’’ led in both experiments to the formation of coatings
+with columnar microstructures. On the free-surface, elon-
+gation of ﬁne droplets in the torch movement direction and
+formation of characteristic ‘‘cauliﬂower-like’’ features
+were observed. Intercolumnar gaps and interpass porosity
+were only slightly more pronounced in the case of coating
+‘‘A2’’, i.e., experiment with shorter feeding distance(Fig. 6). However, both coatings showed porosity of about
+25% with regions of ﬂattened and well-sintered splats or
+pores containing detached spherical particles.
+Deposition of suspension ‘‘B’’ led in both cases to the
+formation of denser and vertically cracked coating. Flat
+coating surface replicated well the morphology of the grit-
+blasted surface forming ‘‘dome-shaped’’ features on the
+coating surface. Thicker coating ‘‘B1’’ showed also a
+Fig. 3 Shadowgraphs of liquid fragmentation in the plasma jet (bright area)
+Fig. 4 ‘‘A1’’ samples on carousel after the depositionJ Therm Spray Tech
+123
+
+tendency to develop horizontal cracks near the coating
+surface. Porosity was in both cases about 7%, homoge-
+nously distributed within the coating. Average size of the
+splats observed on the free-surfaces of both coatings was
+signiﬁcantly larger than in the case of ethanol-based sus-
+pension. For both ‘‘B1’’ and ‘‘B2’’ coatings, splats elon-
+gation in the direction of the torch movement was
+negligible, which also suggests a higher momentum of the
+droplets and more perpendicular impact. Within the biggest
+splats, development of intrasplat cracks was observed
+(Fig. 7).
+In the case of the solution spraying, dual microstructure
+combining regions of dense coating and porous thin-walled
+‘‘foamy’’ regions was observed. Typical splat size was
+larger than in the case of suspension spraying, which is in
+agreement with the droplet size as observed by shadowg-
+raphy (Fig. 3). Vertical cracks were also locally developed
+within the microstructure (Fig. 7). Overall porosity was
+about 20% with the pores present in the form of submicron-
+sized globular intrasplat pores as well as in the form of
+‘‘foamy’’ regions, both randomly distributed within the
+coating.
+Thickness of all prepared coatings was in the target
+range between 165 and 235 lm (Table 2), only in the case
+of the coating ‘‘B2’’, where not enough suspension was
+available, the coating thickness was below 100 lm. How-
+ever, due to the different number of the deposition passes,
+deposition rate (DR) in terms of thickness increase per
+deposition pass provides a clearer idea about the proﬁ-
+ciency of the deposition process (Fig. 9). Both experiments
+with ethanol-based suspension ‘‘A’’ provided approxi-
+mately two-times higher DR value than the experiment
+‘‘B1’’ with solvent based on the ethanol/water mixture
+(about 2lm/pass compared to 1.0 lm/pass, respectively).The difference may be partially attributed to the higher
+concentration of the solid phase (25 and 20 wt.%, respec-
+tively) and higher porosity of the ‘‘A1’’ and ‘‘A2’’ coatings.
+Coating ‘‘B2’’ was sprayed with half concentration of the
+solid load when compared to ‘‘B1’’, but the DR value was
+approximately 3-times lower (0.3 lm/pass). This result is
+in agreement with our previous study (Ref 33) where
+similar non-proportional decrease in DR with decrease in
+the solid load content was observed. Such discrepancy in
+proportionality could occur as a consequence of easier
+evaporation of YSZ from less-concentrated suspension due
+to the higher ratio of plasma enthalpy to solid load mass.
+Also, after the solvent evaporation, impacting droplets
+formed from the less-concentrated suspension may have
+smaller mass leading to their lower momentum and there-
+fore lower deposition rate. Moreover, the in-house made
+suspension ‘‘B’’ showed some tendency to sedimentation in
+the feeding lines which probably became more pronounced
+for spraying with 10 wt.% concentration where the higher
+number of the deposition cycles was needed.
+For the solution experiment ‘‘C’’, the DR was even
+higher (2.8 lm/pass) than for the experiments with sus-
+pension ‘‘A’’ despite similar value of the equivalent YSZ
+content in the liquid feedstock (Table 1). Since the total
+porosity of the deposits ‘‘A1’’, ‘‘A2’’ and ‘‘C’’ are com-
+parable, the increase in DR can be explained by the fact
+that droplets provided by solution are bigger and thus
+possess higher momentum. Such particles are less likely
+to be deﬂected from their direct trajectory maximizing
+probability of the high-angle impact and successful
+deposition.
+XRD analysis of the feedstocks and deposits (Fig. 8and
+Table 3) showed that the content of undesirable monoclinic
+phase (Baddeleyite) was signiﬁcantly decreased during
+spraying. In the case of ethanol-based suspension, the
+content of the residual Baddeleyite in the coating was
+below the detection limit of XRD method. In the case of
+ethanol/water-based suspension, content of the monoclinic
+phase in the deposits ‘‘B1’’ and ‘‘B2’’ was *7 and
+10 wt.%, respectively. A relatively high content of the
+monoclinic phase in the deposit may be attributed to its
+high content in the feedstock powder (about 25 wt.%)
+combined with lower content of stabilizing yttria. More-
+over, due to the larger size of the initial feedstock powder,
+some of the particles may be only partially melted (i.e.,
+contain unmolten core) and thus tend to retain their original
+phase composition. High content of the monoclinic phase
+in the feedstock powder is possibly a result of ball-milling
+which is known to increase the monoclinic phase content of
+YSZ (Ref 47), in this case from max. 10 wt.% [as speciﬁed
+by the manufacturer (Ref 48)] to about 25%. In the case of
+the solution spraying, only tetragonal phase formation was
+observed in the deposit.
+Fig. 5 Temperature proﬁles for deposition of samples ‘‘A1’’, ‘‘B1’’
+and ‘‘C’’. Thermal history of ﬁrst 8 min of the experiment as recorded
+by thermocouple. Preheating to target temperature followed by
+repeated depositionJ Therm Spray Tech
+123
+
+Fig. 6 Microstructures of deposited coatings—cross sectionsJ Therm Spray Tech
+123
+
+Size of the coherently diffracting domains (CDDs) was
+also evaluated from the line proﬁle analysis of the entire
+XRD patterns (Ref 49), which may provide supplementaryinformation on the coating formation process during the
+deposition. The average size of CDD of the tetragonal
+phase is provided in Table 3. Each of individual deposited
+splats as well as original feedstock particle may contain
+numerous CDDs. However, the increase in the CDD size of
+the deposits when compared to the original powder feed-
+stocks conﬁrms intensive merging of the original ﬁne
+feedstock particles which agglomerated, melted and fused
+together during the in-ﬂight stage forming bigger consoli-
+dated particles. This led, together with an immense thermal
+exposure of the deposited material during consecutive
+spraying passes, to a notable growth of the CDDs. CDD
+size increase was more pronounced in the case of ethanol-
+based suspension when compared to the spraying with
+mixed ethanol/water solvent (approximately 20 times
+compared to 3.5 times). It may be concluded that despite
+deposition of smaller splats, the increase in available
+enthalpy content when spraying with ethanol-based sus-
+pension led to the accelerated growth and coarsening of
+tetragonal phase crystallites. Mean CDD size of the coating
+Fig. 7 Free-surfaces of deposited coatings
+Fig. 8 XRD patterns of deposited coatings and dried feedstock
+powders. Asterisks—tetragonal phase reﬂection, circles—monoclinic
+phase reﬂectionsJ Therm Spray Tech
+123
+
+deposited from the solution was comparable to the result of
+spraying with mixed ethanol/water solvent which corre-
+sponds to the comparable size of the deposited splats (see
+Fig.6and7).
+Comparison of the yttrium content related to the sum of
+zirconium and hafnium content, as evaluated by XRF
+analysis of the feedstocks and the deposits (Table 3),
+shows that no substantial detrimental loss of yttrium took
+place during the spraying. Note that hafnium is a common
+impurity in the YSZ used for thermal spraying, and its
+content in the analyzed samples was about 2 wt.%.
+Coatings Physical Properties
+Results of hardness testing (Fig. 9) and appearance of the
+indents (Fig. 10) declare difference in the internal cohe-
+sion of the deposited coatings. The lowest hardness (about
+400 HV0.3) and cohesion were observed for both coatings
+deposited from ethanol-based suspension. The hardness
+values of ‘‘A1’’ and ‘‘A2’’ coatings were mutually com-
+parable (i.e., within experimental error), and large-scale
+microstructural accommodation of the straining under the
+indents was characteristic (Fig. 10a), in particular in the
+form of crushing of the splats and formation of the in-
+plane and out-of-plane cracks at the corners of the
+indents. Protrusion of the indenter into the coating
+structure also led to the collapse of the pores. This was
+restricted in the more compact areas which resulted in
+localized splat sliding along the original splat boundaries.
+On the contrary, the highest hardness of more than
+800 HV0.3 was observed for both dense ‘‘B1’’ and ‘‘B2’’
+coatings deposited from mixed ethanol/water suspension.
+Due to the reduced porosity, splats crushing accompa-
+nied by pronounced splat sliding and preferential for-
+mation of in-plane cracks around the indents were
+typical for these coatings (Fig. 10b).The coating deposited from the solution showed mean
+hardness value of about 480 HV0.3 and the highest scatter
+of the hardness values, reﬂecting the presence of both
+porous (softer) and dense (harder) regions within the
+coating microstructure. Crushing of the splats was char-
+acteristic for the dense regions, whereas ‘‘foamy’’ areas
+served as effective crack arrestors (Fig. 10c).Table 3 Result of quantitative XRD and XRF analysis
+Set Sample Content of monoclinic phase, wt.% Tetragonal phase CDD size, nm Y/(Zr ?Hf) content ratio, %
+A Feedstock powder(a) 14.5 ±0.5 16.0 ±0.2 9.1 ±0.1
+Coating A1 0 318 ±8 9.4 ±0.1
+Coating A2 0 325 ±8 9.0 ±0.1
+B Feedstock powder(a) 24.6 ±0.4 34.5 ±0.4 7.6 ±0.1
+Coating B1 6.9 ±0.3 119 ±3 7.1 ±0.1
+Coating B2 9.6 ±0.2 129 ±2 7.0 ±0.1
+C Solution(b) …… 7.3±0.1
+Coating C 0 136 ±2 6.8 ±0.1
+(a) Feedstock measured on dried suspensions
+(b) Measured on product of precursors treated by heating to 950 /C176C
+Fig. 9 Results of coatings characterization. Above: deposition rate
+and porosity evaluation. Below: thermal conductivity and microhard-
+ness measurementsJ Therm Spray Tech
+123
+
+For all coatings, their thermal conductivity showed
+negligible dependence on the testing temperature. This is
+not surprising as no substantial microstructural changes
+(such as sintering or healing of microcracks) should be
+expected within the used testing range (100-800 /C176C).
+However, thermal conductivity values showed a strong
+dependence on the porosity values and nature of
+microstructure (see Fig. 9). The most porous coatings
+deposited from ethanol-based suspension showed thermal
+conductivity values in the range from 0.5 to 0.6 W/mK.
+The dense vertically cracked coatings deposited from
+ethanol-/water-based suspension showed thermal conduc-
+tivity with about two-times higher value (1.0-1.2 W/mK).
+The relatively high scatter of thermal conductivity value
+of ‘‘B2’’ coating could be due to the rather low thickness
+of the coating. Despite a different character of
+microstructure, thermal conductivity of the coating ‘‘C’’
+deposited from the solution was comparable to the sam-
+ples deposited from ethanol-based suspension with similar
+level of porosity.
+Discussion
+The obtained results show that the formulation of the
+injected liquid plays a crucial role in the outcome of the
+deposition process in particular through the modiﬁcation of
+the amount of available enthalpy and fragmentation pro-
+cess, both inﬂuencing coating buildup and, ultimately,
+coating properties.
+Enthalpy Content
+From the temperature increase in each deposition cycle
+(Fig. 5) under otherwise constant conditions, it is obvious
+that ethanol-based suspension provided much more inten-
+sive heating of the samples than ethanol/water mixed sol-
+vent and solution.The same trend was observable also in the previous
+study with enthalpy probing of WSP-H plasma with
+enthalpy probe ENP-04 (Tekna Plasma Systems Inc.,
+Canada). Pure solvents without any solid phase (i.e., pure
+water, ethanol and ethanol/water mixture) were injected
+into the plasma jet at the feeding distance of 30 mm and
+feed rate of 95 mL/min (Ref 50). Due to the maximum heat
+ﬂux limitation of the probe to 1000 W and risk of the probe
+damage, enthalpy probing had to be carried out at 400 mm
+distance downstream from the plasma torch unlike in the
+case of conventional gas-stabilized plasma torches, where
+much shorter standoff distance may be used [e.g., 50 mm is
+reported in (Ref 51)]. From Fig. 11, it is also obvious that
+the injection of ethanol substantially increases the available
+enthalpy content presumably due to the prevailing
+exothermic reactions (combustion) of ethanol [or products
+of ethanol decomposition such as CH 4(Ref 51)] with
+entrained air. On the contrary, available enthalpy was
+decreased for the water injection where endothermic pro-
+cesses (such as water evaporation) dominate. This is in
+agreement with the results published in (Ref 51). During
+the injection of mixture of water and ethanol (1:1) as used
+in experiments ‘‘B1’’ and ‘‘B2’’, both of these phenomena
+Fig. 10 Vickers indents created by load of 300 g
+Fig. 11 Maximum heat ﬂux as measured by enthalpy probe as a
+function of various composition of the injected liquid. Compiled from
+(Ref 50)J Therm Spray Tech
+123
+
+compensated and provided enthalpy comparable to the
+state without any liquid injection.
+These processes take place also during the actual coating
+deposition where solvent represented substantial fraction of
+the injected liquid feedstock. In the case of suspension
+spraying, additional heat is consumed for the melting of the
+solid phase. In the case of solution spraying, formation of
+YSZ from precursors is accompanied by additional
+endothermic reactions (e.g., dehydration) as well as
+exothermic reactions (e.g., decomposition of acetate and
+acetic acid) (Ref 9).
+From the absence of the original feedstock particles
+within the microstructure of the coatings sprayed from both
+types of suspensions, it may be concluded that the enthalpy
+provided by WSP-H torch is sufﬁcient to successfully
+process the injected liquid at feed rate of more than
+100 mL/min used in this study.
+Coating Buildup
+As is obvious from the shadowgraphy images in Fig. 3,
+formulation of the injected liquid controls also its frag-
+mentation through the modiﬁcation of heat of evaporation,
+density, viscosity and surface tension of the liquid.
+Observed buildup mechanism is in agreement with
+VanEvery’s model originally suggested for the suspension
+spraying with gas-stabilized plasma torches (Ref 10).
+Ethanol-based suspension with smaller original particles
+fragmented easily in the plasma jet forming ﬁne droplets
+readily following the surrounding ﬂow. Coatings were
+therefore formed preferably on the side of the surface
+asperities which led to the formation of looser columnar
+microstructure with cauliﬂower-like features. On the other
+hand, spraying with ethanol/water mixture suspension with
+bigger feedstock powder as well as spraying with dilute
+acetic acid-based solution led to formation of bigger dro-
+plets with higher momentum and preferred perpendicular
+deposition on the exposed surface. As a result, signiﬁcantly
+denser microstructures with considerably bigger and more
+ﬂattened splats were formed.
+It should be noted that suspensions ‘‘A’’ and ‘‘B’’ dif-
+fered not only in the used solvent (pure ethanol and etha-
+nol/water mixture, respectively), but also in the solid load
+content, presence of stabilizer and particle size distribution
+of the original ﬁne powder (Table 1). As a consequence,
+enthalpy available in the process (see previous section) as
+well as physical properties of the injected liquid (e.g.,
+density, viscosity and surface tension), which are respon-
+sible for the suspension fragmentation behavior in other-
+wise identical plasma (Ref 17), were not identical.
+In order to elucidate the governing factor controlling
+nature of the deposited microstructure, complementary
+spraying experiment was carried out; experiment ‘‘A1’’was repeated with the same spraying conditions but ethanol
+solvent in the suspension was replaced by ethanol/H 2O
+mixture 1:1 (as in suspension ‘‘B’’). Despite slightly higher
+suspension viscosity ( *3.7 mPa.s, compare to Table 1),
+the coating developed again a columnar microstructure
+similar to the original ‘‘A1’’ coating (compare Fig. 12to
+6), identical DR (1.9 ±0.2lm/pass) and content of
+monoclinic phase below the detection limit of XRD
+method. The coating porosity increased to 32.3 ±1.4%,
+which may be explained by the lower enthalpy available
+for the deposition when spraying with the mixed solvent
+leading to the less intensive mutual bonding of the
+deposited splats. It therefore seems that the size distribution
+of the particles dispersed in the suspension is at least for the
+WSP-H technology a more dominant factor controlling the
+coating microstructure than the choice of solvent.
+In our previous study (Ref 33,34), suspension spraying
+of YSZ (provided by different manufacturer) with the
+ethanol/H 2O mixture 1:1 solvent but ﬁner particles
+(D10=0.36lm,D50=0.53lm, and D90=0.95lm,
+compare to Table 1) and solid load content of 10%
+(counterpart to coating ‘‘B2’’) led to the deposition of the
+columnar microstructure. Contrary, when suspension with
+the solid load content of 20% (counterpart to the coating
+‘‘B1’’) was sprayed, dense coating was deposited again.
+This ﬁnding also shows the signiﬁcance of the size of the
+agglomerated molten droplets at the moment of the splat
+formation. For the half solid load content, the fragmented
+suspension droplet with the same original size provided
+just half volume of the molten YSZ to be deposited after
+the solvent evaporation. Again, lower mass of the droplet
+resulted in its lower momentum and tendency to form
+columnar coatings by the side deposition on the surface
+asperities.
+It should be noted that size of the splats was for all
+experiments substantially smaller than in the case of con-
+ventional plasma spraying of powders. Formation of the
+intrasplat cracks due to the quenching, well-known from
+the conventional plasma spraying of powders, was there-
+fore mostly suppressed (see Fig. 7) as there was just not
+enough splat volume available for the stresses to build up
+and to exceed the local strength of the deposited ceramics.
+Only for the biggest splats, formation of intrasplat cracks
+was observed. Yet, in the case of ethanol/water mixture
+suspension and solution, the overall stiffness of the coating
+was so high that the relief of stresses emerged during the
+coating formation and cooling led to the formation of the
+vertical segmentation cracks. In the case of dense vertically
+cracked coating ‘‘B1’’, increase in the coating thickness led
+to the formation of horizontal cracks presumably at the
+original interpass interfaces (i.e., at the boundaries between
+layers deposited during consecutive deposition cycles)
+where the coating cohesion was reduced. Similar effect wasJ Therm Spray Tech
+123
+
+observed for the YSZ spraying from powder (Ref 27) and
+suspension (Ref 52).
+In the case of solution spraying, higher viscosity of the
+injected liquid (Table 1) led to the formation of much
+bigger fragmented droplets (Fig. 3) resulting generally in
+bigger splats (Fig. 6and7). Regions of ‘‘foamy’’ material
+were observed both within the cross sections (Fig. 6) and
+free-surfaces (Fig. 13). It seems that these features were
+formed when the solution droplet was not properly treated
+to ﬁnish the whole ‘‘liquid-to-splat’’ transformation typi-
+cally consisting of fragmentation, dehydration, formation
+of YSZ from precursors, melting and agglomeration of
+liquid YSZ and ﬁnally deposition of the YSZ splat. Such
+situation could occur, for example, if the fragmented dro-
+plet was too big to be thoroughly treated or did not fully
+penetrate into the plasma core. Consecutive heating of the
+non-treated solution deposited on the surface led to the
+precursor decomposition accompanied with a vigorous
+release of gasses and simultaneous formation of the cera-
+mic phase resulting in the formation of thin-walled
+‘‘foamy’’ structures on the sample surface. When the fol-
+lowing splats, originated from the fully treated droplets,
+deposited on the surface, these structures were built in into
+the coating microstructure. Such microstructure having
+also both intrasplat and intersplat porosity may resemble
+structure of the TBC coatings deposited with porosityformer (Ref 53) and seems to provide a mediocre coating
+stiffness as well as a low thermal conductivity comparable
+to that of porous columnar coatings deposited from etha-
+nol-based suspension.
+Deposition Efﬁciency
+Despite intensive air cooling of the samples and carousel,
+intensive heat buildup occurred due to a relatively small
+mass of the specimens and high enthalpy of the hybrid
+WSP-H torch combined with a rather short standoff dis-
+tance of 100 mm. It should be noted that typical standoff
+distance for the WSP-H torch for conventional spraying
+with dry coarse powders is in the range of 350-500 mm.
+Carousel rotation speed had to be therefore relatively high
+(55.4 RPM), and torch vertical travel distance had to be so
+long (70 mm) that the highest and lowest points of the torch
+trajectory were outside the sample area in order to avoid
+local sample overheating at the reversal points. Figure 14
+illustrates trajectory of the torch during one deposition
+cycle consisting of 3 up and down robot strokes (‘‘depo-
+sition passes’’). It may be seen that during the ﬁrst
+up and down torch stroke; only about one-third of the
+samples is directly exposed to the torch. Two more
+up and down strokes had to be used to provide homoge-
+neous coverage of all mounted samples. In other words,
+Fig. 12 Coating deposited with the setting of experiment ‘‘A1’’ but the EtOH solvent in suspension was replaced by EtOH/H 2O mixture
+Fig. 13 ‘‘Foamy splats’’ on the free-surface of the coating ‘‘C’’J Therm Spray Tech
+123
+
+coating buildup was locally taking place only during one
+out of three deposition passes, i.e., duty factor value of the
+complete deposition cycle was only one-third. It may be
+expected that conventional DR in terms of thickness per
+pass may be up to about 3 times higher for the spraying
+setups where the coating is deposited during each robot
+stroke. Effective DR of about 8.5 lm/pass may be there-
+fore expected for the cases where the heat may be effec-
+tively removed from the component surface in the period
+between the consecutive deposition passes in order to avoid
+localized overheating of the component surface, thus
+allowing for 100% duty factor of each deposition cycle.
+Such cases include in particular deposition on large-scale
+parts or spraying with highly efﬁcient cooling, both
+decreasing the maximum temperature due to the higher
+thermal capacity of the part and shortening the cooling
+periods.
+Deposition efﬁciency (DE) of the spraying process may
+be also characterized as the ratio of thickness of the
+deposited coating and the theoretical coating thickness
+computed under the assumption that all of the injected (or
+in the case of solution newly formed) solid phase was
+deposited (Table 4). In order to validate this estimate, the
+DE was experimentally measured for the deposition con-
+ditions ‘‘A1’’ according to EN ISO 17836 standard when
+the carousel with mounted samples was replaced by thegrit-blasted tube with 168 mm diameter manufactured also
+from AISI 304 steel. Further details are provided in (Ref
+32). From the negligible difference between the estimated
+and experimental DE values for the ‘‘A1’’ deposition
+conditions, it may be assumed that the DE estimates are
+legitimate also for the other experiments. DE estimates of
+experiments ‘‘A1’’, ‘‘A2’’ and ‘‘B1’’ had comparable value
+of about 50% and for the solution spraying experiment
+‘‘C’’, DE of about 58% was achieved. For the coating
+‘‘B2’’, a signiﬁcantly lower DE value was observed, but
+this was probably due to the lower suspension concentra-
+tion or partial suspension sedimentation as discussed in
+‘‘Coatings Microstructure ’’ section.
+Conclusions
+The obtained results show that the latest generation of the
+water-stabilized technology (WSP), i.e., hybrid water-sta-
+bilized plasma technology (WSP-H), may be used for the
+cost-effective deposition of yttria-stabilized zirconia coat-
+ings from liquid feedstocks with high feed rates exceeding
+those of conventional gas-stabilized plasma torches and
+considerable deposition efﬁciency of more than 50%. Lack
+of the untreated original feedstock particles in the depos-
+ited coatings suggests that feed rates signiﬁcantly higher
+than 100 mL/min may be achievable after further opti-
+mization of the deposition process.
+Properties of the deposits may be controlled by the
+deliberate choice of the liquid formulation providing a
+wide range of distinguishable coating microstructures.
+Results indicate that the variation of particle size distri-
+bution of the original powder used for the suspension
+formulation may play a more important role in the nature
+of the coating microstructure than the variation of solvent
+composition. Spraying with ethanol-based suspension pre-
+pared from the ﬁner powder provided coatings with porous
+and columnar microstructures and low thermal conductiv-
+ity (0.5-0.6 W/mK) such as are desirable for the latest
+generation of damage-tolerant thermal barrier coatings.
+Spraying of suspension formulated from the same ﬁne
+powder but with mixed ethanol/water solvent led to the
+deposition of coating with similar columnar microstructure.
+On the other hand, spraying of ethanol/water-based sus-
+pension prepared from the coarser powder provided denser
+microstructure of the coatings, which resulted in their
+mediocre thermal conductivity and higher hardness.
+Finally, solution spraying led to the formation of the
+coating with dual microstructure of dense regions inter-
+mingled with regions of high porosity. This microstructure
+provided combination of both low thermal conductivity
+and high internal cohesion.
+Fig. 14 Simulated torch trajectory in the cylindrical coordinate
+system of sample holder (carousel) for one deposition cycle. Thick
+black line represents trajectory of ﬁrst up and down stroke, thin gray
+line represents second and third up and down strokes. Dashed red
+lines delimit the area where the samples are mounted
+Table 4 Deposition efﬁciency
+Coating A1 A2 B1 B2 C
+DE estimate, % 54.6 52.0 47.0 31.5 58.0
+DE (%) EN ISO 17836 53.4 …………J Therm Spray Tech
+123
+
+Despite agglomeration of YSZ particles within the
+fragmented droplets, typical splat size was in all experi-
+ments up to two orders of magnitude smaller than in the
+case of conventional spraying with dry powders. This
+opens the possibility of deposition of the coatings with ﬁne
+microstructure also for the WSP-H technology which is
+usually considered to be best suited for the conventional
+plasma spraying of much coarser powders (typical D50 in
+the range of 75-150 lm).
+Chemical composition of the deposited YSZ was not
+deteriorated by the exposure to plasma generated by WSP-
+H torch and the deposits retained essentially the same Y/Zr
+ratio as the original feedstock. Deposition of fully tetrag-
+onal coating was achieved for the spraying with ethanol-
+based suspension and solution. XRD evaluation also
+showed that due to the substantial increase in the plasma
+heat content, the most intensive growth of crystallite size
+may be expected for the spraying with ethanol-based
+suspension.
+Negligible difference between the outcomes of the
+experiments ‘‘A1’’ and ‘‘A2’’ despite signiﬁcant difference
+in the feeding distance (30 and 20 mm, respectively) sug-
+gests only a slight sensitivity of the deposition to the
+change in the spraying conditions. Such robustness is
+beneﬁcial for the stability and repeatability of the deposi-
+tion process under the assumption that the stability of the
+feedstock may be ensured.
+The results demonstrate a high potential of the WSP-H
+technology for further development of YSZ spraying from
+liquid feedstock and optimization for various applications.
+Acknowledgment Financial support provided by Czech Science
+Foundation through Grant No. GA15-12145S (Physical aspects of
+plasma spray deposition from liquid feedstock) is gratefully
+acknowledged. The spraying experiments with suspension ‘‘B’’ were
+co-ﬁnanced by the courtesy of National Science Centre (Poland) in
+the frame of grant Preludium, 2014/15/N/ST8/02660.
+References
+1. L. Pawlowski, Suspension and Solution Thermal Spray Coatings,
+Surf. Coatings Technol. , 2009, 203(19), p 2807-2829
+2. A. Killinger, R. Gadow, G. Mauer, A. Guignard, R. Vassen, and
+D. Sto ¨ver, Review of New Developments in Suspension and
+Solution Precursor Thermal Spray Processes, J. Therm. Spray
+Technol. , 2011, 20(4), p 677-695
+3. P. Fauchais and G. Montavon, Latest Developments in Suspen-
+sion and Liquid Precursor Thermal Spraying, J. Therm. Spray
+Technol. , 2010, 19(1-2), p 226-239
+4. P. Fauchais, M. Vardelle, S. Goutier, and A. Vardelle, Key
+Challenges and Opportunities in Suspension and Solution Plasma
+Spraying, Plasma Chem. Plasma Process. , 2014, 35(3), p 511-
+525
+5. P. Fauchais, M. Vardelle, A. Vardelle, and S. Goutier, What Do
+We Know, What Are the Current Limitations of Suspension
+Plasma Spraying?, J. Therm. Spray Technol. , 2015, 24(7),
+p 1120-11296. A. Bacciochini, F. Ben-Ettouil, E. Brousse, J. Ilavsky, G. Mon-
+tavon, A. Denoirjean, S. Valette, and P. Fauchais, Quantiﬁcation
+of Void Networks of as-Sprayed and Annealed Nanostructured
+Yttria-Stabilized Zirconia (YSZ) Deposits Manufactured by
+Suspension Plasma Spraying, Surf. Coatings Technol. , 2010,
+205(3), p 683-689
+7. P. Fauchais, G. Montavon, R. S. Lima, and B. R. Marple, Engi-
+neering a New Class of Thermal Spray Nano-Based
+Microstructures from Agglomerated Nanostructured Particles,
+Suspensions and Solutions: An Invited Review, J. Phys. D. Appl.
+Phys. , 2011, 44(9), p 93001.
+8. E. Meillot, R. Vert, C. Caruyer, D. Damiani, and M. Vardelle,
+Manufacturing Nanostructured YSZ Coatings by Suspension
+Plasma Spraying (SPS): Effect of Injection Parameters, J. Phys.
+D. Appl. Phys. , 2011, 44(19), 8 pages.
+9. S. Govindarajan, R.O. Dusane, and S.V. Joshi, In Situ Particle
+Generation and Splat Formation during Solution Precursor
+Plasma Spraying of Yttria-Stabilized Zirconia Coatings, J. Am.
+Ceram. Soc. , 2011, 94(12), p 4191-4199
+10. K. VanEvery, M.J.M. Krane, R.W. Trice, H. Wang, W. Porter, M.
+Besser, D. Sordelet, J. Ilavsky, and J. Almer, Column Formation
+in Suspension Plasma-Sprayed Coatings and Resultant Thermal
+Properties, J. Therm. Spray Technol. , 2011, 20(4), p 817-828
+11. E.H. Jordan, C. Jiang, J. Roth, and M. Gell, Low Thermal Con-
+ductivity Yttria-Stabilized Zirconia Thermal Barrier Coatings
+Using the Solution Precursor Plasma Spray Process, J. Therm.
+Spray Technol. , 2014, 23(5), p 849-859
+12. T. Bhatia, A. Ozturk, L. Xie, E.H. Jordan, B.M. Cetegen, M. Gell,
+X. Ma, and N.P. Padture, Mechanisms of Ceramic Coating
+Deposition in Solution-Precursor Plasma Spray, J. Mater. Res. ,
+2002, 17(9), p 2363-2372
+13. S.V. Joshi and G. Sivakumar, Hybrid Processing with Powders
+and Solutions: A Novel Approach to Deposit Composite Coat-
+ings, J. Therm. Spray Technol. , 2015, 24(7), p 1166-1186
+14. M. Gell, E.H. Jordan, M. Teicholz, B.M. Cetegen, N.P. Padture,
+L. Xie, D. Chen, X. Ma, and J. Roth, Thermal Barrier Coatings
+Made by the Solution Precursor Plasma Spray Process, J. Therm.
+Spray Technol. , 2008, 17(1), p 124-135
+15. N.P. Padture, K.W. Schlichting, T. Bhatia, A. Ozturk, B. Cetegen,
+E.H. Jordan, M. Gell, S. Jiang, T.D. Xiao, P.R. Strutt, E. Garcı ´a,
+P. Miranzo, and M.I. Osendi, Towards Durable Thermal Barrier
+Coatings with Novel Microstructures Deposited by Solution-
+Precursor Plasma Spray, Acta Mater. , 2001, 49(12), p 2251-2257
+16. F.-L. Toma, A. Potthoff, L.-M. Berger, and C. Leyens, Demands,
+Potentials, and Economic Aspects of Thermal Spraying with
+Suspensions: A Critical Review, J. Therm. Spray Technol. , 2015,
+24(7), p 1143-1152
+17. N. Curry, K. VanEvery, T. Snyder, J. Susnjar, and S. Bjorklund,
+Performance Testing of Suspension Plasma Sprayed Thermal
+Barrier Coatings Produced with Varied Suspension Parameters,
+Coatings , 2015, 5(3), p 338-356
+18. A. Ganvir, N. Curry, N. Markocsan, P. Nyle ´n, and F.-L. Toma,
+Comparative Study of Suspension Plasma Sprayed and Suspen-
+sion High Velocity Oxy-Fuel Sprayed YSZ Thermal Barrier
+Coatings, Surf. Coatings Technol. , 2015, 268, p 70-76
+19. A. Ganvir, N. Curry, S. Bjo ¨rklund, N. Markocsan, and P. Nyle ´n,
+Characterization of Microstructure and Thermal Properties of
+YSZ Coatings Obtained by Axial Suspension Plasma Spraying
+(ASPS), J. Therm. Spray Technol. , 2015, 24(7), p 1195-1204
+20. D.R. Clarke, M. Oechsner, and N.P. Padture, Thermal-Barrier
+Coatings for More Efﬁcient Gas-Turbine Engines, MRS Bull. ,
+2012, 37(10), p 891-898
+21. S. Sampath, U. Schulz, M.O. Jarligo, and S. Kuroda, Processing
+Science of Advanced Thermal-Barrier Systems, MRS Bull. , 2012,
+37(10), p 903-910J Therm Spray Tech
+123
+
+22. G. Mauer, N. Schlegel, A. Guignard, R. Vaßen, and O. Guillon,
+Effects of Feedstock Decomposition and Evaporation on the
+Composition of Suspension Plasma-Sprayed Coatings, J. Therm.
+Spray Technol. , 2015, 24(7), p 1187-1194
+23. G. Mauer, N. Schlegel, A. Guignard, M. O. Jarligo, S. Rezanka,
+A. Hospach, and R. Vaßen, Plasma Spraying of Ceramics with
+Particular Difﬁculties in Processing, J. Therm. Spray Technol. ,
+2014, 24(1-2), p 30–37.
+24. O. Marchand, P. Bertrand, J. Mougin, C. Comminges, M.-P.
+Planche, and G. Bertrand, Characterization of Suspension
+Plasma-Sprayed Solid Oxide Fuel Cell Electrodes, Surf. Coatings
+Technol. , 2010, 205(4), p 993-998
+25. M. Marr and O. Kesler, Permeability and Microstructure of
+Suspension Plasma-Sprayed YSZ Electrolytes for SOFCs on
+Various Substrates, J. Therm. Spray Technol. , 2012, 21(6),
+p 1334-1346
+26. M. Marr, D. Waldbillig, and O. Kesler, The Inﬂuence of Process
+Equipment on the Properties of Suspension Plasma Sprayed
+Yttria-Stabilized Zirconia Coatings, J. Therm. Spray Technol. ,
+2013, 22(2–3), p 116-124
+27. A. Valarezo, G. Dwivedi, S. Sampath, R. Musalek, and J.
+Matejicek, Elastic and Anelastic Behavior of TBCs Sprayed at
+High-Deposition Rates, J. Therm. Spray Technol. , 2014, 24(1-2),
+p 160-167
+28. Z. Tang, H. Kim, I. Yaroslavski, G. Masindo, Z. Celler, and D.
+Ellsworth, Novel Thermal Barrier Coatings Produced by Axial
+Suspension Plasma Spray, in Thermal Spray ,Proceedings of the
+International Thermal Spray Conference , 2011, 2011 , p 571-575
+29. S. Govindarajan, R.O. Dusane, and S.V. Joshi, Understanding the
+Formation of Vertical Cracks in Solution Precursor Plasma
+Sprayed Yttria-Stabilized Zirconia Coatings, J. Am. Ceram. Soc. ,
+2014, 97(11), p 3396-3406
+30. R. Musalek, G. Bertolissi, J. Medricky, J. Kotlan, Z. Pala, and N.
+Curry, Feasibility of Suspension Spraying of Yttria-Stabilized
+Zirconia with Water-Stabilized Plasma Torch, Surf. Coatings
+Technol. , 2015, 268, p 58-62
+31. J. Kotlan, Z. Pala, R. Musalek, and P. Ctibor, On Reactive Sus-
+pension Plasma Spraying of Calcium Titanate, Ceram. Int. , 2016,
+42(3), p 4607-4615
+32. R. Musalek, J. Medricky, T. Tesar, J. Kotlan, Z. Pala, F. Lukac,
+T. Chraska, and N. Curry, Suspensions Plasma Spraying of
+Ceramics with Hybrid Water-Stabilized Plasma Technology, J.
+Therm. Spray Technol. , 2017, 26(1-2), p 37-46
+33. P. Sokolowski, P. Nylen, R. Musalek, L. Latka, S. Kozerski, D.
+Dietrich, T. Lampke, and L. Pawlowski, The Microstructural
+Studies of Suspension Plasma Sprayed Zirconia Coatings with the
+Use of High-Energy Plasma Torches, Surf. Coatings Technol. ,
+2017, 318, p 250-261
+34. P. Sokolowski, S. Bjorklund, R. Musalek, R.T. Candidato, L.
+Pawlowski, B. Nait-Ali, and D. Smith, Thermophysical Proper-
+ties of Zirconia Coatings Obtained Using Suspension with Dif-
+ferent Plasma Spray Torches, Surf. Coatings Technol. , 2017, 318,
+p 28-38
+35. R. Musalek, J. Medricky, J. Kotlan, T. Tesar, F. Lukac, P. Ctibor,
+K. Illkova, and T. Chraska, High Feed Rate Plasma Spraying of
+YSZ from Various Suspensions, in ITSC ,International Thermal
+Spray Conference , 2017, 2017 , p 36-41
+36. T. Tesar, R. Musalek, J. Medricky, J. Kotlan, F. Lukac, Z. Pala, P.
+Ctibor, T. Chraska, S. Houdkova, V. Rimal, and N. Curry,
+Development of Suspension Plasma Sprayed Alumina Coatingswith High Enthalpy Plasma Torch, 2017, Surf. Coatings Technol. ,
+2017, 325, p 277-288
+3 7 .J .K o t l a n ,R .M u s a l e k ,J .M e d r i c k y ,T .T e s a r ,F .L u k a c ,a n dT .
+Chraska, Suspension Plasma Spraying of YAG Using WSP-
+H—High Enthalpic Plasma Torch, in XXX International Con-
+ference on Surface Modiﬁcation Technologies (SMT30) , 2016,
+7p a g e s .
+38. J. Matejicek, T. Kavka, G. Bertolissi, P. Ctibor, M. Vilemova, R.
+Musalek, and B. Nevrla, The Role of Spraying Parameters and
+Inert Gas Shrouding in Hybrid Water-Argon Plasma Spraying of
+Tungsten and Copper for Nuclear Fusion Applications, J. Therm.
+Spray Technol. , 2013, 22(5), p 744-755
+39. M. Hrabovsky, Thermal Plasma Generators with Water Stabilized
+Arc, Open Plasma Physisc J. , 2009, 2(1), p 99-104
+40. M. Hrabovsky, Generation of Thermal Plasmas in Liquid-Stabi-
+lized and Hybrid Dc-Arc Torches, Pure Appl. Chem. , 2002,
+74(3), p 429-433
+41. T. Kavka, V. Kopecky, V. Sember, A. Maslani, and O. Chumak,
+Analysis of Plasma Jets Generated in Gas and Gas-Water Tor-
+ches, High Temp. Mater. Process. , 2007, 11(1), p 59-70
+42. J. Jenista, H. Takana, H. Nishiyama, M. Bartlova, V. Aubrecht, P.
+Krenek, M. Hrabovsky, T. Kavka, V. Sember, and A. Maslani,
+Integrated Parametric Study of a Hybrid-Stabilized Argon–water
+Arc under Subsonic, Transonic and Supersonic Plasma Flow
+Regimes, J. Phys. D. Appl. Phys. , 2011, 44(43), p 435204.
+43. T. Kavka, J. Matejicek, P. Ctibor, A. Maslani, and M. Hrabovsky,
+Plasma Spraying of Copper by Hybrid Water-Gas DC arc plasma
+torch, J. Therm. Spray Technol. , 2011, 20(4), p 760-774
+4 4 .W . J .P a r k e r ,R . J .J e n k i n s ,C . P .B u t l e r ,a n dG . L .A b b o t t ,F l a s h
+Method of Determining Thermal Diffusivity, Heat Capacity, and
+Thermal Conductivity, J. Appl. Phys. , 1961, 32(9), p 1679-1684
+45. D. Maillet, C. Moyne, and B. Re ´my, Effect of a Thin Layer on the
+Measurement of the Thermal Diffusivity of a Material by a Flash
+Method, Int. J. Heat Mass Transf. , 2000, 43(21), p 4057-4060
+46. R.E. Taylor, X. Wang, and X. Xu, Thermophysical Properties of
+Thermal Barrier Coatings, Surf. Coatings Technol. , 1999,
+120–121 , p 89-95
+47. M. Skovgaard, A. Ahniyaz, B.F. Sørensen, K. Almdal, and A. van
+Lelieveld, Effect of Microscale Shear Stresses on the Martensitic
+Phase Transformation of Nanocrystalline Tetragonal Zirconia
+Powders, J. Eur. Ceram. Soc. , 2010, 30(13), p 2749-2755
+48. OERLIKON METCO, Metco 204NS—8% Yttria Stabilized
+Zirconia Agglomerated and HOSP Thermal Spray Powders
+(Material Product Data Sheet), 2014, 6 pages.
+49. P. Scardi and M. Leoni, Whole Powder Pattern Modelling, Acta
+Crystallogr. Sect. A Found. Crystallogr. , 2002, 58(2), p 190-200
+50. M. Hlina and M. Hrabovsky, Enthalpy Probe Diagnostics of
+Steam/Argon Plasma Jet, Plasma Phys. Technol. , 2015, 2(2),
+p 142-145
+51. G. Mauer, A. Guignard, R. Vaßen, and D. Sto ¨ver, Process
+Diagnostics in Suspension Plasma Spraying, Surf. Coatings
+Technol. , 2010, 205(4), p 961-966
+52. R. Chidambaram Seshadri, G. Dwivedi, V. Viswanathan, and S.
+Sampath, Characterizing Suspension Plasma Spray Coating For-
+mation Dynamics through Curvature Measurements, J. Therm.
+Spray Technol. , 2016, 25(8), p 1666-1683
+53. J. Medricky, N. Curry, Z. Pala, M. Vilemova, T. Chraska, J.
+Johansson, and N. Markocsan, Optimization of High Porosity
+Thermal Barrier Coatings Generated with a Porosity Former, J.
+Therm. Spray Technol. , 2015, 24(4), p 622-628J Therm Spray Tech
+123

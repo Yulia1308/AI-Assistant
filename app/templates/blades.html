@@ -1,0 +1,196 @@
+{% extends "base.html" %}
+{% block title %}Лопатки — FF Pro{% endblock %}
+{% block content %}
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Управление лопатками</h2>
+        <p class="page-subtitle">Параметрические профили, координаты и сборки для прочностного анализа</p>
+    </div>
+    <div class="header-actions">
+        <button class="btn-primary" onclick="openCreateBladeModal()">+ Создать профиль</button>
+        <button class="btn-secondary" onclick="openMergeModal()">Создать объединение</button>
+    </div>
+</div>
+
+<!-- База профилей -->
+<div class="card">
+    <div class="card-header">
+        <h3>База профилей</h3>
+        <p class="card-hint">Сохранённые геометрии лопаток</p>
+    </div>
+    <div id="loadingStatus" class="status-message" style="display:none;">⏳ Загрузка данных...</div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr><th style="width:60px">ID</th><th>Наименование</th><th style="width:280px; text-align:right;">Действия</th></tr>
+            </thead>
+            <tbody id="bladesTableBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Сборки -->
+<div class="section-header section-header-top">
+    <h2 class="page-title">Объединения лопаток</h2>
+    <button class="btn-secondary" onclick="openMergeModal()">+ Создать сборку</button>
+</div>
+<div class="card">
+    <div class="card-header">
+        <h3>Объединения лопаток</h3>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr><th style="width:60px">ID</th><th>Наименование сборки</th><th style="width:200px; text-align:right;">Действия</th></tr>
+            </thead>
+            <tbody id="assembliesTableBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ================= МОДАЛКА: ЛОПАТКА ================= -->
+<div class="modal-overlay" id="bladeModal">
+    <div class="modal modal-lg">
+        <div class="modal-header">
+            <h3 id="bladeModalTitle">Создать лопатку</h3>
+            <button class="modal-close" onclick="closeModal('bladeModal')">&times;</button>
+        </div>
+        <div class="modal-body">
+            <input type="hidden" id="bladeId">
+            <div class="form-group">
+                <label>Наименование *</label>
+                <input type="text" id="bladeName" placeholder="Например: НС-1-5">
+            </div>
+            <div class="tabs">
+                <button class="tab-btn active" onclick="switchCoordTab('upper', event)">Верхний профиль</button>
+                <button class="tab-btn" onclick="switchCoordTab('lower', event)">Нижний профиль</button>
+            </div>
+            <div id="upperTab" class="tab-content active">
+                <div class="coords-actions">
+                    <label class="btn-secondary btn-sm" style="display:inline-flex;cursor:pointer;">Загрузить из файла
+                        <input type="file" hidden onchange="loadCoordsFromFile('upper', this)">
+                    </label>
+                    <button class="btn-secondary btn-sm" onclick="addCoordPointToTable('upper')">+ Добавить точку</button>
+                </div>
+                <div class="coords-table-wrapper">
+                    <table class="data-table coords-table">
+                        <thead>
+                            <tr>
+                                <th style="width:40px">#</th>
+                                <th>X</th>
+                                <th>Y</th>
+                                <th style="width:50px"></th>
+                            </tr>
+                        </thead>
+                        <tbody id="upperCoordsTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div id="lowerTab" class="tab-content">
+                <div class="coords-actions">
+                    <label class="btn-secondary btn-sm" style="display:inline-flex;cursor:pointer;">Загрузить из файла
+                        <input type="file" hidden onchange="loadCoordsFromFile('lower', this)">
+                    </label>
+                    <button class="btn-secondary btn-sm" onclick="addCoordPointToTable('lower')">+ Добавить точку</button>
+                </div>
+                <div class="coords-table-wrapper">
+                    <table class="data-table coords-table">
+                        <thead>
+                            <tr>
+                                <th style="width:40px">#</th>
+                                <th>X</th>
+                                <th>Y</th>
+                                <th style="width:50px"></th>
+                            </tr>
+                        </thead>
+                        <tbody id="lowerCoordsTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="btn-danger" id="deleteBladeBtn" style="display:none;" onclick="confirmDeleteBlade(document.getElementById('bladeId').value)">Удалить</button>
+            <div class="modal-footer-actions">
+                <button class="btn-secondary" onclick="closeModal('bladeModal')">Отмена</button>
+                <button class="btn-primary" onclick="saveBlade()">Сохранить</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= МОДАЛКА: СБОРКА ================= -->
+<div class="modal-overlay" id="mergeModal">
+    <div class="modal modal-xl">
+        <h3 id="mergeModalTitle">Создать сборку</h3>
+        <input type="hidden" id="mergeAssemblyId">
+        <div class="form-group">
+            <label>Наименование сборки *</label>
+            <input type="text" id="mergeName" placeholder="Например: Ступень РНД">
+        </div>
+        <div class="form-group">
+            <label>Внешняя лопатка *</label>
+            <select id="mergeOuterBlade" class="form-input"></select>
+        </div>
+        <div class="form-group">
+            <label>Внутренняя полость *</label>
+            <select id="mergeInnerBlade" class="form-input"></select>
+        </div>
+        <div class="form-group" style="display:none;">
+            <label>Выберите профили</label>
+            <input type="text" class="search-input" id="mergeBladesSearch" placeholder="Поиск по наименованию..." oninput="filterMergeBlades()">
+            <div class="checkbox-scroll-box" id="mergeBladesList"></div>
+        </div>
+        <div class="modal-actions">
+            <button class="btn-danger" id="deleteMergeBtn" style="display:none; margin-right:auto;" onclick="deleteMerge(document.getElementById('mergeAssemblyId').value)">Удалить</button>
+            <button class="btn-secondary" onclick="closeModal('mergeModal')">Отмена</button>
+            <button class="btn-primary" onclick="saveMerge()">Создать</button>
+        </div>
+    </div>
+</div>
+
+<!-- ================= МОДАЛКА: ПРОСМОТР КООРДИНАТ ================= -->
+<div class="modal-overlay" id="viewCoordsModal">
+    <div class="modal modal-lg">
+        <h3>Координаты: <span id="viewProfileName"></span></h3>
+        <div class="table-wrapper" style="max-height:60vh;">
+            <table class="data-table">
+                <thead><tr><th style="width:50px">#</th><th>X</th><th>Y</th><th>Тип</th></tr></thead>
+                <tbody id="viewCoordsBody"></tbody>
+            </table>
+        </div>
+        <div class="modal-actions">
+            <button class="btn-secondary" onclick="closeModal('viewCoordsModal')">Закрыть</button>
+            <button class="btn-primary" onclick="exportCoords()">Экспорт CSV</button>
+        </div>
+    </div>
+</div>
+
+<!-- ================= МОДАЛКА: ПРОСМОТР СБОРКИ ================= -->
+<div class="modal-overlay" id="assemblyViewModal">
+    <div class="modal modal-xl">
+        <h3>Сборка: <span id="viewAssemblyName"></span></h3>
+        <input type="hidden" id="viewAssemblyId">
+        <div class="table-wrapper">
+            <table class="data-table">
+                <thead>
+                    <tr><th style="width:50px">ID</th><th>Профиль</th></tr>
+                </thead>
+                <tbody id="viewAssemblyBlades"></tbody>
+            </table>
+        </div>
+        <div class="modal-actions" style="justify-content: space-between;">
+            <div>
+                <button class="btn-secondary" onclick="closeModal('assemblyViewModal')">Закрыть</button>
+                <button class="btn-danger" onclick="deleteAssembly()">Удалить</button>
+            </div>
+            <div>
+                <button class="btn-primary" onclick="goToApproximationForAssembly(document.getElementById('viewAssemblyId').value, document.getElementById('viewAssemblyName').innerText)">Аппроксимировать</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/blades.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}FF Pro — моделирование лопаток ГТД{% endblock %}</title>
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<aside class="sidebar">
+    <div class="sidebar-header">
+        <h1>FF Pro</h1>
+    </div>
+    <nav class="sidebar-nav">
+    <a href="/" class="nav-item {% if request.path == '/' %}active{% endif %}"><span>Главная</span></a>
+    <div class="nav-group">Моделирование</div>
+    <a href="/blades" class="nav-item {% if 'blades' in request.path %}active{% endif %}"><span>Лопатки</span></a>
+    <a href="/approximation" class="nav-item {% if 'approximation' in request.path %}active{% endif %}"><span>Аппроксимация</span></a>
+    <a href="/materials" class="nav-item {% if 'materials' in request.path %}active{% endif %}"><span>Материалы</span></a>
+    <a href="/simulation" class="nav-item {% if 'simulation' in request.path %}active{% endif %}"><span>Моделирование</span></a>
+    <div class="nav-group">ИИ-ассистент</div>
+    <a href="/assistant/" class="nav-item {% if request.path in ('/assistant', '/assistant/') %}active{% endif %}"><span>Вопросы по статьям</span></a>
+    <a href="/assistant/documents" class="nav-item {% if 'documents' in request.path %}active{% endif %}"><span>Документы</span></a>
+    <a href="/assistant/regimes/data" class="nav-item {% if 'regimes/data' in request.path %}active{% endif %}"><span>Режимы</span></a>
+    <a href="/assistant/regimes" class="nav-item {% if 'regimes' in request.path and 'regimes/data' not in request.path %}active{% endif %}"><span>Подбор режима</span></a>
+    </nav>
+</aside>
+
+<header class="header">
+    <div class="db-status">
+        <span class="db-badge"></span>
+        <span id="dbStatusText">БД не выбрана</span>
+    </div>
+    <button class="settings-btn" onclick="openModal('settingsModal')">Настройки</button>
+</header>
+
+<main class="main">
+    {% block content %}
+    <div class="greeting-container">
+        <div class="welcome-card">
+            <div class="welcome-icon"></div>
+            <h2>Добро пожаловать в FF Pro</h2>
+            <p>Профессиональная платформа для параметрического моделирования, аппроксимации и прочностного анализа лопаток ГТД на базе FreeFEM++.</p>
+            <div class="quick-actions">
+                <a href="/blades" class="big-btn primary">Лопатки</a>
+                <a href="/materials" class="big-btn secondary">Материалы</a>
+                <a href="/approximation" class="big-btn secondary">Аппроксимация</a>
+                <a href="/simulation" class="big-btn secondary">Моделирование</a>
+            </div>
+        </div>
+        {% if not currentDb %}
+        <div class="setup-card">
+            <div class="setup-icon"></div>
+            <h3>Требуется настройка</h3>
+            <p>Для начала работы выберите или создайте базу данных в настройках.</p>
+            <button class="big-btn secondary" onclick="openModal('settingsModal')">Открыть настройки</button>
+        </div>
+        {% endif %}
+    </div>
+    {% endblock %}
+</main>
+
+<!-- Settings Modal -->
+<div class="modal-overlay" id="settingsModal">
+    <div class="modal modal-wide">
+        <h3>Настройки FF Pro</h3>
+
+        <!-- Вкладка: Базы данных -->
+        <div class="form-group">
+            <label>База данных</label>
+
+            <!-- Поиск по списку БД -->
+            <input type="text" id="dbSearch" class="form-input" placeholder="Найти базу данных..." style="margin-bottom:10px;">
+
+            <!-- Список БД -->
+            <div class="db-grid" id="dbList">
+                <!-- через JS -->
+            </div>
+
+            <!-- Создание новой БД -->
+            <div class="db-create-row">
+                <input type="text" id="newDbName" class="form-input" placeholder="Имя новой базы данных...">
+                <button class="btn-primary" onclick="createDb()">+ Создать</button>
+            </div>
+            <small>Имя может содержать латинские буквы, цифры и подчёркивание</small>
+        </div>
+
+        <!-- Вкладка: FreeFEM -->
+        <div class="form-group" style="margin-top:20px; padding-top:16px; border-top:1px solid var(--border);">
+            <label>Путь к FreeFEM++</label>
+            <input type="text" id="freefemPath" class="form-input" placeholder="C:\Program Files\FreeFem++\FreeFem++.exe">
+            <small>Оставьте пустым, если FreeFEM уже добавлен в PATH системы</small>
+        </div>
+
+        <div class="modal-actions">
+            <button class="btn-secondary" onclick="closeModal('settingsModal')">Закрыть</button>
+            <button class="btn-primary" onclick="saveSettings()">Сохранить</button>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/base.js') }}"></script>
+{% block scripts %}{% endblock %}
+
+</body>
+</html>

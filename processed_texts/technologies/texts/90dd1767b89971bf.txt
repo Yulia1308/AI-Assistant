@@ -1,0 +1,476 @@
+ 
+ 
+INFLUENCE ON THERMAL BARRIER COATING DELAMINATION 
+BEHAVIOUR OF EDGE GEOMETRY 
+ 
+ 
+ 
+ 
+H Brodin P1,2
+P X-H Li P2
+P,  S Sjöström P1,2
+P 
+ 
+P1)
+P Department of Mechanical Engieering, Link öping University, SE-581 83 LINKÖPING, Sweden 
+P2)
+P SIEMENS Industrial Turbomachinery AB, SE-612 83 FINSPONG, Sweden 
+ 
+ 
+ 
+ 
+ABSTRACT 
+Ceramic thermal barrier coatings are commonly used in gas tu rbine hot components (e.g., combustor liners/buckets and guide 
+vane platforms). In components that are only partially coated or  have cooling-air outlets, coating-end stress singularities may  
+lead to the spallation of the coating. Depending on the geome try of the transition from coated to uncoated material, the 
+severity of the stress singularity will vary. One way of decreasin g the severity of the stress singularity is by introducing a 
+chamfer angle φ < 90° at  the coating end. In the present study, a thin thermal barrier coating system has been studied. Bond- 
+and top coats have been sprayed to a thickness of 150µm and 350µm, respectively. Vacuum-plasma-spraying technology was 
+used, and the test specimens were rectangular (30x50x5mm) c oupons of a nickel-based superalloy, Haynes 230. A NiCrAlSiY 
+bond coat and an Y B2BO B3B partially stabilised ZrO B2B top coat were used. In order to achieve well-defined chamfers, sprayed 
+coupons were ground on the edges with SiC grinding paper to des ired geometry. By inspections of cross-sections that had not 
+undergone thermal fatigue cycling, it was ensured t hat no damage was introduced into the system.  
+Mechanical testing was done in a thermal cyclic test rig wher e specimens are heated in a furnace and cooled with compressed 
+air. FE modelling of the system has been done, aiming to suppor t the findings from thermal fati gue tests. A parametric study 
+including variation of the chamfer angle φ has been made and the stress state near t he chamfer evaluated. Evaluation of 
+fatigue damage can be done visually for observation of coating failure (macroscopic observation on coating surface). 20% area 
+with complete spallation was considered as thermal barrier coating failure. For evaluation of damage development, additional 
+light microscopy investigations of cross-sections have been carried out. 
+Results show that the fatigue life benefit s from introduction of a chamfer angle at  the coating end during thermal fatigue 
+cycling. 
+ 
+Keywords:  thermal barrier coating, thermal fatigue, modelling, crack initiat on, stress singularity 
+ 
+Introduction 
+A thermal barrier coating is built up of (at least) two layers. Facing the environment is a ceramic top coat (TC), designed to 
+meet requirements on low thermal conductivity. Below the TC is  a metallic bond coat, providing good adherence for the top 
+coat through surface roughness and formation of dense and adher ent oxides. Thermal barrier coatings are mainly used on 
+stationary and rotating hot components in land-based and airbor ne gas turbines. Figure 1 shows a schematic picture of a  
+
+thermal barrier coating system. In the figure is also intr oduced the thermally grown oxi de (TGO) that forms at high 
+temperature. Primarily the oxi de is alumina formed by oxidation of the aluminium-rich BC [1]. 
+In the design of a spallation fatigue life model several factors, such as thermal/mechanical load s, multiaxiality, oxidation, 
+ageing and other material-related aspects need to be considered.  Several proposals have previously been presented in the 
+literature. Models based on degradation during high temperature exposure (i.e. diffusion, oxidation and corrosion-related 
+phenomena) have been proposed by Whittle et.al. [2], Sisson et.a l. [3, 4] and Strangman et.al. [5]. A Coffin-Manson approach 
+is used in the so-called NASA-model, first developed by Miller [6 ] and further refined by DeMasi et.al. [7] and Cruse et.al. [8 ]. 
+Another strain-based model was presented by Pilsner et.al. [9], where oxidation and edge effects were taken into account. 
+Stress-life approaches have been suggested as well. Liu et.al. [ 10] and Liu [11] have presented a life prediction model based 
+on in-plane stresses (the Basquin equation). An energy release rate -approach has been suggested by He et.al. [12, 13]. The 
+present work aims to add further knowledge to a fracture mechanics based model proposed by Jinnestrand and Brodin [1, 14]. 
+The model is briefly described below and is founded throug h a physically sound mathematical model supported in 
+experimental findings from mechanical/thermomechanical testing.   
+Common for all these methods is the lack of how to treat the stress-state at the transition from coated to uncoated material, 
+where a stress-concentration is expected [15]. One way of reducing the stress at the coating end is by introduction of a 
+chamfer on the coating edge. The aim of the present work is to compare measurements of fatigue life with FE- and analytical 
+results of the stress-state at a chamfered edge and to couple the local condit ions to existing life prediction tools.   
+ 
+ φ TC 
+BC 
+substrate TGO 
+x z 
+ 
+Fig. 1. Definition of chamfer angle φ produced by grinding.  
+ 
+ 
+TBC delamination and spallation 
+ 
+On planar surfaces with small curvature spallation can occu r due to growth of delamination cracks at or near the TC/BC 
+interface. With long dwell time at high temperature, out-of -plane (normal) stresses at the interface are introduced and turn 
+tensile upon cooling [16]. As a result, cracks can grow either in the thermally grown oxide at the TC/BC interface or in the TC  
+near the TC/TGO interface [17]. Evans et.al. have proposed a number  of factors that influence TBC spallation behaviour [18]. 
+These are: TGO in-plane compressive and out-of-plane tensile lo ading, imperfections at the TC /BC interface and large scale 
+buckling. Thermal stresses at the TC/BC inte rface are introduced due to TGO growth du ring operation, interface geometry (i.e. 
+thermal cycling) and thermal mismatch between ceramic TC and metallic BC. During thermal cycling cracks are prone to form 
+at the metal/ceramic interface. During continued cyclic th ermal loading these cracks will grow  and link up to larger cracks. 
+Finally the cracks will flake off due to buckling as discussed in  literature [19-22]. The schemat ic process of TBC degradation is 
+shown in Figure 2, from [1]. 
+ 
+
+ 
+ 
+ 
+Fig. 2. Damage development in  thermal barrier coatings, gener alised behaviour, a) formation of  small interface cracks at or 
+near the interface between top-and bond coat, b) coalescence of delaminations and c) large scale delamination (spallation).  
+ 
+Damage development in TBC systems can be described as the area fraction of the TC/BC interface that has spalled off in 
+relation to the total interface area. Formation and growth of cr acks can at any time increment be described as a summation of 
+all present cracks that will contribute to spallation. The problem has previously been  treated in literature by Brodin and Li [ 17] 
+and Brodin [23]. In the most general  description, the damage parameter D can be measured on a cross section and then be 
+deduced from measurement of length measures ra ther than measurements of area according to: 
+ 
+ Ll l l
+Dij kk j i∑∑ ∑ + +
+=TC TGO/TC TGO
+  (1) 
+ 
+where l BiPBTGO
+P are individual interface cracks i, l BjPBTGO/TC
+P are individual kink cracks j  that initiate at the in terface and propagate in 
+the top coat and l BkPBTC
+P are individual top coat cracks k. L is total the measured (investigated)  length of interface. The measure D 
+is used below in the mathematical description of TBC damage development on a small scale (over an interface asperity). From 
+visual inspections of fatigue-tested mate rial systems a comparison can be made between measured delamination data and 
+predicted values. The measurement is made on pol ished cross-sections of TC/BC/substrate. 
+  
+ 
+Material system 
+The material system used is a thin TBC system with top- and bond coat thicknesses of 200µm and 350µm respectively. The 
+top coat is yttria partially stabilized zirconia prepared by ai r plasma spray (APS) technique and the bond coat is a NiCrAlSiY 
+alloy produced with the vacuum  plasma spray (VPS) method.  
+Rectangular coupons (50x30x5mm) of the nickel-based supera lloy Haynes 230 were coated to desired TBC thickness. 
+Compositions of substrate, BC and TC are presented in Table 1. 
+
+Table 1. Alloy compositions for substr ate, bond coat and top coat (in wt%). 
+ 
+ Ni Cr W Mo Fe Co Mn Si Al C La B Ta Y ZrO B2B Y B2BO B3B 
+substrate bal. 22 14 2 ≤ 3 ≤ 5 0,5 0,4 0,3 0,1 0,02 ≤0,015 - - - - 
+BC bal. 25 - - - - - 2,6 5 - - - 1 0,6 - - 
+TC - - - - - - - - - - - - - - bal. 7 
+ 
+After coating production the edges were modified to desir ed geometry with a well-defined coating chamfer angle  φ, according 
+to Figure 1. The chamfered edge was produced by grinding to desired shape with silicon carbide wet grinding paper. A 
+grinding guide block with corresponding chamfer angle was us ed to ensure correct chamfer geometry of the TBC. In the 
+present work the chamfer angle was chosen to φ = 90°, 75° and 60°. 
+ 
+The coating system used is shown in Figure 3.  
+ 
+     
+ 200 µm 
+  
+ 
+Fig. 3. TBC system us ed in present study. 
+ 
+ 
+ 
+Experimental procedure 
+Fatigue testing of chamfered and as-received material system (superalloy with TBC) has been performed as thermal cyclic 
+fatigue tests (TCF). Tests are conducted in air with heating in a furnace followed by cooling in air to low temperature. In the  
+current experiment, the thermal cycle spanned between T BminB = 100°C and T BmaxB = 1100°C. The cycle time was 4200s with a 
+dwell time of 2400s at the maximum temperature. The tests were monitored by a video camera for determination of number of 
+cycles to spallation. Spallation was defined as 20% reductio n of interface area adherence and measured visually after fatigue 
+cycling from a video camera recording. 
+Fatigue life modelling 
+The model previously presented is based on fracture-mechanical  modelling and corresponding material testing described later 
+on. From an analysis of the stre ss state at the crack tip, crack growth is des cribed by an expansion of the classic Paris law 
+equation,  
+ n
+IKCdNda) (∆=  (2) 
+A micromechanical model has been made of the TBC aggregate subs trate/BC /TGO /TC.  The model has been subjected to 
+the following thermal and mechanical load cycles: 
+
+i) A thermal cycle with thermal boundary conditions representative for industrial gas turbine components. 
+ii) A case with the same thermal cycle as in i) but with t he addition of an out-of-phase external load, corresponding to a 
+case typical for a hot-spot area. 
+At or near the BC/TGO/TC interfaces, cracks will be initiate d and propagated as sketched in Figure 4. The model has been 
+FE-analysed for different interface geometries through variat ions of the H/L ratios, different crack lengths and TGO 
+thicknesses. Also, the effect of variation in crack pattern (failure mode) is analysed. In this way, we have been able to set u p a 
+database of FE-computed  stress intensitiesIK and IIK and energy release rate Gfor these variations. 
+The fatigue crack analysis in this interface, or, rather, interfac e-near crack case differs from that in a homogeneous material  by 
+the fact that growth can continue under sustained mode I/mode II mi xity. In Paris law, we need to take this new behaviour into 
+account by introducing an equivalent stress intensity factor range,eqK∆ . Alternatively, the description of the crack driving force 
+is done by the range G∆of the energy release rate, with the mode mixi ty taken into consideration through a factor λ . 
+ 2) ( ) (2n n
+eq G C KCdNda∆ ⋅ = ∆= λ  (3) 
+where λ can, for instance, be defined in terms of the mode mixity ) arctan(I IIK K =ϕ  introduced by Hutchinson and Suo 
+[24]: 
+ m
+III
+KK
+⎥⎥
+⎦⎤
+⎢⎢
+⎣⎡
+⎟⎟
+⎠⎞
+⎜⎜
+⎝⎛−−= arctan2) 1 (10πλ λ  (4) 
+Note that 0=IIK ⇒ 1=λ and  0=IK ⇒0λλ=  (where 10<λ , since it is more difficult to drive a crack forward under a 
+pure mode II load). 
+Normally, Paris law is used for crack growth estimations . However, since growth of the FE-analysed ´prototype´ crack 
+(together with all the neighbouring cracks) can be identified as growth of a general damage measure Daccording to the 
+previous discussion and Eq. (1), we now write Eq. (3) as a damage growth equation instead:  
+ 2) (2nG CdNdD∆ ⋅ = λ , (5) 
+with the same definition of λ as in Eq. (4). After proper identification of 2C,2n,0λand m from testing, one can therefore 
+integrate Eq. (5) to compute )(NDD= . Complete failure is expected when the damage D is equal to unity. 
+ 
+ 
+Fig. 4. Geometry considered for FE- analysis of TBC spallation behaviour. 
+ 
+
+Edges 
+Experimental experience shows that there is a clear tendency of the interface cracks starting from the edges of the test 
+specimen, where there is a stress singularity. It is well known fr om, for instance from the work by Bogy [25, 26, 27], that the  
+stress state at the edge of a bi omaterial aggregate depends only on the two composite parameters 
+ 
+ ) 2 ( ) 1 ( ) 1 ( ) 2 () 2 ( ) 1 ( ) 1 ( ) 2 (
+m mm m
+µ µµ µα
++−=  and (6) 
+ [ ] [ ]
+) 2 ( ) 1 ( ) 1 ( ) 2 () 2 ( ) 1 ( ) 1 ( ) 2 (2 2
+m mm m
+µ µµ µβ
++− −−= , (7) 
+first given by Dundurs [28]. In Eqs. (6) and (7), (.)µis the shear modulus, 
+ 
+⎪⎩⎪⎨⎧
+−+ =
+P.D.for ) 1 ( 4P.Sfor14
+(.)
+νν m , (8) 
+and the superscripts) 1 ( and) 2 ( refer to the upper and the lower, respectively, of the two materials.  
+To solve the stress state near the bima terial interface, the Mellin transform 
+ ∫∞
+−=
+01) ( ) ( dxx x f sFs
+M (9) 
+has often been used. The Laplace equation governing the solution of the Mellin transform of Airy’s function can then be written  
+ () 2 , 1 ; 0 ˆ 2) ( 2
+22
+2
+22
+= = Φ⎥
+⎦⎤
+⎢
+⎣⎡++
+∂∂
+⎟⎟
+⎠⎞
+⎜⎜
+⎝⎛+
+∂∂k s sk
+θ θ. (10) 
+where Φˆ is the Mellin transform of  Airy’s stress function Φ.Eq. (10) has the solution 
+ ( ) [ ] ( ) [ ] 2 , 1 ; 2 cos) ( 2 sin) ( ) cos() ( ) sin() ( ˆ) ( ) ( ) ( ) ( ) (= + + + + + = Φ k s s d s s c s s b s s ak k k k kθ θ θ θ ,  (11) 
+where 2 , 1 ; ), () (=k s akK  are 8 unknown complex-valued functions of the complex variable iqps += , which must 
+bechosen so that boundary and interface continuity condit ions are fulfilled. See Fi gure 5 for definitions of r and θ. 
+ 
+ 
+θ r 
+ϕ(2) ϕ(2) coating 
+substrate 
+ 
+Fig. 5. Coating edge geometry. 
+ 
+
+The solution (11) has a number of poles n n n iq p s + = . If there is at least one pole such that 1 ) Re(2 −< <−ns , then the 
+one of these (namely, 1 1 1 iq p s + = ) that has the largest real part gives rise to a stress singularity for 0→r , since in this 
+case 
+ [] [ ] {} []
+[] ⎪⎪
+⎩⎪⎪
+⎨⎧
+= +≠ + +
+=→
++ − + −+ − + −
+0 ; ) , (0 ; )ln sin() , ( Im)ln cos() , ( Re 2
+) , (0lim
+1) 2 (
+1) ( ) 2 (1) 2 (
+1 1) (
+1 1) ( ) 2 (
+) (
+1 11 1
+q r o s T rq r o r q s T r q s T r
+rr
+p k
+ijpp k
+ijk
+ijp
+k
+ij
+θθ θ
+θ σ
+ (12) 
+In Eq. (12), 
+ ) , ( ˆ) (lim) , () (
+111) (θ ο θ s sssss Tk
+ijk
+ij −→= ,  (13) 
+where ) , ( ˆ) (θ ο sk
+ij  is the (Mellin-plane) stress solution derivable from t he Airy-function solution (11). The singularity is of the 
+order) 2 ( 1+ −=pr rλ. Note that if 01≠q , then the stress solution is oscillatory, a property which is also well-known for the 
+asymptotic stress solution near an interface crack.  
+In the limiting case 21− =s , there is a stress singularity of order rln; in all other cases there is no stress singularity. 
+A couple of examples of results of computed singularity orders λfor a material combination typical in a TBC are shown in 
+Figs.6 and 7. Data used are listed in Table 2. 
+For °=90) 2 (φ , the stress singularity is completely av oided for sufficiently small ‘coating angles’ ) 1 (φ.As can be seen in Fig. 6, 
+°<70) 1 (φ  will be sufficient for both C T ° =20  and C T ° =800 . 
+ 
+ 
+ 
+Fig. 6. Stress singularity λ as a function of ’coating angle’ 
+) 1 (φ for ‘substrate angle’ °=90) 2 (φ . Plane deformation   
+ 
+Fig. 7. Stress singularity λ as a function of ‘coating angle’ 
+) 1 (φ for ‘substrate angle’ ° =180) 2 (φ . Plane deformation. 
+ 
+ 
+ 
+
+Table 2. Data for computed example  
+ T ) (kµ ) (kν ) (km  α β 
+Coating, 1=k  19.2·10 P9
+P Pa 0.25 3.0 
+Substrate, 2=k   20 °C 
+87.2·10 P9
+P Pa 0.21 3.16 0.6234 0.2015 
+Coating, 1=k  10.0·10 P9
+P Pa 0.25 3.0 
+Substrate, 2=k  800 °C 
+67.8·10 P9
+P Pa 0.21 3.16 0.7310 0.2391 
+ 
+ 
+ 
+ 
+Fatigue of chamfered TBC 
+Results have been obtained for TCF tests of chamfered TBC systems.  The results are presented in Figure 8. It is obvious that 
+a chamfer has a beneficial influence on fati gue life. A smaller coating chamfer angle φ gives a longer TBC spallation fatigue 
+life.   
+020040060080010001200140016001800
+03 0 6 0 9 0
+coating chamfer angle φ [°]fatigue life Nspall [-]
+ 
+Fig. 8. TCF results of a chamfered TBC system. Graph shows spallation fatigue life N BspallB as a function of coating chamfer 
+angle φ. Data are average values, two samples per measurement point. 
+ 
+A linear elastic FE model has been evaluated for a number of coating chamfer angles φ  to see the extent of a stress 
+concentration near the free edge. Results are presented for TBC modelled with an inte rface without asperities. Therefore local 
+effects of tensile out-of-plane stresses ar e ignored in the analysis. The results ar e presented as stress profiles for a crack free 
+TBC system. Results for in-plane ( σ BxB) and out-of-plane ( σ BzB) stress components are shown in Figure 9 and 10.  
+
+-350-300-250-200-150-100-500
+0,0 0,5 1,0 1,5 2,0 2,5 3,0 3,5x 106
+distance from edge [mm]stress [Pa]
+φ=90°
+φ=75°
+φ=60°
+φ=45°
+φ=30°
+ 
+ 
+Fig. 9. Variation of in-plane stress component ( σ BxB) as a distance from chamfer edge. Stress in TC 10µm from TC/BC interface. 
+For definition of directions, see Fig. 1. 
+-250-200-150-100-50050100
+0,0 0,5 1,0 1,5 2,0 2,5 3,0 3,5x 106
+distance from edge [mm]stress [Pa]
+φ=90°
+φ=75°
+φ=60°
+φ=45°
+φ=30°
+ 
+Fig. 10. Variation of out-o f-plane stress component ( σ BzB) as a distance from chamfer edge. Stress in TC 10µm from TC/BC 
+interface. For definition of directions, see Fig. 1. 
+From Figure 8 and 9 it is clear that infl uence on the stress state from  the edge are present for any given coating chamfer edge  
+angle φ, but the influence diminishes rapidly with increased in-p lane distance from the chamfered edge. In a position 2mm 
+away from the edge, the stress field is equal in all cases investigated. 
+ 
+ 
+Discussion 
+The analytical investigation performed indi cates that the stress singularity at t he TBC edge decreases with decreased TC 
+chamfer angle φ as shown in Figure 4. A lower chamfer angle will not caus e a stress singularity. TCF test results indicate that 
+a decrease from φ = 90° to φ = 60° will not give dramatic changes to the ex pected fatigue life. Inst ead a gradual improvement 
+of fatigue performance is expected with decreased chamfer angle φ. This is logical if two conditions are assumed: 
+
+• If Figure 9 and 10 are considered, the TBC loading is dependent on geometry only near the chamfer edge. The 
+stress-field is different in an area extending only 2 millimetre s into the bulk of the TBC sy stem. In the interior of the 
+TBC the stress-field is independent of macroscopic (chamf er) geometry. It is reasonable to  state that the edge gives a 
+local influence on cracking behaviour, i.e.  in early stages of crack growth. 
+• TBC crack propagation internally in the material system is independent on local effects during crack initiation. In this 
+region crack growth can be predicted with existing TBC lifin g tools, such as the one presented above, Eqs. (3) - (5) 
+with a number of cracks summing up to a da mage level that is judge to be detrime ntal from material integrity point of 
+view as suggested in Eq. (1).  
+With these assumptions made, the gradual impr ovement of TBC performance with chamfer angle φ can be explained. The 
+stress singularity at the chamfer edge will influence crack init iation due to the (in comparison) severe stress state for high 
+chamfer angles ( φ  > 70° gives a stress singularity). For short crack growth the behaviour will be different for high or low 
+chamfer angles. After crack growth into the bulk the stress fiel d around the crack tip is equal for all geometries. All cracks have 
+travelled away from the area where differences in stress stat e are expected and crack propagation is only governed by the 
+stress state within the TBC system caused by interf ace asperities and thermal expansion mismatch.  
+A way forward for incorporating edge effects in a life prediction tool would therefore be to use a model according to Eq. (5) 
+where the stress field at free edges is allowed to influence cr ack initiation and early crack growth behaviour through a locall y 
+altered stress intensity (and energy release rate). After cra ck travel through the region with  influence on stress state from 
+geometry the stress field changes and the crack growth is go verned by “normal” conditions in the material system. 
+ 
+ 
+Conclusions 
+An analysis of the stress state at a TBC edge (transition from coated to  uncoated material) has been evaluated analytically and  
+experimentally and also supported by an FE simulation. The results indicate that it is beneficial to introduce a tapering at th e 
+transition from coated to uncoated material . The tapering is done here as a chamfer angle at the edge of small test coupons. 
+The results can be summarised as: 
+• For steep chamfer angles (>70°) a stress singularity can be shown by an analytical analysis.  
+• Experimental investigations in terms of thermal cyclic testing of thermal barrier coating system gives evidence of the 
+benefit of tapering; a gradual increase of spallation fatigue life with decreasing coating chamfer angle is shown.    
+• A linear elastic FE analysis of a TBC aggregate without interf ace asperities shows that the stress field is altered near 
+the edge. However, only a distance from  the edge up to 2 mm shows influence of the stress caused by the edge.  
+ 
+ 
+Acknowledgments 
+The authors would like to acknowledge The Swedish National Energy Administration, project KME 106 / 706 for financial 
+support. 
+ 
+ 
+References 
+ 
+[1] Brodin, H., “Failure of thermal barrier coatings under thermal and mechanical fatigue loading” Linköping University, 
+ Linköping Studies in Science and Technolo gy, Dissertation No 898, October 2004. 
+[2] Whittle, D.P., Evans, D.J., Scully, D.B. and Wood, G.C., “Compositional changes in the underlying alloy during the  
+ protective oxidation of alloys”, Acta Metall, 15, 14121-1430 (1967). 
+[3] Lee, E.Y., Biederman, R.R. and Sisson, R.D., In: Proc eedings of the DOE – 1990 Coatings  for advanced heat engines  
+ workshop, Castine, Maine, August 6-9, 293-315 (1990). 
+[4] Lee, E.Y., Biederman, R.R. and Sisson, R.D., “Development of reaction products  at the interface between partially  
+stabilized zirconia and the MCrAlY bond coat in thermal ba rrier coatings” Mémories et Études Scientifiques Revue de 
+Metallurgie, 88, Mai, 307-311 (1991).  
+[5] Strangman, T.E., Neumann, J. and Liu, A., “Thermal Barri er Coating Life Prediction Model Development”, Garret  
+ Engine Company, NASA CR-179507, (1986). 
+[6] Miller, R.A.,”  Oxidation-based model for thermal barrier  coating life”, J. Am. Ceram. Soc., 67, 517-521 (1984). 
+
+[7] DeMasi, J.T., Manning, S.L., Oritz, M. and Sheffler, K.D., “Thermal barrier coating life prediction model development –  
+ Phase I“, NASA CR-182230, (1989). 
+[8] Cruse, T.A., Stewart, S.E. and Oritz,  M., J. Eng. Gas Turbines Power, 110, 610-616 (1998).  
+[9] Pilsner, B., Hillery, R., McKnight, R., Cook, T. and Hartle, M., “Thermal barrier coating life prediction model”, Surf. Coa t.  
+ Technol., 32, 305-306 (1987). 
+[10] Liu, Y., Persson, C., Gualco, T., Haubold, D., Schwingel, D., Taylor, R. and Wigren, J., “Life prediction of thermally  
+ cycled thermal barrier coatings”, In Proceedings of the seventh fatigue confer ence, Beijing, P.R. China, Higher  
+ Education  Press, 1927-1932 (1999). 
+[11] Liu, Y., “Life predictions and mech anical behavior of thermal barrier coat ings”, Lund University, Department of  
+ Mechanical engineering, May 2003. 
+[12] He, M.Y, Hutchinson, J.W. and Ev ans, A.G., “Simulation of stresses and delami nation in a plasma-sprayed thermal  
+ barrier system upon thermal cycl ing”, Mater. Sci. Eng. A,  345, 172-178 (2003). 
+[13] He, M.Y, Hutchinson, J.W. and Evans A.G., “Large deforma tion simulations of cyclic disp lacement instabilities in  
+ thermal barrier systems”, Acta Mater. 50, 1063-1073 (2002). 
+[14] Jinnestrand, M., “Delamination in APS applied thermal barrier coatings: Life m odelling”, Linköping University, Linköping  
+ Studies in Science and Technology, Dissertation No 902, October 2004. 
+[15] Sjöström S., Burman J. and Jinnestr and M., ”Lifetime prediction of gas turbin e components with thermal barrier  
+ Coatings”, Int. J. Appl. Mech. Eng., 7, 205-220 (2002). 
+[16] Jinnestrand, M. and Sjöström, S., ”Investigation of 3D FE simulations of delamination crack initiation  
+ in TBC caused by alumina growth “, Surf. Coat. Technol., 185, 35-39 (2000). 
+[17] Brodin, H. and Li, X-H., “F atigue life prediction of a plasma  sprayed thermal barrier coating system”, In: Proceedings of  
+ ITSC 2004, Osaka, Japan, (2004). 
+[18] Evans, A.G., He, J.W. and Hutchinson J.W., “Mechanics-based scaling laws for the durability of thermal barrier  
+ coatings”, Progr. Mater. Sci., 46, 249-271 (2001). 
+[19] Rapp, R A and Zhang, Y S., “Hot corrosion of materials: fundamental studies” JOM., 46, 47-55(1994). 
+[20] Leyens, C., Wright, I.G. and Pint, B.A., “Hot Corrosion of Nickel-Base Alloys by  Alkali-Containing Sulfate Deposits”,  
+ Mater. Sci. Forum, 369-372 , 571-578 (2001). 
+[21] Wang, J.S. and Evans, A.G., “Effects of strain cycling on buckling, cracking and spalling of a therma lly grown alumina  
+ on a nickel-based bond coat”, Acta. Mater., 47, 699-710 (1999). 
+[22] Chai, H., Babcock, C.D., Knauss, WG., “One dimensional modeling in laminated plates by delamination buckling”, Int.  
+ J. Solid. Struct., 17, 1069-1083 ( 1981). 
+[23] Brodin, H., “Initiat ion and growth of delam ination cracks in vacuum  plasma sprayed thermal barrier coatings”,  
+ In: Proceedings of ISEC 2004, Orlando, FL, (2004). 
+[24] Hutchinson, J.W. and Suo, Z., “Mixed mode cracking in  layered materials”, Adv. Appl. Mech., 29, 163-189 (1987). 
+[25] Bogy, B.D., “Edge-bonded dissimilar orthogonal elastic wedges under normal and shear loading”, J. Appl. Mech., 35, 
+460-466 (1968). 
+[26] Bogy, B.D., “On the problem of edge- bonded elastic quarter-plane s loaded at the boundary”, Int. J. Solids Struct., 6, 
+1287-1313 (1970). 
+[27] Bogy, B.D., “Two edge-bonded elastic wedges of different  materials and wedge angles under surface tractions”, J. 
+Appl. Mech. 38, 377-386 (1971). 
+[28] Dundurs J., Discussion of edge-bonded dissimilar orthogonal  elastic wedges under normal and shear loading, J. Appl. 
+Mech. 36, (1969), pp. 650-652 
+ 
+ 
+ 
+ 
+ 

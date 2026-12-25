@@ -1,0 +1,392 @@
+Improving the hot corrosion resistance of plasma sprayed ceria–yttria
+stabilized zirconia thermal barrier coatings by laser surface treatment
+Raheleh Ahmadi-Pidani⇑, Reza Shoja-Razavi, Reza Mozafarinia, Hossein Jamali
+Department of Materials Engineering, Malek-Ashtar University of Technology, Shahinshahr, Isfahan, Iran
+article info
+Article history:
+Received 18 November 2013
+Accepted 30 December 2013
+Available online 10 January 2014
+Keywords:
+Laser glazing
+Thermal barrier coating
+Ceria–yttria stabilized zirconia
+Air plasma spraying
+Hot corrosionabstract
+Ceria–yttria stabilized zirconia (CYSZ) thermal barrier coatings (TBCs) were deposited by air plasma
+spraying on NiCoCrAlY-coated Inconel 738LC substrates. After that, the surface of plasma sprayed CYSZ
+TBCs were glazed using a pulsed Nd:YAG laser. The effects of laser glazing on hot corrosion resistance
+of the coatings were evaluated in presence of 45 wt%Na 2SO4+ 55 wt%V 2O5corrosive molten salt at
+1000 /C176C. The results revealed that the hot corrosion resistance of plasma sprayed CYSZ TBCs were
+enhanced more than twofold by laser surface glazing due to reducing speciﬁc reactive area of the dense
+glazed surface layer and consequently, decreasing the reaction between molten salt and zirconia
+stabilizers.
+/C2112014 Elsevier Ltd. All rights reserved.
+1. Introduction
+Thermal barrier coatings (TBCs) are widely applied to hot sec-
+tions of the gas turbine engines in order to increase the operating
+temperature and enhance the engine efﬁciency subsequently [1,2] .
+TBC systems are composed of a zirconia based ceramic top coat,
+over a metallic bond coat [3–5] . The top coat acts as a thermal insu-
+lation layer [6,7] , while the bond coat provides corrosion and oxi-
+dation protection for the substrate [7,8] and improves the adhesion
+of the ceramic top coat to the metallic substrate [9]. The ceramic
+top coat may be electron beam physical vapor deposited with a
+columnar structure or air plasma sprayed with a splat structure
+[10]. The ceramic top coat of TBCs is most commonly and typically
+made of yttria stabilized zirconia (YSZ) [11,12] . However, YSZ is
+prone to hot corrosion caused by molten salts, such as Na, S and
+V, which are contained in low-quality fuels at high working tem-
+peratures [13,14] . Thermal barrier coatings have been developed
+for military land or sea engines, which are usually operated with
+low quality fuel and corrosive environments [15,16] . Various
+approaches have been taken toward developing TBCs that tolerate
+hot corrosion: (i) use a different material than zirconia, (ii) substi-
+tute Y 2O3with more acidic stabilizer elements for zirconia such as
+CeO 2,I n2O3and Sc 2O3, and (iii) provide laser glazing or seal coats to
+prevent salt penetration into the TBC [17].
+Previous results [18,19] demonstrated that when applied in a
+more demanding environment, such as higher temperatures, the
+CYSZ coating appeared to be promising, as corrosion and stresswere scrutinized. It has been indicated that the CYSZ coating was
+superior to the YSZ coating due to its phase stability at high tem-
+perature [20], improved thermal insulation [21], higher CTE [19],
+good corrosion resistance and thermal shock resistance [18].
+Laser treatment is currently recognized as a promising tech-
+nique for the improvement of plasma sprayed TBCs performance
+and extension of their lifetime [21–23] . However, despite the high
+potential of laser technology, a few studies have examined the use
+of laser modiﬁcation technique in the improvement of plasma
+sprayed TBCs properties. On the other hand, in this ﬁeld, up to
+now, most researches have been conducted on the laser glazing
+of YSZ coatings.
+The use of CYSZ coatings and their laser surface modiﬁcation is
+a promising approach for increasing the hot corrosion resistance of
+thermal barrier coatings that have received less attention. In addi-
+tion, the performance evaluation of CYSZ coatings after laser glaz-
+ing has not been investigated. Therefore, in this paper, a study with
+a particular focus on hot corrosion response of laser glazed CYSZ
+coatings, in the presence of Na 2SO4+V 2O5molten salt, is reported
+and the resistance of plasma sprayed and laser glazed coatings is
+compared.
+2. Experimental procedures
+2.1. TBCs preparation
+The substrates were cut into coupons with a dimension
+16 mm /C216 mm /C210 mm from a cast bar of Inconel 738LC super-
+alloy. These coupons were grit blasted with alumina powder in
+0261-3069/$ - see front matter /C2112014 Elsevier Ltd. All rights reserved.
+http://dx.doi.org/10.1016/j.matdes.2013.12.075⇑Corresponding author. Tel.: +98 3125225041; fax: +98 3125228530.
+E-mail address: ra-ahmadi@mut-es.ac.ir (R. Ahmadi-Pidani).Materials and Design 57 (2014) 336–341
+Contents lists available at ScienceDirect
+Materials and Design
+journal homepage: www.else vier.com/locate/matdes
+
+
+order to increase adherence between the bond coat and the sub-
+strate and then degreased and cleaned with acetone and preheated
+with plasma gun prior to spraying. The NiCoCrAlY (22 SN 6883,
+S.N.M.I.-Avignon, 38–75 lm) and the ZrO 2–25 wt%CeO 2–2.5 wt%Y 2O3
+(205NS, Sulzer-Metco, 16–90 lm) powders were deposited onto
+the surface of the substrates by air plasma spraying. Plasma
+spraying was carried out with a Plasma Technik AG; F4-MB gun
+(Sulzer-Metco, Switzerland) in air. The parameters for air plasma
+spraying of the powders have been reported in authors’ previous
+study [24]. The average bonding strength of CYSZ/NiCoCrAlY
+plasma sprayed coatings (measured according to the ASTM:
+C-633-01) obtained in this study was about 31 MPa.
+2.2. Laser surface treatment
+The coated samples were laser treated by a pulsed Nd:YAG
+laser, with mean power of 400 W and standard square shaped
+pulses. Optimum parameters for laser surface modiﬁcation of plas-
+ma sprayed CYSZ thermal barrier coatings by pulsed Nd:YAG laser
+were obtained in our previous research [25]. The samples were
+placed on the x–ytable and the laser beam was scanned over the
+specimen surfaces, generating multiple parallel tracks of controlled
+overlapping to treat the whole surface area of the coatings.
+2.3. The hot corrosion experiment
+For simulating an accelerated laboratory hot corrosion, a mix-
+ture of vanadium pentoxide (V 2O5, Merck, Germany) and sodium
+sulfate (Na 2SO4, Merck, Germany) corrosive powders with the ratio
+of 55:45 in wt% as a corrosive salt were spread over the surface of
+coatings in a 25 mg/cm2concentration leaving approximately
+3 mm from the edge uncovered. The specimens were set in an elec-
+tric furnace with air atmosphere at 1000 /C176C for 30 h and then, were
+left outside to let it cool down in the air. The specimens were
+inspected periodically every 6 h.
+2.4. Characterization
+The microstructure of as sprayed and laser glazed coatings was
+observed using a ﬁeld emission scanning electron microscope
+(FESEM; S-4160, Hitachi Ltd., Japan) and a scanning electron micro-
+scope (VEGA nnTESCAN, Czech). In order to cater for microstructural
+and elemental analysis of samples after hot corrosion test, a scan-
+ning electron microscope (Seron Technology-AIS-2000, Korea)
+supplied with energy dispersive spectroscopy (EDS; Sung
+Woo-550i, Korea) was used. The phases were analyzed using
+X-ray diffractometer (Bruker-D8 ADVANCE, Germany; 40 kV,
+40 mA, Cu K aradiation). The surface roughness ( Ra) of as sprayed
+and laser glazed coatings was measured by a roughness tester
+(Mitutoyo SJ-201P, Japan). The roughness reported was the average
+of ﬁve values scanned from different areas on coating surface.
+3. Results and discussion
+3.1. Characterization of as sprayed and laser glazed coatings
+Fig. 1 shows the surface of as sprayed and the laser glazed CYSZ
+coatings. Based on this ﬁgure, the top surface of as sprayed coating
+is very rough because it includes of splats (molten particles
+deformed on impact into a pancake shape) that deposited on
+Fig. 1. FESEM micrographs of the top surface of as sprayed and the laser glazed
+CYSZ coating.
+Fig. 2. SEM micrograph of fractured cross section of laser glazed CYSZ coating.
+Fig. 3. XRD patterns of as sprayed and laser glazed CYSZ coatings.R. Ahmadi-Pidani et al. / Materials and Design 57 (2014) 336–341 337
+
+surface with different ﬂattening parameters. The measured rough-
+ness ( Ra) of as sprayed surface was 7.58 lm. Enclosing transverse
+microcracks, porosity and occasional unmelted particles are also
+visible. These defects are common properties of plasma sprayed
+ceramic coatings that play important role in hot corrosion behavior
+of TBC systems as effective penetration paths of molten salts
+[24,26] . As can be seen in Fig. 1 , the laser treatment was associated
+with reducing surface roughness and a network of continuous
+cracks has been formed on the surface. The measured roughness
+(Ra) of laser glazed surface was 2.20 lm.Fig. 2 shows the fracture
+cross section of laser surface treated coating. As shown in this
+ﬁgure, glazed layer had a dense remelted microstructure and seg-
+mented cracks perpendicular to the surface. Measured thickness of
+glazed layer was about 30 lm. The formation of segmented cracks
+is attributed to shrinkage and relaxation of residual stresses during
+the rapid and nonuniform cooling of molten zirconia [27–29] and
+probably the large and localized temperature gradient which
+generates residual stresses after the laser has passed [27].
+XRD patterns of as sprayed and laser glazed coatings are shown
+inFig. 3 . As can be seen, both coatings consisted of tetragonal ( t0)
+phase. t0phase is a kind of nonequilibrium phase formed due to
+the rapid solidiﬁcation and rapid cooling to room temperature
+[30–32] . The cooling rate of the splats during the plasma spraying
+process was estimated to be higher than 107/C176Cs/C01and the
+estimated cooling rate of the glazed layer is about 103–104/C176Cs/C01
+[32]. Therefore, the presence of zirconia in the t0phase after plasmaspraying and laser glazing is a common subject that other
+researches have also discussed [33,34] .
+3.2. Characterization of coatings after hot corrosion
+3.2.1. Microscopic observation, phase analysis and hot corrosion
+mechanism
+Fig. 4 shows the FESEM micrographs of top surface of laser
+glazed coating after 6, 18, and 30 h hot corrosion. As clearly shown,
+the rod-type (B) and semi-cubic crystals (C) have been formed on
+the coating surface (A). The EDS analyses of these points show that
+the coating surface ‘‘A’’ contains Zr, Ce, Y and O ( Fig. 5 a), the rod-
+type crystals ‘‘B’’ contain Ce, Y, V and O ( Fig. 5 b), and the semi-cu-
+bic crystals ‘‘C’’ contain Ce and O elements ( Fig. 5 c).
+The XRD pattern of laser glazed coating after 30 h hot corrosion
+is shown in Fig. 6 . According to this pattern, after hot corrosion, zir-
+conia is present in tetragonal and monoclinic phases, while the
+coating before hot corrosion only contained a tetragonal phase
+(Fig. 3 ). In addition, the formation of YVO 4, CeVO 4, and CeO 2on
+the surface of coating is demonstrated during the hot corrosion
+test. Therefore, according to FESEM micrographs, EDS analyses
+and XRD pattern, it is demonstrated that the coating surface ‘‘A’’
+is ceria–yttria stabilized zirconia, rod-type crystals ‘‘B’’ were a mix-
+ture of YVO 4and CeVO 4, and semi-cubic crystals ‘‘C’’ were CeO 2.
+Fig. 7 shows cross sectional view of laser glazed coating after
+hot corrosion test. It can be seen that cracking occurred in the
+Fig. 4. FESEM micrographs of top surface of laser glazed coatings after (a and b) 6, (c and d) 18, and (e and f) 30 h hot corrosion.338 R. Ahmadi-Pidani et al. / Materials and Design 57 (2014) 336–341
+
+top coat. In addition, a the thermally grown oxide (TGO) thin layer
+at the interface between the ceramic top coat and metallic bond
+coat is formed due to oxidation of bond coat [35–37] . The TGOlayer continues to grow in thickness on exposure to environment
+at high temperature. Thickening of this layer may contribute to
+TBCs failure [32].
+Fig. 5. EDS analysis of (a) A, (b) B and (c) C points shown in Fig. 4 .
+Fig. 6. XRD pattern of laser glazed coatings after 30 h hot corrosion.
+Fig. 7. Backscattered electron micrograph of cross section of laser glazed coating
+after 30 h hot corrosion.
+Fig. 8. XRD patterns of plasma sprayed and laser glazed coatings after 30 h hot
+corrosion.R. Ahmadi-Pidani et al. / Materials and Design 57 (2014) 336–341 339
+
+According to microscopic observation and XRD and EDS analy-
+ses results ( Figs. 4–7 ) and based on our previous study [24], the
+hot corrosion mechanism of laser glazed CYSZ TBCs in the presence
+of Na 2SO4+V 2O5molten salt at the elevated temperature of
+1000 /C176C was similar to as sprayed one.
+Therefore, the hot corrosion mechanism observed in this study
+comprises four steps: in the ﬁrst, the molten salt penetrates into
+the coating; in the second, the penetrated salt reacts with the sta-
+bilizers of zirconia (Y 2O3and CeO 2) and form YVO 4and CeVO 4rod-
+type crystals and CeO 2semi-cubic crystals; in the third one, the
+depletion of stabilizers from zirconia structure resulted in phase
+transformation accompanied by a large destructive volume expan-
+sion from t0-t o m-ZrO 2; and in the ﬁnal one, the stresses resulting
+from formation of the m-ZrO 2[38] and YVO 4, CeVO 4, and CeO 2
+crystals and bond coat oxidation can lead to crack formation and
+failure of TBC.
+3.2.2. Comparison of hot corrosion resistance of plasma sprayed and
+laser glazed coatings
+A region of XRD patterns of both coatings after 30 h hot corro-
+sion, with the mean peak of tetragonal and monoclinic phases
+(27–32 /C176), is shown in Fig. 8 . According to Fig. 3 , there was no
+monoclinic phase in coatings before hot corrosion, but during hot
+corrosion test ( Fig. 8 ), the mean peaks of monoclinic phase
+(m(/C22111) and m(111)) were appeared, and the relative intensity
+of tetragonal mean peak (t(111)) was decreased. The volume frac-
+tions of m-ZrO 2(%m), as the criteria for coatings destabilization
+during hot corrosion test, were calculated by the peak intensity ra-
+tio formula [33,35] :
+%m¼½ ðImð/C22111 ÞþImð111 ÞÞ=ðImð/C22111 ÞþImð111 ÞþItð111 ÞÞ/C138
+/C2100 ð1Þ
+where Irepresent the diffraction intensity of the respective lattice
+planes. According to Eq. (1), the volume fraction of m-ZrO 2in as
+sprayed and laser glazed coatings after hot corrosion was increased
+to 86% and 39% respectively, as corrosion time was increased. The
+laser glazed coating presented less monoclinic phase than the plas-
+ma sprayed one, being in agreement with the results obtained by
+Tsai and Hsu [39]. A comparison of the destabilization fractions is
+presented in Fig. 9 . It can be seen that the hot corrosion resistance
+of plasma sprayed CYSZ TBCs was enhanced more than twofold by
+laser surface glazing.
+In order to understand the mechanism of life time extension of
+plasma sprayed TBCs by laser surface remelting, we need to followthe sequence of events leading to the molten salt reacting with the
+coating. As mentioned in the previous section, the molten salts
+penetrate through coating microcracks and open pores. Although
+Morks et al. [33] and Tsai and Hsu [39] mentioned that the laser
+glazing is an approach to improve the hot corrosion resistance of
+zirconia based thermal barrier coatings by preventing salt penetra-
+tion into the coating, the laser glazed coatings are not efﬁcient in
+avoiding the molten salt penetration along the thickness direction
+due to the presence of cracks on the glazed layer (As shown in
+Fig. 1 ). Therefore, it can be said that the reduction of speciﬁc reac-
+tive area due to laser glazing process and thereby reduction of
+coating surface roughness was the main reason for hot corrosion
+resistance improvement of laser glazed CYSZ TBCs in the presence
+of Na 2SO4+V 2O5molten salt that, in agreement with Batista et al.
+[40].
+4. Conclusions
+In this study, the hot corrosion behavior of laser glazed CYSZ
+TBCs exposed to 45 wt%Na 2SO4+ 55 wt%V 2O5molten salt at
+1000 /C176C was investigated and compared to plasma sprayed ones.
+According to microscopic observation, XRD analysis and EDS anal-
+ysis results, a possible degradation mechanism of hot corrosion in
+laser glazed CYSZ coatings was discussed. Although the hot corro-
+sion mechanisms of laser glazed and plasma sprayed CYSZ TBCs
+were similar, the volume fraction of m-ZrO 2in as sprayed and laser
+glazed coatings after hot corrosion was increased to 86% and 39%
+respectively, as corrosion time was increased. It means that the
+hot corrosion resistance of plasma sprayed CYSZ TBCs was en-
+hanced more than twofold by laser surface glazing. The reduction
+of speciﬁc reactive area due to laser glazing process was the main
+reason for hot corrosion resistance improvement in plasma
+sprayed CYSZ TBCs in presence of Na 2SO4+V 2O5molten salt.
+References
+[1]Keyvani A, Saremi M, Heydarzadeh Sohi M, Valeﬁ Z. A comparison on
+thermomechanical properties of plasma-sprayed conventional and
+nanostructured YSZ TBC coatings in thermal cycling. J Alloys Compd
+2012;541:488–94 .
+[2]Li S, Liu ZG, Ouyang JH. Hot corrosion behaviour of Yb 2Zr2O7ceramic coated
+with V 2O5at temperatures of 600–800 /C176C in air. Corros Sci 2010;52:3568–72 .
+[3]Ahmadi-Pidani R, Shoja-Razavi R, Mozafarinia R, Jamali H. Improving the
+thermal shock resistance of plasma sprayed CYSZ thermal barrier coatings by
+laser surface modiﬁcation. Opt Lasers Eng 2012;50:780–6 .
+[4]Jamali H, Mozafarinia R, Shoja Razavi R, Ahmadi-Pidani R. Comparison of
+thermal shock resistances of plasma-sprayed nanostructured and conventional
+yttria stabilized zirconia thermal barrier coatings. Ceram Int
+2012;38:6705–12 .
+[5]Lan H, Yang ZG, Xia ZX, Zhang YD, Zhang C. Effect of Dysprosium addition on
+the cyclic oxidation behaviour of CoNiCrAlY alloy. Corros Sci 2011;53:
+1476–83 .
+[6] Jamali H, Mozafarinia R, Shoja Razavi R, Ahmadi-Pidani R, Loghman-Estarki
+MR. Fabrication and evaluation of plasma-sprayed nanostructured and
+conventional YSZ thermal barrier coatings. Curr Nanosci 2012;8:402–409.
+[7]Chen X, Zhao Y, Gu L, Zou B, Wang Y, Cao X. Hot corrosion behaviour of plasma
+sprayed YSZ/LaMgAl 11O19composite coatings in molten sulfate–vanadate salt.
+Corros Sci 2011;53:2335–43 .
+[8]Tsipas SA, Golosnoy IO. Effect of substrate temperature on the microstructure
+and properties of thick plasma-sprayed YSZ TBCs. J Eur Ceram Soc
+2011;31:2923–9 .
+[9]Das S, Datta S, Basu D, Das GC. Glass–ceramics as oxidation resistant bond coat
+in thermal barrier coating system. Ceram Int 2009;35:1403–6 .
+[10] Hutchinson RG, Hutchinson JW. Lifetime assessment for thermal barrier
+coatings: tests for measuring mixed mode delamination toughness. J Am
+Ceram Soc 2011;94:S85–95 .
+[11] Liu H, Li S, Li Q, Li Y. Investigation on the phase stability, sintering and thermal
+conductivity of Sc 2O3–Y2O 3–ZrO 2for thermal barrier coating application.
+Mater Des 2010;31:2972–7 .
+[12] Xu Z, He L, Zhao Y, Mu R, He S, Cao X. Composition, structure evolution and
+cyclic oxidation behavior of La 2(Zr0.7Ce0.3)2O7EB-PVD TBCs. J Alloys Compd
+2010;491:729–36 .
+[13] Habibi MH, Wang L, Guo SM. Evolution of hot corrosion resistance of YSZ,
+Gd2Zr2O7, and Gd 2Zr2O7+ YSZ composite thermal barrier coatings in
+Na2SO4+V 2O5at 1050 /C176C. J Eur Ceram Soc 2012;32:1635–42 .
+Fig. 9. Comparison of hot corrosion resistance of as sprayed and laser glazed CYSZ
+coatings in presence of Na 2SO4+V 2O5molten salt at 1000 /C176C.340 R. Ahmadi-Pidani et al. / Materials and Design 57 (2014) 336–341
+
+[14] Lee EY, Sohn Y, Jha SK, Holmes JW, Sisson RD. Phase transformations of
+plasma-sprayed zirconia–ceria thermal barrier coatings. J Am Ceram Soc
+2002;85:2065–71 .
+[15] Huang H, Liu C, Ni L, Zhou C. Evaluation of microstructural evolution of
+thermal barrier coatings exposed to Na 2SO4using impedance spectroscopy.
+Corros Sci 2011;53:1369–74 .
+[16] Ahmadi-Pidani R, Shoja-Razavi R, Mozafarinia R, Jamali H. Comparison of hot
+corrosion resistance of YSZ and CYSZ thermal barrier coatings in presence of
+sulfate–vanadate molten salts. Adv Mater Res 2012;472–475:141–4 .
+[17] Jones RL. Some aspects of the hot corrosion of thermal barrier coatings. J
+Therm Spray Technol 1997;6:77–84 .
+[18] Girolamo GD, Blasi C, Schioppa M, Tapfer L. Structure and thermal properties
+of heat treated plasma sprayed ceria–yttria co-stabilized zirconia coatings.
+Ceram Int 2010;36:961–8 .
+[19] Lee JH, Tsai PC, Chang CL. Microstructure and thermal cyclic performance of
+laser-glazed plasma-sprayed ceria–yttria-stabilized zirconia thermal barrier
+coatings. Surf Coat Technol 2008;202:5607–12 .
+[20] Choi H, Kim H, Lee C. Phase evolutions of plasma sprayed ceria and yttria
+stabilized zirconia thermal barrier coating. J Mater Sci Lett 2002;21:
+1359–61 .
+[21] Wang X, Xiao P, Schmidt M, Li L. Laser processing of yttria stabilised zirconia/
+alumina coatings on fecralloy substrates. Surf Coat Technol 2004;187:370–6 .
+[22] Chen H, Hao Y, Wang H, Tang W. Analysis of the microstructure and thermal
+shock resistance of laser glazed nanostructured zirconia TBCs. J Therm Spray
+Technol 2010;19(3):558–65 .
+[23] Morks MF, Berndt CC, Durandet Y, Brandt M, Wang J. Microscopic observation
+of laser glazed yttria-stabilized zirconia coatings. Appl Surf Sci 2010;256:
+6213–8 .
+[24] Ahmadi-Pidani R, Shoja-Razavi R, Mozafarinia R, Jamali H. Evaluation of hot
+corrosion behavior of plasma sprayed ceria and yttria stabilized zirconia
+thermal barrier coatings in the presence of Na 2SO4+V 2O5molten salt. Ceram
+Int 2012;38:6613–20 .
+[25] Ahmadi-Pidani R, Shoja-Razavi R, Mozafarinia R, Jamali H. Laser surface
+modiﬁcation of plasma sprayed CYSZ thermal barrier coatings. Ceram Int
+2013;39. 2473-248 .
+[26] Park SY, Kim JH, Kim MC, Song HS, Park CG. Microscopic observation of
+degradation behavior in yttria and ceria stabilized zirconia thermal barrier
+coatings under hot corrosion. Surf Coat Technol 2005;190:357–65 .[27] Batista C, Portinha A, Ribeiro RM, Teixeira V, Costa MF, Oliveira CR. Surface
+laser-glazing of plasma-sprayed thermal barrier coatings. Appl Surf Sci
+2005;247:313–9 .
+[28] Zhangt G, Liang Y, Wu Y, Feng Z, Zhang B. Laser remelting of plasma sprayed
+thermal barrier coatings. J Mater Sci Technol 2001;17:105–10 .
+[29] Heimann RB. Plasma spray coatings: principles and applications. Germany: VCH;
+1996 .
+[30] Jamali H, Mozafarinia R, Shoja Razavi R, Ahmadi-Pidani R. Comparison of hot
+corrosion behaviors of plasma-sprayed nanostructured and conventional YSZ
+thermal barrier coatings exposure to molten vanadium pentoxide and sodium
+sulfate. J Eur Ceram Soc 2014;34:485–92 .
+[31] Lima RS, Kucuk A, Berndt CC. Integrity of nanostructured partially stabilized
+zirconia after plasma spray processing. Mater Sci Eng A 2001;313:75–82 .
+[32] Bose S. High temperature coatings. Connecticut: Elsevier Science & Technology
+Books; 2007 .
+[33] Zhong XH, Wang YM, Xu ZH, Zhang YF, Zhang JF, Cao XQ. Hot-corrosion
+behaviors of overlay-clad yttria-stabilized zirconia coatings in contact with
+vanadate-sulfate salts. J Eur Ceram Soc 2010;30:1401–8 .
+[34] Gong WB, Sha CK, Sun DQ, Wang WQ. Microstructures and thermal insulation
+capability of plasma-sprayed nanostructured ceria stabilized zirconia coatings.
+Surf Coat Technol 2006;201:310–3115 .
+[35] Xu Z, He L, Mu R, He S, Huang G, Cao X. Hot corrosion behavior of rare earth
+zirconates and yttria partially stabilized zirconia thermal barrier coatings. Surf
+Coat Technol 2010;204:3652–61 .
+[36] Saremi M, Afrasiabi A, Kobayashi A. Bond coat oxidation and hot corrosion
+behavior of plasma sprayed YSZ coating on Ni superalloy. T JWRI 200;36:41–45.
+[37] Seo D, Ogawa K, Nakao Y, Miura H, Shoji T. Inﬂuence of high-temperature
+creep stress on growth of thermally grown oxide in thermal barrier coatings.
+Surf Coat Technol 2009;203:1979–83 .
+[38] Lipkin DM, Krogstad JA, Gao Y, Johnson CA, Nelson WA, Levi CG. Phase
+evolution upon aging of air-plasma sprayed t0-zirconia coatings: I –
+synchrotron x-ray diffraction. J Am Ceram Soc 2013;96:290–8 .
+[39] Tsai PC, Hsu CS. High temperature corrosion resistance and microstructural
+evaluation of laser-glazed plasma-sprayed zirconia/MCrAlY thermal barrier
+coatings. Surf Coat Technol 2004;183:29–34 .
+[40] Batista C, Portinha A, Ribeiro RM, Teixeira V, Oliveira CR. Evaluation of laser-
+glazed plasma-sprayed thermal barrier coatings under high temperature
+exposure to molten salts. Surf Coat Technol 2006;200:6783–91 .R. Ahmadi-Pidani et al. / Materials and Design 57 (2014) 336–341 341

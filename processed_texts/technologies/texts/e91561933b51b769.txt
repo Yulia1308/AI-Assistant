@@ -1,0 +1,669 @@
+Acta mater. 48 (2000) 3963±3976
+www.elsevier.com/locate/actamat
+FAILURE MECHANISMS ASSOCIATED WITH THE
+THERMALLY GROWN OXIDE IN PLASMA-SPRAYED
+THERMAL BARRIER COATINGS
+A. RABIEI1* and A. G. EVANS2
+1Division of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02138, USA and
+2Materials Institute, Princeton University, Princeton, NJ 08540, USA
+( Received 17 April 2000; received in revised form 26 May 2000; accepted 26 May 2000)
+AbstractÐThe microstructure and durability of a thermal barrier coating (TBC) produced by the thermal
+spray method have been characterized. Upon exposure, the bond coat chemistry and microstructure change
+by inter-diffusion with the substrate and upon thickening of the thermally grown oxide (TGO). A wedge
+impression test, in conjunction with observations by scanning electron microscopy, has been used to probe
+the failure mechanisms. At short exposure times, when the TGO thickness is less than about 5 mm, the growth
+of the TGO does not affect the crack patterns in the TBC and delaminations induced by wedge impression
+propagate within the TBC about 30 mm from the interface. An amorphous phase at the splat interfaces
+promotes this failure mode. As the thickness of TGO increases during exposure, cracks form in the TBC
+around imperfections at the interface. Moreover, induced delaminations develop a trajectory close to the
+interface, propagating not only through the TBC but also within the TGO and along the interfaces. A scaling
+result based on the mis®t around imperfections caused by TGO growth has been used to rationalize the
+critical TGO thickness when the TBC fails. 2000 Acta Metallurgica Inc. Published by Elsevier Science
+Ltd. All rights reserved.
+Keywords: Coating; Plasma spray; Thermally activated process; Scanning electron microscopy; Fracture
+toughness
+1. INTRODUCTION
+Thermal barrier coatings (TBCs) made from yttria-
+stabilized zirconia, deposited by a plasma-spray
+approach, are widely used to increase the durability
+of hot-section components in gas turbines used for
+power generation [1±8]. To protect the system from
+oxidation, the oxide thermal barrier is always
+deposited on to an intermetallic layer, referred to as
+the bond coat. For long-life turbines the bond coat
+generally comprises Co, Ni and Cr, with Al in suf-
+®cient concentration to ensure that the thermally
+grown oxide (TGO) is predominantly α-alumina.
+Rare earth elements such as Y are also added in small
+amounts to facilitate TGO adhesion. From a dura-
+bility and reliability perspective, the challenge is to
+characterize the dynamics of the system and to relate
+these to the mechanisms that dominate failure [8±16].
+The principal objective of the present study is to
+characterize a prototypical system as it evolves
+towards failure and to use the observations to dis-
+tinguish among potential failure mechanisms. Based
+* To whom all correspondence should be addressed.
+1359-6454/00/$20.00 2000 Acta Metallurgica Inc. Published by Elsevier Science Ltd. All rights reserved.
+PII:S1359- 6454(00)00171-3on these ®ndings, an approach towards a mechanism-
+based life model is outlined.
+While there are several different ways in which
+TBCs can fail, the mechanisms of greatest concern
+are those that intimately involve the growth of the
+TGO [4, 9]. In such cases, eventual failure occurs by
+either buckle- or edge-driven delamination [10], with
+a failure plane located at (or near) the interface
+between the TBC and the bond coat. For this to hap-
+pen, physical separationshaving diameter of the order
+of 1 mm must develop around the interface [10]. The
+time and cycles needed to form such separations
+dominate the durability.
+A distillation of previously published research on
+failure provides some insights that facilitate the test-
+ing protocols and the methods of analysis. The life of
+any speci®c system appears tocorrelate withthe aver-
+age thickness, h Å, of the TGO [4]. The separations that
+nucleate the failure sequence appear to be associated
+with imperfections at (or near) the interface between
+the TBC and bond coat (Fig. 1). The most ubiquitous
+(and those most relevant to plasma-sprayed TBCs)
+comprise undulations in the original bond coat sur-
+face evident in Fig. 1 [9, 15, 17±19]. The trajectory
+of the delamination that causes ®nal failure resides
+
+3964 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 1. SEM image of a cross-section through an as-deposited material revealing the TBC, the TGO and the
+bond coat. Arrows highlight the imperfections around the TBC/TGO interface. Those at locations A, B and
+C are especially relevant to durability.
+primarily within the TBC itself and connects the
+peaks of the undulations [3]. However, some portion
+of the trajectory resides either in the TGO or at the
+TGO/bond coat interface [19]. For the correlation
+between durability and TGO thickness to exist [4],
+there must be some TGO on the detached TBC,
+because only then can the TGO contribute to the
+energy release rate [10, 20]. Accordingly, the charac-
+terization of the imperfections as well as of crack tra-
+jectories in their vicinity represent key features of the
+experimental aspects of this study.
+2. CHARACTERIZATION
+2.1. Materials and methods
+The substrate is a Ni-based superalloy (Table 1)
+with Nb-rich grain boundary precipitates (which dis-
+solved after exposure). The bond coat is a CoNiC-
+rAlY material (Table 1), about 150 mm thick,deposited by low-pressure plasma spraying. The TBC
+comprises an air-plasma-sprayed (APS) yttria-stabil-
+ized zirconia (Table 1) about 250 mm thick. Test
+specimens were con®gured as disks 25 mm in diam-
+eter. Several of these were subjected to thermal
+exposures in air for the range of temperatures and
+times indicated in Table 2. The thermal scenario con-
+sisted of 24 h cycles: that is, cooling to ambient was
+performed each day. The times indicated on Table 1
+are cumulative, at the indicated temperatures.
+To characterize microstructure, both optical
+microscopy and scanning electron microscopy (SEM)
+were performed on cross-sections. Micro-chemical
+information was provided by electron microprobe
+analysis (EMPA). Cross-sections were produced by
+wet diamond sawing at speeds that minimized dam-
+age. One side was ground on SiC, followed by
+sequential polishing on soft disks with 9 and 3 mm
+diamond pastes, with a ®nish achieved using a sub-
+micrometer SiO 2(0.04mm) suspension in an acidic
+
+3965 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Table 1. Nominal composition of constituents (at.%)
+Al Cr Fe Co Ni Y Zr Nb Mo O
+Superalloy substrate 1.15 20.6 19 0.35 52.7 0.02 ± 3.2 1.7 ±
+β-phase in bond34.3 7.4 ± 20.6 37.2 0.45 ± ± ± ±coat
+γ-phase in bond9.00 25.4 ± 39.0 26.2 0.09 ± ± ± ±coat
+TBC ± ± ± ± ± 2.6 29.0 ± ± 68.3
+Table 2. In¯uence of exposure time and temperature on the thickness ( mm) of the thermally grown oxide (TGO) and bond coat (BC)
+Exposure temperature ( °C) Layers 0 h 216 h 1944 h
+TGO thickness 0.3 3 5.51010BC thickness 150 140 138
+TGO thickness 0.3 7 ±
+1150
+BC thickness 150 120 ±
+base, embedded in a soft disk. This procedure pro-
+vided an optical quality surface.
+2.2. Microstructures
+SEM images have provided basic microstructural
+information. Such images (Figs 1 and 2) indicate that
+the TBC has a typical APS microstructure [21, 22],
+with inter-splat porosity (Fig. 2, locations A and B)
+and a columnar grain morphology. There is a thin
+second phase at many of the splat interfaces withcon-
+trast (Fig. 2, location C) indicative of an amorphous
+silicate (often found in thermal spray coatings [21]).
+The TBC contains a complex pattern of cracks as
+described below.
+The CoNiCrAlY bond coat has a two-phase micro-
+structure comprising a continuous γ-(Co/Ni/Cr) phase
+containing β-[Ni(Co)Al] precipitates [average diam-
+Fig. 2. SEM image of the thermal barrier coating: (location
+A) crack-like inter-splat voids; (location B) equi-axed voids;
+(location C) amorphous layer between intact splats.eter /H335222µm, Fig. 3(A)], consistent with the compo-
+sition (Table 1) and the phase diagram [23]. Upon
+exposure, two β-phase depletion zones develop, as
+illustrated in Fig. 3(B) for a sample exposed for 216
+h at 1010 °C. One zone is next to the substrate and
+the other adjacent to the TGO. The former is slightly
+thicker. For longer exposures (such as 1944 h at
+1010°C), theβ-phase disappears completely, leaving
+a single-phase γ-solid solution, with a twinned micro-
+structure [Fig. 3(C)].
+The EMPA scans (Fig. 4) provide complementary
+information. In both the as-deposited state and after
+exposure for 1010 °C for 216 h, domains having high
+Al and Ni content coincide with the β-phase precipi-
+tates [Fig. 4(A)]. After extended exposure, these
+domains are no longer in evidence [Fig. 4(B)]. The
+depleted zones are coincident with reduced concen-
+trations of Al, implying that microstructural evolution
+is controlled by the diffusion of aluminum towards
+the substrate as well as towards the TBC, where it
+reacts with incoming oxygen to form the TGO. Sim-
+ultaneously, there is a reduction in the Co and Cr con-
+centrations throughout the bond coat with a corre-
+sponding increase in the Fe concentration [Fig. 4(A),
+(B)]. The relevance of these changes for the proper-
+ties will be addressed below. The bond coat also con-
+tains dispersed inclusions of aluminum oxide, as well
+as pores, both about 7 mm in diameter (Fig. 3). Upon
+exposure, there is a reduction in the number density
+and the size of both, especially in layers close to the
+TGO (Fig. 3).
+There is a thermally grown oxide between the TBC
+and bond coat. In the as-deposited material, this layer
+is very thin ( /H335220.3µm) with contrast suggestive of
+at least three phases [24±27] (Fig. 5). After exposure,
+it has a convoluted morphology with major imperfec-
+tions (Fig. 6). The most prominent comprise the
+
+3966 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 3. SEM images of cross-sections revealing the bond coat before and after thermal exposure. (A) The as-
+deposited sample showing the two-phase γ/βmicrostructure. (B) After 216 h at 1010 °C, showing the two β-
+depleted zones: one near the substrate and the other next to the TGO. Note that the former is slightly thicker.
+(C) After 1944 h at 1010 °C, showing fully β-depleted bond coat with twins apparent in the γgrains. In each
+image the arrows indicate the oxide inclusions and the pores in the bond coat.
+undulations of the original TBC/bond coat interface,
+which are vividly outlined because of the dark con-
+trast provided by the TGO (Fig. 6, location A). The
+largest of these has a wavelength of about 20 mm and
+amplitude about 10 mm. Two other categories of
+imperfection are also in evidence.
+1. Regions withinthe TBC developa TGOlayer (Fig.
+6, location B), suggesting that islands of bond coat
+material were diverted into the TBC during depo-
+sition. These can be as large as 20 mm.
+2. In isolated locations, the TGO appears to form
+within the bond coat beneath the interface (Fig. 6,
+location C). There are always voids at the center
+of these regions, suggesting pores connected to the
+interface that provide a pathway for oxygen
+ingress.The TGO thickness is moderately uniform with the
+average, h Å, dependent on the exposure conditions.
+The largest h Åis about 7mm after 216 h at 1150 °C;
+whereas at 1010 °C, it varies from 3 mm after 216 h
+to 5.5mm after 1944 h (Table 2). The thicker TGO is
+predominantly α-alumina containing veins of yttrium
+aluminates [24, 27] (Fig. 7). In some locations,alumi-
+nates based on titania and niobia have been identi®ed.
+Other oxides occur in isolated domains within the
+TBC next to the TGO (Fig. 7). These have a lighter
+gray contrast. They are typically spinels comprising
+oxides of Cr/Ni/Co, often with associated internal
+porosity [28].
+2.3. Crack patterns
+The TBC contains a multiplicity of cracks that
+affect its compliance and thermal conductivity (Figs.
+
+3967 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 4. Electron microprobe scans over cross-sections through the bond coat. (A) Sample exposed at 1010 °C
+for 216 h reveals sites having Al and Ni peaks: these coincide with the locations of β-phase precipitates. (B)
+After 216 h at 1150 °C theβprecipitates have dissolved. An overall comparison between (A) and (B) reveals
+Co and Cr concentrations in the bond coat diminished by inter-diffusion with the substrate, while the Fe
+concentration is larger.
+Fig. 5. SEM image through the cross-section of an as-deposited
+sample. Note that there is a thin TGO layer comprising oxides
+with three different electron contrasts.
+1 and 8). One of the challenges is to distinguish these
+cracks from those that form upon exposure and lead
+to failure. For this purpose it has been necessary that
+the sectioning process (described above) be consist-
+ent, so that any extra damage created by sectioning
+occurs to the same extent in all cases. The reference
+state is provided by complementary observations
+made on as-deposited samples [Fig. 8(A)], in con-
+junction with samples that yield a TGO about 3 mm
+in thickness [Fig. 8(B)]. In such cases, the crack pat-
+terns in the TBC appear to be essentially unaffected
+by the growth of the TGO [compare Figs 8(A) and
+(B)].The three prominent crack morphologies in the
+TBC are as follows [19].
+1. Elongated crack-like separations between ¯attened
+splats that melted during the spraydeposition (Fig.
+2, location A). These are oriented nominally paral-
+lel to the interface. They form because of thermal
+contraction as the splats cool.
+2. Large, more equi-axed, voids contiguous with
+equi-axed zirconia particles (Fig. 2, location B).
+These are presumably the particles that did not
+fully melt during the deposition.
+3. Crack-like separations at the interfaces between
+both the TGO/bond coat and TGO/TBC [Fig.
+8(B)]. These separations have length up to an
+order of magnitude larger than the TGO thickness
+(30mm). However, the TGO is intact: that is, the
+interface separations do not link through the TGO.
+A marked difference in the pattern of cracks near
+the TGO arises after exposures that cause its thick-
+ness to exceed about 5.5 mm [Fig. 8(C)]. Most sig-
+ni®cantly, contiguous cracks are now in evidence,
+some as large as 300 mm. Generally, the cracks have
+obvious imperfections at their origin, mostly large
+undulationsof thebondcoat intotheTBC. The cracks
+extend laterally from the imperfections. Their tra-
+jectory is primarily within the TBC parallel to the
+interface, but at some locations enter the TGO and,
+at others, extend for some distance along one of the
+interfaces. Accordingly there are no obvious ªweak
+linksº (low-toughness pathways). At the larger imper-
+fections, where the cracks are also large, the delami-
+
+3968 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 6. SEM cross-section of sample exposed for 216 h at 1010 °C illustrating general aspects of the thermally
+grown oxide. The dark contrast of this layer also highlights the imperfections in the material: (location A) an
+undulation of the bond coat into the TBC; (location B) regions within the TBC that exhibit TGO growth,
+thought to be bond coat material embedded in the TBC; (location C) domains of TGO formation in the bond
+coat beneath the interface. Note that these domains always have voids at their center.
+nations penetrate through the TGO and then coalesce
+at the interface between the TGO and bond coat [Fig.
+8(C)]. The coalescence of cracks in the TBC and at
+the interface, through the TGO, leaves some TGO
+attached to the upper face of the crack in the TBC
+[Fig. 8(C)], where it provides an energy release rate,
+as discussed below. (Note that at locations where the
+crack traverses the TGO, its thickness is the same as
+elsewhere [Fig. 8(C)]. Accordingly, the TGO could
+not have cracked at the exposure temperature: if it
+had, the crack would have provided a short circuit for
+oxygen ingress and the TGO would have been locally
+thicker. The TGO must have cracked on cycling, with
+important implications for the failure, elaborated
+later.)
+While the above ®ndings are the most important
+for TBC durability, three additional observations are
+made. (1) There are several morphological variants
+on the imperfections that nucleate the cracks. Mostsigni®cant are the spherical domains within the TBC
+that exhibit TGO formation (Fig. 6, location B). (2)
+Where undulations of the interface penetrate the bond
+coat, the cracks generally reside in the TBC above
+the interface [Figs. 7(B) and 8(C)]. (3) It has been
+generally believed that spinels, when formed, act as
+preferred sites for failure. The evidence that they act
+in this manner in the present system is sparse. While
+some delaminations extend through the spinel
+domains (Fig. 7), the crack patterns are essentially the
+same in regions with and without spinel.
+3. MECHANICAL MEASUREMENTS
+3.1. Indentation
+Nano-indentation tests [29] have been performed
+on cross-sections in the as-deposited state and after
+216 h exposure at 1150 °C. These tests provide infor-
+
+3969 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 7. Higher-resolution image of the thicker TGO formed (A)
+after 1944 h at 1010 °C and (B) after 216 h at 1150 °C. Note
+the light-contrast veins of yttrium aluminate and the spinel
+domain (light contrast) that formed within the TBC next to the
+TGO with all internal porosities.
+mation about possible gradients in Young's modulus
+and yield strength before and after exposure. The
+results are summarized inFig. 9. The Young's moduli
+[Fig. 9(A)] are unaffected by exposure and consistent
+with values expected for the TGO and bond coat
+materials. The nano-hardness measurements [Fig.
+9(B)] reveal minimal changes in the bond coat yield
+strength after exposure, despite the substantial change
+in microstructure described above. Moreover, there
+are no obvious gradients caused by the changes in
+chemistry. Results of micro-hardness tests [Fig. 9(B)]
+verify that the bond coat yield strength is essentially
+invariant with exposure. The impressions reveal slip
+lines in the surrounding surface [see Fig. 10(E)]. The
+nano-hardness exceeds the micro-hardness because of
+the smallness of the plastic penetration: that is, the
+strain gradient effect on yielding is at play [30, 31].
+The micro-hardness measurements indicate a yield
+strength of about 1 GPa.
+Implementing standard procedures for indentation
+toughness testing [32], and following the earlier
+Fig. 8. Overviews of the TBC revealing the crack patterns: (A)
+as-deposited; (B) after exposure for 216 h at 1010 °C with 3
+mm of TGO, note that the separations are isolated on each of
+the interfaces and do not link through the TGO; (C) after
+exposure for 1944 h at 1010 °C (TGO /H110155.5µm). Note that the
+cracks penetrate the TGO next to the imperfections and that
+theTGO attheselocationshasthesamethickness aselsewhere.
+measurement approach outlined by Bartlett and Dal
+Maschino [19], micro-hardness impressions have
+been introduced into cross-sections of several speci-
+mens in the vicinity of the TGO. The impressions
+were placed in regions that had previously been
+imaged in the SEM: 1 kg loads have been used [19].
+After impressing, these regions were again imaged in
+the SEM. The salient images are summarized in Fig.
+10. There are several important ®ndings. The new
+
+3970 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 9. Variations in (A) Young's modulus and (B) hardness,
+measured using a nano-indentation method, in both an as-
+deposited material and after 216 h exposure at 1150 °C. The
+micro-hardness measurements are also shown in Fig. 9(B).
+cracks caused by indentation are primarily within the
+TBC, as evident from Fig. 10(A), (B) and (C). There
+are no discernible changes in the pattern of cracks
+eitherwithin the TGO orat theinterfaces. The lengths
+of the indentation-induced TBC cracks [Fig. 10(B)
+and (C)] indicate a mode I, short-crack toughness
+[32],Ktbc
+Ic=0.7 MPa√m. This relatively low tough-
+ness is similar to that reported elsewhere [33] and
+attributed to the amorphous phase present at the splat
+interfaces. An impression in the vicinity of a spinel
+domain indicates cracking [Fig. 10(D)], but since the
+cracks are con®ned to the domain, it does not appear
+to act as a severe embrittlement center.
+3.2. Wedge impression
+Wedge impression tests have been used to charac-
+terize delamination [24, 31]. For this purpose, rec-
+tangular specimens (7 mm ×14 mm) were cut from
+the original disks. They were then polished and
+attached to a base plate within a servo-hydraulic test
+frame. A WC wedge indenter with an included angleof 90°was located within an alignment ®gure that
+ensured contact along the apex of the wedge. Dis-
+placements were measured by means of a linear vari-
+able differential transducer (LVDT). Loads were
+applied at constant displacement rate up to pen-
+etrations of about 250 mm, suf®cient to cause large-
+scale delamination. No attempt was made to penetrate
+the bond coat.
+Scanning electron images of the same regions
+taken before and after impressing revealed important
+changes in the delamination trajectory upon exposure
+[Fig. 11(A), (B) and (C)]. The trajectory transition
+occurred when the TGO exceeded a critical thickness
+(about 5.5mm). In the as-deposited sample and in
+samples having TGO thickness /H110215.5mm, the
+delamination was exclusively within the TBC , gener-
+ally located about 30 mm from the interface [Fig.
+11(A), (B)]. For the thicker TGOs within this range,
+it tended to move closer to the TGO the greater the
+distance from the impression. The preference for
+crack growth in the TBC is consistent with the low
+transverse toughness of APS-TBC materials (above).
+After thermal exposures that caused the TGO to
+exceed a critical thickness, hc /H110155.5µm, the delami-
+nation pathway translated systematically towards the
+TGO. In materials with h /H110157µm, it was consistently
+within a few micrometers of the interface [Fig.
+11(C)]. The trajectory, while primarily in the TBC,
+entered the TGO at some locations and at others,
+selected one of the interfaces. This change in crack
+pathway at hcimplies that the ªmaterialº in the vicin-
+ity of the TGO has a long-crack fracture toughness
+lower than that of the TBC itself. This is somewhat
+surprising since the TGO has a higher toughness
+(Ktgo
+Ic/H110153 MPa√m) [34] than the APS-TBC
+(Ktbc
+Ic/H110150.7 MPa√m). The interpretation is that the
+delamination links cracks pre-formed upon exposure,
+with the assistance of localized residual stresses:
+whereupon the effective long-crack toughness
+becomes lower than that for the TBC.
+4. SCALING LAWS
+Analyses of stresses around imperfections as the
+TGO thickens, as well as the energy release rates for
+cracks emanating from the imperfections, have estab-
+lished TBC cracking patterns, as well as scaling
+relations that can be used to rationalize the present
+observations [35]. The sources of stress are those for-
+med upon TGO growth, followed by the changes that
+happen because of thermal expansion mis®t on coo-
+ling to ambient. The zones that experience tensile, szz
+stress are most important, since these are the stresses
+responsible for nucleating and propagating cracks
+along delamination planes in the system. These
+stresses upon TGO growth and after cooling to ambi-
+ent and the implied cracking patterns are shown in
+Fig. 12 [35]. That is, radial cracks form in the TBC
+as the TGO thickens because of the szzstresses in the
+TBC normal to the interface. The TBC cracks do not
+
+3971 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 10. SEM images of a sample with 3 µm thick TGO: (A) before and (B) after micro-hardness indentation
+near the TGO. Note that the indentation caused additional cracking within the TBC (arrows). (C) Cracks that
+formed in the TBC near the TGO (arrows) have been used to estimate the local toughness of the TBC. (D)
+Spinel domain cracking as a result of impression in its vicinity. Note that the cracks are con®ned to the domain.
+(E) Slip lines around a micro-hardness impression on the bond coat.
+penetrate the TGO, even though it experiences
+appreciable hoop tension, because the ªcreep duc-
+tilityºof the TGO at the growthtemperature redistrib-
+utes concentrated stresses at the inner frontof the rad-
+ial crack in the TBC. Moreover, the interface between
+the TGO and bond coat is in compression [35] such
+that separation of this interface would be prohibited.
+The cracks that form during exposure should thus becon®ned to the TBC and be benign from a TBC fail-
+ure perspective.
+On cooling to ambient, the thermal expansion mis-
+®t causes appreciable tension to develop normal to
+the interface between the TGO and bond coat (Fig.
+12) [15, 35] and this interface separates [34]. The
+coalescence of this separation with the radial crack in
+the TBC, by rupturing the intervening TGO (Fig. 12),
+
+3972 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 11. SEM images of delaminations induced by wedge impressions: (A) as-deposited; (B) sample with 3
+mm thick TGO; (C) sample with 7 mm thick TGO.
+is a key event. It is surmised that it happens upon
+cycling through intermediate temperatures, where the
+TGO is brittle, yet the hoop tensions due to growth
+have not been replaced by the compressions associa-
+ted with the thermal expansion mis®t.
+Whatever the explanation, once coalescence hap-
+pens, the energy density available in the TGO
+attached to the upper portion of the crack becomesavailable for outward growth of the crack in the TBC.
+In accordance with this scenario, a model has been
+developed forthe stressesinduced inthe TBC, around
+interface imperfections, due tothe growthof the TGO
+[35]. These stresses arise because the growth strain
+cannot be accommodated by a rigid-body displace-
+ment of the TBC. In turn, these stresses induce a
+stress intensity factor, K, at cracks located in the
+
+3973 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 12. Cracking sequence suggested by the stresses due to growth and thermal mis®t in conjunction with
+the present observations (Fig. 8).
+TBC. When the stress intensity factor determined for
+cracks (with radius a) emanating from such an imper-
+fection (with wavelength 2 L) is equated to the mode
+I toughness of the TBC (on planes parallel to the
+interface), Ktbc
+Ic, the crack radius is predicted to be
+[35]:
+a/L={(1/2√π)Etbch[(m/H110021)/m]/Ktbc
+Ic(1/H11002n2)√L}2/3(1)
+In this formula, Etbcis the Young's modulus of the
+TBC andnits Poisson's ratio, while the term mis
+the relative increase in volume upon transforming the
+bond coat to α-alumina (m /H110151.3).
+The cracks emanating from individual imperfec-
+tions are too small tosatisfy large-scale buckling con-
+ditions [20]: many such cracks must coalesce. Sol-
+utions to the mechanics of coalescence [20] arebeyond thescope ofthepresentarticle.Instead, asim-
+ple approach is tried, wherein the crack diameter in
+equation (1) is equated to the spacing, 2 d, between
+dominant imperfections (Fig. 13). Then a critical
+TGO thickness emerges, given by [35]:
+hc/H11015(2/√π)[m/(m/H110021)]Ktbc
+Ic(1/H11002n2)d3/2/LEtbc(2)
+Note thatan analogoussituation arises inbrittle solids
+containing a dispersion of particles having thermal
+expansion coef®cient larger than the host [36, 37]. In
+such materials, the residual stresses around the par-
+ticles interact with the ¯aws in the matrix to cause
+macroscopic cracking when the particles exceed a
+critical size. This critical size is used to design dur-
+able materials.
+The actual time at temperature needed to create the
+
+3974 RABIEI and EVANS: THERMAL BARRIER COATINGS
+Fig. 13. The interaction of TBC cracks emanating from an array of imperfections illustratingthe con®gurational
+factors controlling crack coalescence and the transverse strength.
+Table 3. Summary of material properties
+Mode I fracture Thermal expansionYoung's modulus, Growth stress, sGMis®t stress,s0Material toughness, KIccoef®cient,aE(GPa) (GPa) (GPa)(MPa m1/2)( C−1ppm)
+TBC (ZrO 2/Y2O3) 10±50 ± ± 0.7 11±13
+TGO (α-Al2O3) 360 0±1 3±4 2.8±3.2 8±9
+BC (CoNiCrAlY) 240 ± ± > 20 13±16
+
+3975 RABIEI and EVANS: THERMAL BARRIER COATINGS
+critical TGO thickness could be obtained by using the
+parabolic oxidation relation [38]:
+tt=h2
+c/Dox (3)
+whereDoxis the oxidation rate constant at the tem-
+perature maximum.
+5. INTERPRETATION AND CONCLUSIONS
+The association between the experimental ®ndings
+and the mechanics-based scaling lawscan be assessed
+by inserting magnitudes for the parameters measured
+fromtheSEM imagesaround thoseimperfections that
+induce cracks at hc. Typical values for the parameters
+are summarized on Table 3. Inserting these into equ-
+ation (1)Ðupon using the short-crack fracture tough-
+ness (Ktbc
+Ic=0.7MPa√m) and the measured imperfec-
+tion wavelength ( L/H1101520mm)Ðpredicts a crack
+radius in the TBC ( a/H1101570mm forh/H110155.5mm) simi-
+lar to the measured values (Fig. 7). Moreover,
+inserting the material properties into equation (2) to
+determine the coalescence condition, and upon using
+animperfectionseparation distance2 d/H11015100µm, the
+critical TGO thickness becomes: hc/H110156mm. The
+similarity with the present experiments
+(hc/H110155.5mm) provides credence in this simpli®ed
+approach. Accordingly, equation (2) could provide a
+meaningful scaling relation for the effects of material
+properties and imperfections on the durability of the
+TBC.
+In summary, the cracking of the TBC near the
+interface appears to be linked to the growth of the
+TGO in the vicinity of large-scale interfacial imper-
+fections. Below a critical thickness, hc/H110155.5mm, the
+TBC appears to be unaffected by the TGO. The pre-
+existent pattern of cracks remains essentially
+unchanged: whereby the cracks in the TBC as well as
+the interface separations remain relatively small and
+isolated. Accordingly, delaminations induced in the
+system by wedge impression propagate exclusively in
+the TBC about 30 mm from the interface. Above the
+critical TGO thickness, substantive changes are
+apparent in both the crack patterns and the delami-
+nation plane. New cracks are evident in the vicinity
+of the major imperfections (predominantly large
+undulations in the interface). The cracks meander
+through the TBC as well as the TGO and along the
+interfaces, without a preferred pathway. They are
+fully interconnected and extend several hundred
+micrometers, with TGO attached to the upper crack
+faces adjacent to the imperfections. Moreover,
+induceddelaminations propagate next tothe interface.
+The implication is that the long-crack toughness of
+the material near the interfacial zone has been some-
+what ªdegradedº. This degradation may not be in the
+material itself, but a consequence of the residual
+stresses, analogous to degradations found in glasses
+and ceramics containing mis®t dispersions [36, 37].Acknowledgements ÐThe authors wish to thank Siemens±
+Westinghouse for their technical support of this research and
+the Of®ce of Naval Research for ®nancial support under grant
+N00014-99-1-0170 at Princeton University.
+REFERENCES
+1. Hillery, R., ed., Coatings for high temperature structural
+materials , NRC Report, National Academy Press, Wash-
+ington, DC, 1996.
+2. Miller, R. A., J. Am. Ceram. Soc. , 1984,67, 517.
+3. DeMasi-Marcin, J. T., Shef¯er, K. D. and Bose, S., ASME
+Paper89-GT-132 . AmericanSocietyof MechanicalEngin-
+eering, New York, 1989.
+4. Wright, P. K., Mater. Sci. Eng. , 1998,A245, 191.
+5. Meier, S.M.and Gupta,D.K., Trans. ASME ,1993,7, 116.
+6. Strangman, T. E., Thin Solid Films , 1985,127, 93.
+7. Strangman, T. E., Neumann, J. and Liu, A., Thermal Bar-
+rier Coating Life Prediction Model Development, Phase
+II,NASA CR-79648 , 1987.
+8. Stiger, M. J., Yanar, N. M., Pettit, F. S. and Meier, G. H.,
+Z. Metallkunde , 1999,90, 1069.
+9. Wright and, P. K. and Evans, A. G., Curr. Opin. Solid
+State Mater. Sci. , 1999,4, 255.
+10. Choi, S. R., Hutchinson, J. W. and Evans, A. G., Mech.
+Mater., 1999,31, 431.
+11. Wang, J. S. and Evans, A. G., Acta mater. , 1999,47, 699.
+12. Christensen, R. J., Lipkin, D. M. and Clarke, D. R., Acta
+mater., 1996,44, 2813.
+13. Lee, Y. E. and Sisson, R. D., Proceedings of 7th National
+Thermal Spray Conference, Materials Park . ASM Inter-
+national, OH, 1994, pp. 55Ð59.
+14. Sergo, V. and Clarke, D. R., J. Am. Ceram. Soc. , 1998,
+81, 3237.
+15. He, M. Y., Evans, A. G. and Hutchinson, J. W., Mater.
+Sci. Eng., 1998,A245, 168.
+16. Meier, S. M., Nissley, D. M. and Shef¯er, K. D., Thermal
+Barrier Coating Life Prediction Model Development,
+Phase II, NASA CR-18911 , 1991.
+17. Clarke, D. R. and Pompe, W., Acta mater. , 1999,47, 1749.
+18. Tolpygo, V. K. and Clarke, D. R., J. Electrochem. Soc. ,
+in press.
+19. Bartlett, A. H. and Dal Maschino, R., J. Am. Ceram. Soc. ,
+1995,78, 1018.
+20. Evans, A. G., Hutchinson, J. W. and He, M. Y., Acta
+mater., 1999,47, 1513.
+21. Rabiei, A., Mumm, D. R., Hutchinson, J. W., Schweinfest,
+R., Ruehle, M. and Evans, A. G., Mater. Sci. Eng. , 1999,
+A269, 152.
+22. Sampath, S. and Herman, H., J. Thermal Spray Technol. ,
+1996,5, 445.
+23. G. Petzow and G. Essenberg, eds, Ternary Alloys,
+Weinheim, New York, 1992.
+24. Mumm, D. R. and Evans, A. G., Acta mater. , 2000,48,
+1815.
+25. Pint, B. A., Wright, I. G., Lee, W. Y., Zhang, Y., Prussner,
+K. and Alexander, K. B., Mater. Sci. Eng. , 1998,A245,
+201.
+26. Tolpygo, V. K. and Clarke, D. R., Microscopy of Oxi-
+dation, Cambridge University Press, UK, in press.
+27. Mennicke, C., Mumm, D. R. and Clarke, D. R., Z. Met-
+allkunde, 1999,90, 1079.
+28. Shillington, E. A. G. and Clarke, D. R., Acta mater. , 1999,
+47, 1297.
+29. Oliver, W. C. and Pharr, G., J. Mater. Sci. , 1992,7, 1564.
+30. Fleck, N. A. and Hutchinson, J. W., Adv. Appl. Mech. ,
+1997,33, 295.
+31. Begley, M. R., Evans, A. G. and Hutchinson, J. W., Int.
+J. Solids Struct. , 1999,36, 2773.
+32. Anstis, G. A., Chantikul, P., Lawn, B. R. and Marshall, D.
+B.,J. Am. Ceram. Soc. , 1981,64, 533.
+33. Choi, S. R., Zhu, D. and Miller, R. A., Ceram. Eng. Sci. ,
+1998,19, 293.
+
+3976 RABIEI and EVANS: THERMAL BARRIER COATINGS
+34. Evans, A. G., Hutchinson, J. W. and Wei, Y., Acta mater. ,
+1999,47, 4093.
+35. Evans, A. G., Hutchinson, J. W. and He, M. Y., Prog.
+Mater. Sci. , in press.
+36. Davidge, R. W. and Green, T. J., J. Mater. Sci. , 1968,3,
+629.37. Hasselman, D. P. H. and Fulrath, R. M., J. Am. Ceram.
+Soc., 1966,49, 68.
+38. Smialek, J. L., Met. Trans. , 1991,22A, 739.

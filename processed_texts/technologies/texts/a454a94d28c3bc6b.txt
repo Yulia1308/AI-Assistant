@@ -1,0 +1,555 @@
+The Japan Society of Mechanical Engineers
+NII-Electronic Library ServiceThe  JapanSociety  ofMechanicalEngineers
+APCFS & ATEM  'Ol, JSME-MMD,  Oct.  20-22,  20en,  (JSME  No.  en-203)
+High  Temperature  Oxidation  Behavior  of the  Interface  Between
+    Thermal  Barrier  Coatings  and  MCrAIY  Bond  Coatings
+Kazuhiro  OGAWA",  Noritake  GOTOH',  Tetsuo  SHOJI',  and  Minoru  SMO'"
+    'Fracture Research  Institute,  Tohoku  UniversitM
+   Aoba  Ol,  Aramaki,  Aoba-ku,  Sendai  980-8579,  Japan
+*'Thermal Power  Department,  Tbhoku  Electric  Power  Co.,  Inc,
+     3-7-1,  Ichibancho,  Aoba-ku,  980-8550,  Jap  an
+  Recently,  thermal  barrier  coatings  CIrBC) have  been  used  in advanced  gas  turbine
+plants to improve  the  durability  and  perfbrmance of turbine  blades,  Usually,  TBCs
+consist  of an inner  layer  of meta11ic  bond  coating  (MCrAIY) and  an outer  layer  of
+ceramic  top  coating.  According  to several  studies,  the  failure  of such  coatings  is
+induced  by thermal  stress  due  to the  formation  of thermally  grown  oxide  (TGO)  at the
+interface  between  the  TBC  and  MCrAIY,  Therefore,  it is important  to investigate  the
+oxidadon  behavior  of the  interface  at high  temperatures,  In this  work,  the  TGO,  which
+forms  at the  interface,  is characterized  in detail.  Moreover,  for  the  purpose of
+understanding  oxide  formation  at the interface,  the  oxidation  behavior  of specimens
+with  and  without  TBC  are  compared.  The  TBC  specimens  are  therrnally  aged  at high
+temperature  to simulate  the  surface  temperature  of the  first  rotating  blades  of
+1500deg.C  class  gas turbine  plants, After  aging,  TGO  formed  at the  interface.  The
+TGO formed is observed to consist  of  two  different  oxide  layers,  The  thickness  of  the
+two  oxide  layers  inereases  with  the  aging  time.  As a result  ofa  comparison  between  the
+specimens  with  and  without  TBC,  the  TGO  thickness  of the  specimen  with  TBC  is
+observed  to be  thicker  than  for  the  specimen  without  TBC.  These  specimens  exhibited
+different  oxidation  behaviors,  which  are  caused  by  specimen  dependent  preferential
+growth ofone  ofthe  oxide  layers  for  the  specimen  with  TBC.
+Kty  PPlomb:High  temperature  oxidation,  Thermal  barrier
+Thermally  growth oxide,  Advanced  gas  turbinecoatings, MCrAIY,  Interface,
+            1. Introductien
+  The  application  of plasma sprayed  TBC  to turbine
+blades  for  power generation results  in increased  therrnal
+eMciency  as the  inlet  temperature  ofthe  gas can  then  be
+increased,  Profitability  increases  due  to rednced
+electricity  generation costs,  along  with  a reduction  in
+pollutant emissions  (iH4), The  advantages  of  using
+ceramic  coatings  include  a potential inerease  in eenciency
+and  power derisity  and  a decrease  in the  maintenance
+costs,  Tb  achieve  this,  a two-layer  TBC  systern  is
+generally employed,  which  consists  of a metallic,  low
+pressure plasma sprayed  (LPPS)  MCrAIY  bond  coating
+for  oxidation  protection and  a YSZ  (Yttria stabilized
+zirconia)  TBC  ceramic  top  coating  (TBC) produced by  an
+atmospheric  (air) plasma spray  (APS) coating  system,
+The  latter  serves  as  a heat  shield,  YSZ  cerainics  are
+amongst  the  most  important  coating  materials  for  such
+applications  becatise  of their  low  thermal  conductivity,
+relatively  high  thermal  expansiyity  and  excellent
+mechanical  properties, In state-ofithe-art  land  based  gasturbine  plants, the  turbine  inlet  gas temperature  (TIT)
+reaches  up  to 1500deg.C  C"'(7), In such  a situation,  the
+temperature  of  the  surface  of  the  lst  rotating  blades  is
+exposed  to more  than  1000deg.C,  The  TBC  undergoes
+exceedingly  seyere  service  conditions  at very  high
+ternperatures  for  long  duradons.  These  harsh  operational
+environments  may  result  in cracking,  delarnination,  or
+spalling of the  TBC(S),  If delamination  and  spalling
+occurs  as a cosequence  of  high  temperature  exposure  and
+long  term  operation,  accidents  may  occur  as a result.
+Tlius,  an analysis  ofthe  degradation  mechanisms  ofTBC
+is important  and  indispensable  in ordeT  to prolong their
+operational  lifetime.  As  a result  of delamination  or
+spallation,  Wu  et al,(9)  suggested  that  the  principal
+degradation  mechanism  is the  oxidation  of the  bond
+coating,  coupled  with  an unrelieved  coefficient  of the
+thermal  expansion  mismatch  stress  caused  by  the
+pegging effect  of protruding bond  coating  out-grown
+oxides  growing into  radial  eracks  present in  the  top
+coating,  Bartlett  and  Maschio(iO)  alternatively  deseribed
+that  fai1ure  of the  TBC  is initiated  in the  TGO  layer  and  is
+- '297
+ -
+NII-Electronic  
+
+The Japan Society of Mechanical Engineers
+NII-Electronic Library ServiceThe  JapanSociety  of  Mechanical  Engineers
+ due  to themial  expansion  misrnatch  stresses  associated
+ with  a nonplanar  interface,  Furthermore,  they  reported
+ that  erack  propagation  occurs  in the  YSZ  top  coating  in
+ all the  cases  studied,  due  to the  high  fracture  energy  of
+ the  interface.  Maier  et al,(ii)  proved that  oxidation  of the
+ elements  of YSZ  and  MCrAIY  reduces  the  protective
+ capacity  of the  bond  coat,  and  that  during  thermal  aging,
+ both  severe  degradation  of  the  bond  coating  and  the
+ presence of  a large  arnount  of  nickel  oxide haye been
+ observed,  This  nickel  oxide  was  shown  to grow outward
+ into  the  thermal  banier  and  appears  to have  inereased  the
+ stresses  in  the  thermal  barrier  and  contributed  to its
+ failure  near  the  interface  between  TBC  and  MCrAIY.  As
+ indicated  al)ove,  a significant  amount  of wotk  has  been
+ done  on  the  analysis  of TBC  degradation  mechanisms,
+ Howeveg  only  a few  attempts  have  so far  been  made  to
+ investigate  TBC  degradation  associated  with  TGO  growth
+ behavior.
+    In  this  work,  a mechanistic  analysis  ef  TBC
+ degradation  has  been  carried  out.  In particular, the
+ kinetics  of the  thermally  grown oxide  at the  interface
+ between  the TBC  and  MCrAIY  are  investigated,
+ Furthermore,  to understand  the  oxidation  behavior,
+ specimens  with  and  without  TBC  are  compared,  With
+regard  to bdth  specimens,  the  temperature  dependence  of
+the  TGO  is also examined,
+     2. Experimentalmaterialsandmetheds
+  2.1  Specimens
+   Tkvo  kinds  of  specimens  were  prepare ¢ One
+specimen  with  TBC  and  the  other  without  TBC.  Both
+types  of specimens  were  exposed  to identical  thermal
+spraying  conditions  and  similar  powders were  used  for
+the  spraying  process, In both  specimens, Tbmilloy,  Ni
+base  superalloy  was  used  as the  substrate  material.  These
+two  specimens  were  used  to examine  the  micro  structura1
+and  compositional  changes  and  the  formation  of
+microeracks  in the  oxides  at the  TBCfMCrAIY interfacial
+region  fbr  specimens  with  TBC  and  the  MCrAIY  surface
+for  the  specimen  without  TBC.  The  analysis  was
+perfbrmed  using  scanning  electron  microscopy  (SEM),
+enetgy  dispersive  X-ray  spectroscopy (EDX) and  electron
+probe microanalysis  (EPMA).
+   The  substrate  was  initially  grit blasted  and  then
+positioned  into  a LPPS  system  for  the  overlaying  of
+MCrAIY  (where M indicates  Ni,  Co,  Fe  or their
+combinations)  bond  coating  (approximately 100pm
+thickness)  on  both  specimens.  In case  of the  specirnen
+with  TBC,  the  YSZ-TBC  top  coating  (approximately
+300pm  thickness)  was  fUrther  coated  using  an APS
+system.  The  geometry of the  test  specimens  is as shown
+in Fig,1.  The  surface  area  of the  specimens  was  10 x
+10mm,
+ 1.2  Agingtreatments
+ TXvo  specimens  were  aged  at 1ooOdeg,C  in standard
+ternperature  conditions  by  using  a high  temperature
+furnace.  The  reason  for  the  choice  of1OOe  deg,C  was  to
+simulate the surface  temperature  of the  first  rotating
+blades  of state-ofithe-art  gas turbine  plants. The  coatedFig.1Yttria stabillzed
+Zirconie(YS4topcoet
+  (Approxlmetelv3ooptn}
+          MCrAIY
+           (apptoximatelyleOpm}
+Nl bese  superellcy  {5mm}
+a}wlthTBC
+MCrAIY
+       b) wlthout  TBC
+Geomerty  of cross-section  of the
+testedspecimens.
+specimens  (with  and  without  TBC)  were  aged  at
+1000deg,C  for  various  lengtbs  of time  viz,  10,  50,  100,
+500,  1000  and  3ooOhours,  Thermal  agings  were
+perfbrmed  at 900  and  11oodeg,C,  and  these  two  samples
+were  compared  with  sample  aged  at ]ooOdeg,C,  All
+specimens  were  aged  in ambient  air.  In order  to
+understand  the relationship  between  the aging  time  and
+the  growth  of the  TGO  layer,  the  cross-section  of
+thermally  aged  specimens  was  characterized  using  SEM,
+The  thickness  of the  TGO  layer  for  both  specimeris  was
+rneasured  at over  1OO  points by using  SEM.
+         3. Results and Discussion
+ 3.1  Characterization  for  the  specimen  with  TBC
+ The  SEM  observation  gave inforrnation  on the  initial
+degradation  processes,  such  as microeracks,  porosities,
+and  TGO,  as well  as the  microstructure.  A typical SEM
+image  of the  cross  section  of a 3ooOhour  thermally  aged
+specimen  is shown  in Fig.2.  It is seen  that  TGO  is fbrmed
+MCrAtYeom
+ in
+Fig.2                   2q"n
+TYpical  macrocracks  in the  vicinity  of
+the  TBCfMCrAIY  interface  for  the  3ooO
+hours  aged  specimen  at 1OOOdeg.C.
+-298-
+
+The Japan Society of Mechanical Engineers
+NII-Electronic Library ServiceThe  JapanSoclety  ofMechamcal  Engineers
+/ma pt
+  A},./get-M/,/mbim'
+ t't,tn/' #/ di/--,/.fu
+Fig,3  EDX  analyses  results  ofthe  TGO.
+at the TBCIMCrAIY interface,  Furthermore,  the  TGO
+layer  has  an irregular  shape  and  its thickness  varies  along
+the  TBC!MCrAIY  interface,  This  TGO  layer  contains  at
+least  two  layers  with  different  color  contrast,  These  are  a
+black  layer,  which  is close  to the  bond  coating,  and  a gray
+layer  near  to the  YSZ,  An  observation  of  the  TGO  layer  at
+a higher  magnification  has  revealed  that  there  are  many
+porosnies, especially  in the  gray layer.  These  porosities
+have  been  referred  to as Kirkenda11  porosities(i2)' (i3) and
+are  known  to diminish  the  adhesive  strength  of the
+TBC!MCrAIY interface(i4), Also rnaerocracks were  fbund
+in the  specimen  aged  for  3000hours.  If the  macrocracks
+grow, delamination  or spalling  will  result.  These
+macrecracks  were  observed  to pass through  the  porosities
+in the  gray layer.  Based  on this  observation,  it is
+concluded  that  rnacrocracks  might  be  initiated  at the
+porosities in the  gray layer,  It is possible  that  the  porosity
+in the  gray layer  can  lead  to delarnination  or spalling.  The
+thermal  expansion  mismatch  stress  accompanied  by
+growth of the  TGO  layer  can  be also  be a reason  for  the
+initiationofmacrocracks.
+ Energy  dispersive  X-ray  spectroscopy  (EDX) analysis
+was  perfbrmed to investigate  the  chemical  cornposition  of
+the  black  and  the  gray layers.  The  results  of  the  EDX
+analysis  are  presented in Fig,  3, It turns  out  that  the  black
+layer  contains  only  Al  and  O, and  consequently  the  black
+layer  is identified  as A1203  (Alumina). The  EDX
+spectrum  of  the  gray layer  contains  various  peaks ofAl,
+O,  Co,  Cr and  Ni,  suggesting  that  the  Iayer  can  be a
+mixed  oxide  which  is a combination  of  NiO,  CoO,  Cr203,
+Ni(Cr,  Al)204  spinels.  Since  the  composition  of  the  gray
+layer  is not  well  defined,  it will  be referred  to as mixed
+oxide  layer  in this  work,,beSII'k,-
+Fig.4     (b) The  specimen  without  TBC
+ TYpical  SEM  (Backscattered electron  image)
+images  of the  eross-sections  for  the  specirnen  with
+and  without  TBC  after  aging  for  3OOOhours.
+3.2  Oxide  film  thickness  for  the  specimens  with  and
+  without  TBC  aged  at 1OOOdeg.C
+ AIthough  the  chemical  composition  of  each  layer  was
+inspected,  the  effect  of TBC  on  TGO  oxidation  is not
+clear,  In  order  to investigate  whether  the  growth ofTGO
+is accelarated  or reduced  by  TGO,  a detailed  SEM  study
+was  canied  out  fbr  both  types of specimen.  The  results
+for  the  3000hour  aged  specimens  are  presented in Fig.4.
+IS
+:t 10
+s;.
+Fig.5          Aging  time  {hours}
+Dependence  of the  TGO  thickness
+aging  time  for  both  specimens,with the
+-299-
+
+The Japan Society of Mechanical Engineers
+NII-Electronic Library ServiceThe  JapanSociety  of  Mechanical  Engineers
+ For  the  specimen  with  TBC,  a mixed  oxide  is observed
+ on  the  entire  interface  of the  TBC/MCrAIY  On the  other
+ hand, the specimen  wnhout  TBC  contains  only  a thin
+ mixed oxide  on the surface,  In spite  of the same  aging
+ conditions,  the  TGO  thicknesses  of the  specimens  with
+ and  without  TBC  were  completely  different.
+  The  dependence  of the  averagc  thickness  of the  TGO
+as a function ofthe  aging  time  for  both  specimens  aged  at
+ 1000deg,C  is shown  in Fig.5,  Surprisingly,  the TGO
+thickness  of the  specimen  with  TBC  is greater than  that
+without TBC. It was  expected  that  the  average  TGO
+thickness  would  be smaller  for  the  specimen  with  TBC  as
+compared  to the  specimen  without  TBC,  Howeve;  the
+result  is quite differerit,
+  Tlierefbre, we carried  out  a SEM  analysis  to investigate
+the  difference  between  the  alumina  and  the  rnixed  oxide
+layer  thicknesses.  A comparison  between  the  thickness  of
+each  layer  of the  specimens  with  and  without  TBC  was
+perfbrrned. In Fig.6,  it is seen  that  the  alumina  thickness
+is almost  same  for  both  specimens,  On  the  other  hand,  the
+thickness  of the  mixed  oxide  layer  is quite different  in
+these  two  cases,  Correspondingly,  the  diffei;ence  in the
+TGO  thickness  between  the  specimens  with  and  without
+TBC  is a result  of  a difference  between  the  mixed oxide
+thicknesses,  The  reason  that  the  specimen  without  TBC
+had  a srnaller  mixed  oxide  thickness  may  be  due  to the
+formation  of  dense  TGO  due  to the  smaller thermal
+expansion  mismatch  stress  compared  to the  specimen
+with  TBC.  However,  the  detailed  mechanism  for  this  is
+sti1] unclear.
+  It is clearly  seen  in Figs  S and  6 that  the  longer  aged
+specimens  had  thicker  TGO  layers  and  that  the  TGO
+layer  thickness  gradually increased  with  aging  time,  For  a
+short  aging  time,  the  TGO  in the  specimen  with  TBC  is
+predominantly  alumina  rather  than  mixed  oxide,  Howeveg
+when  the  thermal  aging  time  exceeds  1ooOhours,  the
+thickness  of the  mixed  oxide  layer  becomes  similar  to
+6
+:tgS.
+ 3:2
+1
+    e
+     o le  2o  3e 4o so
+             Root  time  {hoursVny
+Fig.6  Comparison  between  the  specimen
+    without  TBC  conceming  each  layer
+    with  aging  time,60
+with and
+thickness
+that  of the  alumina  layer,  due  to a significant  inerease  ofthe  thickness  ofthe  mixed  oxide  layer,
+ It is important  to determine  the  growth kinetics  of the
+alumina  and  mixed  oxide  layer.  Tlierefore,  the  growth of
+the  TGO  was  investigated.  It is well  known  that  most  of
+the  oxides  grow according  to a parabolic law.  Seen  ffom
+Fig,  6, it is clear  that  the  growth of the  mixed  oxide  obeys
+aparabolic  law,  in that  the  changes  jn the  oxide  thickness
+depend  on the  square  root  of the  aging  time,  This  means
+that  the  mixed  oxide  acts  as a protective film,  despite  of
+having  many  porosities, The  thickness  ofthe  mixed  oxide
+of the  specimen  with  TBC  (x.,io) and  without  TBC
+(xmnio) can  be  expressed  as fo11ows:
+Mixed  oxide  layer  ofthe  specimen  with  TBC:
+ xmtio=kmtieV-T=O.123I-T  ''･･････････-･･(1)
+Mixed  oxide  1ayer  of the  specimen  without  TBC:
+ xmnio=kmmloV-T=O,OS3V-T  ･････････････+･(2)
+ where  T is the  aging  time  and  k.rtio  and  kmnio  are  the
+oxidation  rate  constants  ofthe  mixed  oxide  for  specimens
+with  and  without  TBC,  respectively.
+On  the  other  hand,  the  alumina  thickness  cannot be
+expressed  in terms  of a parabolic law,  The  oxidation  rate
+of  the  alumina  decreases  as  the  thickness  of the mixed
+oxide  inereases  duc  to the  fomiation  of a protective
+mixed  oxide  over  the  alumina  layer,  It is believed  that  the
+protective mixed  oxide  has  an  effect  on  the  penetration of
+oxygen  or  on  the  rednction  of  the  oxygen  potential, As  a
+provisional  assumption,  the  growth of alumina
+thicknesses  for  both  specimens  can  be expressed  in terms
+of  an  exponential  law.  The  approximate  expressions  are
+as fo11ows:
+Alumina  layer  ofthe  specimen  with  TBC:
+ xatlo=k,tie'T"=1.42ITO'199  ....･･･････-･...(3)
+Alumina  layer  ofthe  specimen  wnhout  TBC:
+ x.ro=k.]o.T"  =1.oogTO-2Si ･･･････.･+.-････ (4)
+ where  xatio  and  x.io  are  the  thickness  of the alumina
+and  katio  and  kanio  are  the  oxidation  rate  constants  ofthe
+alumina  for  specimens  with  and  without  TBC,
+respectively.
+ In case  of  aging  at 1000deg.C,  the  growth of  alumina
+for  the  specimen  with  and  without  [[BC  can  be described
+in terms  ofa  4th  or 5th  poweT law.
+33  Dependence  of the  TGO  thickness  on the  aging
+   temperature  for  beth  specimens
+ The  temperature  dependence  of the  TGO  thickness  for
+specimens  aged  at 9oo,1ooO,  and  11OOdeg,C  was  studied,
+The  relationship  between  the  TGO  thickness  and  the
+aging  time  for  specimens  aged  at 900  and  11oodeg.C  {s
+shown  in Figs,  7 and  8. In both  cases,  the  growth of th¢
+mixed  oxides  is expressed  by  a linear  equation.  Hence,
+the  rnixed  oxides  in both  cases  obey  aparabolic  law.  The
+thickness  of the  mixed  oxide  fbr  specimens  aged  at 900
+and  1 1OOdeg.C  can  be expressed  as fo11ows:
+Mixed  oxide  layer  of the  specirnen  with  TBC  in case  of
+- 300 --
+
+The Japan Society of Mechanical Engineers
+NII-Electronic Library ServiceThe  JapanSociety  of  Mechanical  Engineers
+7
+  +Alumt
+6 : ai,u,.di
+.- 5sY4
+S3i
+  2
+   o
+    O 10 20 30 40
+            Aging  time(hoursiM)
+Fig.7  Cornparison  between  the  specimen  with  and
+    without  TBC  aged  at 900deg,C  concerning  each
+    layer  thickness  with  aging  time,
+10
+8
+g6gl,;-
+2
+   o
+    O tO 20 30 40
+             Agingtime(hoursV2)
+ Fig.8  Comparison  between  the  specimen  with  and
+     without  TBC  aged  at 11oodeg,C  concerning
+     each  Iayer  thickness  wnh  aging  time.
+  aging  at 900deg,C:
+   x.,,:=k.,,V-T=O,035V-T  ･･･････････････(s)
+Mixed  oxide  layer  of the  specimen  without  TBC  in case
+  ofaging  at 900deg,C:
+  xmng=kmngV-T=O.032fT  --･････････････(6)
+Mixed  oxide  layer  ofthe  specimen  with  TBC  in case  of
+ aging  at llOOdeg.C:
+  x.tii=k.tnV-T=O.208V-T  -･･････-･･･････(7)
+Mixed  oxide  layer  of the  specimen  without  TBC  in case
+ofaging  at llOOdeg.C:
+  xmn"=k..iiJT=O,107!'T  ･････+･････････(8)
+ where  kmtg,  kmtii  and  kmng,  kmnn  are  the  oxidation  rate
+constants  of the  mixed  oxide.  The  subscripts  9 and  11
+indicate  specimens  aged  at 900  and  1100deg,C,
+respectively.
+ The  mixed  oxides  fbr  all  aged  specimens  obey  aparabolic law,  Accordingly,  the  activation  energy  of the
+growth of the  mixed  oxide  for  the  specimens  with  and
+without TBC can be calculated from  the  oxidation  rate.
+The  oxidation  rate  constant,  k, has  been  investigated  for
+several  aging  conditions.  The  temperature  dependence  of
+k is described  approximately  by  the  fbllowing  empirical
+equationiS).
+ dln  kfdt  = QAur2 ････････････････････････ (g)
+ where  Q has  the  dimensions  of energy,  R is the  gas
+constant  (8.3 1Jfmol  ' K),  and  T is the  absolute  temperature,
+If Q is independent  of temperature,  the  integration  of
+equation  (9) gives:
+ ln k = ln ko -Qfew '''''''''''''''-'''''' (1O)
+or
+ k=koexp(-QfRT)  ''''''''''''''''''''''(11)
+ where  ke is a constant,  ko is a pre-exponential factor,
+and  Q is the  activation  energy,  Equation  (10) indicates
+that  ln k is linearly  dependent  on 1A',  with  an interception
+point of  ln(ko)  and  a slope  of  -QR. The  k-value
+increases  exponentially  with  the  reciprocal  valuc  of the
+temperature,  This  relationship  is known  as an Arrhenius
+equation.  By  using  the  Arrhenius  equation,  the  activation
+energies,  Qs, have  been  estimated  for  the  specimens  with
+and without TBC. It is estirnated that the activation
+energies  fbr  Qwith  and  Qwith..t  are  equal  to 121,2kJfmol
+and  81.5kllmol,  respectively.  Qwith is approximately  1.5
+times  larger  than  Qwith...  Therefore,  the  oxidation
+behavior  of  the  mixed  oxide  for  the  specimens  with  and
+without  TBC  is quite different.  In the  case  of the
+specimen  with  TBC,  the  formation  of the  mixed  oxide  is
+easier.
+ Alumina  aged  at 900deg,C  might  obey  a parabolic law
+pertaining to the  specimen  aged  at 900deg.C.  However
+for  the  specimen  aged  at l100deg.C,  the  thickness  of  the
+alurnina  cannot  be expressed  in terms  of  a parabolic law
+in the  same  way  .as  the  specimen  aged  at 1000deg,C.
+HeweveT,  we  have  assumed  that  all  of  the  aged  specimens
+fo11ow  an  exponential  law  in this  study.  The  approximate
+expressions  are  then  as  fo11ows:
+Alumina  layer  of the  specimen  with  TBC  in case  of aging
+  at 900deg,C:
+    x.tg=k,e'T"=O.267I'e'466  ････････････････(12)
+Alumina  layer  of  the  specimen  without  TBC  in case  of
+  aging  at 900deg,C:
+    x.g=k.g･Tn=o,2osTO-480  ････････････････(13)
+Alurnina  layer  ofthe  specimen  with  TBC  in case  ofaging
+  at 11oodeg.C:
+    xatii=katii'T"=1,037TO'307.........･.･････(14)
+Alurnina  layer  of the  specimen  without  TBC  in case  of
+  aging  at l1OOdeg,C:
+   x.11=k.".T"=o,6ssTO･519  .････.....･....･(1s)
+ where  x,tg,  x.tn  and  xang,  x.ll  are  the  thicknesses  of  the
+alumina  and  k,w,  kat-  and  k..g,  k..ii  are  the  oxidation  rate
+- 301 -
+NII-Electronic  
+
+The Japan Society of Mechanical Engineers
+NII-Electronic Library ServiceThe  JapanSociety  of  Mechanical  Engineers
+ constants  of the  alumina  for  the  specimens  with  and
+ withoutTBC,respectively,
+  In case  of  aging  at 900deg,C,  the  growth of alurnina  for
+ the  specimens  with  and  without  TBC  can  be described  in
+ terrns  ofa  parabolic  law,  In case  ofaging  at l1OOdeg.C,
+ the  growth of  alumina  for  the  specimen  with  and without
+ TBC  can  be  expressed  by  a 3rd  power law,  Tlius,  the
+ grewth  of the  alumina  is quite  different  depending  on the
+ aging  temperature.  However,  at the  same  ternperature,  the
+ oxidation  behayior  of the  alurnina  for  the  specimens  with
+ and  without  TBC  are  almQst  same, These results mean
+ that  the  oxidation  kinetics  ofthe  alumina  are  changed  as a
+ consequence  of  the  aging  temperature.  It is thought  that
+the  reason  fbr  this  is a phase transforrnation  of the
+alurnina.  Actually,  it is known  that  a phase transfbrmation
+of alumina(i6)  can  occur  depending  on temperature,  This
+work  demonstrates  that  the  behavior of alumina
+formation  is different  depending  on  the  aging
+temperature,
+  FinallM  in the  evaluation  of the  alumina  and  mixed
+oxide  thicknesses,  it is important  to note  that  the  presence
+of  TBC  reduces  degradation.  Accordingly,  it is necessary
+to determine  the  precise mechanism  of  the  TGO  growth,
+This  work,  howeveg  is helpfu1  in analyzing  the
+mechanisms  ofTGO  growth and  in prolonging TBC  life.
+             4. Conclusions
+  This  study  was  carried  out  to investigate  the  formation
+oftherrnally  grown oxide  at the  interface  between  the
+metaIIic  bond  coating  and  the  ceramic  top  coating  of
+thermal  barrier  coatings  for  turbine  blade  applications.
+The  study  has  also  examined  the  role  ofthe  thermally
+grown oxide  film  in the  degradation  ofthe  coating  itself
+In particular, the  oxidation  rates  at different  exposure
+temperatures  were  investigated  using  specimens  with  and
+without  TBC.  The  fo11owing  conclusions  are  drawn:
+1) During  aging,  TGO  was  formed  at the  TBCfMCrAIY
+  interface,  The  SEM  and  EDX  analyses  show  that  the
+  TGO  centains  two  different  oxide  films,  One is
+  alumineg  which  occurs  closer  to the  MCrAIY  and  the
+  other  is amixed  oxide  near  to the  TBC.
+2) A number  ofmaerocracks  pass though  porosities of the
+  mixed  oxide.  Therefbre,  the  porosities might  be the
+  initiation  sites  ofmacrocracks,
+3) Changes  in the  thickness  ofmixed  oxide  film  obeya
+  parabolic  behavior.  The  mixed  oxide  plays a role  as a
+  protective film,  in spite  of the  presence of many
+  porosities, However,  the  alumina  thickness  cannot be
+  expressed  by  a parabolic law.  The  oxidation  rate  of  the
+  alumina  decreases,  accompanied  by  an  inereasing
+  thickness  ofthe  mixed  oxide,  due  to the  formation  ofa
+  protective mixed  oxide  over  the  alumina  layer,
+4)  A comparison  of  the  specimens  with  and  without  TBC
+  shows  that  the  TGO  is thicker  for  the  specimen  with
+  TBC,  These  specimens  exhibited  different  oxidation
+  behaviors.  In the  specimen  with  TBC,  the  mixed  oxide
+  grew notably.
+5) Even  if the  aging  temperature  is diffCrent,  the  mixed
+  oxide  obeys  a parabolic law,  On  the  other  hand,  the  alumina  thickness  at each  aging  temperature  obeys  an
+  exponential  law,  This  means  that  the  formation  of the
+  alumina  depends  on  the  aging  temperature,
+            Acknowledgements
+  This  work  was  supported  in part by a  collaboration
+ with  [fbhoku  EIectric  & Pewer  Co,,  Ltd.  under  the  therne;
+ Study  on life  pTediction  of high  temperature  materials
+ for  gas turbine  plants (1999-2000) and  by the  Grant-in-
+Aid  for  COE  (Center of excellence)  Research
+(No,llCE2003)  of the  Ministry  of Education,  Culture,
+Sports,  Science  and  Technology,  Japan.  The  authors
+gratefu11y acknowledge  the  support  of  the  collaborating
+persons concerned,
+               References
+(1)  Meier,  S.M.,  Gupta,  D.K.,  The  Evolution  of the  Thermal
+   BaTTier  Coatings  in Gas  Turbine  Engine  Application,  J.
+   Eng.  Gas  Turbines  and  Power,  116  (1994) 2SO-2S7.
+(2)  Gill,  B.J.,  Tucker,  Jr.,  R.C.,  Plasma  spray  coating
+   processes,  Mat.  Sei.  and  Tech.,  2 (1986) 207-213.
+(3) Cushnie,  K.,  Bell,  J.A.E.,  Smith,  G.D.,  Therma]  Barrier
+   Coatings  on  Incoioy  9e9,  Thermal  spray  research  and
+   Applications,  Proc.  Third  Nationa]  Thermal  Spray
+   Conference,(1990)539-544.
+(4) ShimotoTi,  K.,  Suzuki,  T.,  Ceramic  Thermal  Barrier
+   Coatings  for  Gas  Turbine  Components,  Bulletin  of  the
+   Ceram.  Soc.  Japan  (in  Japanese),  16 (1981) 163-169
+(5)  Yuri,  I., Hisamatsu,  T,,  Watanabc,  K.,  and  YIEtori,  J. of
+   Eng.  for  Gas  Turbines  and  Power,  ;19  (1997) 506-511
+(6) El-Masri,  M,A,,  Magnusson,  J.H.,  Thermodynamics  of
+   an Isothermal  Gas  Turbine  Combined  Cycle,  J. Eng.  for
+   Gas  Turbines  and  Power,  106  (1984) 743-749.
+(7) Nitta,  A.,  Gas  Turbine  and  Ultra-High  Temperature
+   Materials,  J. JSME,  99  (1996)  251-256  (in japanese).
+(8)  Ogawa,  K.,  Shoji,  T.,  Aoki,  H.,  Fojita  N.,  et al.,
+   Mechanistic  Understanding  for  Degraded  Thermal
+   Barrier  Coatings,  Trans.  of  the  JSME  (in Japanese),  6G
+   (20eO) 1370-1376.
+(9) Wu,  B.C.,  Chang,  E.,  Chao,  C.H.,  Tsai,  M.L.,  The  oxid ¢
+   pegging  spalling  mechanism  and  spalling  modes  of
+   Zr02-8wt%Y203/Ni-22Cr-IOAI-Y  thermal  barrier
+   coatings  under  various  operating  conditions,  J. ofMat,
+   Sci.,  25  (1990)  1112-1119.
+(10)  Bartlett,  A.,  Maschio,  R.,  Failure  Mechanisms  of  a
+   Zirconia-8wt%  Yttria  Thermal  Barrier  Coating,  j. Am.
+   Ceram.  Soc.  78  (I 995)  101  8-i024.
+(11)Maier, R,,  Scheuermann,  C.M.,  Andrews,  C.W.
+   Degradation  of a TKvo-Layer  Thermal  Barrier  Coating
+   under  Therrnal  Cycling,  Ceram.  Bulletin,  60  (1981) 5S5-
+   560.
+(12)  Son,  Y.,  Morrral,  J., The  Effect  of  Composition  on
+   Marker  Movement  and  Kirkendall  Porosity  in Ten]ary
+   Alloys,  Metal].  Trans.  A,  20  (1989) 2299-2303.
+(13) Nesbitt,  J., Heckel,  R.,  Inte:diffUsion  in Ni-Rich,  Ni-Cr-
+   Al Alloys  at t1OO  and  1200  deg.C,  Metall.  Trans.A,  18
+   (1987)2061-2073.
+(14) Peichl,  L.,  Johner,  G.  High  temperature  behavior  of
+   different  coatings  in high-performance  gas turbines  and
+   laboratory  tests,  J.Vhc,Sci.fech.,  SenA,  4 (1986) 2S83-
+   2593.
+(1 5) Butt,  J.B.,  Reaction  Kinetics  and  Reactor  Dcsign,  Prentice-
+   HallINC.,(198e),9-12
+(16)  Prasanna,  K.M.N.,  Khanna,  A.S.,  Chandra,  R.,  Quadakkers,
+   W.J.,  Effect  of  e-Alimina  Formation  on  the  Growth
+  Kinetics  of  Alumina-Forming  Superalloys,  Oxidation  of
+  Metals,  46  (1996) 465-480.
+- .v,o2 -

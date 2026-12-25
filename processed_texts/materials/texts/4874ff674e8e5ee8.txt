@@ -1,0 +1,212 @@
+Effect of some parameters on microstructure and hardness of alumina
+coatings prepared by the air plasma spraying process
+Ozkan Sarikaya *
+Sakarya University, Faculty of Engineering, Department of Mechanical Engineering, Esentepe Campus, Sakarya, 54187, Turkey
+Received 8 September 2003; accepted in revised form 4 February 2004
+Available online 21 August 2004
+Abstract
+The spraying distance, substrate temperature, coating thickness and surface roughness of substrate during deposition play an important
+role on the plasma spray coating process and effect the final properties of the coatings. Al 2O3coatings on AISI 304 L stainless steel substrate
+were prepared to investigate the effects on the coating of these parameters. The results indicated that the parameters such as the sprayingdistance, substrate temperature, coating thickness and substrate roughness were fairly effected the hardness, porosity and surface roughness
+of Al
+2O3coatings. The lowest surface roughness and the lowest porosity and the highest hardness values of Al 2O3coating were obtained for
+the spraying distance of 12 cm and the surface roughness of 3.28 Am and the substrate temperature of 500 jC. It also found that the increases
+of coating thickness were lowered the hardness and enhanced the porosity and the coating roughness.
+D2004 Elsevier B.V. All rights reserved.
+Keywords: Plasma spray; Al 2O3; Spray distance; Hardness; Porosity; Coating roughness
+1. Introduction
+Al2O3ceramic coatings are widely used as wear-resistant
+and insulating coatings. Atmosphere plasma spraying (APS)is a commonly used method for preparing alumina coatings[1]. Plasma-sprayed coatings are used in a wide range of
+industrial applications, primarily for wear resistance, ther-
+mal barrier and corrosive environment [2,3] . A thermal
+spray coating is built up and the microstructure is formed,when individual, fully or partially molten particles, travelingat a particular velocity, flatten, adhere and solidify on impactwith the substrate [4,5] .
+Thermal spraying is a highly complex deposition process
+with a large number of interrelated variables. Due to the highvelocity and temperature gradients in the plume, even small
+changes in the controllable or uncontrollable parameteres can
+result in significant changes in the particle properties and thusin the microstructure of the coatings [6,7] .
+In order to achieve consistent high quality coatings to
+meet the more demanding performance requirements oftoday’s applications, there is a need to put more effort intoimproved control of the plasma spray process. Statical
+process control techniques are being widely used toimprove the coating quality and to understand the relation-ship between the spray parameters and coating properties[8].
+In this study, the coatings of Al
+2O3were deposited on
+AISI 304L stainless steel substrate. The influence on the
+hardness, porosity and coating roughness of the parameters
+such as the substrate roughness, spraying distance, substratetemperature and coating thickness was investigated.
+2. Experimental details
+The substrates used in this study were AISI 304 L
+stainless steel with nominal dimensions of 60 /C230/C22
+mm. The surface of the substrates was grit-blasted alumina,followed by ultrasonic cleaning and degreasing in a Freonsolvent. Alumina powders (Metco 105 NS) containing 95wt.% Al
+2O3, 2 wt.% SiO 2and 3 wt.% others were sprayed at
+atmospheric pressure by means of a Metco 3MB plasmaspray gun, in air. The particle sizes of the Al
+2O3powders
+were in the range of /C050 to + 10 Am. Powders spray
+parameters are given in Table 1 .
+0257-8972/$ - see front matter D2004 Elsevier B.V . All rights reserved.
+doi:10.1016/j.surfcoat.2004.02.007* Tel.: +90-264-346-03-53; fax: +90-264-346-03-51.E-mail address: sarikaya@sau.edu.tr (O. Sarikaya).www.elsevier.com/locate/surfcoatSurface & Coatings Technology 190 (2005) 388– 393
+
+
+The surface roughness was measured using a surface
+roughness tester (Perthometer M4P), the average roughnessR
+a, defined as the arithmetic mean of departures of the
+profile from the mean line, being used to quantify thecoating surface roughness.
+Microscopic observation of the coatings was performed
+using optical microscope (Olympus B 071). Each specimenwas mounted in conductive resin, grinded with SiC paperand finally polished with 1 Am diamond slurry. The inves-
+tigation of the amount of the porosity and the thickness ofAl
+2O3coatings were observed by optical microscope. Aver-
+age thickness and porosity of the coatings were derivedfrom 30 measurements per sample using optical microscope.
+Vickers microhardness indentations (Wilson Tukon type)
+were made on polished sample surface using a load of 300 gat on each material. Indentation parameters were set 15 sloading time and average thickness was derived from ninemeasurements.
+The substrates were heated by the flame. Temperatures
+were checked in by thermocouple. Average temperaturevalues of coatings were derived from a few measurements
+obtained on the coating.
+3. Results and discussion
+3.1. Microstructure of the coatings
+Fig. 1 shows a typical microstructure of the plasma
+sprayed Al
+2O3coating prepared on the under conditions(substrate roughness of 3.28 Am, spray distance of 12 cm,
+substrate temperature of 25 jC and coating thickness of 400
+Am) by the plasma spray system. Photomicrographs shows
+the dense coating with homogeneously dispersed porosity.No macrocracking was evident. Pores which are shown in
+Al
+2O3coating are represented by the black areas in the
+microstructure. It has been reported that pore content ischanced with the surface roughness of substrate, spraydistance, substrate temperature and coating thickness [8].
+3.2. Effect of surface roughness of substrate on the
+coatings
+Fig. 2 shows the surface roughness of substrate as a
+function of grit-blasting pressure with a 2, 3, 4, 5, 6, and 7bar, an angle of 45 j, a spray distance of 60 mm and a flow rate
+o f2k gm i n
+/C01. Surface roughness ( Ra)o ft h es u b s t r a t e
+increased with spray pressure 3.28 Am, 3.84 Am, 4.18 Am,
+4.68Am, 5.06 Am and 5.74 Am, respectively. As a function of
+substrate surface roughness, the values of porosity and coat-ing roughness increased, while the increasing of substrate
+surface roughness grow up. Hardness values are also reduced
+relatively ( Fig. 3 ).Tables 2 and 3 also shows hardness,
+porosity and coating roughness. The higher hardness, theTable 1
+Plasma spraying parameters used for different spray distances
+Spray parameters Al 2O3
+Primary gas (pressure); Ar 100 psi
+flow rate
+Auxiliary gas (pressure); H 255 psi
+flow rate
+Arc current 500 A
+Arc voltage 70 V
+Powder feed rate 40 g/min
+Fig. 1. Optical microstructure of Al 2O3coating (200 /C2magnification).
+Fig. 2. The surface roughness of AISI 304 L stainless steel as a function of
+grit-blasting pressure.
+Table 2
+Various coating characteristics values as a function of substrate surfaceroughness
+Substrate Microhardness Porosity Coating
+roughness (HV
+0.3) (%) roughness
+Ra(Am) (kg/mm2) Ra(Am)
+3.28 950 8.7 6.84
+3.84 935 9.0 7.284.18 935 9.1 8.33
+4.68 930 9.4 9.12
+5.06 930 9.6 9.885.74 925 9.8 10.23O. Sarikaya / Surface & Coatings Technology 190 (2005) 388–393 389
+
+Fig. 3. The relationship between (a) the hardness, (b) the porosity and (c) coating roughness of the substrate roughness.
+Fig. 4. The relationship between (a) the hardness, (b) the porosity and (c) coating roughness of powder spray distance.O. Sarikaya / Surface & Coatings Technology 190 (2005) 388–393 390
+
+lowest porosity and the lowest coating roughness were
+obtained at the value of substrate roughness of 3.28 Am. It
+has been reported that the porosity and the surface roughnessof coatings as the characteristic of plasma spray process areenhanced with increasing surface roughness of substratematerial and hardness is also reduced relatively [9].
+3.3. Effect of spray distance on the coatings
+The results demonstrate that spraying distance is an
+important parameter that influenced on the hardness, theporosity and the coating roughness of plasma spraying,significantly. The coatings were deposited on under con-ditions substrate roughness of 3.28 Am (the surface rough-
+ness of substrate were obtained as a function of grit-blasting pressure with a 2 bar, an angle of 45 j, a spray
+distance of 60 mm and a flow rate of 2 kg min
+/C01)(Fig. 3 ).As shown in Fig. 4 , coatings of spray distance of 6–8 and
+15–18 cm had shown the lowest hardness while coating ofspray distance of 12 cm had shown the highest. Meanwhile
+the lowest dense coatings are obtained at the spray distance
+of 6–8 and 15–18 cm. This results in the increase of theporosity and coating roughness, which are deposited on thespray distance of 6–8 cm and 15–18 cm ( Table 3 ). It is
+clear that most of the particles sprayed at 6–8 cm and 15–18 cm remain unmelted or partially melted. The spraydistance of 12 cm would produce the most dense coating.In general, the particles are reaching their maximum
+temperature with low flow ratio at 11.5–12.5 cm spray
+distance. It has been reported that the longer spray distanceincreases the dwell time in the plume and allows morethorough heating/melting of the particles. It is probable thatthe particle temperature will begin to decrease after acertain spray distance, as isotherms begin to decay morerapidly. Apparently, more thorough melting is occurring ata spray distance of 12.5 cm than 10 cm. This thermal
+processing condition results in the highest deposition effi-
+ciency and the highest hardness, while providing low levelsof porosity. At shorter and longer spray distance, theparticles remain unmelted or partially melted and surfaceroughness and porosity increases [10,11] .
+3.4. Effect of substrate temperature on the coatings
+The coatings deposited under conditions such as sub-
+strate roughness of 3.28 Am, spray distance of 12 cm,
+Fig. 5. The relationship between (a) the hardness, (b) the porosity and (c) coating roughness of substrate temperature.Table 3
+Various coating characteristics values as a function of powder spray
+distances ( Ra= 3.28Am)
+Spray Microhardness Porosity Coating
+distance (HV 0.3) (%) roughness
+(cm) (kg/mm2) Ra(Am)
+6 580 11.4 8.32
+8 680 9.9 7.56
+10 860 9.2 7.28
+12 950 8.7 6.8415 750 11.2 7.8618 610 14.0 8.72O. Sarikaya / Surface & Coatings Technology 190 (2005) 388–393 391
+
+substrate temperatures of 25–500 jC and coating thickness
+of 400 Am. Microhardness, porosity and coating roughness
+were obtained from 950 HV 0.3to 1180 HV 0.3, from 5.8% to
+8.7%, and from 6.18 Am to 6.84 Am, respectively. Fig. 5
+indicates that coatings sprayed on a pre-heated substrateexhibit higher hardness and lower porosity and coatingroughness. The highest coating properties are reached onthe substrate temperature of 500 jC.Table 4 shows the
+values of hardness, porosity and coating roughness. At the
+coatings prepared at 500 jC, microhardness increased at
+24% level, and porosity and coating roughness decreased at33 and 1% levels. It was reported that the high temperaturesubstrates yield well-layered lamellae whereas low temper-ature substrates display deposits in disarray, containing thesmall particles, which are the products of the fragmentedsplat. The fragmented particles formed on low temperaturesubstrates evolve into structures, which display greater
+porosity than those deposits formed on high temperature.At higher temperature, less trapped gas in the air pocketunderneath the splats (because of the smaller density) willresult in less chance of splashing and due to the expansionof the air pocket upon heating by the droplet or a smallerpore when the deposit is cooled down. The same startingparticle size distribution for the high substrate temperature
+indicates that a greater portion of the splat is intact,
+corresponding to a larger contiguous area. As a conse-quence, interlamelar porosity and surface roughness withenhanced interfacial contact are reduced. Substrate temper-ature has also a far more influencing effect on coatinghardness. The higher substrate temperature is shown in highpacked coatings compared to the lower substrate temper-ature and increased the hardness of coating [12,13] .Table 4
+Various coating characteristics values as a function of average substrate
+temperatures ( Ra= 3.28Am, Spray distance 12 cm)
+Substrate Microhardness Porosity Coating
+temperature (HV 0.3) (%) roughness
+(jC) (kg/mm2) Ra(Am)
+25 950 8.7 6.84
+100 970 8.2 6.74
+200 1020 7.5 6.59
+300 1050 7.1 6.46400 1110 6.7 6.38500 1180 5.8 6.18
+Fig. 6. The relationship between (a) the hardness, (b) the porosity and (c) coating roughness of coating thickness.Table 5
+Various coating characteristics values as a function of average coating
+thickness ( Ra= 3.28Am, Spray distance 12 cm)
+Coating Microhardness Porosity Coating
+thickness (HV 0.3) (%) roughness
+(Am) (kg/mm2) Ra(Am)
+100 1215 4.1 4.18
+200 1150 4.9 4.84
+300 1110 5.8 5.28
+400 1080 6.7 5.56500 1020 7.8 5.88600 950 8.7 6.84O. Sarikaya / Surface & Coatings Technology 190 (2005) 388–393 392
+
+3.5. Effect of coating thickness on the coatings
+The effects on microhardness, porosity and coating rough-
+ness as a function of coating thickness at a substrate temper-
+ature of 25 jC, substrate roughness of 3.28 Am, spray
+distance of 12 cm are illustrated in Fig. 6 . The microhardness
+of plasma sprayed coating was decreased with increasedcoating thickness because of increasing of the porosity.Meanwhile, coating roughness also increased owing toenhanced coating thickness. Table 5 shows the values of
+microhardness, porosity and coating roughness. At the coat-
+ings prepared at 500 jC, microhardness increased at 28%
+level, and porosity and coating roughness decreased at 86 and36% levels. It has been reported that the thicker topcoat ismechanically weakened with increasing pores and residualstresses. The higher hardness, lower porosity and lowersurface roughness can be obtained at lower coating thickness.The increase of the porosity amount will result in the decreaseof the hardness of the coating [8–15] .
+4. Conclusion
+The surface roughness of substrate increased with increas-
+ing of grit-blasted pressure. Lower and higher spray dis-tances than 12 cm are caused on the low hardness, the highporosity and the high coating roughness. The increase of the
+substrate temperature enhanced the hardness and reduced the
+porosity and the coating roughness. The microhardness, theporosity and the roughness of the coating are decreased withincreasing of the coating thickness. The highest hardness, thelowest porosity and the lowest coating roughness values areobtained at spray distance of 12 cm, substrate roughness of3.28Am, coating thickness of 100 Am and substrate temper-
+ature of 500 jC.Acknowledgments
+The author gratefully acknowledge Prof. Dr Fevzi
+YILMAZ, president of Plasma Laboratory of Sakarya
+University, and Ebubekir CEBECI, technician of thislaboratory, for coating process. In addition, the author isgrateful to Turkish Scientific and Industrial Research Council(Tubitak).
+References
+[1] Y . Gao, X. Xu, Z. Yan, G. Xin, Surf. Coat. Technol. 154 (2002) 189.
+[2] E. Celik, I.A. Sengil, E. Avci, Surf. Coat. Technol. 97 (1997) 355.[3] F. U ¨stel, S. Soykan, E. C /C223elik, E. Avci, J. Metall. 97 (1995) 31.
+[4] M. Friis, C. Persson, J. Wigren, Surf. Coat. Technol. 141 (2001) 115.
+[5] J. Matejicek, S. Sampath, Acta Mater. 49 (2001) 1993.[6] S. Sampath, Mater. Sci. Eng. A 167 (1993) 1.[7] R. Westergard, L.C. Erickson, N. Axen, H.M. Hawthorne, S. Hogmark,
+Hogmark, Tribol. Int. 31 (5) (1998) 271.
+[8] H.M. Choi, B.S. Kang, W.K. Choi, D.G. Choi, J. Mater. Sci. 33
+(1998) 5895.
+[9] E. Celik, A.S. Demirkan, E. Avci, Surf. Coat. Technol. 116 – 119
+(1999) 1061.
+[10] T.J. Steeper, A.J. Rotolico, J.E. Nerz, Optimizing plasma sprayed
+alumina-titania coatings using statistical methods, Proceedings of
+the 1993 National Thermal Spray Conferance, Anaheim, CA, 7– 11
+June 1993.
+[11] Y. Li, K.A. Khor, Surf. Coat. Technol. 150 (2002) 125.[12] S. Sampath, X. Jiang, A. Kulkarni, J. Matejicek, D.L. Gilmore,
+R.A. Neiser, Mater. Sci. Eng. A A348 (2003) 54.
+[13] S. Sampath, X. Jiang, J. Matejicek, A.C. Leger, A. Vardelle, Mater.
+Sci. Eng. A A272 (1999) 181.
+[14] M.H. Staia, T. Valente, C. Bartuli, D.B. Lewis, Surf. Coat. Technol.
+146–147 (2001) 563.
+[15] A. Kucuk, C.C. Berndt, U. Senturk, R.S. Lima, Mater. Sci. Eng. A
+284 (2000) 41.O. Sarikaya / Surface & Coatings Technology 190 (2005) 388–393 393

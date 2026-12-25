@@ -1,0 +1,302 @@
+          International Research Journal of Engineering and Technology  (IRJET)       e-ISSN: 2395 -0056  
+               Volume: 03 Issue: 06 | June-2016                        www.irjet.net                                                             p-ISSN: 2395 -0072  
+ 
+© 2016, IRJET    |    Impact Factor value: 4.45     |     ISO 9001:2008 Certified Journal    |     Page 134  
+  
+Effects of Thermal Barrier Coating s on Diesel and Gas turbine engines: A review 
+ 
+S. Kumar1, S. Kant2, N. M. Suri3, R.verma2 
+ 
+1M.E Research Scholar  2Assistant Professor  3Associate Professor 
+Dept. of Production Engg.       Dept.of Production Engg.        Dept. of Production Engg. 
+PEC Chandigarh160012  PEC Chandigarh160012  PEC Chandigarh160012 
+Email sandeepkhatkar99@gmal.com Email writetosumankant@gmail.com Email nmsuri 65@yahoo.co.in 
+ 
+ 
+Abstract: Future demands for significantly higher engine operating temperature,  fuel efficiency and better engine 
+reliability are the driving force behind the development of Thermal ba rrier coatings (TBCs).Conventional thermal 
+barrier coating (TBC) systems consist of a thermally grown oxide (TGO) sandwiched between topcoat and bond coat. 
+This bond coat is bonded to a metal substrate. Zirconia-yttria based oxid es and (Ba,Sr)Al2Si2O8 (BSAS)/mullite 
+based silicates have been used as thermal barrier coating materials. The thermal barrier coating system has effects on 
+the fuel consumption, the power and the combustion efficiency, pollution contents and the fatigue lifetime of engine 
+components. This article describes the effects of thermal barrier coatings on Diesel and gas turbine engines based on 
+the pioneering work of many researchers in this area.  
+ 
+Keywords: Thermal barrier coating, Diesel engine, Gas turbine. 
+ 
+ 
+1.0 INTRODUCTION 
+ 
+The thermal barrier coatings found application as protective layers for s teel surfaces of pistons and cylinders in Diesel 
+engines and in case of aircraft engines elements of compressor s housing, made of titanium alloys, along with working 
+surfaces of exhaust nozzles, made of niobium alloys(Moskal, 2009). Demand of low heat rejection diesel engines, using 
+thermal barrier coatings ȋTBCǯsȌ are increas ing due to non-renewable fuel sources, increasing fuel prices and 
+environmental hazards. Normally, in diesel engines about 15-20percen t of fuel energy is rejected to coolant fluid.Using 
+thermal barrier coatings to airfoils in research gas turbine engines r esults in reduction of component temperature about 
+190°C (Liebert et al).This reduction in temperature results in increase in high temperature capability and improvement in 
+engine efficiency.  
+J.T. (DeMasi-Marcin et al, 1989) estimated that 10 million gallons of fuel  annually can be saved in a 250 aircraft fleet if 
+reduced cooling air supplied to coated engine component is used for propulsion. Al though in diesel engine, thermal barrier 
+coatings on piston and cylinder head may yield a 3% fuel savings elabor ated by (Yonushonis et al, 1988 .) Several 
+generations of super alloys have been developed over thepast 20 years, s o that these can with stand the hot gases in harsh 
+environment (Maricocchi et al .,1997. ). But the limits of stress rupture, surface protection and melting points cr eates 
+difficulties ahead of these super alloys. In addition, the amount of air thatcan be us ed for cooling in high-performance 
+engines is limited. These difficulties divert mind towards use of thermal bar rier coatingsȋTBCǯsȌ as a protec tive and 
+antioxidant layer against hot gases in gas turbine engines.These conseq uent economics benefits force diesel and aerospace 
+industries to focus on research and development of thermal barrier coa tings.But i n some instances TBCǯs fail prematurely, 
+exposing the bare substrate to hot gases. Thus understanding of failure mechanism is ke y factor for development of TBCǯs. 
+The failure of plasma-sprayed TBC under thermalcycling is an interplaybetwe en several general phenomena liste d 
+below(i) thermal-expansion mismatch stress, (ii)growth of the TGO (a -Al2 O3) at the undul ating interfacebetween the 
+bond-coat and the TBC as result ofoxidation of the bond-coat, (iii) cyclic creep  of the bond coat,(iv ) depletion of Al in the 
+bond coat leading to theformation of brittle oxides other than a -Al2 O3 , such as spinel, (v ) sintering of the porous TBC and 
+the attendantdeterioration of strain tolerance and thermal resistivity,(vi) degr adation of the metal ceramic interface 
+toughness ,(vii) delamination and cracking and (viii) crackcoalescenc e. The TBC failure mechanisms are highly system and 
+application-specific, where one or more of the above phenomena dominate (Sch lichting et al 6). 
+ 
+2.0 CONCEPT OF THERMAL BARRIER COATINGS 
+ 
+Thermal barrier coating system are more aggressively designed to protec t gas turbine and diesel engine hot- oxidative 
+section components in order to meet future engine higher fuel efficien cy andlower emission goals.A schematic drawing of 
+a thermal barrier coating system is shown in fig. 1), where the four layers of the thermal barrier system can be seen: 
+1)substrate, 2) bond coat (BC), 3) thermally grown oxides (TGOs), and 4) top coat (TC). The topcoat consists of a 
+
+          International Research Journal of Engineering and Technology  (IRJET)       e-ISSN: 2395 -0056  
+               Volume: 03 Issue: 06 | June-2016                        www.irjet.net                                                             p-ISSN: 2395 -0072  
+ 
+© 2016, IRJET    |    Impact Factor value: 4.45     |     ISO 9001:2008 Certified Journal    |     Page 135  
+ ceramiclayer, which provides thenecessary insulation, and the metall ic bond coat ensures good adhesion of theceramic 
+coating and provides oxidation resistance. The top- coat, which is Ǯstraintolerantǯdue to the presence of micro structural 
+defects(pores, cracks, splat-boundaries), ranges in thicknessfrom 200 to 500 mm for gas-turbine engines and up to 2mm 
+for diesel engines (Beardsley  et al., 1990.).In diesel engine applications wherethe temperatures are usually lower, the 
+ceramic like YSZ coating is generally applied directlyonto the alloy (Clarkea nd et al., 2003. ). 
+ 
+ 
+ 
+Fig. 1 Scheme of coating construction of barrier layers and a role of individua l sub-layers [1] 
+ 
+The properties of thermal barrier coating systems depend strongly on the  structure and phaseComposition of the coating 
+layers and the morphology of and the adhesion at the ceramic-metalInterfac e. They have to be controlled by the process 
+itself, the process parameters and the characteristics of the applied material s (e.g. chemical composition, processing, 
+morphology, particlesize and size distribution( Grunlinget al .,1993.). 
+Although the re are many techniques fordeposition of TBCǯs such as EB -PVD,PS,flame spray, HVOF, cold spray, Electric arc 
+spray and slurry spray technique (SST). Butfor relatively small components  such as blades and vanes in aerospace 
+turbines, the coatings can be appliedby electron-beam physical vapor deposition (EB-PVD). For larger components such as 
+the combustion chambers and the blades and vanes of power generation ,stationary turbines, the coatings are usually 
+applied by plasma spraying (PS)(Clarkeet al., 2008). 
+ 
+3.0 EFFECT OF TBC ON DIESEL ENGINES 
+ 
+A major breakthrough in diesel engine technologyhas been achieved by the pioneering work done byKamo and 
+Bryziksince 1978 to 1989 as the firstpersons in introducing TBC system for engines( Azadi et al., 2013).They used 
+thermally insulating material silicon nitride. Recent trend of coating on diesel  engine is to providing a thin ceramic (about 
+2mm top layer) coating on parts like piston and cylinder head resulting in r eduction of fuel consumption, emission, oil 
+consumption, engine noise, Components temperature and cost, while increa sing engine life, engine power,valves lifetime, 
+reliability.(Gumus andM.Akcay, 2010) describe thatefficiency of most commerc ially available diesel engine ranges from 
+38% to 42%. Therefore, between 58% and 62% of the fuel energy content is lost  in the form of waste heat. Approximately 
+30% is retained in the exhaust gas and the remainder is removed by the cooling, etc. More than 55% of the energy, which 
+is produced during the combustion process, is removed by cooling water/air and through the exhaust gas. In order to save 
+energy, it is an advantage to protect the hot parts by a thermally insulatin g layer. This will reduce the heat transfer 
+through the engine walls, and a greater part of the produced energy can be utilized, involving an increased efficiency 
+[Gumus et al., 2010). (Winkler et al ., 1993 .) reported effect ofthermal barrier coatings on a diesel engine by  ten years of 
+experience on TBCǯs in table ͳ.  
+Table 1: Ten years of the experience for the TBC application [Winkler et al 12- 13] 
+Properties Variation Type Maximum variation amount 
+(%) 
+ 
+Fuel consumption Decrease 11 
+Engine lifetime Increase 20 
+Engine power Increase 10 
+Emission Decrease 20-50 
+Particle Increase 52 
+Oil consumption Decrease 15 
+
+          International Research Journal of Engineering and Technology  (IRJET)       e-ISSN: 2395 -0056  
+               Volume: 03 Issue: 06 | June-2016                        www.irjet.net                                                             p-ISSN: 2395 -0072  
+ 
+© 2016, IRJET    |    Impact Factor value: 4.45     |     ISO 9001:2008 Certified Journal    |     Page 136  
+ Engine noise Decrease 3(db) 
+Reliability Increase - 
+Components temperature Decrease 100 (°C) 
+Valves lifetime Increase 300  
+Costs Decrease 20 
+ 
+(M Azadi et al., 2013.) shows increase in diesel engine performanc e with two layers coating system consist of a layer made 
+of NiCrAlY with 150 microns thickness and another layer made of ZrO2-8%Y2O3 with 300 microns thickness by using the 
+plasma thermal spray method. In this case, fuel consumption and pollution contents  decrease with increase in engine 
+power and efficiency. The reduction in surface temperature of about 100 °C is obtained resulting in improvement of 
+fatigue life of engine component like cylinder head and piston. Also reduction in  thermal gradient and thermal stresses of 
+substrate(10). 
+ 
+ 
+Fig. 2The fuel consumption versus the torque at a constant speed, 1400 rpm [10] 
+ 
+(Hejwowski et al ., 2002 .) gives that Using TBC can increase engine power by 8%,decrease the sp ecific fuel consumption by 
+15-20% and increase the exhaust gastemperature 200K . (Buyukkaya et al ., 2006 .) performed Tests on a six cylinder, direct 
+injection, turbocharged Diesel engine whose pistons were coated with a 350 micr ometer thickness of MgZrO3 over a 150 
+micrometer thickness of NiCrAl bond coat. CaZrO3 was employed as the coating material for the cylinder head and valves. 
+Keeping the working conditions same for the standard engine (uncovered) a nd low heat rejection (LHR) engine, 
+comparison between these two shows that 1 –8% reduction in brake specific fuel consumption could be achieved by the 
+combined effect of the thermal barrier coating (TBC) and injection t iming. On the other hand, NOxemissions were obtained 
+below those of the base engine by 11% for 18_ BTDC injection timing.( Sridhar et al ., 2013 .) made comparison between 
+two-pistonone uncoated aluminum alloy and other ceramic coated. Results shows tha t The maximum surface temperature 
+of the ceramic coated piston is improved approximately 28% for Zirconia stabilized with magnesium oxide (ZrMgO3) 
+coating, 22% for Mullite coating (3Al2O3-2SiO2) and 21% for Alumina (Al2O3) than th e uncoated piston by means of 
+ceramic coating. According to the software simulations conducted in this project,  it has been concluded that the using of 
+ceramic coating for Aluminum alloy piston increases the temperature of the combustion chamber of the engine and the 
+thermal strength of the base metal, simultaneouslyincreasing the thermal e fficiency of the engine . (Shrirao and A. N. 
+Pawar, ʹͲͳͳȌshowed that, using TBCǯs increases the brake thermal efficiency and  decreasing the specific fuel consumption 
+for LHR engine with turbocharger compared to the standard engine. There was inc reasing the NOx emission and exhaust 
+gas temperature for LHR engine with turbocharger. However there was de creasing the CO and HC emissions for LHR 
+engine with turbocharger compared to the standard engine. A.P. (Sathiyagnanam e t al.,2010 )finds following results while 
+applying TBCǯs plus Fuel Additive for Reducing Emission from Di Diesel Engine. ȋ i) The thermal efficiency slightly improve 
+s, however the fuel additive with 1.0% shows better performance than other con centration. (ii) Smoke level is found 
+higher in thermal barrier coated engine. At the maximum brake power,  the smoke level was slightly increased in the fuel 
+additive plus thermal barrier coated engine. (iii) Comparing with standard engine th e NOx will be reducing about 500 ppm 
+for TBC engine. By introduction of fuel additives to the TBC engine, it was further re duced by 100 ppm of NOx emission. 
+(iv)The heat release rate slightly decreases due to the effect of c oating and coating plus fuel additives. 
+ 
+ 
+
+          International Research Journal of Engineering and Technology  (IRJET)       e-ISSN: 2395 -0056  
+               Volume: 03 Issue: 06 | June-2016                        www.irjet.net                                                             p-ISSN: 2395 -0072  
+ 
+© 2016, IRJET    |    Impact Factor value: 4.45     |     ISO 9001:2008 Certified Journal    |     Page 137  
+ 4.0 EFFECT OF TBC ON GAS TURBINE ENGINES 
+ 
+The pioneering work and the majority of TBC research and development have  been paced by aerospace applications. 
+According to (L.S. Langston , 2011),gas-turbine engines are a $42 billion industry worldwide, with 65% of the sales 
+accounting for jet engines and the remainder land-based engines for  electricity generation (Langston 19).Similarly, airline 
+traffic is expected to double in the next 20 years, whileat the same time, the re is a need to reduce high-altitude 
+NOxpollution produced by jet engine exhausts. Together, these developments will r equire continued innovation in gas 
+turbinetechnology and high-temperature engine materials, including TBCs and  associated technologies. The greatest 
+efficiency benefits of TBCs in an aircraft engine come from their use on  the stator vanes and the turbine blades -- the 
+hottest components in the engine. Thermal barrier coatings ȋTBCǯsȌ ena bles in lowering the temperat ure (at approx. 
+170°C) of operating elements, exposed to hot section of gas turbine (e.g. combustion chambers and directing and rotating 
+blades) to a range which enables to operate for a long time and prolon gs operation of them even three or four times, 
+simultaneously reducing fuel consumption (Meier et al .,1994 ). (Huda , 2012) has been reviewed that in the modern 
+combined-cycle gas turbines (CCGT) applying single-crystal energy mater ials (SC super alloys) and thermal barrier 
+coatings (TBC), and – in one design – closed-loop steam cooling, thermal efficiency can reach more than 60%. These  
+technological advancements contribute to profitable and clean power ge neration with reduced emission. Alternatively, the 
+use of advanced super alloys (e.g. GTD-111 super alloy, Allvac 718Plus s uper alloy) and advanced thermal barrier coatings 
+(TBC) in modern gas-turbines has been shown to yield higher energy-eff iciency in power generation.(Huda  et al ., 
+2012 ).Curt H. Liebert and Stanley R. Levine(1982) performs tests of ceramic the rmal barrier coatings on industrial engines 
+and summarizes that various two-layer thermal-barrier coating systems inco rporating yttria-stabilized zirconia for 
+thermal protection results, lowered metal temperatures, protected metal pa rts, increased metal part life, and eliminated 
+metal burning, melting, and warping(Liebert  et al 24). (Ahlatci, 1999) describes the various types of protective 
+coatingused in the turbine engines operating are reviewed inhis paper. Th e factors affecting coating selectionfor turbine 
+applications are discussed, and service conditions are reviewed. Table 2 gives a summary of the coating developme nts that 
+are related to an interaction between the physical metallurgy of the c oating and the processing for turbine components. 
+ 
+Table 2. Coatings For Turbine Components. 
+Coating Type Coating Method Coating Phase Limitation 
+Diffusion Pack aluminizing NiAl Hot Corrosion 
+Brittleness 
+Diffusional stability 
+Overlay Electron beam 
+Evaporation MCrAlY Hot corrosion 
+Thermal Fatigue 
+Overlay Low pressure 
+Plasma spraying MCrAlY Hot corrosion 
+Thermal Fatigue 
+Thermal 
+barrier 
+ Air plasma spraying 
+Electron beam processes 
+ Partially stabilized 
+ZrO2 
+ Thermal spalling, 
+oxidation and hot 
+corrosion of bondcoat 
+ 
+(Almeida et al., 2010) reduces the thermal conductivity and improve mechanical  properties of gas turbine coating by 
+adding niobia as a co-dopant in the Y2O3-ZrO2 system. The purpose of this work was to e valuate the influence of the 
+addition of niobia on the microstructure and thermal properties of the ceramic coatings . Hence the single-phase tetragonal 
+niobia and yttria co-doped zirconia coatings show a lower thermal conductivity  than conventional 6-8 mol% yttria 
+stabilized zirconia coating, the material can conventionally used for ther mal barrier coatings for gas turbines.A. 
+(Feuerstein et al ., 2007) givestechnical and Economical aspectsof Current Thermal Barrier Coati ng Systemsfor Gas Turbine 
+Engines by Thermal Sprayand EBPVD. In this article,various coating systems suc h as Shrouded plasma and HVOF for 
+MCrAlY bond coat,Plasma for low density YSZ and dense verticallycra cked Zircoat, Platinum aluminide diffusion coatings 
+and EBPVD TBC are compared. Along with this Lean Manufacturingand Six Sigma programs are used to improve quality 
+and reduce cost. 
+ 
+5.0 CONCLUSIONS 
+ 
+The demand of diesel and aerospace engine industry to increase the performance of engine in hot corrosive environment 
+and increasing air traffic, while at the same time future need to reduce N Oxpollution, together led to continues innovation 
+in the field of engine thermal barrier coatings and associated technologi es. Thermal barrier coatings(thin layer about 100 
+microns for gas turbines and thick layer about 1mm for diesel engines) will play a crucial role in advanced gas turbine and 
+diesel enginesbecause of their ability to further increase engine operating temperature and reduce cooling 
+
+          International Research Journal of Engineering and Technology  (IRJET)       e-ISSN: 2395 -0056  
+               Volume: 03 Issue: 06 | June-2016                        www.irjet.net                                                             p-ISSN: 2395 -0072  
+ 
+© 2016, IRJET    |    Impact Factor value: 4.45     |     ISO 9001:2008 Certified Journal    |     Page 138  
+ requirements,thus help contributing to achieve significantly reduction in fuel consumption, emission, oil consumption, 
+engine noise, Components temperature and cost, while increasing heat e ngine efficiency or performance with component 
+reliability and durability.However, TBC durability and insulating ability are highly de pendent on thickness,density, 
+microstructure and residual stresses.Future research for engine hot-secti on metallic and ceramic components is directed 
+towards improved lifetime, reduced thermal conductivity, improved temperature capability, lower manufacturing cost, 
+and ability for repair. 
+ 
+6.0 REFERENCES 
+1. Moskal G,ʹͲͲͻ ǲTh ermal barrier coatings: characteristics of microstructure and properties, gen eration and 
+directions of development of bondǳ, Journal of Achievements in Material s and Manufacturing Engineering ͵͹/ʹ, 
+323 -331.  
+2. Liebert C ( and Stefka F S, ͳͻ͹͹ǲCeramic Thermal -Barrier Coatings for CooledTurbinesǳ, J. Aircraft, ͳͶ, Ͷͺ͹ -493  
+3. DeMasi-Marcin J T, K.D. Sheffler K D and Bose S,1989 , ǲMechanisms of Degradation and Failure in a Plasma 
+Deposited Thermal Barrier Coatingǳ, ASME Paper ͺͻ -GT-132.  
+4. Yonushonis T M,ͳͻͺͺǲThick Thermal Barrier Coatingsǳ, in the Proceedings of  the Twenty -Sixth Automotive 
+Technology Development Contractors' Coordination Meeting, Dearborn, MI, Octobe r 24-27, pp35- 38. 
+5. Maricocchi A, BartzAandWortman D,1997, "PVD TBC Experience on GE AircraftEngine s," J. Therm. Spray Technol., 
+6 [2], 193-198 .  
+6. Schlichting KW,Padture N P , Jordan  E (,. Gell M,ʹͲͲ͵, ǲFailure modes in plasma -sprayed thermal barrier 
+coatingsǳ, Materials Science and Engineering A͵Ͷʹ , ͳʹͲ_/ͳ͵Ͳ.  
+7. Beardsley M B,  Fairbanks J, 1990 (Proceedings of the 1990Coatings for Advanced Heat Engines Workshop, 
+Department ofEnergy, Washington DC, USA p. 1153.  
+8. Clarkeand D R,2003 ǲMaterials Designfor the next generation thermal barrier coatingsǳ,  Ann u. Rev. Mater. Res. 
+2003. 33:383 –417.  
+9. Grunling H W and mannsmann W,ͳͻͻ͵, ǲPlasma sprayed thermal barrier coatings for industrial ga s 
+turbines:morphology, processing and propertiesǳ, supplkment au Journal de Physique 111, Volume 3.  
+10. Azadi M,Baloo M,.Farrahi G H and. Mirsalim S M,2013, ǲA review of thermal barrier coating effects ondiesel engine 
+performance and components lifetimeǳ,)nternational Journal of Automotive Engin eering,pp͵Ͳͷ -317.  
+11. Gumus M and Akcay M,ʹͲͳͲ ǲThermal barrier coatings for diesel engin esǳ, international scientific conference, 
+Gabrovo.  
+12. Winkler M .F., Parker D.W. and Bonar J.A.,ͳͻͻʹ, ǲThermal barrier coatings for dies elengines: ten years of 
+experienceǳ, SAE)nternational, Paper No. ͻʹʹͶ͵ͺ . 
+13. Winkler M.F. and Parker D.W., ͳͻͻ͵, ǲThe roleof diesel ceramic coatings in  reducing automotive emissions and 
+improvingcombustion efficiencyǳ, SAE )nternational,Paper No. ͻ͵Ͳͳͷͺ . 
+14. (ejwowski T, Weronski, A,ʹͲͲʹ ǲthe effect of thermal barrier coatings on diesel  engineperformanceǳ, Vacuum, ͸ͷ 
+(2002) 427- 432.  
+15. EkremBuyukkaya, TahsinEngin, MuhammetCerit, 2006 ǲEffects of t hermal barrier coating on gas emissions 
+andperformance of a L(R engine with different injectiontimings and valve a djustmentsǳ, Energy Conv ersion and 
+Management 47 1298 –1310.  
+16. Sridhar K,Reji Kumar R,Narasimha M, 2013 ǲThermal barrier Analysis in Diesel ǳ International Journal of Modern 
+Engineering Research (IJMER) Vol.3, Issue.3, pp-1435-1441  
+17. Shrirao P N, Pawar A N, ʹͲͳͳ,ǲEvaluation of Performance and Emission characte ristics of Turbocharged Diesel 
+Engine with Mullite as Thermal Barrier Coatingǳ )nternational Journal of Engineering and Technology Vol.3 (3 , 
+256 -262.  
+18. Sathiyagnanam A P, Saravanan CGandDhandapani , 2010 ǲEffect of Thermal-Barrier Coating plus Fuel Additive for 
+Reducing Emission from Di Diesel Engineǳ, Proceedings of the Wo rld Congress on Engineering, Vol II WCE 2010, 
+June 30 - July 2, 2010, London.  
+19. L.S. Langston,Mech. Eng. 133 , 30 ( 2011 ).  
+20. Federal Aviation Administration,FAA Forecast Predicts Air Travel to Double inTwo Decades  
+21. International Civl Aviation Organization , ICAO Environment Report , www.icao. int/ environmental- protection/ 
+Pages/ EnvReport10. aspx ( accessed June 2010)  
+22. Meier S M, Gupta D K, 1994,The evolution of thermal barrier coatings in gas turbin e applications, Journal of 
+Engineering for Gas Turbines and Power 116 ,250- 257.  
+23. Zainu l (uda, ǲRecent advances in energy materials for hot sections of modern ga s-turbine enginesǳ, World 
+Academy of Science, Engineering and Technology, Vol:6, 2012.  
+24. Liebert C ( and. Levine S R,ͳͻͺʹǳ Further )ndustrial Tests of Ceramic Thermal -Barrier Coatingsǳ ,NASA Technical 
+Paper 2057.  
+
+          International Research Journal of Engineering and Technology  (IRJET)       e-ISSN: 2395 -0056  
+               Volume: 03 Issue: 06 | June-2016                        www.irjet.net                                                             p-ISSN: 2395 -0072  
+ 
+© 2016, IRJET    |    Impact Factor value: 4.45     |     ISO 9001:2008 Certified Journal    |     Page 139  
+ 25. Hayrettin ahlatci, 1999 ǲThe use of coatings for hot corrosion and erosion protection in turbine hot sectionǳ, 
+Journal of engineering sciences components: 885- 892.  
+26. Almeida D, Cairo C, Silva C and Nono M, 2010 ǲThermal barrier coating by electron beam-physical vapor 
+deposition of zirconia co- doped with yttria and niobiaǳ, J.Aerosp.Techno l. Manag, Vol.2,ppm 195- 202 . 
+27. Feuerstein A, J Knapp J,  Taylor T, Ashary A, Bolcavage A, and Hitch man N, 2008 ǲTechnical and Economical 
+Aspectsof Current Thermal Barrier Coating Systemsfor Gas Turbine E ngines by Thermal Sprayand EBPVD: A 
+Reviewǳ,Journal of Thermal Spray Technology, Vol. 17(2),ppm 199- 213 . 

@@ -1,0 +1,371 @@
+Coatim g Begrac&si l om off F rst and Secon d Stag e
+Gas Tan-fern © Bfede s
+Can Maralc&n , Bora Derin * and Onural p Yuce l
+Metallurgical  and  Materials  Eng.  Dept.,  Istanbul  Technical  University,  34469,  Turkey
+(Receive d Augus t 4,2009 )
+ABSTRAC T
+Degradatio n stud y of over-aluminize d CoCrAl Y
+coating s (GT-29+ ) on conventionall y cast (CC ) GTD -
+111 Ni base d supe r allo y substrate s was investigate d by
+evaluatin g firs t and secon d stag e turbin e blade s afte r
+their 48,00 0 h of origina l services . The degradatio n
+evidence s such as enlargemen t of the inter-diffusio n
+zone, aluminu m depletio n from both top aluminid e and
+CoCrAl Y coatin g and relate d phas e formation s wer e
+observe d by usin g an ÅÑÌÁ . The elementa l mappin g
+and quantitativ e analysi s of the phase s were  also
+performe d usin g WD S devic e attache d to ÅÑÌÁ .
+Microhardnes s change s alon g the duple x coatin g
+thicknes s for both blade s were  determine d by a Vicker s
+microhardnes s tester .
+Keywords : Turbin e blade , coating , degradation , GTD -
+111.GT-29 +
+I. INTRODUCTIO N
+Heavy-dut y gas turbin e technolog y is used for powe r
+generatio n eithe r in simpl e cycl e or in combine d cycl e
+with a stea m turbin e to obtai n maximu m efficiency .
+Ther e has bee n grea t interes t for thes e turbine s in
+'Tel: +90 212 285 3096/146 , Fax : +90 212 285 3427 ,
+e-mail : bderin@itu.edu.t rimprovin g performanc e in outpu t and hea t rate ,
+extensio n of inspectio n interval s as shortenin g thei r
+duration , emissio n reductions , life extension , etc 11-71.
+Last two decades , a nicke l base d supe r alloy , GTD-111 ,
+has bee n use d in GE MS900 1 turbine s as substrat e
+material s of both first and secon d stag e turbin e blade s
+providin g the industr y standar d in corrosio n resistanc e
+and a cree p rupture/low-cycl e fatigu e advantag e ove r
+the previousl y use d IN-73 8 allo y /1.21. Besides ,
+CoCrAl Y or NiCoCrAl Y coating s with top aluminid e
+layer (GT-29 + or GT-33+ ) are use d for GTD-11 1
+bucket' s exterio r surfac e and the interna l coolin g holes .
+Both coatin g material s are applie d by vacuu m plasm a
+spray , PV D or mor e recentl y HVO F spra y methods .
+Subsequently , top aluminid e laye r are deposite d onto
+the coating s by usin g standar d pac k aluminizin g
+processes , optionall y abov e the pac k (ATP ) or CVD
+processe s /3/. Ther e exis t som e degradatio n and life-
+predictio n investigatio n studie s on GT29(+)/GTD-ll l
+or GT-33(+ ) /GTD-11 1 turbin e blade s /3-7 A Fo r
+example , Dale o et al.  investigate d th e failur e
+mechanism , life assessmen t and safe refurbishmen t of
+top aluminize d CoCrAl Y alloy/GTD-ll l turbin e blade s
+/3,4/. Cheruv u et al. 161 studie d on servic e run GE
+600I B and 9000F A turbin e blade s to identif y the in-
+servic e degradatio n mechanis m for the duble x coatings .
+They also conducte d a cycli c oxidatio n test on top
+aluminize d GT-2 9 or GT-3 3 coate d GTD-11 1 substrat e
+specimens . The y compare d thei r finding s wit h
+COATLIF E softwar e whic h wa s develope d fo r
+343
+Brought to you by | Purdue University Libraries
+Authenticated
+Download Date | 6/16/15 3:09 PM
+
+Vol. 28. No. 6. 2009 Coating  Degradation  of First  and Second  Stage  Gas  Turbine  Blades
+predictin g the remainin g life of combustio n turbin e
+coating s in land-base d gas turbines .
+The objectiv e of this stud y is to investigat e and
+compar e the coatin g degradatio n behavior s of service -
+run firs t and secon d stag e turbin e blade s compose d of
+over-alu m in ized CoCrAl Y alloy s (GT-29+ ) over ÏÉÏ-
+É 11 substrates .
+2. EXPERIMENTA L
+In this study , first and secon d stag e turbin e blade s
+were detache d fro m the sam e GE MS9001 E (9E )
+industria l gas turbin e after completin g their 4800 0 h of
+origina l services . Bot h turbin e blad e substrate s wer e
+made of conventionall y cast (CC ) GTD-11 1 Ni base
+super alloys . CoCrAl Y coating s on thes e substrate s
+were applie d by a vacuu m plasm a spra y (VPS ) metho d
+followin g a pack-aluminizin g proces s to form a singl e
+phase -CoA l (GT-29+) . The nomina l composition s of a
+GTD-11 1 nicke l base supe r alloy , a GT-2 9 CoCrAl Y
+and its aluminid e top coa t take n fro m literatur e are
+show n in Tabl e 1 /2,4,6/ .
+Tabl e 1
+Composition s of the GTD-11 1 nicke l base
+super allo y and GT-2 9 CoCrAl Y coatin gduple x coatin g thicknes s for bot h blade s wit h an
+indentin g load of 100 g.
+GTD-lll/2 /
+GT-2 9 M
+Over-alummid e -CoA l /6/CrCo
+140 | 95
+290
+112Bal
+66.5W
+38MoTl
+1 5 | 4.9AlTa
+3.0 |2.8
+6.0
+223Õ
+0.5C
+0.1Â
+0.01Ni
+Bal.Oxid e Scal e
+Aluminid e
+Fig. 1: The backscattere d electro n imag e (BSE ) of the
+specime n displace d from the trailin g sectio n of
+first-stage-blad e at 25% airfoi l height .
+Oxid e scale
+Aluminid e
+CoCrAl Y
+Inter-diffusio n
+Zone
+GTD- 1 Ð Í i base
+Supe r Allo \
+Fig. 2: ÅÑÌ Á XRD mappin g for Co,Cr,Al,N i of the
+specime n displace d from the trailin g sectio n of
+first-stage-blade  at 25% airfoi l height .
+3. RESULT S AND DISCUSSIO N
+The specimen s from trailin g edge section s of both
+blade s wer e displace d at approximatel y 25% airfoi l
+heigh t by wire-erosio n techniqu e for the metallurgica l
+investigation . Th e microstructura l analysi s of the
+specimen s wer e performe d by an electro-probe-micro -
+analyze r (ÅÑÌÁ - Camec a SX100 ) equippe d with thre e
+wave dispersiv e spectrometer s (WDS) . WD S and
+backscattere d electro n imagin g (BSE ) technique s wer e
+used to examin e the specimens ' surface . A Vicker s
+microhardnes s tes t wa s performe d throughou t theThe ÅÑÌÁ/BS E imag e of the specime n from the
+trailin g edge sectio n of the first stag e blad e show n in
+Figur e 1 prove d that the coatin g was severel y degraded .
+Becaus e of the up-diffusio n fro m substrat e region ,
+nicke l distribute d all ove r the coatin g system . For
+example , top aluminid e transforme d from -CoA I to -
+(Co.Ni)A I matri x containin g approximatel y 30 mas s %
+Ni. Belo w the A1 2O3 protectiv e coatin g layer , som e part
+of top aluminid e transforme d to ã-phas e whic h is
+explaine d by AI diffusio n to the surfac e in orde r to
+344
+Brought to you by | Purdue University Libraries
+Authenticated
+Download Date | 6/16/15 3:09 PM
+
+Can Maralcan,  Bora  Derin  and Onuralp  Yucel High  Temperature  Materials  and Processes
+satisf y the nee d of A1 2O3 reformation . a(Co,Cr )
+formatio n was also observe d just belo w the p(Co,Ni)A l
+aluminid e layer . The enlargemen t of CoCrAlY/substrat e
+alloy interfac e zon e (-60 ìðé ) was cause d by the
+elemen t diffusio n occurre d betwee n the bon d coat and
+the substrate . Primar y MC carbid e formation s in
+(Tax,Ti,. x) phase s wer e observe d wher e the growt h
+zones of ã+â existe d in the inter-diffusio n layer . Mos t of
+â- phas e precipitate s in the CoCrAI Y regio n dissolve d
+due to inter-diffusio n reaction s in CoCrAlY/substrat e
+alloy interfac e 111.  Quantitativ e analyse s result s of
+numbere d location s in Figur e 1 was identifie d by WD S
+and give n in Tabl e 2.
+Tabl e 2
+EPMA-WD S measure d phas e composition s
+of specime n show n in Figur e 1Oxid e Scal e
+Aluminid e
+No
+1
+2m
+IS 3
+30.1
+4.93
+12.9
+36.6Co
+50.2
+41.0
+41.6
+54.7
+32.1
+1.79Cr
+21.5
+7.7
+49.9
+2S.7
+6.70
+0.99AI
+1.26
+16.5
+0.59
+1.14
+15.6
+43.5t
+Õ
+0.15
+063
+0.32nass 9
+Mo
+O.OS
+0.3
+344i
+Tm
+46.6Ti
+0.61
+2.13
+0.27
+3.37
+26.4C
+10.2O
+38.0W
+6.33Phmse
+r-Coric h
+-Conc h
+ó-Crric h
+ã Co rich
+p-Niric h
+ÁÉÁ
+óíð÷:
+The ÅÑÌ Á elementa l mappin g image s of Co,Cr,A l
+and Ni in ove r aluminize d firs t stag e turbin e blad e
+coatin g is show n in Figur e 2. As also mentione d above ,
+Ni diffusio n is clearl y noticeabl e in both interdiffusio n
+and top coat aluminid e layer . The chromiu m rich laye r
+below top aluminid e bond coat correspond s to ó (Co.Cr )
+solid solution . Highes t AI concentratio n detecte d on the
+surfac e represent s A1 2O3 protectiv e layer . The dark area
+in CoCrAI Y regio n of the Al mappin g imag e prove s the
+aluminu m depletion .
+The ÅÑÌÁ/BS E imag e of the specime n fro m
+trailin g edge sectio n of the secon d stag e blad e show n in
+Figur e 3 prove d that the degre e of degradatio n of the
+coatin g wa s muc h les s severe . AI 2O3 dispersoid s
+observe d in the interfac e zon e can be explaine d by the
+grit blas t cleanin g of GTD-11 1 substrat e prio r to VPS
+coatin g proces s /4/. The widt h of CoCrAlY/substrat el Oum BSE 2 1 5 kV 30 ç A
+Fig. 3: The backscattere d electro n imag e (BSE ) of the
+specime n displace d from the trailin g sectio n of
+second-stage-blad e at 25% airfoi l height .
+alloy interfac e zone (-20 urn) and the grai n sizes of ã, â,
+and (Ta,Ti) C phase s whic h constitute d the interfac e
+zone wer e foun d muc h smalle r than that of first stag e
+blade . CoCrAI Y coatin g regio n stil l consiste d of
+considerabl e amoun t of - CoA l formation s as smal l
+precipitate s disperse d in ã-matrix . No ó (Co.Cr )
+formatio n was detecte d in the CoCrAI Y coatin g region .
+The exten t of nicke l up-diffusio n rate to the complet e
+coatin g syste m was muc h less than that of first stag e
+blade . For exampl e top aluminid e laye r -CoA l contain s
+only 1 mas s % Ni, whereas , ã-phas e formatio n abov e
+top aluminid e contain s 1.44 mas s % Ni. Quantitativ e
+analysi s result s of numbere d location s in Figur e 3 was
+identifie d by WD S and give n in Tabl e 3.
+Tabl e 3
+EPMA-WO S measure d phas e composition s
+of specime n show n in Figur e 3
+No
+'
+2
+3
+4
+S
+6miss %
+Ni
+1.44
+1.01
+6.19
+35.4
+075Co
+622
+60.9
+56.7
+32.9
+1 51Cr
+216
+4S5
+26.2
+5.75
+Ot3AI
+0.63
+17.1
+2.99
+57.9
+14.3Õ
+0.03
+029Mo
+2.61Ôé
+47.«Ôé
+003
+0.30
+2.62
+23.5C
+15.20
+29.1W
+7.23Phuc
+ãéï rich
+(J-Conc h
+ó -Co rich
+AM) ,
+-Niric h
+ó«.ôßê
+345
+Brought to you by | Purdue University Libraries
+Authenticated
+Download Date | 6/16/15 3:09 PM
+
+Vol. 28, No. 6, 2009 Coating  Degradation  of First  and Second  Stage  Gas  Turbine  Blades
+The Vicker s hardnes s test is essentia l to evaluat e the
+effec t of microstructura l change s on coatin g hardness .
+Figur e 4 show s the Vicker s hardnes s tes t result s
+performe d on top aluminid e coate d CoCrAlY/substrat e
+specimen s take n from bot h blade s as a functio n of
+distanc e from coatin g surface . Horizonta l bars show n in
+the figur e represen t the arithmeti c mea n lengt h of two
+diagonal s of the indentation s left in the specimen' s
+surface s afte r remova l of the 100 g load . The result s
+show that the hardnes s value s of both substrate s chang e
+along the coatin g thickness . As can be expected , first
+stage turbin e blad e specime n has lowe r hardnes s values ,
+since AI depletio n resulte d in a decreas e in aluminid e
+formatio n withi n duple x coatin g region . The hardes t
+region s for both specimen s were foun d wher e the smal l
+- CoA l precipitation s tak e plac e intensivel y at
+CoCrAl Y regio n clos e to top aluminid e singl e layer .
+However , hig h depletio n of Al and formatio n of
+a(Co,Cr ) in the first stag e blad e specime n resulte d in
+lowe r toughnes s values . Afte r this region , the hardnes s
+value decrease s wit h decreasin g A! conten t alon g
+CoCrAl Y coating . Lowes t hardnes s value s withi n both
+duple x coating s wer e foun d at the CoCrAl Y regio n
+adjacen t to inter-diffusio n zon e wher e the maximu m A!
+depletio n take s place . A smal l increas e in hardnes s
+value s was observe d in the inter-diffusio n zon e due to
+the existenc e of -(Co,Ni ) rich grain s havin g highe r
+aluminu m conten t and also MC formations .
+100 12 5 150 175 200 225 25 0 275 30 0 325 35 0
+Distanc e from surface , ìçé
+Fig. 4: Vicker s hardnes s of firs t and secon d stag e
+turbin e blad e specimen s displace d fro m
+trailin g sectio n at 25% airfoi l height .4. CONCLUSIO N
+It is conclude d tha t the coatin g degradatio n of
+trailin g edge sectio n of first stag e blad e was foun d muc h
+sever e tha n that of secon d stag e blade , sinc e it was
+expose d to highe r temperatur e and pressur e conditions .
+The degradatio n evidence s are the enlargemen t the
+inter-diffusio n zone , ã-phas e formatio n betwee n A1 2O3
+protectiv e surfac e laye r and -to p aluminid e coating ,
+and grai n coarsening  of ã and â in the inter-diffusio n
+zone . Al depletio n resulte d in lowe r hardnes s value s of
+the firs t stag e turbin e blad e due to a decreas e in
+aluminid e formation .
+ACKNOWLEDGEMENT S
+The author s are please d to acknowledg e the suppor t
+of the GE Energ y Engineerin g Divisio n an d ITU
+Applie d Researc h Cente r of Material s Scienc e &
+Productio n Technologies .
+REFERENCE S
+1- I.E. Gill , Uprate  Options  for the MS900A  Heavy-
+Duty  Gas Turbine,  Technica l Document . GE Powe r
+Systems , Schenectad y NY GER-3928A .
+2- P.W.  Schilke , Advance d Gas Turbin e Material s and
+Coatings , Technica l Document . GE Powe r Systems ,
+Schenectad y NY , GER-3569 G (2004) .
+3- J.A . Daleo , K.A . Elliso n and D.H . Boone , J. Eng .
+Gas Turb . Power , 124 , 571-57 9 (2002) .
+4- J.A . Daleo , K.A . Elliso n and D.H . Boone , ASM E
+Pape r 97-GT-486 , presente d in ASM E Internationa l
+Gas Turbin e & Aeroengin e Congres s & Exhibition ,
+Orlando , Florid a - June 2 - 5, (1997) .
+5- N.S . Cheruvu , K.S. Cha n and G.R . Leverant , J. Eng .
+Gas Turb . Power , 122,50-5 4 (2000) .
+6- N.S . Cheruvu , K.S . Cha n and G.R . Leverant , JSM E
+Int. J. Á-Soli d M., 46, 635-64 1 (2003) .
+7- E. Lvova , J. Mater . Eng . Perform. , 16, 254-26 4
+(2007) .
+Brought to you by | Purdue University Libraries
+Authenticated
+Download Date | 6/16/15 3:09 PM

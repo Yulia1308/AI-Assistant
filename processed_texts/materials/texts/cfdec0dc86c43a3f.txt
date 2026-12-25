@@ -1,0 +1,711 @@
+Materials Science and Engineering A 425 (2006) 94–106
+Effects of variations in coating materials and process conditions on the
+thermal cycle properties of NiCrAlY/YSZ thermal barrier coatings
+Feng Tanga,∗, Leonardo Ajdelsztajna, George E. Kimb,
+Virgil Provenzanoc, Julie M. Schoenunga
+aDepartment of Chemical Engineering and Materials Science, University of California, Davis, CA 95616, USA
+bPerpetual Technologies, Montreal, Que., Canada H3E 1T8
+cNational Institute of Standards and Technology, Gaithersburg, MD 20899, USA
+Received 23 October 2005; accepted 11 March 2006
+Abstract
+Thermal cycle tests were conducted on a variety of thermal barrier coating (TBC) specimens with bond coats that had been prepared in different
+ways. Variables include: (1) different thermal spray processes (high velocity oxy-fuel (HVOF) spray and low pressure plasma spray (LPPS)),
+(2) different feedstock powder (gas-atomized and cryomilled), (3) the introduction of nano-sized alumina additives (particles and whiskers) and
+(4) with and without a post-spray vacuum heat treatment. The results show that the cryomilling of the NiCrAlY powder and the post-spray heat
+treatment in vacuum can both lead to signiﬁcant improvement in the thermal cycle lifetime of the TBCs. The TBC specimens with LPPS bond coats
+also generally showed longer lifetimes than those with HVOF bond coats. In contrast, the intentional dispersion of alumina particles or whiskers in
+the NiCrAlY powders during cryomilling did not result in the further improvement of the lifetime of the TBCs. Microstructural evolution, including
+the thermally grown oxide (TGO) formation, the distribution of the dispersoids in the bond coat, the internal oxidation of the bond coat, the bond
+coat shrinkage during the thermal cycle tests and the reduction of the ZrO 2in the top coat during the heat treatment in vacuum, was investigated.
+© 2006 Elsevier B.V . All rights reserved.
+Keywords: Thermal barrier coating (TBC); Thermal cycle test; Cryomilling; Heat treatment; Thermal spray; Dispersoid
+1. Introduction
+Thermal barrier coatings (TBCs), consisting of an yttria-
+partially-stabilized zirconia (YSZ) top coat and a metallic bond
+coat, are applied on the surfaces of the hot-section components,
+such as transition ducts, combustor liners and ﬁrst stage vanes, in
+gas turbine engines. In combination with cooling systems inside
+the hot-section components, TBCs enable the engines to operate
+at higher temperatures without raising the base metal tempera-
+tures, and thus enhance the operating efﬁciency of the engines
+[1].
+At present, there are two methods most often used for deposit-
+ing the YSZ top coats: electron beam physical vapor deposition
+(EB-PVD) and air plasma spray (APS) [1]. EB-PVD TBCs (i.e.,
+TBCs with EB-PVD top coats) generally provide longer ther-
+mal cycle lifetimes than those observed with APS TBCs as a
+∗Corresponding author. Tel.: +1 530 7529819; fax: +1 530 7529819.
+E-mail address: ftang@ucdavis.edu (F. Tang).result of a more strain tolerant structure in the top coat. How-
+ever, the APS TBCs offer lower thermal conductivity and lower
+processing costs, and thus they are still widely applied as thermal
+protection systems.
+Various efforts have been made to enhance the thermal per-
+formance of APS TBCs. It has been reported that top coat modi-
+ﬁcation can signiﬁcantly improve the thermal cycle life of TBCs.
+For instance, it has been found that the thermal cycle life of APS
+TBCs can be enhanced about four-fold by modifying the surface
+of the YSZ top coats with a laser glazing technique [2]. A thermal
+barrier coating graded in porosity along the cross-section also
+showed improved thermal shock resistance [3]. Recently, Gell
+et al. suggested a new solution precursor plasma spray (SPPS)
+method for the deposition of YSZ coatings; TBCs with top coats
+deposited by such a method exhibited an average life of more
+than 2.5 times that of conventional APS TBCs [4].
+Efforts to modify the bond coat, including the use of various
+thermal spray methods, post-spray treatments, grain size con-
+trol, oxide dispersoids and new alloy development, have also
+resulted in improvements in the thermal behavior. Various ther-
+0921-5093/$ – see front matter © 2006 Elsevier B.V . All rights reserved.
+doi:10.1016/j.msea.2006.03.043
+
+F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106 95
+mal spray methods, such as low pressure plasma spray (LPPS),
+high velocity oxy-fuel (HVOF) spray, APS and detonation gun
+spraying (D-Gun), have been used to deposit the bond coats. The
+oxidation behavior of the bond coats have been found to vary
+with the spray method [5–7] . Post-spray treatment, such as elec-
+tron beam treatment [8], laser contouring of the bond coat [9]
+and polishing of the bond coat surface [10,11] , lead to improved
+oxidation resistance of the bond coats. The oxidation resistance
+of the bond coat can also be improved when the grain size in the
+bond coat is reduced [12] or when a second phase of Al 2O3is
+dispersed [13]. With the dispersion of oxide particles, the creep
+resistance and the yield strength of the bond coat alloys can be
+greatly increased [14]. In order to reduce the thermal stresses in
+the TBCs, MCrAlY alloys with lower thermal expansion coef-
+ﬁcients have also been developed [15].
+To reduce interdiffusion through the interfaces, interlay-
+ers have been inserted within the TBCs. For instance, a thin
+interlayer of plasma-sprayed alumina [16] or electroplated Pt-
+aluminide [17]deposited between the top coat and the bond coat
+can improve the oxidation resistance of the TBCs. A barrier in
+the form of an /H9251-alumina interlayer between the bond coat and
+the substrate has been shown to be effective in preventing the
+interdiffusion between the bond coat and the substrate, which
+can prevent the degradation of the bond coat that leads to pre-
+mature TBC failure [18].
+As described above, most of the studies on the bond coats
+focus on the oxidation resistance of the bond coats themselves.
+In contrast, published information on experimental studies on the
+effects of bond coat modiﬁcation on the thermal cycle lifetime of
+TBCs is scarce. In the present study, APS TBC specimens with
+various bond coats, which were deposited with different ther-
+mal spraying methods and using different feedstock powders,
+were prepared. The effects of these variations on the thermal
+cycle lifetime and on the microstructural evolution of these TBC
+specimens were investigated.
+2. Specimen description and experimental details
+2.1. Feedstock powders for the bond coats
+As shown in Table 1 , ﬁve types of powder were used to make
+the thermal sprayed bond coats. The process conditions for these
+powders are described in Table 1 .
+The cryomilling was conducted in liquid nitrogen using a
+Model 1-S attritor with stainless steel balls. For each batch, 1 kg
+of powder was milled with 30 kg of 6.4 mm diameter balls. No
+process control agent was used in the cryomilling. Powder CV
+was from Praxair Surface Technologies (Indianapolis, IN), and
+the alumina powder and whiskers were from Aldrich Chemical
+Company (Milwaukee, WI).
+Two sets of cryomilling conditions were used (Powders M1
+and M2). The effect of these two sets of milling conditions on the
+extent of milling can be determined by observing the microstruc-
+ture in cross-section of the particles from two powders mixed
+with nano-sized alumina powder ( Fig. 1 ). The tiny black spots
+observed in Fig. 1 are the nano-sized alumina particles that
+were dispersed inside the NiCrAlY particles. These spots canTable 1
+Feedstock powders for bond coat
+Powder
+labelDescription Mean particle
+size ( /H9262m)
+CV Commercially available gas-atomized
+Ni–22Cr–10Al–1Y (wt.%) powder29
+M1 Powder CV cryomilled at a rotation speed of
+180 rpm for 8 h64
+M2 Powder CV cryomilled at a rotation speed of
+360 rpm for 6 h59
+MP Powder CV mixed with 2 wt.% alumina
+powder with an average particle size of
+39 nm, cryomilled at a rotation speed of
+360 rpm for 6 h44
+MW Powder CV mixed with 2 wt.% “alumina”
+whiskers 2–4 nm in diameter, cryomilled at a
+rotation speed of 360 rpm for 6 h. (The
+“alumina” whiskers consist of aluminum
+oxide hydroxide AlOOH)23
+act as markers to indicate the extent of milling of the NiCrAlY
+particles. Fig. 1 a shows that, after cryomilling at 180 rpm for
+8 h, there are still areas that are free of the black spots, which
+indicates that the NiCrAlY particle was not completely milled.
+After cryomilling at 360 rpm for 6 h (Powder MP), the black
+spots are distributed homogeneously inside the NiCrAlY parti-
+cle (Fig. 1 b), which indicates that the particle was completely
+milled under these conditions.
+Fig. 1. The cross-sections (BSE images) of gas-atomized Ni–22Cr–10Al–1Y
+(wt.%) powder blended with 2 wt.% of nano-sized alumina powder after cry-
+omilling at (a) 180 rpm/8 h and (b) 360 rpm/6 h. The tiny black spots are the
+nano-sized alumina particles that were dispersed inside the NiCrAlY particles.
+
+96 F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106
+Fig. 2. The morphology (SE images) of the powders (a) CV , (b) M1, (c) M2, (d) MP and (e) MW.
+The morphologies of the ﬁve powders are shown in Fig. 2 .
+The particle size distributions of these powders were investi-
+gated using a Coulter LS100Q Particle Size Analyzer and the
+results are shown in Fig. 3 andTable 1 . The average particle
+size of Powder MP was smaller than those of Powders M1 and
+M2, because the nano-sized alumina particles attach onto the
+particle surfaces of Powder MP, making the cold-welding of the
+NiCrAlY particles more difﬁcult during the cryomilling process.
+Because the surface area of the nano-sized alumina whiskers
+(350–750 m2/g) was 8–17 times that of the nano-sized alumina
+particles (43 m2/g), as speciﬁed by the provider, which means
+that more surface area of the NiCrAlY particles was covered by
+the alumina in Powder MW than in Powder MP, the particle size
+of Powder MW was even smaller than that of Powder MP.
+The contamination content of Powders CV , M1 and M2 are
+shown in Table 2 , which were analyzed by Luvak Inc. (Boyl-
+ston, MA) in accordance with ASTM E1019 and ASTM E1097
+standards. The concentrations of O, N, C and Fe increased
+signiﬁcantly after cryomilling. The concentrations of these con-
+taminants were higher in Powder M2 than in Powder M1, cor-
+ Fig. 3. The particle size distributions of the ﬁve powders.
+
+F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106 97
+Table 2
+Contamination content in the powders (wt.%)
+Element Powder CV Powder M1 Powder M2
+O 0.027 0.077 0.361
+N 0.002 0.49 0.62
+C 0.006 0.083 0.098
+Fe 0.073 3.22 4.46
+responding to the higher milling energy for Powder M2. The Fe
+and C contents in the powders after cryomilling were the result
+of contamination from the milling media (steel balls) and the
+steel wall of the attritor, and the N content was from the liq-
+uid nitrogen. The origin of O might be impurities in the liquid
+nitrogen or the milling environment.
+2.2. The TBC specimens and the thermal cycle tests
+Each TBC specimen consisted of a YSZ top coat and
+a NiCrAlY bond coat deposited on a Hastelloy X substrate
+coupon, measuring 25 mm in diameter and 3 mm in thickness.
+The bond coats were deposited onto the substrates by UC Davis
+researchers either by the LPPS method (using facilities at Promet
+Technologies Inc., Laguna Hills, CA) or the HVOF method
+(using facilities at Plasma Technology Inc., Torrance, CA),
+using the powder feedstocks described above. The top coats
+were deposited using the APS method by F.W. Gartner Ther-
+mal Spraying Company (Houston, TX), using 8 wt.% yttria YSZ
+powder (Metco 204NS, particle size: −1 2 5+1 1 /H9262m). The APS
+spray conditions were held constant for all the sets of TBC spec-
+imens. After the thermal spraying, some of the TBC specimens
+were heat treated at 1080◦C for 4 h in vacuum (<5 ×10−4Torr).
+This, as distinguished by the TBC labels in Table 3 , resulted in
+18 different types of TBC specimens.
+Cross-sections of the heat treated TBC specimens with LPPS
+and HVOF bond coats are shown in Figs. 4 and 5 , respectively.
+The thicknesses of the bond coats in these specimens, which
+were determined from their SEM images, ranged from 83 to
+150/H9262m(Table 1 ). The dark areas in the high magniﬁcation
+images (right column in Figs. 4 and 5 ) represent nitride or oxide
+phases. Limited porosity is observed. These nitrides or oxideswere forms as a result of the contaminations introduced in the
+cryomilling, or the oxidation occurred in the thermal spray pro-
+cesses. The thickness of the top coats in these specimens was
+220/H9262m. In the as-sprayed top coats, crack-like voids along the
+splat boundaries and cracks on the top surfaces, which are typical
+for air plasma-sprayed YSZ coatings, were observed ( Fig. 6 ).
+Thermal cycle tests for the TBC specimens were conducted
+in air, using a Model 1210BL(C) furnace made by CM Furnace
+Inc., which can heat up and cool down the specimens automat-
+ically. The specimens were heated up to 1121◦C (2050◦F) in
+10 min, held at 1121◦C for 40 min, and then cooled down rapidly
+by forced air ﬂow for 10 min. The specimens were placed on a
+specimen holder that allowed 10 specimens to be tested simul-
+taneously. All of the specimens’ coating surfaces were parallel
+to the ﬂow direction of the cooling air. One to three specimens
+were tested to determine the average thermal cycle lifetime for
+each type of TBC specimen.
+In order to investigate the microstructural evolution in the
+TBCs as a function of the thermal exposure, but prior to failure,
+some small pieces of the TBC specimens were cut from the as-
+sprayed TBC specimens and exposed to various thermal cycle
+conditions.
+3. Results and discussion
+3.1. Thermal cycle lifetime
+In the present study, when a TBC specimen was exposed to
+the thermal cycle conditions, a crack originated at the edge area
+of the TBC specimen after some ﬁnite number of cycles. As
+shown in Fig. 7 a, this initial cracking occurred in the top coat
+near the bond coat, and was parallel to the top coat/bond coat
+interface. When the thermal cycle test was continued, this initial
+crack would slowly propagate through the top coat, and, as a
+result, the top coat would eventually delaminate and peel off as
+a whole piece. The thermal cycle lifetime was, therefore, deﬁned
+as the number of thermal cycles after which 50% of the top coat
+area had delaminated. It should be noted, however, that it usually
+required less than 24 additional cycles (24 h) for the remaining
+50% of the top coat to delaminate.
+Table 3
+Process conditions and labels for the different thermal barrier coatings
+Thermal barrier coating labelaFeedstock powder
+for bond coatBond coat Thickness of top
+coat ( /H9262m)Not heat treated Heat treated Thermal spray method Thickness ( /H9262m)
+LCV LCVH CV Low pressure plasma spray (LPPS) 100 220
+LM1 LM1H M1 142
+LM2 LM2H M2 83
+LMP LMPH MP 130
+LMW LMWH MW 138
+HCV HCVH CV High velocity oxy-fuel spray (HVOF) 150
+HM2 HM2H M2 133
+HMP HMPH MP 117
+HMW HMWH MW 92
+aThe ﬁrst letter in each TBC label indicates the thermal spray process used for the bond coat, i.e., “L” indicates LPPS and “H” indicates HVOF. The letter “H” at
+the end of the label, if present, indicates that the specimen was heat treated in vacuum. The other letters in the labels correspond to the type of powder used in the
+bond coat.
+
+98 F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106
+Fig. 4. The cross-sections (BSE images) of the TBC specimens (a) LCVH, (b) LM1H, (c) LM2H, (d) LMPH and (e) LMWH. In the images of the bond coats with
+higher magniﬁcation (right column), the bright areas are the /H9253//H9253′phase, the gray areas are the /H9252-NiAl phase and the dark areas are oxides or nitrides.
+In our thermal cycle tests, the initial crack that led to the
+delamination of the top coat always originated at the edge on the
+side of the TBC specimen that was facing the cooling air ﬂow,
+where the cooling rate was the highest. This ﬁnding indicates that
+the cooling rate is one of the factors that affects the TBC lifetime.Table 4 summarizes the thermal cycle lifetime results for
+the different types of TBC specimens. The average lifetime of
+the seventeen TBCs (data for specimen LMW are not avail-
+able) represent a wide range of values, from 256 to 1467
+cycles. From the results presented in Table 4 , it appears that
+
+F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106 99
+Fig. 5. The cross-sections (BSE images) of the TBC specimens (a) HCVH, (b) HM2H, (c) HMPH and (d) HMWH. In the images of the bond coats with higher
+magniﬁcation (right column), the bright areas are the /H9253//H9253′phase, the gray areas are the /H9252-NiAl phase and the dark areas are oxides or nitrides.
+Table 4
+Thermal cycle lifetimes of the TBC specimens
+Specimens without heat treatment Specimens with heat treatment
+Specimen 1 2 Average Specimen 123A verage
+LCV 385 – 385 LCVH 425 451 452 443
+LM1 – – – LM1H 1074 1155 1140 1123
+LM2 981 – 981 LM2H 1285 1629 1487 1467
+LMP 498 – 498 LMPH 1285 1308 1270 1288
+LMW – – – LMWH 754 964 844 854
+HCV 268 244 256 HCVH 441 606 – 524
+HM2 549 582 566 HM2H 729 792 – 761
+HMP 513 570 542 HMPH 683 792 – 738
+HMW 345 – 345 HMWH 402 510 – 456
+Unit: cycles.
+
+100 F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106
+Fig. 6. The BSE images of (a) the cross-section and (b) the top view of the
+as-sprayed top coat.
+ﬁve variables most signiﬁcantly affected the lifetime of the
+TBC specimens, namely: (1) the cryomilling of the bond coat
+powder, (2) the vacuum heat treatment of the as-sprayed TBC
+specimens, (3) the thermal spraying process (LPPS or HVOF)
+used for the bond coat, (4) the addition of nano-sized alu-
+mina particles in the bond coat and (5) the addition of nano-
+sized alumina whiskers in the bond coat. In order to investi-
+gate the effect of each variable on the thermal cycle lifetime,
+the lifetimes are compared considering only one variable at
+a time.
+3.1.1. Effect of cryomilling
+In the bar graph presented in Fig. 8 a, the lifetimes of the TBC
+specimens with a bond coat made from the cryomilled powders
+(Powder M1 or M2) are compared to those of the specimens
+with a bond coat made from the as-received, unmilled powder
+(Powder CV). These thermal cycle results demonstrate that cry-
+omilling the powder prior to the deposition of the bond coat
+greatly improves the thermal cycle lifetime of the TBCs. The
+longer lifetime observed in the LM2H specimen compared to
+the LM1H specimen indicates that the lifetime also increases
+with higher milling energy.
+3.1.2. Effect of thermal spray method
+InFig. 8 b, the lifetimes of the TBC specimens with the LPPS
+bond coats are compared with those of the corresponding spec-
+imens, under the same conditions, with the HVOF bond coats.
+In ﬁve of the seven groupings, the TBC specimens with the
+Fig. 7. The cross-sections (BSE images) at (a) the edge of a cut piece of TBC
+specimen HCV after exposure to 96 thermal cycles, and at (b) the edge and (c)
+the middle of a cut piece of the bond coat only HCV specimen with a polished
+top surface after exposure to 100 thermal cycles.
+LPPS bond coats showed longer lifetimes compared to those
+with the HVOF bond coats. In the other two groups, i.e., spec-
+imens HCVH/LCVH and HMP/LMP, the lifetimes of the TBC
+specimens with the LPPS bond coats were slightly shorter than
+those with the HVOF bond coats.
+3.1.3. Effect of heat treatment in vacuum
+As shown in Fig. 8 c, the heat treatment in vacuum improved
+the lifetime of the TBC specimens under all conditions. This
+effect was most signiﬁcant in the specimens with the LPPS
+bond coats made from Powders M2 and MP (i.e., in the speci-
+men groups LM2/LM2H and LMP/LMPH). In comparison, the
+heat treatment had very little effect on the specimen groups
+LCV/LCVH and HMW/HMWH.
+
+F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106 101
+Fig. 8. Comparison of the thermal cycle lifetimes between the specimens (a) with bond coats made from Powder CV and Powders M2 and M1, (b) with HVOF and
+LPPS bond coats, (c) with and without heat treatment in vacuum and (d) with bond coats made from Powder M2 and Powders MP and MW.
+3.1.4. Effect of alumina additives
+InFig. 8 d, the lifetimes of the TBC specimens with the
+bond coats made from the cryomilled powders with and with-
+out alumina additives (Powders MP and MW) are compared.
+For the specimens in this ﬁgure, the powders with and with-
+out alumina additives were cryomilled under the same condi-
+tions (360 rpm/6 h). The addition of either alumina particles or
+whiskers did not improve the TBC lifetime. However, signiﬁ-
+cant decreases in lifetime were observed in the TBC specimens
+with the bond coats made from the cryomilled powder mixed
+with the alumina whiskers (Powder MW).
+Among the TBC specimens in the present study, specimen
+LM2H exhibited the longest thermal cycle lifetime. In Fig. 9 ,
+the lifetime of specimen LM2H is compared with the lifetimes
+of various TBCs reported in the literature, which had been tested
+using the same thermal cycle conditions as those used in the
+present study. It can be seen that the lifetime of specimen LM2H
+is signiﬁcantly greater than those of all the other TBC systems.
+3.2. Microstructural observations
+The thermal cycle failure of a TBC system can be affected
+by many factors, such as the bond coat oxidation, the thermo-
+mechanical properties of the different coating layers and the
+microstructural evolution during the thermal exposure. All of
+the TBC layers, including the top coat, the thermally grown
+oxide (TGO) layer and the bond coat, can inﬂuence the TBC
+thermal cycle lifetime. Because of this complexity, a compre-
+hensive description of the underlying mechanisms that causethe change in thermal cycle fatigue performance for our TBC
+system is not feasible at this point. A qualitative description of
+several of the critical features in the microstructural evolution
+as a function of thermal exposure is provided instead. Further
+investigation is ongoing to more quantitatively characterize the
+microstructure and the thermo-mechanical properties, so that a
+mechanistic description of the structure–property relationships
+can be deﬁned.
+Fig. 9. Comparison of the thermal cycle lifetime of specimen LM2H with values
+previously reported in the literature [19–23] , all of which were tested under the
+same conditions.
+
+102 F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106
+Table 5
+Features of the TGO layers that formed during thermal cycle tests for selected
+TBC specimens
+Specimen General features of TGO Multilayered TGO
+accumulation?
+LCVH /H9251-Al2O3layer + a large
+amount of discrete YAP/YAGYes
+LM1H
+/H9251-Al2O3layer + a small
+amount of discrete YAP/YAGYes
+
+LM2H No
+LMPH Yes
+LMWH No
+HCV Yes
+HCVH Yes
+HM2 No
+HM2H No
+HMP No
+HMPH No
+HMW Cr 2O3layer No
+HMWH Cr 2O3layer No
+TGO, thermally grown oxide; YAP, yttrium aluminum perovskite (YAlO 3);
+YAG, yttrium aluminum garnet (Y 3Al5O12).
+3.2.1. Thermally grown oxide layers
+The phase composition of the TGO layer for selected TBCs
+was identiﬁed through X-ray diffraction (XRD) analysis of the
+oxide scales grown on the surfaces of equivalent specimens onto
+which only the bond coats had been deposited. It should be men-
+tioned that a spinel phase (NiAl 2O4) was detected by the XRD
+analysis in the bond coat only specimens and the SEM observa-
+tion showed that the spinel phase formed a thin layer on the top
+of the TGO layer. However, the spinel layer was not observed in
+the TGO layers grown in the specimens with top coats. As sum-
+marized in Table 5 , the TGO layers grown in most of the TBC
+specimens consisted mainly of /H9251-Al2O3and a small amount of
+discrete yttrium aluminum oxide particles ( Fig. 10 a and b). It was
+found that the yttrium aluminum oxide was yttrium aluminum
+perovskite YAlO 3(YAP) after 24 cycles, and then transformed
+to yttrium aluminum garnet Y 3Al5O12(YAG) after 312 cycles.
+The chemical evolution of the yttrium-containing oxide phase
+with increased exposure time is consistent with what has been
+previously reported in the literature [24]. In specimen LCVH,
+the amount of yttrium aluminum oxide was signiﬁcantly larger
+than that observed in the other specimens ( Fig. 10 a). Because
+the yttrium content in the bond coat is only 1 wt.%, in order to
+form the amount of yttrium aluminum oxide inside the TGO
+layer that is observed in Fig. 10 a, it is necessary that the yttrium
+inside the bond coat diffuses outward to the bond coat surface
+during the oxidation process. However, the yttrium atoms can
+be bound in the oxides formed on the surfaces of the particles
+during the HVOF process [25] or by reacting with the super-
+saturated oxygen contamination (see Table 2 ) inside the particles
+introduced during the cryomilling process [26]. Therefore, a
+relatively small amount of yttrium aluminum oxide formed in
+the TGOs of the TBCs with the bond coats that were either
+made from the cryomilled powders or deposited by the HVOF
+method, because most of the yttrium had been bound in the
+oxides inside the bond coat and could not diffuse to the bond coat
+surface.
+Fig. 10. The cross-sections (BSE images) of the TGO layers grown in specimens
+(a) LCVH, (b) LM2H and (c) HMW after exposure to 312 thermal cycles.
+For specimens HMW and HMWH, due to the small particle
+size of Powder MW, severe particle oxidation occurred during
+the HVOF thermal spray process ( Fig. 5 d), which resulted in
+the depletion of aluminum due to the formation of aluminum
+oxides along the splat boundaries in the bond coat. Because of
+the aluminum depletion, the composition of the TGO layer that
+formed in the HMW and HMWH samples during the thermal
+cycle test was mainly Cr 2O3[27] (Fig. 10 c).
+The thickness of the TGO layer grown in the TBC speci-
+mens (except HMW and HMWH) was roughly uniform along
+the roughness proﬁle of the bond coat surface for up to 96 cycles.
+However, after 312 cycles, in some specimens ( Table 5 ), local
+multilayered TGO accumulation was observed on the protru-
+sions of the rough bond coat surface. An example is provided in
+Fig. 11 . The formation mechanism for the TGO accumulation
+has been described in the literature [28,29] .
+
+F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106 103
+Fig. 11. (a) The cross-section (BSE images) of LMPH after exposure to 312
+cycles, showing the local multilayered TGO accumulation on the protrusions of
+the rough bond coat surface. (b) An enlarged image of the multilayered TGO
+accumulation indicated by the arrow in (a).
+The thickness of each TGO layer was determined as the aver-
+age of the thickness measured at three to ﬁve typical locations
+in the SEM images. The local multilayered TGO accumulation
+was neglected in the TGO thickness measurement. The change
+in thickness of the TGO layer for some of the TBC specimens, as
+a function of thermal cycle exposure, is shown in Fig. 12 . Sig-
+niﬁcant variation in the TGO thickness was found among the
+TBC specimens with the LPPS bond coats ( Fig. 12 a). However,
+for the TBC specimens with the HVOF bond coats, the TGO
+thicknesses showed no signiﬁcant difference ( Fig. 12 b).It has been demonstrated that the TGO layer plays an impor-
+tant role in determining the thermal cycle lifetime of a TBC
+[19]. This hypothesis or assertion is supported by our exper-
+imental results obtained on specimen LCVH, which had the
+thickest TGO layer but had the shortest lifetime among the heat
+treated TBC specimens with LPPS bond coats. However, spec-
+imen LM1H had a longer lifetime than specimen LMWH, even
+though the thickness of the TGO in the former was a little thicker
+than in the latter. For the TBC specimens with the HVOF bond
+coats (except specimens HMW and HMWH, which had Cr 2O3
+TGO layers), the lifetimes ranged from 256 to 761 cycles, while
+the thicknesses of the TGO layers exhibited no signiﬁcant vari-
+ation. Therefore, other factors, besides the TGO thickness, must
+also signiﬁcantly affect the thermal cycle response of TBCs.
+3.2.2. Dispersoids in the bond coats
+In the present study, two methods were used to introduce
+the dispersoids into the microstructure of the bond coats. One
+method was a direct consequence of the cryomilling process
+[30]. Dispersoids in the bond coat were invisible by SEM
+before the heat treatment in vacuum, because of their extremely
+small sizes. After the heat treatment in vacuum, the disper-
+soids (which are believed to be mainly oxides and nitrides of
+aluminum and/or yttrium) coarsened to a size visible by SEM
+(Figs. 4b and c and 5b , right column). This observation is con-
+sistent with the dispersoid coarsening observed in a cryomilled
+NiAl powder after heat treatment or thermo-mechanical process-
+ing[31]. After exposure for 312 thermal cycles, these dispersoids
+grew further in size ( Fig. 13 a and b). After 1285 thermal cycles,
+the dispersoids in the region of the bond coat close to the TGO
+layer had disappeared ( Fig. 13 c). Meanwhile, the amount and
+the size of the nitride and oxide phases at the bond coat/substrate
+interface increased with increasing thermal cycles.
+The second method used to introduce the dispersoids into
+the bond coat was to add alumina particles or whiskers into
+the NiCrAlY powder during the cryomilling (Powders MP and
+MW). Consequently, in addition to the dispersoids formed as a
+result of the cryomilling, additional alumina dispersoids were
+present in the bond coats made from Powders MP and MW.
+Fig. 14 shows the bond coat cross-sections of specimens LMPH
+Fig. 12. The change in the average TGO thickness with the number of thermal cycles for selected TBC specimens, which had bond coats deposited with (a) LPPS
+and (b) HVOF. The local multilayered TGO accumulation was neglected in the TGO thickness measurement.
+
+104 F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106
+Fig. 13. The cross-sections of the bond coat in specimen LM2H after thermal
+exposure to (a) 0, (b) 312 and (c) 1285 cycles. The tiny dark spots inside the bond
+coat and the dark areas at the bond coat/substrate interface are oxides or nitrides.
+and LMWH after thermal cycle exposure. Comparison of Fig. 14
+with Fig. 4 d (right) and Fig. 4 e (right) suggests that dispersoid
+coarsening occurred in these bond coats. The extent of dispersoid
+depletion in the bond coat of specimen LMPH after 1285 cycles
+(Fig. 14 a) was much less than that observed in the bond coat of
+specimen LM2H ( Fig. 13 c).
+The creep resistance and the yield strength of MCrAlY alloys
+at elevated temperatures can be signiﬁcantly increased by the
+presence of dispersed oxides [14]. Therefore, the dispersoids in
+the bond coats will likely affect the thermo-mechanical stresses
+in the TBC systems, and thus affect the thermal cycle lifetime
+of the TBCs.
+3.2.3. Internal oxidation of the bond coats
+In the bond coats of specimens HM2, HM2H, HMP and
+HMPH, internal oxidation occurred at some of the splat bound-
+Fig. 14. The cross-sections (BSE images) of the bond coat in (a) specimen
+LMPH after exposure to 1285 thermal cycles and (b) specimen LMWH after
+exposure to 754 thermal cycles. The dark areas inside the bond coat and at the
+bond coat/substrate interface are oxides or nitrides.
+aries. Examples of the internal oxidation are shown in Fig. 15 .
+The common feature of these bond coats was that they were all
+HVOF deposited using Powders M2 or MP. It has been reported
+that, in the HVOF process, the velocity and temperature of the
+particle stream decrease with increasing particle size [32]. This
+decrease both in the velocity and temperature result in a decrease
+in the impact deformation if the particles are not fully melted.
+The particle sizes of Powders M2 and MP were relatively large
+(see Fig. 3 ), and thus the particle deformation was relatively
+small, which resulted in cavities at the splat boundaries of these
+bond coats. When these coatings were exposed to the thermal
+cycle conditions, oxygen could penetrate into the open voids and
+oxidize the corresponding surfaces of the voids.
+As indicated by the example shown in Fig. 15 , more regions of
+internal oxidation were observed in the specimens that had been
+heat treated in vacuum (specimens HM2H and HMPH) than in
+those without the heat treatment (specimens HM2 and HMP).
+Because specimens HM2H and HMPH showed longer lifetimes
+than specimens HM2 and HMP, even though specimens HM2H
+and HMPH exhibited more internal oxidation, it seems that the
+internal oxidation does not signiﬁcantly affect the thermal cycle
+lifetime of the TBCs.
+No internal oxidation was observed in any of the other spec-
+imens, either with or without the heat treatment.
+3.2.4. Bond coat shrinkage
+Coatings sprayed by the HVOF or LPPS methods usually are
+not 100% dense [33]. Shrinkage of an HVOF or LPPS bond coat
+
+F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106 105
+Fig. 15. The cross-sections (BSE images) of specimens (a) HM2 and (b) HM2H
+after exposure to 312 thermal cycles, showing the internal oxidation that occurred
+at some of the splat boundaries in the bond coats.
+may occur due to sintering when the TBCs are exposed to the
+high temperature thermal cycle conditions. In the present study,
+bond coat shrinkage due to sintering was observed in an HVOF
+bond coat.
+In order to investigate the shape change in the bond coat
+surface, the surface of an HCV bond coat only specimen was
+polished ﬂat and was then exposed to 100 thermal cycles. This
+specimen was a cut piece from an as-sprayed specimen, and thus
+its edge was also ﬂat before the thermal cycle test. As indicated
+by the arrow in Fig. 7 b, the edge of the bond coat became con-
+cave due to shrinkage in the interior, whereas the top and bottom
+surface regions could not shrink because of the TGO layer and
+the substrate. Similarly, the top surface of the bond coat became
+irregular as a result of the inhomogeneous shrinkage in the thick-
+ness direction ( Fig. 7 b and c).
+Fig. 7 a shows the cross-section at the end of a cut HCV TBC
+specimen after 96 thermal cycles. As observed in the bond coat
+only specimen ( Fig. 7 b), the edge of the bond coat became con-
+cave as a result of shrinkage due to sintering, as indicated by
+the white arrow in this ﬁgure. It is reasonable to assume that the
+inhomogeneous shrinkage in the thickness direction would have
+also occurred in the specimens with top coats. This inhomoge-
+neous shrinkage can cause internal stress at the bond coat/top
+coat interface and thus lower the lifetime of the TBC.
+3.2.5. Reduction of ZrO 2during the heat treatment in
+vacuum
+The color of the top coats changed from white to light gray
+after the heat treatment in vacuum. It is believed that the color
+Fig. 16. The cross-sections (BSE images) of as-prepared specimens (a) HM2
+and (b) HM2H, showing the formation of the oxide layer after the heat treatment
+in vacuum.
+change was due to the reduction of ZrO 2during the heat treat-
+ment in vacuum. It has been reported that a thin layer (a few
+nanometers in thickness) on the surface of ZrO 2can be reduced
+to ZrO 1.1in vacuum at temperatures higher than 1000 K [34].
+This opinion is supported by the fact that, after the ﬁrst cycle in
+the thermal cycle tests, the color of the top coat turned back to
+white again, due to the re-oxidation of the zirconia.
+After the heat treatment in vacuum, a thin Al-rich oxide layer
+was observed at the top coat/bond coat interface, which did
+not exist before the heat treatment ( Fig. 16 ). A possible rea-
+son for the formation of this oxide layer would be a chemical
+reaction between the bond coat and the top coat. It has been pre-
+viously reported that the reaction 2Al + 3ZrO 2→Al2O3+ 3ZrO
+can occur when a mixture of Al and ZrO 2powders is heated at
+1400◦C[35]. It should be mentioned that the small amount of
+oxygen in the vacuum environment may have also contributed to
+the formation of this oxide layer. However, this thin oxide layer
+seems to have no effect on the subsequent TGO formation dur-
+ing the thermal cycle test, because SEM observation indicated
+no differences between the TGO layers formed in the TBCs with
+and without the heat treatment after only four thermal cycles.
+Despite the increase in lifetime observed for the heat treated
+specimens, it is not clear whether the reduction of ZrO 2in the
+top coat affects the lifetime of a TBC.
+4. Summary
+Eighteen types of TBC specimens were prepared with bond
+coats deposited using different thermal spray processes, vari-
+
+106 F . Tang et al. / Materials Science and Engineering A 425 (2006) 94–106
+ous feedstock powders, and with or without post-spray vacuum
+heat treatment. The thermal cycle tests for these TBC specimens
+showed that the cryomilling of the NiCrAlY powder for the
+bond coat and the post-spray vacuum heat treatment can greatly
+improve the thermal cycle lifetime of the TBCs. The TBC spec-
+imens with the LPPS bond coats showed longer lifetimes than
+those with the HVOF bond coats, when the bond coats were
+made from the cryomilled powders. The intentional addition of
+alumina particles or whiskers into the NiCrAlY particles did not
+improve the lifetime of the TBCs.
+Microstructural observation indicated that the TGO layer
+was not the only factor that inﬂuenced the TBC lifetime. Other
+factors, such as the dispersoids in the bond coats, the internal
+oxidation of the bond coats, the bond coat shrinkage during the
+thermal cycle tests and the reduction of ZrO 2in the top coats
+during the heat treatment in vacuum, were also characterized.
+Acknowledgements
+Financial support was provided by the Ofﬁce of Naval
+Research (Grant N00014-02-1-0213) and the University of Cal-
+ifornia Energy Institute.
+References
+[1] N.P. Padture, M. Gell, E.H. Jordan, Science 296 (2002) 280–284.
+[2] H.L. Tsai, P.C. Tsai, Surf. Coat. Technol. 71 (1995) 53–59.
+[3] A. Portinha, V . Teixeira, J. Carneiro, J. Martins, M.F. Costa, R. Vassen,
+D. Stoever, Surf. Coat. Technol. 195 (2005) 245–251.
+[4] M. Gell, L. Xie, E.H. Jordan, N.P Padture, Surf. Coat. Technol. 188–189
+(2004) 101–106.
+[5] Y .J. Zhang, X.F. Sun, Y .C. Zhang, T. Jin, C.G. Deng, H.R. Guan, Z.Q.
+Hu, Mater. Sci. Eng. A 360 (2003) 65–69.
+[6] H. Choi, B. Yoon, H. Kim, C. Lee, Surf. Coat. Technol. 150 (2002)
+297–308.
+[7] W. Brandl, D. Toma, H.J. Grabke, Surf. Coat. Technol. 108–109 (1998)
+10–15.
+[8] U. Dragos, M. Gabriela, B. Waltraut, C. Ioan, Solid State Sci. 7 (2005)
+459–464.[9] Kh.G. Schmitt-Thomas, H. Haindl, D. Fu, Surf. Coat. Technol. 94–95
+(1997) 149–154.
+[10] N. Czech, M. Juez-Lorenzo, V . Kolarik, W. Stamm, Surf. Coat. Technol.
+108–109 (1998) 36–42.
+[11] F. Tang, L. Ajdelsztajn, G.E. Kim, V . Provenzano, J.M. Schoenung, Surf.
+Coat. Technol. 185 (2004) 228–233.
+[12] F. Tang, L. Ajdelsztajn, J.M. Schoenung, Oxid. Met. 61 (2004) 219–238.
+[13] Y .N. Wu, M. Qin, Z.C. Feng, Y . Liang, C. Sun, F.H. Wang, Mater. Lett.
+57 (2003) 2404–2408.
+[14] T.A. Taylor, D.F. Bettridge, Surf. Coat. Technol. 86–87 (1996) 9–14.
+[15] T.A. Taylor, P.N. Walsh, Surf. Coat. Technol. 188–189 (2004) 41–48.
+[16] A.M. Limarga, S. Widjaja, T.H. Yip, Surf. Coat. Technol. 197 (2005)
+93–102.
+[17] Kh.G. Schmitt-Thomas, M. Hertter, Surf. Coat. Technol. 120–121 (1999)
+84–88.
+[18] J. M ¨uller, D. Neusch ¨utz, Vacuum 71 (2003) 247–251.
+[19] K.W. Schlichting, N.P. Padture, E.H. Jordan, M. Gell, Mater. Sci. Eng.
+A 342 (2003) 120–130.
+[20] B. Jayaraj, S. Vishweswaraiah, V .H. Desai, Y .H. Sohn, Surf. Coat. Tech-
+nol. 177–178 (2004) 140–151.
+[21] Y .H. Sohn, J.H. Kim, E.H. Jordan, M. Gell, Surf. Coat. Technol.
+146–147 (2001) 70–78.
+[22] S. Sridharan, L. Xie, E.H. Jordan, M. Gell, Surf. Coat. Technol. 179
+(2004) 286–296.
+[23] M. Gell, L. Xie, E.H. Jordan, N.P. Padture, Surf. Coat. Technol. 188–189
+(2004) 101–106.
+[24] A. Kumar, M. Nasrallah, D.L. Douglass, Oxid. Met. 8 (1974) 227–263.
+[25] F. Tang, L. Ajdelsztajn, G.E. Kim, V . Provenzano, J.M. Schoenung, Surf.
+Coat. Technol. 185 (2004) 228–233.
+[26] C. Goujon, P. Goeuriot, P. Delcroix, G. Le Ca ¨er, J. Alloys Compd. 315
+(2001) 276–328.
+[27] F. Tang, L. Ajdelsztajn, J.M. Schoenung, Scripta Mater. 51 (2004) 25–29.
+[28] F. Tang, J.M. Schoenung, Scripta Mater. 52 (2005) 905–909.
+[29] J.A. Haynes, M.K. Ferber, W.D. Porter, E.D. Rigney, Oxid. Met. 52
+(1999) 31–76.
+[30] D.B. Witkin, E.J. Lavernia, Prog. Mater. Sci. 51 (2006) 1–60.
+[31] B.J.M. Aikin, R.M. Dickerson, D.T. Jayne, S. Farmer, J.D. Whitten-
+berger, Scripta Metall. Mater. 30 (1994) 119–122.
+[32] E. Lugscheider, C. Herbst, L. Zhao, Surf. Coat. Technol. 108–109 (1998)
+16–23.
+[33] J.R. Davis, Handbook of Thermal Spray Technology, ASM International,
+Materials Park, OH, 2004.
+[34] M.C. Deibert, R. Kahraman, Appl. Surf. Sci. 37 (1989) 327–336.
+[35] X. Zhe, C.A. Dioka, A. Hendry, J. Eur. Ceram. Soc. 25 (2005) 695–702.

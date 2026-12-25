@@ -1,0 +1,452 @@
+Contents lists available at ScienceDirect
+Ceramics International
+journal homepage: www.elsevier.com/locate/ceramint
+Atmospheric plasma sprayed 7%-YSZ thick thermal barrier coatings with
+controlled segmentation crack densities and its thermal cycling behavior
+Satish Tailora,b,⁎, Rohit Upadhyayaa, Manjunath S.Y.a, A.V. Dubb, Ankur Modia, S.C. Modia
+aMetallizing Equipment Co. Pvt. Ltd., E-101, M. I. A., Phase- II, Basni, Jodhpur 342005, India
+bNational University of Science and Technology "MISiS", Leninsky Prospect-4, 119049, Moscow, Russia
+ARTICLE INFO
+Keywords:
+Atmospheric plasma spraying (APS)
+TBCs
+YSZ
+Segmentation density, thermal cycling testABSTRACT
+Yttria-stabilized zirconia (YSZ)-coatings are deposited on Ni-based superalloy IN738 by atmospheric plasma
+spraying (APS). For the ﬁrst time, controlled segmentation crack densities are manually developed in the
+coatings, even after the APS deposition. This method allows to user to control segmentation densities as well as
+cracks depth, which could be designed as per coating thickness and required application. Thermal cycling test
+shows promising strain tolerance behavior for the segmented coatings, whereas coating without segmentation
+could not sustain even for its ﬁrst thermal cycle period. Further, microstructural studies reveal that a very thin
+layer of TGO was formed and obvious no coating failure or spallation was observed after thermal cycling test at
+1150 °C for 500 cycles.
+1. Introduction
+To protect the parts of gas turbine engines by its operating tem-
+perature Thermal barrier coatings (TBCs) are widely used. TBCs en-
+hance the engine e ﬃciency [1,2] . TBCs are made of a bond coat and a
+Zirconia based ceramic top coat [3–5]. The top coat of zirconia behaves
+as a thermal barrier layer [6,7] , whereas bond coat provides protection
+against oxidation and corrosion to the substrate [7,8] . The bond coat
+also helps to increase adhesion of ceramic top coat to the metallic
+substrate [9]. The ceramic top coat of TBCs is most commonly and
+typically made of yttria-stabilized zirconia (YSZ) [10–13]. The ceramic
+top coat may be deposited by EB-PVD or APS [14]. A typical APS
+coating exhibits a microstructure containing pores, cracks, and inter-
+splats interfaces, with a porosity level of 10 –30%, which provides a
+reduced thermal conductivity even less than ~ 1 W m−1K−1, and is
+essential to service durability during thermal cycling and thermo-me-
+chanical loading. Nevertheless, APS TBCs often show shorter lifetimes
+compared to EB-PVD TBCs. The reason behind it is that the feathery
+columnar structure of EB-PVD TBCs provides much higher strain tol-
+erance [15–20]. APS has advantages over EB-PVD with high deposition
+eﬃciency and low cost. Here is the need of segmented TBCs with ver-
+tical cracks which are bene ﬁcial for stress release during thermal cy-
+cling. Such segmented coatings were introduced by Taylor et al. [21].
+Later on, APS segmented TBCs were developed and tested by Guo et al.
+and Karger et al., but horizontal cracks and spallation cracks were
+observed near the interface between TGO and top coat after the thermalcycling tests [22,23] . The segmentation was generated during the
+coating deposition and it is very di ﬃcult to control the crack depth as
+well as crack density in the coating.
+Since 2008 a new method suspension plasma spray (SPS) has been
+considered as a technique used to be developed such segmented TBCs
+by many researchers and still, e ﬀorts are still being made [20,24–37].
+But a recent study [38] shows the spallation in the as-sprayed coatings
+at the bond coat and top coat interface, resulting in the poor lifetime of
+segmented SPS TBCs and it was attributed to the presence of unmelted
+or spherical particles in the as-deposited coating leading to a weak
+adhesion at the top coat/bond coat interface. Such coating cannot act as
+good TBCs under thermal cycling. Here it can be stated that in SPS there
+is a possibility of large number unmelted particles in the coatings, it is
+because of used suspension media (used liquid water or ethanol). In
+SPS, big suspension tanks are also required to continuous coatings on
+big components, which include more space and cost to the setup in
+comparison of APS.
+In APS and SPS the vertical cracks are built during coating deposi-
+tion process and it is very di ﬃcult or almost impossible to control crack
+densities in the coatings. The main objective of the present work is to
+achieve desired segmentation crack densities as per need, in other
+words; develop a method later named MEC segmentation device (MSD)
+by which controlled segmentation crack densities can be developed
+manually in the coatings after the APS process. In the present work, an
+attempt has been made to provide an easy to use, an economical & user-
+friendly solution with existing APS in comparison to EB-PVD and SPS. A
+http://dx.doi.org/10.1016/j.ceramint.2017.10.219
+Received 7 October 2017; Received in revised form 28 October 2017; Accepted 30 October 2017⁎Correspondence to: Thermal Spray Coating Division (R&D), Metallizing Equipment Co. Pvt. Ltd., E-101, M. I. A., Phase- II, Basni, Jodhpur, India.
+E-mail address: dr.saty@yahoo.in (S. Tailor).Ceramics International 44 (2018) 2691–2699
+Available online 31 October 2017
+0272-8842/ © 2017 Elsevier Ltd and Techna Group S.r.l. All rights reserved.
+T
+
+new method has been proposed by which segmentation can be devel-
+oped manually even after coating deposition as per desired applications
+need. The controlled segmentation was successfully developed after the
+APS coating deposition and tested for its microstructural and thermal
+cycling ability.
+2. Experimental
+2.1. Materials and spraying details
+Experiments were carried out with atmospheric plasma spray de-
+position equipment PSC:50/100 (M/s MEC India) together with an M-
+F4 plasma gun. The NiCrAlY for bond-coat ( Fig. 1 a) and 7 wt% yttria
+partially stabilized zirconia (YSZ Amperit, H.C. Starck) ( Fig. 1 b) for the
+top coat, was selected as the feedstock powders, with the characteristic
+average particle sizes of ~ 50 µm and ~ 40 µm, respectively. The
+stainless steel was used as the substrate. As for the thermal cycling tests,
+Ni-based superalloy IN738 substrates were sprayed with a NiCrAlY
+bond coat (~ 120 µm thick) followed by the deposition of APS YSZ
+coatings (~ 500 µm thick). The specimens had dimensions of half Cy-
+lindrical 20 mm in diameter and 30 mm in length. Other speci ﬁc spray
+processing parameters were listed in Table 1 . After the APS YSZ coating;
+a segmentation experiment was performed with a MEC segmentation
+device-MSD (patent applied). Controlled segmentation densities were
+successfully developed manually in the as-sprayed samples.
+Prior to spraying substrates were cleaned with acetone for 5 min
+and grit blasted with alumina (Al 2O3of 16 mesh size) in order to in-
+crease the surface roughness, so that it could improve the adhesion
+strength of the coating to the substrate. The grit blasting air pressure
+was 4.5 bars with a blasting angle of 90°. Subsequently, they were
+blasted with high-pressure air and mechanically cleaned to remove any
+remaining grit on the surface. The resultant surface roughness of the
+substrate was approximately Ra ~ 6.96 µm.All as-deposited coatings were tested and characterized in the R&D
+laboratory of MEC India. Coated samples were cut and polished fol-
+lowing a routine developed to minimize and carbide pullouts during
+polishing substituting the ﬁnal stages of diamond polish with silica
+abrasive of 40 nm. Cross-sections of the segmented TBCs and cracks
+were examined under the Scanning Electron Microscope (Carl ZEISS
+Evo18), equipped with Backscatter electron detector (BSC) and EDS
+analysis (Oxford Instruments, United Kingdom).
+2.2. Thermal cycling test
+To evaluate the thermal shock behavior of YSZ TBCs, thermal cy-
+cling tests were performed using an open-ended tube furnace. Each
+40 min cycle had a high temperature (1150 °C) hold-time of 30 min and
+a cooling time of 10 min. During the cooling stage, the sample was
+cooled by compressed air to room temperature. The thermal cycling
+process was stopped until the visible spallation of the TBC surface oc-
+curred, and the cycling number was de ﬁned as the lifetime of the
+coatings.
+3. Results and discussion
+3.1. Microstructure of as-sprayed coating
+Fig. 2 shows micrographs of top surfaces and polished surface of the
+cross-section of as-sprayed YSZ coating. Fig. 2 a, b and c display top
+surface morphology of as-sprayed YSZ coating at higher magni ﬁcation.
+Micrographs clearly indicate that during spraying, droplets less
+than < 1 µm were formed and deposited. Fig. 2 b shows the area which
+is indicated in Fig. 1 a at higher magni ﬁcation. Nano-sized (< 1 µm)
+solidify droplets can be seen in Fig. 2 b and c. Here it can be assumed
+that coating might have nano-structured.
+The top surface of the coating also shows a large porosity in the
+coating ( Fig. 2 a, b and c) which is bene ﬁcial for hot section parts of the
+Gas turbine engine. Cross-sections of as-sprayed YSZ coating ( Fig. 2 d
+and e) show a very good microstructure with rich porosity about 20% in
+the coating. Porosity measurements were made with a standardized
+batch routine with the QSMIAS 4.0 Metallurgical Image Analysis
+System as per ASTM-E2109 method B.
+3.2. Development of controlled segmentation densities in the coatings
+Segmentation equipment was designed and developed in the MEC
+R&D laboratory named with MEC segmentation device-MSD (patent
+applied). It is a portable device and easy to handle, fabrication is still
+Fig. 1. Morphology of (a) NiCoCrAlY and, (b) YSZ powder feedstock.
+Table 1
+Air plasma spraying parameters.
+Spraying parameters
+Primary gas Ar 38 slpm
+Secondary gas H 10 slpm
+Carrier gas 6 slpm
+Net powder 64 kW
+Current 600 A
+Powder feed rate 38 g/m
+Spray distance 100 mmS. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2692
+
+under evaluation process and dimensions of the MSD will be depended
+on size of the job and application. Segmentation is possible on coating
+size as small as 5 mm × 5 mm, up to any bigger sized and complex
+shaped component.
+Many segmentation experiments were conducted on the as-sprayed
+samples in order to evaluate the crack depth/length and segmentation
+density in the coatings. It was found that crack depth/length and seg-
+mentation density in the coatings depends on experiment time. Fig. 3
+shows a relation between crack length/depth and time used to conductthe experiment for a single crack.
+Controlled segmentation densities were successfully developed
+manually in the as-sprayed coatings. Segmentation densities can be
+designed as per application needs. Such as a ~ 30 µm with segmenta-
+tion density up to 16 cracks/mm could be realized for Solid Oxide Fuel
+Cell (SOFC) applications [34]. While, some research groups have been
+reported that the segmented YSZ TBC with a crack density of ~ 7
+cracks/mm exhibited a thermal cycling lifetime that was 50% lower
+than that of standard established APS TBCs [36,37] ; so here is a need to
+(a)   
+(c)    Less than <1 µmm sized 
+(e) L
+s
+Bond coaYSZ Less than <1
+olidified dr
+Substat    (b) 
+    (d) 1 µm sized 
+roplets 
+trat
+Fig. 2. Micrographs of top surface a, b and c and cross-sections d and e of YSZ as-sprayed coating.S. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2693
+
+develop controlled segmentation densities in the coating as per the
+requirements. The main objective of the present work was that provide
+a solution to design the segmentation densities in the coatings as per
+application needs and authors have successfully achieved it.
+Cross-sections of segmented YSZ coatings are shown in Fig. 4 . It can
+be seen that every crack has a di ﬀerent length/depth so far could be
+designed in the present work. As Fig. 3 giving the details about the
+crack length/depth which can be controlled by the time consumed for a
+single segment development. In present work, authors have reported
+the primary results are obtained from its ﬁrst study and have chosen
+1–4 s as time limits. The aim of the work was to identify the time limit
+so that it can be concluded that after a certain time limit crack pene-
+tration may reach beyond the bond coat and may reach in contact to the
+substrate, it may cause coating failure. For higher coating thickness, the
+experiment could be performed at 5 –7s .
+Fig. 4 a and b shows a single crack and its depth and Fig. 4 c, d, e and
+f shows a higher segmentation density developed in the present work.050100150200250300350400
+1234Cracks length/depth in µm
+Time in Sec.
+Fig. 3. Time vs. cracks length/depth for developing a single crack.
+Fig. 4. Cross-sections of segmented YSZ coatings are showing di ﬀerent crack densities developed so far in present work.S. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2694
+
+This represents the possibility of the development of a controlled seg-
+mentation density as per application needs.
+Segmentation was conducted manually in the present work; in fu-
+ture robot technologies will be used to develop more precise, controlled
+segmentation density in the de ﬁned coating area per mm. E ﬀorts are
+still being made in the MEC R&D laboratory with continues experi-
+ments.
+3.3. Thermal cycling test of segmented coating
+After successful development of segmented YSZ coating, samples
+were tested for its thermal shock resistance by conducting thermal cy-
+cling tests. Each cycle (40 min) had a high temperature (1150 °C) hold-
+time of 30 min and a cooling time of 10 min. The furnace takes 5 h to
+Fig. 5. Thermal cycling test of as-sprayed YSZ coating (without segmentation) after the
+ﬁrst cycle.
+Fig. 6. Cross-sections of segmented YSZ coatings after thermal cycling test after (a) 100, (b) 200, (c) 300, (d) 400 and (e-f) 500 cycles.S. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2695
+
+reach 1150 °C temperature. During the cooling stage, the sample was
+cooled by compressed air to room temperature. Before the segmenta-
+tion as-sprayed coating was tested. Fig. 5 shows the picture of the
+sample (without segmentation) after its thermal cycling test. The failure
+occurs and coating completely debonds, from the substrate even after
+itsﬁrst cycle only. As-sprayed YSZ coating was unable to show desired
+strain tolerance during thermal cycling test. In the as-sprayed coatings,
+the heat and gases could not ﬁnd a way to come out, resulting in strain
+generated in the substrate as well as in the coating and substrate ma-
+terial get expand resulting in coating failure. In opposite, segmented
+coating structure has shown promising strain tolerance behavior.Cross-sections of the segmented YSZ coating after the thermal cy-
+cling test have shown in Fig. 6 .Fig. 6 (a–e/f) corresponds to the samples
+after 100, 200, 300, 400 and 500 cycles respectively.
+It can be seen that after thermal cycling tests, the coating has a good
+microstructure and a very thin layer of TGO was formed at the bond
+coat and the top coat interface. Cross-sections have been analyzed for
+microstructural evaluations after every 100 cycles. It is observed from
+SEM microstructures ( Fig. 6 a–e) that even after 500 cycles the growth
+of TGO was almost constant (very slow formation rate < 1 µm per 100
+cycles) and no spallation occurred at the interface and obvious no single
+evidence of coating failure. It could be because of lower or controlled
+Fig. 7. Microstructure having large segmentation densities (after
+500 cycles).
+Fig. 8. EDS analysis at di ﬀerent locations after 500 cycles of thermal cycling test.S. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2696
+
+a
+Re-solidiﬁed par/g415cles
+Big PoresLarger grainb
+horizontal delamina/g415ons
+c
+Intra-splat cracks
+horizontal delamina/g415onsd
+Re-solidiﬁed par/g415clesHorizontal delamina/g415ons
+between splats
+Intra-splat cracks
+e
+Horizontal delamina/g415onsf
+segmenta/g415on crack 
+penetra/g415on
+gsegmenta/g415on crack 
+penetra/g415on
+Fig. 9. Fracture surfaces of cross-section of segmented YSZ coating.S. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2697
+
+segmentation densities helps to protect bond coat-top coat interface
+from released heat and gases. As in SPS and EB-PVD, the micro-
+structures are very porous and highly segmented, resulting in heat and
+gases can easily penetrate through the coating and reach the bond coat-
+topcoat interface and TGO formation occurred with a high rate in
+comparison to the presented method in the manuscript.
+However, after 500 cycles, thermal cycling test was stopped because
+during polishing a small piece of the coating was pullout ( Fig. 6 e–f).
+The second reason of the stopping thermal cycling test is that a lower
+segmentation density in the coating; a lower segmentation density
+cannot sustain the high number of the thermal cycles, but still seg-
+mented coatings have shown a great thermal shock resistance in the
+present work. After 500 cycles the microstructure having large seg-
+mentation densities achieved in the present work is shown in Fig. 7 .
+3.4. EDS analysis after 500 cycles of thermal cycling test
+EDS analysis at di ﬀerent locations has been taken after 500 cycles of
+thermal cycling test. Fig. 8 a, b and c are shown EDS of TGO layer, a
+bond coat and as well as of substrate-bond coat interface respectively.
+After thermal cycling tests, the formation of oxides (Al 2O3and FeO X)
+was observed at substrate-bond coat interface ( Fig. 8 c).
+3.5. Fracture surfaces
+In order to investigate the internal coating structure, few samples of
+fractured surfaces of the coating were collected. Fig. 9 shows the cross-
+sections of manually fractured surfaces of YSZ coatings; having several
+diﬀerent structures. Some pores in the size range up to 10 µm are
+present in the coating and only a few larger grains with bonding over
+more than two splats can be detected as shown in Fig. 9 a.
+A few of horizontal delaminations can be found in the coating
+marking the boundary between lamellae ( Fig. 9 b and c). Such hor-
+izontal delaminations also exist between splats in the same lamellae, as
+shown in Fig. 9 d and e. and these very small horizontal delaminations
+are very useful to increase strain tolerance during the thermal cycling
+test. Some intra-splat cracks also can be seen ( Fig. 9 c and d). Some re-
+solidiﬁed particles could be found as shown in Fig. 9 a and d. Re-soli-
+diﬁcation happens between two passes of the plasma torch. Ad-
+ditionally, coatings have vertically oriented columnar grains through
+several splats. The segmentation crack penetrates almost the top-coat
+coating, but not bond coat as shown in Fig. 9 f and g, and it depends on
+the time consumed by it; thus in present method segmentation can be
+controlled. During segmentation crack propagation direction is nearly
+independent, but almost vertically.
+4. Conclusions
+For the ﬁrst time thick thermal barrier coatings (TBCs), with dif-
+ferent segmentation crack density, were fabricated manually in the
+APS-YSZ coating. The microstructure and thermal shock resistance of
+the coatings were examined; some conclusion can be drawn as follows:
+(1) Controlled segmentation densities in the coating could be devel-
+oped manually even after coating deposition. The process allows
+designing a segmentation density as per desired applications. This is
+a manual way for increasing strain tolerance by developing the
+higher amount of vertical cracks in the coating. It is a very cost-
+eﬀective technology.
+(2) These coatings show a good performance in thermal cycling tests
+due to their increased strain tolerance. Sintering e ﬀects did not play
+a role in the performed thermal cycling experiments.
+(3) In thermal cycling tests, segmented coating shows a performance
+comparable or even better than the standard porous coatings at
+similar testing conditions reported in many previous studies; in
+other words, the TBCs containing segmentation cracks, are superiorto those TBCs with conventional microstructure.
+(4) The TGO growth rate was very slow and obvious no spallation or
+coating failure observed after thermal cycling tests.
+5. Future recommendations
+In the present study, segmentation density was developed randomly
+in the coating using an indigenous method named MEC segmentation
+device-MSD (patent applied). First trials show that this approach has
+the potential to give segmentation density as per need. In future, a
+robotic technology will be used to develop precise segmentation density
+per mm to enhance thermal shock resistance of the TBCs.
+Acknowledgment
+The authors are grateful to M/s. Metallizing Equipment Company
+Pvt. Ltd. Jodhpur, India and its R&D sta ﬀfor the preparation and
+characterization of the samples.
+References
+[1]A. Keyvani, M. Saremi, M. Heydarzadeh Sohi, Z. Vale ﬁ, A comparison on thermo-
+mechanical properties of plasma-sprayed conventional and nanostructured YSZ TBC
+coatings in thermal cycling, J. Alloy. Compd. 541 (2012) 488 –494.
+[2]S. Li, Z.G. Liu, J.H. Ouyang, Hot corrosion behaviour of Yb2Zr2O7 ceramic coated
+with V2O5 at temperatures of 600 –800 °C in air, Corros. Sci. 52 (2010) 3568 –3572 .
+[3]R. Ahmadi-Pidani, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Improving the
+thermal shock resistance of plasma sprayed CYSZ thermal barrier coatings by laser
+surface modi ﬁcation, Opt. Lasers Eng. 50 (2012) 780 –786.
+[4]H. Jamali, R. Mozafarinia, R. Shoja Razavi, R. Ahmadi-Pidani, Comparison of
+thermal shock resistances of plasma-sprayed nanostructured and conventional yt-
+tria stabilized zirconia thermal barrier coatings, Ceram. Int. 38 (2012) 6705 –6712 .
+[5]H. Lan, Z.G. Yang, Z.X. Xia, Y.D. Zhang, C. Zhang, E ﬀect of Dysprosium addition on
+the cyclic oxidation behaviour of CoNiCrAlY alloy, Corros. Sci. 53 (2011)
+1476–1483 .
+[6]H. Jamali, R. Mozafarinia, R. Shoja Razavi, R. Ahmadi-Pidani, M.R. Loghman-
+Estarki, Fabrication and evaluation of plasma-sprayed nanostructured and con-
+ventional YSZ thermal barrier coatings, Curr. Nanosci. 8 (2012) 402 –409.
+[7]X. Chen, Y. Zhao, L. Gu, B. Zou, Y. Wang, X. Cao, Hot corrosion behaviour of plasma
+sprayed YSZ/LaMgAl11O19 composite coatings in molten sulfate –vanadate salt,
+Corros. Sci. 53 (2011) 2335 –2343 .
+[8]S.A. Tsipas, I.O. Golosnoy, E ﬀect of substrate temperature on the microstructure
+and properties of thick plasma-sprayed YSZ TBCs, J. Eur. Ceram. Soc. 31 (2011)
+2923–2929 .
+[9]S. Das, S. Datta, D. Basu, G.C. Das, Glass –ceramics as oxidation resistant bond coat
+in thermal barrier coating system, Ceram. Int. 35 (2009) 1403 –1406 .
+[10] Satish Tailor, R.M. Mohanty, A.V. Doub, Development of a new TBC system for
+more e ﬃcient gas turbine engine application, Mater. Today. Proc. 3 (8) (2016)
+2725–2734 .
+[11] Xiaolong Chen, Hiroshi Honda, Seiji Kuroda, et al., Highly segmented thermal
+barrier coatings deposited by suspension plasma spray: e ﬀects of spray process on
+microstructure, J. Therm. Spray. Technol. 25 (8) (2016) 1638 –1649 .
+[12] Satish Tailor, Manoj Singh, R.M. Mohanty, A.V. Doub, Microstructural and thermal
+properties of plasma sprayed YSZ nano-clusters thermal barrier coatings, J. Clust.
+Sci. 27 (5) (2016) 1501 –1518 .
+[13] C.J. Li, H. Dong, H. Ding, et al., The correlation of the TBC lifetimes in burner
+cycling test with thermal gradient and furnace isothermal cycling test by TGO ef-
+fects, J. Therm. Spray. Technol. 26 (3) (2017) 378 –387.
+[14] R.G. Hutchinson, J.W. Hutchinson, Lifetime assessment for thermal barrier coat-
+ings: tests for measuring mixed mode delamination toughness, J. Am. Ceram. Soc.
+94 (2011) S85 –S95.
+[15] N.P. Padture, M. Gell, E.H. Jordan, Thermal barrier coatings for gas-turbine engine
+applications, Science 296 (2002) 280 –284.
+[16] R. Vassen, M. Jarligo, T. Steinke, D.E. Mack, D. Sto¨ver, Overview on advanced
+thermal barrier coatings, Surf. Coat. Technol. 205 (2010) 938 –942.
+[17] X.Q. Cao, R. Vassen, D. Sto¨ver, Ceramic materials for thermal barrier coatings, J.
+Eur. Ceram. Soc. 24 (2004) 1 –10.
+[18] D.R. Clarke, S.R. Phillpot, Thermal barrier coating materials, Mater. Today 8 (2005)
+22–29.
+[19] D.R. Clarke, M. Oechsner, N.P. Padture, Thermal-barrier coatings for more e ﬃcient
+gas-turbine engines, MRS Bull. 37 (2012) 891 –898.
+[20] S. Sampath, U. Schulz, M.O. Jarligo, S. Kuroda, Processing science of advanced
+thermal-barrier systems, MRS Bull. 37 (2012) 903 –910.
+[21] T.A. Taylor, US Patent 5,073,433, 1989.
+[22] H.B. Guo, R. Vaßen, D. Sto¨ver, Atmospheric plasma sprayed thick thermal barrier
+coatings with high segmentation crack density, Surf. Coat. Technol. 186 (3) (2004)
+353–363.
+[23] M. Karger, R. Vaßen, D. Sto¨ver, Atmospheric plasma sprayed thermal barrier
+coatings with high segmentation crack densities: spraying process, microstructureS. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2698
+
+and thermal cycling behavior, Surf. Coat. Technol. 206 (1) (2011) 16 –23.
+[24] P. Fauchais, Understanding plasma spraying, J. Phys. D Appl. Phys. 37 (2004)
+R86–R106 .
+[25] P. Fauchais, R. Etchart-Salas, V. Rat, J.F. Coudert, N. Caron, K. Wittmann-Te´ne` ze,
+Parameters controlling liquid plasma spraying: solutions, sols, or suspensions, J.
+Therm. Spray Technol. 7 (1) (2008) 31 –59.
+[26] P. Fauchais, V. Rat, J.-F. Coudert, R. Etchart-Salas, G. Montavon, Operating para-
+meters for suspension and solution plasma-spray coatings, Surf. Coat. Technol. 202
+(2008) 4309 –4317 .
+[27] W. Duarte Joulia, S. Goutier, M. Vardelle, A. Vardelle, S. Rossignol, Tailoring the
+spray conditions for suspension plasma spraying, J. Therm. Spray Technol. 24 (1 –2)
+(2014) 24 –29.
+[28] K. VanEvery, M.J.M. Krane, R.W. Trice, H. Wang, W. Porter, W. Besser, D. Sordelet,
+I. Llavsky, J. Almer, Column formation in suspension plasma sprayed coating and
+resultant thermal properties, J. Therm. Spray. Technol. 20 (2011) 817 –828.
+[29] N. Curry, Z. Tang, N. Markocsan, P. Nylén, In ﬂuence of bond coat surface roughness
+on the structure of axial suspension plasma spray thermal barrier coatings-thermal
+and lifetime performance, Surf. Coat. Technol. 268 (2015) 15 –23.
+[30] P. Soko łowski, S. Kozerski, L. Paw łowski, A. Ambroziak, The key process para-
+meters in ﬂuencing formation of columnar microstructure in suspension plasma
+sprayed zirconia coatings, Surf. Coat. Technol. 260 (2014) 97 –106.
+[31] Pawe łSokołowski, Per Nylen, et al., The microstructural studies of suspension
+plasma sprayed zirconia coatings with the use of high-energy plasma torches, Surf.Coat. Technol. (2017) (In press) .
+[32] Pawe łSokołowski, Lech Pawlowski, Advances in materials science research, in:
+M.C. Wythers (Ed.), Review of Recent Studies on Suspension Plasma Sprayed ZrO2
+Coatings (Chapter: 5), 26 Nova Science Publishers, 2016, pp. 137 –180.
+[33] B. Bernarda, L. Bianchia, A. Malie´ b, A. Jouliac, B. Rémyd, Columnar suspension
+plasma sprayed coating microstructural control for thermal barrier coating appli-
+cation, J. Eur. Ceram. Soc. 36 (4) (2016) 1081 –1089 .
+[34] M. Marr, O. Kesler, In ﬂuence of plasma heat ﬂux on segmentation cracking and
+permeability of thin suspension plasma sprayed coatings, Surf. Coat. Technol. 216
+(2013) 289 –296.
+[35] Y. Zhao, D. Li, X. Zhong, H. Zhao, L. Wang, F. Shao, C. Liu, S. Tao, Thermal shock
+behaviors of YSZ thick thermal barrier coatings fabricated by suspension and at-
+mospheric plasma spraying, Surf. Coat. Technol. 249 (2014) 48 –55.
+[36] G. Guignard, R. Mauer, Vassen, D. Sto¨ver, Deposition and characteristics of sub-
+micrometer structured thermal barrier coatings by suspension plasma spraying, J.
+Therm. Spray. Technol. 21 (3 –4) (2012) 416 –424.
+[37] H. Kaßner, R. Siegert, D. Hathiramani, R. Vaßen, D. Sto¨ver, Application of sus-
+pension plasma spraying (SPS) for manufacture of ceramic coatings, J. Therm.
+Spray. Technol. 17 (1) (2008) 115 –123.
+[38] X. Chen, H. Honda, S. Kuroda, et al., Highly segmented thermal barrier coatings
+deposited by suspension plasma spray: e ﬀects of spray process on microstructure, J.
+Therm. Spray. Technol. 25 (8) (2016) 1638 –1649 .S. Tailor et al. Ceramics International 44 (2018) 2691–2699
+2699

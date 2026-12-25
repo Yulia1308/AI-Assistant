@@ -1,0 +1,818 @@
+Failure modes in plasma-sprayed thermal barrier coatings
+K.W. Schlichtinga,1, N.P. Padturea,*, E.H. Jordanb, M. Gella
+aDepartment of Metallurgy and Materials Engineering, Institute of Materials Science, Uni versity of Connecticut, Storrs, CT 06269-3136, USA
+bDepartment of Mechanical Engineering, Institute of Materials Science, Uni versity of Connecticut, Storrs, CT 06269-3136, USA
+Recei ved 19 February 2002; recei ved in re vised form 18 April 2002
+Abstract
+Commercial plasma-sprayed thermal barrier coatings (TBCs) were in vestigated in an effort to elucidate the failure modes during
+thermal-cycling. Residual stresses in the thermally grown oxide (TGO) was measured using the Cr3/C27photoluminescence piezo-
+spectroscopy (PLPS) method and the microstructures of the TBCs were characterized as a function of thermal cycles. The a verage
+residual stress in the TGO was found to be of the order of 1 GPa. The a verage thermal-cyclic life of the TBCs was found to be /C2 /350
+cycles. Microstructural obser vations re vealed that as the TGO thickened, cracking occurred at the bond-coat/TGO interface, and in
+some instances cracking also occurred at the TGO/top-coat interface, but primarily at crests of bond-coat undulations. The bond-
+coat-TGO separation resulted in ‘layering’ of the TGO at crests due to enhanced TGO thickening in those regions. In the troughs of
+bond-coat undulations, cracking occurred within the top-coat when the TGO was thick. Thus, the primary failure modes in these
+TBCs were: (i) cracking of the bond-coat/TGO interface; (ii) cracking within the top-coat; and (iii) linking of these microcracks by
+fracture of the TGO. A semi-quantitati ve failure model has been used to rationalize some of the obser ved cracking modes. Based on
+this analysis some suggestions are made for impro ving TBC durability.
+#2002 Else vier Science B.V. All rights reserved.
+Keywords: Thermal barrier coatings; Plasma spray; Thermo-mechanical fatigue; Ceramics
+1. Introduction
+Thermal barrier coatings (TBCs) are used to protect
+and insulate hot-section metal components in ad vanced
+gas-turbine (aircraft and power generation) and diesel
+engines (see e.g. o verview articles by Jones [1],Evans et
+al.[2]and Padture et al. [3]and references therein). The
+use of TBCs can result in a temperature reduction of
+100/C1/300 8C at the metal surface, thereby impro ving the
+durability of the metal component and enhancing engine
+performance. Current plasma-sprayed TBC systems
+consist of the following four-layers: (i) internally-cooled
+Ni-based superalloy (substrate); (ii) oxidation-resistant
+MCrAlY bond-coat ( /C2 /125mm thick), where M denotes
+Ni and/or Co; (iii) thin thermally grown oxide (TGO)
+scale, primarily a-Al2O3(1/C1/10mm), which forms as a
+result of heat-treatment and oxidation of the bond-coat;and (i v) plasma-sprayed top-coat of ZrO 2containing 6 /C1/
+8 wt.% Y 2O3(YSZ). The top-coat, which is ‘strain-
+tolerant’ due to the presence of microstructural defects
+(pores, cracks, splat-boundaries), ranges in thickness
+from 200 to 500 mm for gas-turbine engines and up to 2
+mm for diesel engines [4]. The electron-beam physical
+vapor deposition (EB-PVD) process is also used to make
+YSZ top-coats, but for relati vely thinner (125 /C1/200mm),
+high-performance TBCs (not discussed here).
+In some instances, TBCs fail prematurely during
+service by spallation, exposing the bare metal to
+dangerously hot gases. This issue of TBC failure has
+become very important in the context of future gas-
+turbine engines designed for impro ved efficiency (higher
+operating temperatures), durability, and reliability.
+Thus, the understanding of failure mechanisms is a
+key element in the de velopment of both better life-
+prediction models and future prime-reliant TBCs.
+The failure of plasma-sprayed TBC under thermal
+cycling is a highly complex process in volving an inter-
+play between se veral general phenomena listed below
+(see[5/C1/10]): (i) thermal-expansion mismatch stress; (ii)* Corresponding author. Fax: /C27/1-860-486-4745
+E-mail address: nitin.padture@uconn.edu (N.P. Padture).
+1Present address: Pratt and Whitney, East Hartford, CT 06108,
+USA.Materials Science and Engineering A342 (2003) 120 /C1/130
+www.else vier.com/locate/msea
+0921-5093/02/$ - see front matter #2002 Else vier Science B.V. All rights reserved.
+PII: S 0 9 2 1 - 5 0 9 3 ( 0 2 ) 0 0 2 5 1 - 4
+
+growth of the TGO ( a-Al2O3) at the undulating inter-
+face between the bond-coat and the TBC as result of
+oxidation of the bond-coat; (iii) cyclic creep of the bond-
+coat; (i v) depletion of Al in the bond coat leading to the
+formation of brittle oxides other than a-Al2O3, such as
+spinel; ( v) sintering of the porous TBC and the attendant
+deterioration of strain tolerance and thermal resisti vity;
+(vi) degradation of the metal ceramic interface tough-
+ness; ( vii) delamination and cracking; and ( viii) crack
+coalescence. The TBC failure mechanisms are highly
+system- and application-specific, where one or more of
+the abo ve phenomena dominate.
+It has been shown that failure of plasma-sprayed
+TBCs occurs within the top-coat just abo ve the TGO
+[5,6,10] . Rabiei and E vans[10]showed that for TGO
+thicknesses B /5mm, indentation-induced cracking in
+TBCs occurs well within the top-coat. With increasing
+TGO thickness, cracking was found to occur around
+interfacial imperfections and also within the TGO and
+along interfaces [10].
+In this work, se veral specimens of a commercially-
+produced plasma-sprayed TBC were thermally cycled,
+and were characterized in detail to elucidate the failure
+mechanisms in these TBCs. The obser ved cracking
+behavior is rationalized using existing fracture-me-
+chanics formulations. The results and the analysis
+performed in this study further our understanding of
+failure of plasma-sprayed TBCs.
+2. Experimental procedure
+2.1. TBC specimens
+Production TBCs used in this study were fabricated
+by a commercial coatings manufacturer to industry
+specifications. All specimens (see Fig. 1 ) were in the
+shape of a disk (25.4 mm diameter, 3.18 mm thickness),
+where each specimen consisted of a superalloy substrate,
+avacuum plasma-sprayed bond-coat ( /C2 /125mm thick-
+ness) co vering all surfaces of the substrate, and a top-
+coat (/C2 /250mm thickness) deposited on only onecircular face of each substrate using the air plasma-
+spray method. Application of bond-coat to all sample
+surfaces allowed the direct obser vation of the oxide
+growth and surface rumpling of the bond-coat. Such
+obser vations are not possible for the bond-coat under
+the ceramic TBC. The presence of the 125 mm bond coat
+on the bottom of the 3.18 mm thick disk is expected to
+have a negligible effect on its mechanical beha vior, and
+the region of the superalloy affected by inter-diffusion
+into the bond-coat on the bottom of the sample is also
+very localized and is not expected to affect the beha vior
+of the bond-coat under the TBC. The substrate material
+was a single-crystal, Ni-based superalloy (CMSX-4), the
+bond-coat had the following composition (wt.%): 51.5%
+Ni, 20% Co, 20% Cr, 8% Al, 0.5% Y, and the top-coat
+was partially stabilized ZrO 2containing 7 wt.% Y 2O3
+(7YSZ).
+2.2. Thermal cycling
+Thermal cycling experiments, to determine TBC cyclic
+life, were performed in a specially-designed, automated
+furnace. A full 60-min thermal cycle consisted of rapid
+heating of the specimens to 1121 8C and holding at
+temperature (50 min), followed by con vectional cooling
+to near-room temperature (10 min). Each specimen was
+examined periodically. Failure in all specimens was
+found to originate at the specimen edge. A specimen
+was considered to ha ve failed when the TBC failure area
+(spallation plus delamination) reached /C2 /50% of the
+total TBC area. The specimen was then remo ved from
+the furnace and the number of thermal cycles at which it
+failed was recorded. Some intact TBC specimens sub-
+jected to a certain number of thermal cycles were also
+remo ved for characterization before failure. Full details
+of the thermal cycling experiments are gi ven elsewhere
+[11].
+2.3. TGO stress measurement using Cr3/C27
+photoluminescence piezo-spectroscopy (PLPS)
+The PLPS method [8,12,13] was used to measure
+compressi ve stresses in the a-Al2O3TGO within TBC
+specimens as a function of thermal cycles. The PLPS
+method allows the stress in the TGO to be measured
+through the top-coat non-destructi vely[8,12,13] . Pre-
+liminary experiments (not presented here) suggested that
+for top-coats thicker than /C2 /50mm, extensi ve signal
+attenuation occurred due to the microstructural defects
+present in the top-coat. Therefore, regions correspond-
+ing to 20 /C1/50mm top-coat thickness on taper-polished
+specimen surfaces were chosen for measurement [13].
+The measured TGO stress values were found to be
+independent of the top-coat thickness [13]. All speci-
+mens were ultrasonically cleaned, rinsed, and dried prior
+to measurements. PLPS data was collected using a
+Fig. 1. Schematic diagram (cutaway section) showing the geometry of
+the TBC specimens used in this study.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 121
+
+RenishawTMSystem 2000 RamascopeTM(Renishaw,
+Glouchestershire, UK) in conjunction with a LeicaTM
+DM/LM light microscope. See Ref. [13]for full experi-
+mental details.
+The probe diameter was estimated to be /C2 /100mm.
+Each measurement lasted 1 s; 10 separate measurements
+were made for each location. For each specimen,
+measurements were performed on 15 random locations
+(20/C1/50mm top-coat thickness). The resulting peak shift
+values were con verted into corresponding stress values
+using pre viously determined calibration parameters and
+elastic constants for a-Al2O3[13].
+2.4. Metallography
+All samples were sectioned using a low speed saw
+(Buehler, Isomet, Lake Bluff, IL) equipped with a
+diamond blade. Specimens thermally-cycled for greater
+than 10 cycles were first encapsulated in StycastTM
+epoxy (Emerson and Cuming, Billerica, MA) and cured
+for 16 h at 80 8C to pre vent the top-coat from spalling
+during sectioning. Following sectioning, all samples
+were remounted in cross-section and polished to B /1
+mm surface finish using routine metallographic proce-
+dures. All spalled surfaces and polished cross-sections
+were examined using scanning electron microscopes
+(SEM) (ESEM 2020, Philips, The Netherlands and/or
+Amray 1000, Bedford, MA), one of which (Amray) was
+equipped with an energy dispersi ve spectrometer (EDS).
+The TGO thickness values were measured from the
+SEM micrographs as a function of thermal cycles. At
+each thermal cycle value, about 40 TGO thickness
+measurements were made; 4 SEM micrographs of
+random locations along the TGO, 10 random measure-
+ments per micrograph.
+3. Results and discussion
+3.1. TGO growth, TGO residual stress, and thermal
+cycling life
+Fig. 2 shows the growth of the a verage TGO thickness
+(h) as function of thermal cycles plotted as a broad
+band. The TGO thickness was found to be non-uniform
+and the bond-coat interface was highly undulated,
+making accurate TGO thickness measurement difficult.
+The general trend of TGO growth in Fig. 2 was found to
+be linear, in contrast to the more typically obser ved
+parabolic trend. The TGO thickness was found to reach
+almost 12 mm in 400 cycles.
+The PLPS results, in the form of TGO compressi ve
+stress as a function of number of thermal cycles is also
+presented in Fig. 2 . The PLPS method measures the
+TGO compressi ve stress a veraged o ver an interrogated
+area equal to the probe diameter ( /C2 /100mm)[14]. Thereare two sources for compressi ve stress in the TGO [3]: (i)
+thermal-expansion coefficient mismatch stresses; and (ii)
+intrinsic growth stresses. The stress measured using the
+PLPS method is the sum of these two stresses and the
+two cannot be discriminated. Howe ver, the TGO growth
+stress is likely to be negligible, as explained later. The
+average TGO compressi ve stress was found to decrease
+with thermal cycling, followed by a slight increase.
+Howe ver, the scatter in the data increased dramatically
+with thermal cycling. The o verall decrease in the a verage
+residual stress may be due to cracking at any of the
+internal interfaces or within the top-coat, and the
+attendant stress relaxation in those localized regions.
+The increase in the scatter could be attributed to the
+distribution and the size of these cracks. In other words,
+if the PLPS probe happened to co ver (fully or partially)
+a region with cracked interfaces/top-coat then lower
+stress values would result, and uncracked region would
+result in higher stress values. The increase in the scatter
+has been attributed to the e volution of the PLPS spectra
+into bi- and tri-modal distributions [15,16] . A correla-
+tion between the degree of scatter and the fraction of
+remaining TBC life is being formulated, and it has
+important ramifications for the use of PLPS method as a
+non-destructi veevaluation technique for TBCs [15/C1/17].
+The cyclic li ves of three TBC specimens that were
+tested to failure were found to be 240, 399, and 405
+cycles (a verage 348 cycles). These data compare fa vor-
+ably with the a verage thermal cycling life data for other
+commercial plasma-sprayed TBCs [9]. The large scatter
+in the life data is not uncommon for plasma-sprayed
+Fig. 2. Plot of a verage TGO thickness and compressi ve stress as a
+function of number of thermal cycles. The band represents scatter in
+the TGO thickness data. Each datum point for TGO compressi ve
+residual stress represents an a verage of 15 measurements at different
+locations on the same specimen, and the error bars represent one
+standard de viation. Solid line is a guide to the eye.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 122
+
+TBCs. Note that in the thermal cyclic test used here both
+the substrate and the coating were at the same tempera-
+ture in the furnace. In an actual TBC application, the
+substrate is at a relati vely lower temperature due to
+internal cooling, resulting in a thermal gradient across
+the TBC and relati vely longer thermal cyclic li ves.
+3.2. SEM obser vations
+Fig. 3 shows a typical cross-sectional view of a TBC
+specimen in vestigated in this study. Note the highly
+undulated nature of the bond-coat/TGO interface.
+These undulations are due to the deliberate roughening
+of the bond-coat surface prior to top-coat deposition for
+impro ved top-coat adhesion by mechanical keying.
+Howe ver, these undulations gi ve rise to out-of-plane
+tension which, as is shown in Section 4 , are primarily
+responsible for the ultimate failure of TBCs.
+Fig. 4 shows a higher magnification view of a bond-
+coat undulation crest. In this micrograph there are four
+features of note: (i) separation between the bond-coat
+and the TGO at the crest; (ii) separation between the
+TGO and the top-coat; (iii) cracks running across the
+TGO; and (i v) cracking within the top-coat. These
+features were commonly obser ved around all undula-
+tions in these TBCs. Fig. 5 shows another micrograph of
+the crest region, where cracking within the TGO roughly
+follows the asperity profile. Note the lack of separation
+between the bond-coat and the TGO. It is suggested that
+the crack within the TGO is the trace of bond-coat/TGO
+separation at an earlier time during TGO growth. In
+other words, at some point during TGO growth, bond-
+coat/TGO separation occurred, which may be associated
+with trans verse TGO cracking as shown in Fig. 4 . This is
+likely to allow easy ingress of oxygen to the newly
+exposed bond-coat, accelerating its oxidation and
+further buildup of the TGO on the bond-coat resulting
+in the ‘layering’. This may also explain the non-
+parabolic oxidation rate obser ved in Fig. 2 .Fig. 6 A
+and B, showing cross-sections of top-coats of failed
+TBCs, are more dramatic examples of this type of TGO
+‘layering’.
+Fig. 6 A and B also shed light on possible failure
+modes in the ultimate spallation of TBCs. It appears
+Fig. 3. Cross-sectional SEM micrograph showing the various layers in
+the TBC, thermally-cycled for 120 cycles. The microstructural defects
+such as splat boundaries/cracks and porosity, and the undulating
+nature of the bond-coat/TGO/top-coat interface are e vident.
+Fig. 4. Cross-sectional SEM micrograph showing a bond-coat un-
+dulation crest region of TBC subjected to 120 thermal cycles. See Fig. 3
+for bond-coat, TGO and top-coat designations. Separation at the
+bond-coat/TGO and TGO/top-coat interfaces (arrows), trans verse
+cracks within the TGO, and cracking in the top-coat (arrows) are
+evident.
+Fig. 5. Cross-sectional SEM micrograph of TBC subjected to 220
+thermal cycles. See Fig. 3 for bond-coat, TGO and top-coat designa-
+tions. Note the crack within the TGO which roughly follows the bond-
+coat/TGO interface contour (arrow).K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 123
+
+that the separation, which originated at the specimen
+edge, primarily occurred along the bond-coat/TGO
+interface at undulation crests, lea ving TGO ‘caps’ in
+the top-coat side. In some instances, separation along
+TGO/top-coat was also obser ved. It is important to
+emphasize that in undulation troughs, separations
+between bond-coat/TGO or TGO/top-coat was not
+obser ved and that cracking primarily occurred within
+the top-coat. Trans verse cracking within the TGO is
+also shown in Fig. 6 A and B. Based on these obser va-
+tions, a picture of TBC failure begins to emerge, and is
+shown schematically in Fig. 7 . It can be argued that
+cracking primarily occurred at the bond-coat/TGO
+interface at undulation crests and within the top-coat
+in the undulation trough regions. SEM micrograph of
+the top-coat side fracture surface (plan view) showing
+TGO ‘cap’ embedded in the top-coat ( Fig. 8 ) further
+reinforces the failure modes highlighted in Fig. 7 . SuchTGO ‘caps’ were very commonly obser ved on the top-
+coat fracture surface. It was confirmed that the ‘cap’ in
+Fig. 8 is, in fact, the TGO based on the following two
+obser vations: (i) the columnar nature of the grains
+evident from the fracture surface morphology is typical
+of the TGO; and (ii) EDS of the region confirmed the
+presence of Al and O primarily. Top-coat cracks
+spanning the TGO crests were also obser ved (Fig. 9 ).
+These cracks are also likely to contribute to the ultimate
+failure of the TBC.
+Finally, in Figs. 4 and 5 , regions of lighter contrast
+could be obser ved within the TGO. It has been shown
+that these are entrained complex oxides of Y and Al (e.g.
+garnet) and Ni, Co, and Al (e.g. spinel) [2,3]. The
+formation of these highly brittle oxides is the result of
+Fig. 6. Cross-sectional SEM micrographs of top-coat side of a failed
+TBC (240 thermal cycles). The TGO ‘caps’ remaining in the top-coat
+side in both (A) and (B) ha ve cracks within them, resulting in the
+‘layered’ morphology.
+Fig. 7. Schematic diagram showing possible failure modes in plasma-
+sprayed TBC.
+Fig. 8. Plan view SEM micrograph of the bottom side (fracture
+surface) of the top-coat of a failed TBC (399 cycles) showing TGO
+‘cap’ embedded within the top-coat (arrows). Note the columnar-
+grained nature of the fracture surface of the TGO ‘cap’.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 124
+
+depletion of Al in the bond coat, and is detrimental to
+TBC durability. Also, these oxides pro vide easy paths
+for oxygen diffusion through the TGO [2,3].
+4. Analysis
+From the abo ve obser vations, it appears that two
+types of cracking e vents dominate TBC failure: (i) bond-
+coat/TGO separation at bond-coat undulation crests;
+and (ii) cracking within the top-coat in the troughs
+associated with the TGO. These obser vations can be
+rationalized using simple models, as depicted in Fig. 10 .
+Existing analytical expressions can be used to describe
+the indi vidual cracking e vents and are gi ven in the
+following subsections. As alluded to earlier, top-coat
+cracks not associated with the TGO may also play a role
+in the TBC failure, but ha ve not been considered here.The following general assumptions ha ve been made in
+order to simply the problem. First, an increase of the
+TGO thickness ( h) is the only thermal-cycle dependent
+variable considered. Second, the mechanical, thermal
+and physically properties are independent of tempera-
+ture and thermal-cycling history. Third, uniform stress
+distributions are considered, and are independent of
+thermal cycling. Finally, the characteristic radius of
+bond-coat undulation is a constant. This analysis takes
+into account the thermal-expansion coefficient mis-
+match and the elastic modulus mismatch between the
+different TBC layers. The analysis presented here is
+semi-quantitati ve due to a paucity of accurate and
+reliable input values for material properties and stress
+distributions, specific to this TBC system. Howe ver, the
+analysis is justified as it re veals trends, which can be
+used to suggest strategies for the enhancement of TBC
+durability.
+4.1. Bond-coat/TGO separation
+As shown in Fig. 2 , and from earlier reports [8,12,13] ,
+the TGO is in a state of compression. The compression
+in the TGO was belie ved to be solely due to thermal-
+expansion mismatch between the TGO and the bond-
+coat. It is assumed that the TGO grows stress-free at the
+maximum temperature. Although there is no e vidence to
+support this assumption for the particular bond-coat
+used here, this assumption is based on direct high-
+temperature X-ray measurements which show zero TGO
+growth stresses in Ni-based alloys [18]. Due to the
+undulations in the TGO geometry, out-of-plane stress
+(sN) is produced: tension at undulation crests and
+compression at troughs [19]. The tension at the crests
+provides the dri ving force for the bond-coat/TGO
+cracking. Here a simple model due to Clarke and Pompe
+[19]is used, which describes this type of cracking. It is
+assumed that the top-coat has no effect, as it is highly
+compliant, and the ‘layering’ within the TGO is also
+ignored. Clarke and Pompe assume the following simple
+relation between stress in the TGO and out-of-plane
+tension [19]:
+sN/C302sTGOh
+R; (1)
+where his the TGO thickness and Ris the undulation
+radius, as defined in Fig. 11 (schematic). The fracture
+criterion is set as follows [19]:
+pR2ETGOG
+2Bh3s2
+TGO5/C20
+(1/C28e/C28c=h)cosc
+R/C27e/C28c=hR
+2hsinc
+R/C21
+; (2)
+where the right hand side of the inequality represents the
+driving force and the left hand side the fracture
+resistance. Here ETGO is the elastic modulus of the
+TGO, Gthe fracture energy of the bond-coat/TGO
+Fig. 9. Cross-sectional SEM micrograph of TBC subjected to 120
+thermal cycles, showing top-coat cracking (arrow).
+Fig. 10. Schematic diagram depicting the two main types of cracking
+modes: (A) bond-coat/TGO cracking dri ven by sN; and (B) cracking
+within the top-coat dri ven by s*.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 125
+
+interface, Ba constant of the order of unity, and cthe
+crack length as defined in Fig. 11 . For the sake of
+simplicity, Clarke and Pompe [19]considered a combi-
+nation of 2-D (shells for strain energy) and 3-D
+(hemispherical caps for surface energy) geometries to
+model TGO undulations. Howe ver, a full 3-D solution is
+not expected to be significantly different [20].
+The right hand side of Eq. (2) is represented by cur ves
+inFig. 11 for different h/Rratios, where a verage Rwas
+measured to be /C2 /12mm from SEM micrographs. The
+right hand side of Eq. (2) first increases and then
+decreases with increasing c/R. Using G/C30 /5Jm/C282,
+ETGO/C30 /375 GPa, and sTGO/C30 /2 GPa (see Table 1 ), the
+corresponding left hand side is represented by a series of
+straight lines for the various h/Rratios. For a highly
+undulating TGO, the sTGO was found to be approxi-
+mately twice the a verage TGO compressi ve stress values,
+sPLPS, measured by PLPS ( Fig. 2 )[14]. Although the
+sPLPS values varied with TGO thickness, for the sake of
+simplicity the a verage sPLPS is assumed to be constant at
+/C2 /1 GPa, gi vingsTGO/C30 /2 GPa. The value of the left
+hand side of Eq. (2) forh/RB /0.4 is much greater than
+1.2 and is not shown in Fig. 11 . Now consider a
+particular h/R/C30 /0.5, the straight line for which inter-
+sects the corresponding in verted cur ve at the two pointsdenoted by open circles. The left intersection point
+represents co/R, where, initial cracks smaller than co/R
+does not grow. Cracks longer than co/Rpropagate, but
+arrest at the right intersection point represented by
+c*/R. The way the crack geometry is defined in Figs. 10
+and 11 ,sNbecomes compressi ve for c/R/C21 /1, precluding
+any crack growth beyond c/R/C30 /1. Physically, such a
+crack may kink through the TGO into the top-coat [21],
+the model for which has not been considered here.
+4.2. Top-coat cracking
+The thermal-expansion coefficient mismatch between
+the bond- and the top-coat, and the undulating nature
+of the interface, result in out-of-plane tension in the top-
+coat abo ve undulation crests, while the region in the
+troughs is under compression. The tension abo ve the
+crests has been shown to be mild and it diminishes with
+the thickening of the TGO [22,23] . It appears that
+cracking through the latter region controls the failure of
+TBCs, and has been modeled here.
+Consider a simplified geometry of the undulation
+crest represented by bond-coat sphere with a TGO shell,
+embedded in a top-coat matrix ( Fig. 12 ). When the TGO
+isvery thin, the radial stress, s*, in the bond-coat is
+tensile and proportional to ( aBC/C28 /aTC), where the
+thermal expansion coefficients of the top- and the
+bond-coat are aTC/C30 /11/C29 /10/C2868C/C281andaBC/C30 /14/C29 /
+10/C2868C/C281, respecti vely ( Table 1 )[2]. This induces
+hoop compression in the top-coat. Howe ver, when the
+TGO becomes substantially thick relati ve to the bond-
+coat sphere radius (i.e. h/Rincreases), s*stress is
+governed by thermal-expansion coefficient mismatch
+between the top-coat and a composite of the bond-
+coat and the TGO [23]. Beyond a certain critical TGO
+thickness, depending on the relati vevalues of the
+Fig. 11. Plots of Eq. (2) forvarious values of h/Rfor the bond-coat/
+TGO interface cracking case. The cur ves represent right hand side of
+Eq. (2) , the corresponding left hand side is represented by straight lines
+for different h/Rvalues, and the open circles represent the intersection
+of the right hand side and the corresponding left hand side for each
+h/R(equality in Eq. (2) ). The schematic diagram at the top shows the
+idealized geometry considered.Table 1
+Summary of values for mechanical, thermal, and geometrical proper-
+ties of the TBC constituents used in the modeling [2,23]
+Symbol Property Value
+G Interfacial toughness between bond-coat
+and TGO5Jm/C282
+ETBC Elastic modulus of top-coat 50 GPa
+ETGO Elastic modulus of TGO 375 GPa
+EBC Elastic modulus of bond-coat 200 GPa
+nTBC Poisson’s ratio of top-coat 0.1
+nTGO Poisson’s ratio of TGO 0.25
+nBC Poisson’s ratio of bond-coat 0.3
+aTBC Thermal expansion coefficient of top-coat 11 /C2910/C2868C/C281
+aTGO Thermal expansion coefficient of TGO 8 /C2910/C2868C/C281
+aBC Thermal expansion coefficient of bond-
+coat14/C2910/C2868C/C281
+KIC Toughness of the top-coat 0.5 MPa m0.5
+sTGO Residual stress in the TGO 2 GPa
+R Average radius of bond-coat undulations 12 mmK.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 126
+
+thermal-expansion coefficients, the s*stress within
+bond-coat/TGO composite sphere becomes compres-
+sive, inducing hoop tension in the top-coat. The radial
+stress within the bond-coat/TGO composite, s*,i s
+calculated using the following relation [24]:
+s/C31/C30(aCOMP/C28aTC)DT
+(1/C28nTC)=2ETC/C27(1/C282nCOMP)=ECOMP; (3)
+where ETCis the elastic modulus of the top-coat, DTis
+temperature range ( /C30 /1100 8C), and aCOMP is the
+composite thermal-expansion mismatch gi ven by [23]:
+aCOMP/C30aTGO/C27P3(aBC/C28aTGO)
+P2: (4a)
+The functions P2andP3are defined as follows [23]:
+P2/C30R3(1/C27nTGO)/C272(R/C28h)3(1/C282nTGO)
+2R3/C282(R/C28h)3
+/C27ETGO(1/C282nBC)
+EBC; (4b)
+and
+P3/C303R3(1/C28nTGO)
+2R3/C282(R/C28h)3; (4c)
+where Eandnare elastic moduli and Poisson’s ratios,
+respecti vely,values for which are gi ven in Table 1 .A
+formula based on the geometry shown in Fig. 12 was
+used to calculate the effecti ve bulk modulus of the bond-
+coat/TGO composite, KCOMP , as a function of h/R[25].Since the Poisson’s ratios of the TGO and the bond-coat
+are similar, a rule-of-mixtures relation was considered
+sufficient to calculate the effecti ve Poisson’s ratio,
+nCOMP . The effecti ve elastic modulus, ECOMP is then
+given by 3 KCOMP (1/C28 /2nCOMP )[25].
+Fig. 12 shows plots of the composite thermal-expan-
+sion coefficient aCOMP (4) and the residual stress s*in
+the TGO/bond-coat composite ‘inclusion’ ( Eq. (3) )a sa
+function of h/R. The critical h/Rwhere the residual
+stress becomes compressi vei s/C2 /0.2.
+Now consider an idealized annular crack around the
+bond-coat/TGO composite ( Fig. 13 ) which is dri ven, in
+a manner akin to an expanding inclusion, into what
+would be the top-coat trough region ( Fig. 10 , crack
+labeled B) [26]. It is asserted that the residual stress, s*,
+defined abo ve drives this annular crack. This in contrast
+to the analysis by E vans et al. [26]who assume that the
+residual stress, s*, arises from the geometrical misfit due
+to TGO growth. Our assertion is based on the fact that
+the strain rates associated with TGO growth are quite
+low and that extensi ve relaxation occurs in the top-coat
+Fig. 12. Plots of bond-coat/TGO composite thermal-expansion coefﬁ-
+cient ( Eq. (4) ; dashed cur ve) and residual stress s*(Eq. (3) ; solid cur ve)
+as a function of h/R. The schematic diagram (inset) shows the
+idealized geometry considered. The horizontal dashed line represents
+the thermal expansion coefﬁcient of the top-coat ( aTC/C30/11/C29/
+10/C2868C/C281), corresponding to s*/C30/0. The model is in valid for
+h/RB/2.0.
+Fig. 13. Plots representing Eq. (5) forvarious values of h/Rfor the
+top-coat cracking case. The schematic diagram at the top shows the
+idealized geometry considered. The solid cur ves represent right hand
+side of Eq. (5) , the straight line represents the toughness of the top-coat
+(KIC), and the open circles represent the intersection of Eq. (5) andKIC.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 127
+
+at the maximum temperature. There is supporting
+experimental e vidence in plasma-sprayed TBCs showing
+dramatic relaxation beha vior at the maximum tempera-
+ture [27,28] . The K-field at the outer edge of the crack
+due to s*first increases and then decreases with
+increasing crack size, and is gi ven by [26,29] :
+K/C31/C30ls/C31ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+pR
+2/C18c
+R/C281/C19s/C18R
+c/C192:4
+: (5)
+Here lis a factor that takes into account the vast elastic
+mismatch between the bond-coat/TGO composite inclu-
+sion and the top-coat matrix, where the top-coat is
+significantly more compliant ( Table 1 ). The elastic
+modulus mismatch ETC/ECOMP ranges from 0.177 to
+0.136 for h/Rof 0/C1/2.0, corresponding to a variation in
+lfrom 2.5 to 3.0, respecti vely[29]. For a range of h/R
+values, the abo veEq. (5) is plotted in Fig. 13 . For
+h/RB /0.2, the stress s*is tensile, and, therefore, the
+hoop stress in the top-coat is compressi ve, where K*is
+not defined.
+Now consider the case h/R/C30 /0.3 in Fig. 13 , where the
+K*curve always lies below the KICline, which is
+assumed to be constant at 0.5 MPa m0.5. This implies
+that fracture in the top-coat does not occur. Now
+consider h/R/C30 /0.7, where the K*curve intersects the
+KICline at two points marked by open circles. Similar to
+the bond-coat/TGO separation case ( Section 4.1 ), the
+left intersection point represents co/R, where, initial
+cracks smaller than co/Rwill not grow. Cracks longer
+than co/Rwill propagate but will arrest at the right
+intersection point represented by c*/R.A s h/Rin-
+creases, c*/Rincreases and reaches the maximum value
+of 2.35 for h/R/C30 /2.0. For the particular idealized
+geometry considered here, the model is in valid for h/R
+values/C21 /2.0. At this point, the annular cracks are most
+likely to coalesce with similar cracks from neighboring
+undulation crests.
+The residual stress s*also pro vides a stress intensity
+factor at the inside edge of the annular crack. If there
+was no elastic mismatch, this Kfactor would be
+significantly greater than the corresponding Kfactor
+for the outer edge of the crack [26]. In reality, the inside
+edge of the crack would ha ve to propagate from the
+more compliant top-coat into the much stiffer TGO
+(Table 1 ). Howe ver, the stress intensity factor and the
+strain energy release rate decrease to zero when such a
+crack is at the interface [30,31] . Preexisting defects in the
+TGO may facilitate the crack to penetrate the interface
+[32], but this is less likely to happen. Furthermore,
+existing analysis [32]applied to the present case shows
+that the strain energy release rate for the deflection of
+the crack along the TGO/top-coat interface is roughly
+twice that for propagation toward the interface as the
+crack approaches the TGO/top-coat interface. Finally,
+the toughness of the TGO is significantly greater thanthe top-coat toughness ( Table 1 ). Thus, contrary to
+what has been assumed before [26], the inner edge of the
+annular crack is not likely to propagate into the TGO.
+As shown in Section 4.1 , bond-coat/TGO separation
+occurs as h/Rincreases, which may alter K*inEq. (5) .
+Howe ver, E vans et al. [26]have shown that, for such a
+case, the more important ‘tail’ portion (higher c/R)o f
+theK*function that go verns c*/Ris not significantly
+altered. In other words, despite bond-coat/TGO separa-
+tion, Eq. (5) andFig. 13 can be used to calculate c*/R.
+4.3. Failure
+Returning to the case of bond-coat/TGO separation
+(Section 4.1 ), the loci of the normalized initial crack
+length, co/R, and the corresponding normalized arrest
+crack length, c*/R, as a function of h/Rare plotted in
+Fig. 14 . Once again, the models considered here are
+invalid for h/R/C21 /2.0. As was shown in Fig. 11 , for
+h/RB /0.4 bond-coat/TGO separation does not occur.
+For h/R/C21 /0.4, the normalized initial crack size co/R
+decreases with increasing h/R. Physically, this implies
+that as the TGO becomes thicker the smaller initial
+cracks can propagate. The corresponding c*/Rare also
+plotted in Fig. 14 ,value for which is cut-off at 1, beyond
+which the crack enters a compressi ve region. In sum-
+mary, bond-coat/TGO separation occurs only after a
+critical TGO thickness has reached. Once a crack is
+Fig. 14. Plots showing the loci of co/Randc*/Ras function of h/Rfor
+the two types of failure modes considered (see schematic insets): (i)
+bond-coat/TGO cracking case ( Fig. 11 ); and (ii) top-coat cracking case
+(Fig. 13 ). Cracking ensues only beyond critical h/Rvalues for both
+cases: (i) h/R/C30/0.45; and (ii) h/R/C30/0.6. In case (i), c*/Ris set at 1, the
+upper limit, for h/R/C21/0.5.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 128
+
+initiated at co/R, it pops-in and arrests at corresponding
+c*/R, which equals 1 for h/R/C21 /0.5.
+Also plotted in Fig. 14 are loci of co/Rand corre-
+sponding c*/Ras a function of h/Rfor the top-coat
+cracking case ( Fig. 13 ). Once again, cracking does not
+occur until a critical TGO thickness condition is
+reached, which corresponds to h/R/C30 /0.6 here. For
+h/R/C21 /0.6, similar to the bond-coat/TGO separation
+case, co/Rdecreases with increasing h/R. The corre-
+sponding c*/Rvalues, howe ver, increase with increasing
+h/R. In summary, beyond a critical h/Rratio, cracks of
+initial size co/Rpop-in and arrest at corresponding c*/
+R, reaching a maximum value of c*/Rof 2.35 for the
+particular geometry considered here.
+4.4. Concluding remarks
+A few concluding remarks are in order for the
+modeling aspect of this work. Fig. 14 indicates that
+cracking in the top-coat precedes bond-coat/TGO
+separation. Howe ver, the critical h/Rvalues in both
+cases are highly sensiti ve to the geometry and the values
+of the mechanical/thermal properties of the TBC con-
+stituents. Therefore, one cannot assert as to which type
+of cracking occurs first. It is suggested that both types of
+cracking may occur simultaneously. As h/Rincreases,
+ultimate spallation failure occurs when the different
+types of cracks link up. For the particular idealized
+geometry considered here ( Fig. 10 ), coalescence of the
+normalized cracks c*/Rin the top-coat would occur at
+c*/R/C30 /2.0. In reality, coalescence will depend on the
+undulation wa velength, which can be highly variable.
+Finally, it is not clear how the linking of the bond-coat/
+TGO crack and the top-coat crack through the TGO
+occurs. It has been suggested that the dri ving force
+which dri ves the bond-coat/TGO separation contributes
+to the TGO cracking and crack linkup. Thus, the
+ultimate failure of the TBC can occur by different
+combinations of the abo ve cracking e vent (bond-coat/
+TGO separation, top-coat cracking, TGO cracking)
+acting together or by singular e vents occurring at
+different locations and e ventually linking up.
+Based on this modeling effort, some guidelines to
+impro ve the performance of plasma-sprayed TBC are
+suggested. First, increase the toughness of the top-coat,
+perhaps by eliminating the splat boundaries/cracks using
+innovative deposition methods [11]. Second, impro ve
+the strain tolerance of the top-coat by introducing
+cracks/separations normal to the metal/ceramic interface
+[11,33] , something akin to electron-beam physical- vapor
+deposited TBC. Third, reduce the roughness of the
+bond-coat surface before top-coat deposition, thereby
+making the bond-coat/TGO interface flatter, without
+sacrificing the top-/bond-coat adhesion. This is likely to
+reduce the out-of-plane stresses that dri ve bond-coat/
+TGO interface cracking. This approach has been usedsuccessfully in a particular EB-PVD TBC system [34].
+Finally, since failure is go verned by the thickness of the
+TGO, reduce the rate of TGO growth for prolonged life.
+This can be accomplished by using more oxidation-
+resistant bond-coats and/or achie ving lower tempera-
+tures at the top-/bond-coat interface by using a lower
+thermal conducti vity top-coat [35,36] .
+5. Summary
+During thermal cycling of the commercial plasma-
+sprayed TBCs studied here, the TGO was found to
+thicken rapidly, reaching an a verage thickness of /C2 /12
+mmi n/C2 /400 1-h cycles. An a verage compressi ve
+residual stress of the order of 1 GPa was present in
+the TGO, as measured using the PLPS method. The
+average life of these TBCs was found to be 348 cycles
+Microstructural obser vations re vealed the following:
+.The bond-coat/TGO and TGO/top-coat interfaces
+were highly undulated.
+.Cracking occurred at the bond-coat/TGO interface,
+and in some instances also at the TGO/top-coat
+interface, but primarily at crests of bond-coat un-
+dulations.
+.During TGO growth, the bond-coat/TGO separation
+resulted in ‘layering’ of the TGO at asperity crests.
+.In the undulation-trough regions, cracking primarily
+occurred within the top-coat.
+.The primary failure modes in these TBCs appear to
+be cracking of the bond-coat/TGO interface, cracking
+within the top-coat, and linking of these by fracture
+of the TGO.
+A simple failure model was used to describe some of
+these cracking modes using existing fracture-mechanics
+formulations. The important features of this model are:
+.Key progressi ve process responsible for failure is the
+thickening of the TGO layer.
+.The thermal-expansion mismatch and the elastic-
+modulus mismatch are considered.
+.Stresses do not exist in the TGO or the top-coat at the
+maximum temperature.
+.Cracking at the bond-coat/TGO interface at undula-
+tion crests is dri ven by out-of-plane tensile stresses
+arising from the compressed TGO.
+.The out-of-plane stresses in the top-coat change from
+being compressi ve to being tensile as the TGO
+thickens, and dri ve the top-coat cracks in the
+undulation-trough regions.
+Based on this model some suggestions are made for
+impro ving TBC performance.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 129
+
+Acknowledgements
+This research was sponsored by the Department of
+Energy/Ad vanced Gas Turbines Systems Research grant
+(AGTSR) No. 99-01-SR073 administered by the South
+Carolina Institute of Energy Studies. The authors thank
+Drs. Y. Sohn and K. Vaidyanathan for experimental
+assistance, and Professors D.R. Clarke and W. Pompe
+for fruitful discussions.
+References
+[1] R.L. Jones, in: K.H. Stern (Ed.), Metallurgical and Ceramic
+Coatings, Chapman & Hall, London, 1996, p. 194.
+[2] A.G. E vans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, F.S.
+Pettit, Prog. Mater. Sci. 46 (2001) 505.
+[3] N.P. Padture, M. Gell, E.H. Jordan, Science 296 (2002) 280.
+[4] M.B. Beardsley, in: J. Fairbanks (Ed.), Proceedings of the 1990
+Coatings for Ad vanced Heat Engines Workshop, Department of
+Energy, Washington DC, USA, 1990, p. 1153.
+[5] R.A. Miller, C.E. Lowell, Thin Solid Film 95 (1982) 265.
+[6] B.C. Wu, E. Chang, S.F. Chang, C.H. Chao, Thin Solid Films 172
+(1989) 185.
+[7] E.Y. Lee, R.R. Biederman, R.D. Sisson, Mater. Sci. Eng. A121
+(1989) 467.
+[8] E.A.G. Shillington, D.R. Clarke, Acta Mater. 47 (1999) 1297.
+[9] K.W. Schlichting, Ph.D. Dissertation, Uni versity of Connecticut,
+Storrs, CT, 2000.
+[10] A. Rabiei, A.G. E vans, Acta Mater. 48 (2000) 3963.
+[11] N.P. Padture, et al., Acta Mater. 49 (2001) 2251.
+[12] J.R. Christensen, D.M. Lipkin, D.R. Clarke, K. Murphy, Appl.
+Phys. Lett. 69 (1996) 3754.
+[13] K.W. Schlichting, K. Vaidyanathan, Y.H. Sohn, E.H. Jordan, M.
+Gell, N.P. Padture, Mater. Sci. Eng. A291 (2000) 68.[14] X.Y. Gong, D.R. Clarke, Oxid. Met. 50 (1998) 355.
+[15] J.A. Nychka, D.R. Clarke, Surf. Coat. Technol. 146 (2002) 110.
+[16] Y.H. Sohn, K. Vaidyanathan, M. Ronski, E.H. Jordan, M. Gell,
+Surf. Coat. Technol. 146 (2002) 102.
+[17] K. Vaidyanathan, Ph.D. Dissertation, Uni versity of Connecticut,
+Storrs, CT, 2001.
+[18] E. Schumann, C. Sarioglu, J.R. Blachere, F.S. Pettit, G.H. Meier,
+Oxid. Met. 53 (2000) 259.
+[19] D.R. Clarke, W. Pompe, Acta Mater. 47 (1999) 1749.
+[20] W. Pompe, unpublished work, 2001.
+[21] J.S. Wang, A.G. E vans, Acta Mater. 47 (1999) 699.
+[22] C.H. Hsueh, P.F. Becher, E.R. Fuller, S.A. Langer, W.C. Carter,
+Mater. Sci. Forum 308 /C1/311 (1999) 442.
+[23] C.H. Hsueh, E.R. Fuller, Scripta Mater. 42 (2000) 781.
+[24] R.W. Da vidge, Mechanical Beha viour of Ceramics, Cambridge
+University Press, London, (1979) 85 /C1/87.
+[25] R.M. Christensen, Mechanics of Composite Materials, Kreiger
+Co, Malabar, FL, USA (1979) 47 /C1/50.
+[26] A.G. E vans, M.Y. He, J.W. Hutchinson, Prog. Mater. Sci. 46
+(2001) 249.
+[27] J.T. DeMasi, K.D. Shefﬂer, M. Ortiz, M., NASA Contractor
+Report No. 182230, 1989.
+[28] E.F. Rejda, D.F. Socie, T. Itoh, Surf. Coat. Technol. 113 (1999)
+218.
+[29] D.K.M. Shum, Y.Y. Huang, Eng. Fract. Mech. 37 (1990) 107.
+[30] T.S. Cook, F. Erdogan, Int. J. Eng. Sci. 10 (1972) 677.
+[31] J.L. Beuth, Int. J. Sol. Struct. 28 (1992) 1657.
+[32] M.Y. He, J.W. Hutchinson, Int. J. Sol. Struct. 25 (1989) 1053.
+[33] D.M. Gray, Y.C. Lau, C.A. Johnson, M.P. Borom, W.A. Nelson,
+U.S. Patent, No. 6,180,184, 2001.
+[34] K. Vaidyanathan, M. Gell, E.H. Jordan, Surf. Coat. Technol.
+133/C1/134 (2000) 28.
+[35] N.P. Padture, M. Gell, P.G. Klemens, U.S. Patent, No. 6,015,630,
+2000.
+[36] M.J. Maloney, U.S. Patent, No. 6,117,560, 2000.K.W. Schlichting et al. / Materials Science and Engineering A342 (2003) 120 /C1/130 130

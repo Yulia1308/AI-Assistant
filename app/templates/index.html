@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}Главная — FF Pro{% endblock %}
+{% block content %}
+<div class="dashboard">
+    <header class="dashboard-header">
+        <div class="header-main">
+            <h1 class="page-title">Главная</h1>
+            <p class="page-subtitle">На данной странице можно ознакомиться с порядком работы с программой</p>
+        </div>
+        <div class="system-status">
+            <div class="status-item">
+                <span class="status-dot"></span>
+                <span>FreeFEM: <code>готов</code></span>
+            </div>
+            <div class="status-item warning">
+                <span class="status-dot"></span>
+                <span>БД: <code>подключена</code></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="workflow-grid">
+        <div class="workflow-card primary">
+            <div class="card-label">01. Геометрия</div>
+            <h3>Лопатки</h3>
+            <p>Создание, импорт и параметризация профилей. Управление координатами и сечениями.</p>
+            <a href="/blades" class="action-link">Перейти в модуль →</a>
+        </div>
+        <div class="workflow-card">
+            <div class="card-label">02. Аппроксимация</div>
+            <h3>Подготовка сетки</h3>
+            <p>Сглаживание контуров, генерация узлов, экспорт для расчётных моделей.</p>
+            <a href="/approximation" class="action-link">Запустить →</a>
+        </div>
+        <div class="workflow-card">
+            <div class="card-label">03. Материалы</div>
+            <h3>Свойства и сплавы</h3>
+            <p>Библиотека материалов, температурные зависимости, состав сплавов.</p>
+            <a href="/materials" class="action-link">Открыть →</a>
+        </div>
+        <div class="workflow-card">
+            <div class="card-label">04. Расчёт</div>
+            <h3>Моделирование</h3>
+            <p>Конечно-элементный анализ, граничные условия, визуализация результатов.</p>
+            <a href="/simulation" class="action-link">Начать →</a>
+        </div>
+    </section>
+
+    <h2 class="page-title" style="font-size: 1.2rem; margin: 8px 0 14px;">ИИ-ассистент по газотермическому напылению</h2>
+    <section class="workflow-grid">
+        <div class="workflow-card primary">
+            <div class="card-label">05. Вопросы</div>
+            <h3>Вопросы по статьям</h3>
+            <p>Ответы только по загруженным источникам: со ссылками, рисунками и проверкой чисел.</p>
+            <a href="/assistant/" class="action-link">Задать вопрос →</a>
+        </div>
+        <div class="workflow-card">
+            <div class="card-label">06. База знаний</div>
+            <h3>Документы</h3>
+            <p>Список статей и диссертаций, загрузка новых PDF, число извлечённых рисунков и режимов.</p>
+            <a href="/assistant/documents" class="action-link">Открыть →</a>
+        </div>
+        <div class="workflow-card">
+            <div class="card-label">07. Режимы</div>
+            <h3>Подбор режима напыления</h3>
+            <p>Регрессионные модели по данным из статей, рекомендации и список режимов для проверки.</p>
+            <a href="/assistant/regimes" class="action-link">Перейти →</a>
+        </div>
+        <div class="workflow-card">
+            <div class="card-label">08. Данные</div>
+            <h3>Режимы</h3>
+            <p>Проверка и исправление режимов, собственные эксперименты. <b id="reviewCountHome"></b></p>
+            <a href="/assistant/regimes/data" class="action-link">Открыть →</a>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    fetch('/assistant/regimes/review/count').then(r => r.json()).then(d => {
+        const el = document.getElementById('reviewCountHome');
+        if (el) el.textContent = d.count ? `На проверке: ${d.count}.` : 'Записей на проверку нет.';
+    }).catch(() => {});
+</script>
+{% endblock %}

@@ -1,0 +1,1004 @@
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+1 Copyright © 2012 by ASME Proceedings of ASME Turbo Expo 2012: Shaping the Future of Turbines 
+GT2012 
+Copenhagen, DE, June 11-15, 2012 
+                            2012-69654 
+ 
+ 
+ 
+DEVELOPMENT AND ASSESSMENT OF COATINGS FOR  
+FUTURE POWER GENERATION TURBINES 
+ 
+ 
+M. A. Alvin 
+U.S. DOE National Energy Technology Laboratory 
+Pittsburgh, PA 15236, USA 
+ 
+K. Klotz and B. McMordie 
+Coatings for Industry, 
+Souderton, PA 18964, USA 
+ 
+B. Gleeson 
+University of Pittsburgh 
+Pittsburgh, PA 15261, USA D. Zhu 
+NASA Glenn Research Center 
+Cleveland, OH 44135, USA 
+ 
+B. Warnes 
+Corrosion Control Consultants, Inc.  
+Beaver, PA 15009, USA 
+ 
+B. Kang and J. Tannenbaum 
+West Virginia University  
+Morgantown, WV 26506, USA 
+  
+  
+ 
+ABSTRACT 
+The N ETL-Regional University Alliance (RUA) continues to 
+advance technology development critical to turbine 
+manufacturer efforts for achieving DO E Fossil Energy (FE ’s) 
+Advanced Turbine Program Goals.  In conjunction with NETL, 
+Coatings for Industry (CFI), the University of Pittsburgh, 
+NASA GRC, and Corrosion Control Inc., efforts have been 
+focused on development of composite thermal barrier coating 
+(TBC) architectures that consis t of an extreme temperature 
+coating, a commercially applied 7-8 YSZ TBC, a reduced cost 
+bond coat, and a diffusion barrier coating that are applied to 
+nickel-based superalloys or single crystal airfoil substrate 
+materials for use at temperatures > 1450ºC (>  2640ºF).  
+Additionally, construction of a unique, high temperature 
+(~1100ºC; ~2010ºF), bench-scale, micro-indentation, non-
+destructive (NDE) test facility at West Virginia University 
+(WVU) was completed to experimentally address in-situ  
+changes in TBC stiffness during extended cyclic oxidation 
+exposure of coated single crystal coupons in air or steam-
+containing environments.  The efforts and technical 
+accomplishments in these areas are presented in the following 
+sections of this paper. 
+ 
+INTRODUCTION 
+Gas turbines are the workhorse of power generation systems, 
+and current land-based engine technology advancements are 
+linked directly to our country's economy and energy security.  Technical advancement for any type of gas turbine generally 
+implies better performance, great er efficiency and extended 
+component life.  From the standpoint of cycle efficiency and 
+durability, this suggests that a continual goal for higher gas 
+turbine-inlet-temperatures (TITs) with reduced levels of coolant 
+is desirable.  Realization of future high-efficiency, near-zero 
+emission turbine power systems depends critically on the 
+advancement of thermal protection of hot sections, such as the 
+first stage vanes and blades, and control of secondary flows. 
+Current technology for protecting such airfoils relies primarily 
+on the combined effects of ther mal barrier coatings (TBCs) and 
+convective cooling.  However, the state-of-the-art (SOTA) 
+development in both TBC materials and cooling technologies is 
+insufficient to meet the thermal-mechanical demands imposed 
+by the hot gas with elevated TITs.  This overall suggests that 
+significant advances in TBC performance and durability and 
+turbine cooling effectiven ess must be achieved. 
+ 
+Current coal-fired Integrated Gasification Combined Cycle 
+(IGCC) plant operating efficiencies range between 35-45%.  
+DOE FE’s goals are targeting pl ant efficiencies of 45-50% at 
+<$1000/kw, with near zero-emissions including CO 2 with 
+multi-product production (i.e., elect ricity and hydrogen).  The 
+DOE FE goals for advanced hydrogen-fired turbines are 3-5 
+percentage points above a 7FA e ngine.  Technology developers 
+have performed systems analyses using proprietary data and 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+2 Copyright © 2012 by ASME advanced modeling capabilities, predicting that designs 
+stemming from their R&D effort s will exceed this goal [1]. 
+ 
+While improvements to turbine efficiencies may be achieved by 
+the use of recuperation to preheat the air entering the 
+combustor, improved sealing and clearance control technology 
+and improved steam cycles, the largest efficiency gains are 
+believed to be achieved by increasing the engine inlet 
+temperature.  By using closed -loop steam cooling in place of 
+compressor discharge air, current  H-series gas turbines that 
+were developed under the Advanced Turbine Systems (ATS) 
+program are able to increase in let operating temperatures from 
+~1260ºC (~2300ºF) to ~1425ºC (~2600ºF), making better use 
+of available compressor air.   
+ 
+Future advanced hydrogen-fired and oxy-fuel turbines that are 
+now being designed to meet DOE FE’s goals will experience an 
+enormous level of thermal and mechanical loading as TITs 
+approach 1425-1760 C (2600-3200 F; Table 1) [2].   
+Currently there is no commercially available functional 
+metallic-based system that can maintain a reasonable level of 
+compositional and microstruc tural stability for prolonged 
+exposure above temperatures of ~1050°C (~1920ºF).  Alloys 
+for high temperature applications are often protected from 
+surface degradation by either an overlay or a di ffusion coating 
+that contains the β-NiAl phase as a primary constituent [3].  
+Such β-containing coatings have a sufficiently high aluminum 
+content to form a continuous scale layer of the slow growing 
+and highly stable oxide Al 2O3 at both intermediate (700-
+1000°C; ~1290º-1830ºF) and high (>1000°C; ~1830ºF) 
+temperatures. The thermally grown oxide (i.e., TGO: Al 2O3) 
+serves as an effective barrier, protecting the coated component 
+from the process environment. 
+ 
+ 
+Table 1 — Advanced Turbine Operating Conditions [2] 
+ 
+ Syngas 
+Turbine 
+2010 Hydrogen 
+Turbine 
+2015 Oxy-Fuel 
+Turbine 
+2010 Oxy-Fuel 
+Turbine 
+2015 
+Combustor 
+Exhaust Temp, C  
+>1480  
+>1480   
+Turbine Inlet 
+Temp, C  
+1370  
+1425  
+620 760 (HP) 
+1760 (IP) 
+Turbine Exhaust 
+Temp, C  
+595   
+595   
+Turbine 
+Inlet Pressure, 
+psig  
+265  
+300  
+450 1500 (HP) 
+625 (IP) 
+ 
+Combustor 
+Exhaust 
+Composition, %  
+CO2 (9.27) 
+H2O (8.5) 
+N2 (72.8) 
+Ar (0.8) 
+O2 (8.6)  
+CO2 (1.4) 
+H2O (17.3) 
+N2 (72.2) 
+Ar (0.9) 
+O2 (8.2 )  
+H2O (82) 
+CO2 (17) 
+O2 (0.1) 
+N2 (1.1) 
+Ar (1)  
+H2O (75-90) 
+CO2 (25-10) 
+O2, N2, Ar 
+(1.7) 
+ 
+In addition to increased TITs, the advanced hydrogen-fired and 
+oxy-fuel turbines are projected to operate in a combustion gas 
+environment containing >20% moisture (Table 1).   Important criteria for structural materials exposed to the combination of 
+high temperature (i.e., above ~1000°C; ~1830ºF) and high 
+steam concentrations include sufficient thermal stability, low 
+vapor pressure of the surface materials and/or the reaction 
+product(s) formed, and compatib ility of any coating material 
+with the underlying substrate.  With regard to this last criterion, 
+surface protection via an oxidati on resistant coating is, in 
+reality, a necessity, and it will be critically important to 
+maintain the stability of the coating for an extended service 
+(i.e., 8,000-30,000 hrs).  This means that there must be minimal 
+interdiffusion between the subs trate and the surface-modified 
+region.  The constraint of long-term resistance in steam-
+containing environments at very high temperatures removes 
+surface modifications that are or  react to form silica- or 
+chromia-based products.  A viable engineering solution is to 
+utilize a metallic Al 2O3-scale forming surface coating with an 
+intermediate diffusion barrier that will essentially preclude 
+coating-substrate interdiffusion and, hence, sustain the 
+protective properties of the coating. 
+ 
+As commercially applied diffusion or overlay bond coat 
+systems are subjected to high temperature for extended periods 
+of time, oxidation (i.e., formation of thick TGOs) and rumpling 
+of the bond coat surface result which induce stress and 
+spallation of the insulating air plasma sprayed (APS) or 
+electron beam physical vapor deposition (EB-PVD), yttria 
+stabilized zirconia (YSZ) TBCs  ultimately leading to reduced 
+turbine operating life.  Mitiga ting not only bond co at oxidation, 
+but also surface rumpling are essential for extending the 
+operating lifetime of TBC systems.   
+ 
+Incorporating the use of commercially applied YSZ TBCs 
+extends the operating use of current nickel-based superalloy 
+and single crystal substrates to ~1200-1300ºC (~2190-2370ºF).  
+Above these temperatures significant sintering leads to 
+microstructural changes and a reduction of the strain tolerance 
+in combination with an increase of Young’s modulus.  
+Additionally phase transformations occur, leading to the 
+formation of tetragonal and cubic phases.  Upon cooling, the 
+tetragonal phase further undergoes transformation to the 
+monoclinic phase which is accompanied by a volume change, 
+leading to spallation of the coating.  To extend turbine airfoil 
+operation to temperatures >1300 C (>2370 F), extreme 
+temperature coatings as thos e materials with pyrochlore 
+structures and high melting points (i.e., La 2Zr2O7, La 2Hf2O7, 
+Gd 2Zr2O7 or Nd 2Zr2O7) are being evaluated. 
+ 
+Traditionally, materials technology for power generation gas 
+turbines has followed the aircraft technology [4]. During the 
+last decade, dramatic compe tition in the power equipment 
+industry has boosted technology to the level achieved in the 
+aviation turbines just years before [5].  Industrial gas turbines 
+(IGTs) use single crystal and directionally solidified blades and 
+vanes, rhenium-containing nickel-based superalloys, advanced 
+metallic and ceramic coatings. The large size of IGT 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+3 Copyright © 2012 by ASME components shows limits of trad itional casting techniques, and 
+newly developed (gas cooling cas ting) or rediscovered (liquid 
+metal cooling) processes are being extensively evaluated. 
+Single crystal components require also a new generation of 
+reconditioning technologies, such as epitaxial brazing and laser 
+cladding. Differences in component size and, especially, 
+operating conditions, will result in  stronger separation of aero 
+and IGT material development lines in the future. 
+ 
+APPROACH 
+In order to maintain the structural integrity of future land-based 
+power generation turbine components under the extreme 
+conditions shown in Table 1, (1) durable TBCs, (2) high 
+temperature creep resistant meta l substrates, and (3) effective 
+cooling techniques, will be required.  While advances in 
+substrate materials have been limited for the past decades, 
+thermal protection of turbine airfoils for future hydrogen-fired 
+and oxy-fuel turbines will rely primarily on collective advances 
+in TBCs and aerothermal cooling.  To address the DOE FE 
+goals for Advanced Power Syst ems, NETL-RUA has developed 
+an integrated materials, heat transfer, and secondary flow team 
+effort whose primary goal  is focused on achieving  
+ 
+ Development of advanced mate rial system architectures 
+that permit operation of turbine airfoils at temperatures 
+>50-100ºC higher than current SOTA components. 
+ Development of novel, manufacturable, internal airfoil 
+cooling technology concepts that achieve a cooling 
+enhancement factor of 5. 
+ Development of advanced, manufacturable, airfoil film 
+cooling concepts that achieve a 50% reduction in required 
+cooling flow. 
+ Design, construction and operation of a world-class test 
+secondary flow rig facility  for testing new cooling 
+improvement strategies for the turbine rotating blade 
+platform which ultimately reduce fuel burn. 
+ 
+Specific to the area of materials development, efforts at NETL 
+and CFI have been focused on development of a wet spray 
+diffusion bond coat system that can be applied to nickel-
+based superalloys and single crystal substrates and integrated 
+with either commercially sprayed APS or EB-PVD YSZ TBCs, 
+or with overlay coatings capable of providing thermal 
+insulating properties up to temperatures approaching 1600-
+1700ºC ( 2910-3090 F) (Figure 1).  Additionally integration 
+of the low cost diffusion bond coat with diffusion barrier 
+coatings (DBCs) developed at the University of Pittsburgh has 
+been undertaken to mitigate interdiffusion of bond coat 
+systems and the underlying metal substrate, in order to retain a 
+protective alumina scale along th e external surface of the bond 
+coat, as well as retain alumina within a reservoir along the 
+surface of the metal substrate during extended high 
+temperature operation.   
+ 
+ 
+ 
+Figure 1 – NETL TBC composite architecture 
+ 
+Determination of the coating’s material properties as a 
+function of exposure time in high temperature, air and/or 
+steam-containing environments, simulating either hydrogen-
+fired or oxy-fuel turbine conditions, provides a basis for 
+establishing residual coating durability and life.  Utilizing the 
+high temperature micro-indentation techniques developed at 
+West Virginia University provides capabilities for predicting 
+potential TBC spallation locations on metal substrates prior to 
+their occurrence.  The efforts and technical accomplishments in 
+each of these materials development areas follow. 
+ 
+MATERIALS DEVELOPMENT 
+ 
+Bond Coat System Development and Integration with 
+Extreme Temperature Overlays 
+Commercial bond coatings that are used in the production of 
+TBCs consist of two types: the MCrAlY overlays (M = Ni, Co) 
+and Pt-aluminide diffusion coatings.  Overlay coatings are 
+applied by low pressure plas ma spray (LPPS), high velocity 
+oxygen fuel (HVOF), or air plasma spray (APS) thermal spray 
+processes.  Diffusion aluminides are manufactured by pack 
+cementation, above the pack techniques, chemical vapor 
+deposition (CVD), or slurry processes.  In order to demonstrate 
+the feasibility for development of a reduced cost, high 
+temperature, oxidation resistant bond coat, NETL has 
+collaboratively worked with CFI to develop bond coat systems 
+targeted for use in advanced hydrogen-fired and oxy-fuel land-
+based turbine applications.  The bond coats consist primarily of 
+aluminum particles suspended in a binder system that is 
+sprayed onto the surface of single crystal (i.e., René N5) 
+coupons.  The coupons are subsequently diffused at 
+temperatures approaching 1070 C (1960F) resulting in the 
+formation of a dense surface layer containing primarily -
+nickel aluminide (Figure 2).  Chromium, cobalt and small 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+4 Copyright © 2012 by ASME amounts of finely dispersed refractory metals (i.e., Ta, W, Mo, 
+and Re) from the underlying metal substrate are present in the 
+coating indicating that the high activity bond coat, referred to 
+as A1D, had been inwardly grown.  The thicknesses of the 
+bond coat and interdiffusion zone consistently have been 
+identified as 50-55 µm and 25-30 µm, respectively. 
+ 
+ 
+ 
+Figure 2  Cross-sectional micrograph of the A1D bond coat 
+system 
+ 
+In order to address the high temperature oxidative stability of 
+these systems, René N5/A1D coupons were subjected to 
+extended cyclic bottom-loading furnace testing at 1100 C 
+(2010F).  The mass change of the coupons was monitored as 
+a function of time, and post-test cross-sectional scanning 
+electron microscopy (SEM) anal yses were performed.  These 
+data were compared to results obtained for similarly tested 
+commercial SOTA MCrAlY (M=NiCo) and Pt-Al bond coat 
+systems, as well as uncoated René N5/Y .  Bench-scale testing 
+indicated that with the addition of the A1D coating along the 
+external surface of René N5/Y , the cyclic oxidation stability of 
+the single crystal substrate was approximately tripled (René 
+N5/Y: 850 cycles vs René N5/A1D: 2,120 cycles prior to 
+crossing through zero mass change).  The René N5/A1D 
+system was shown to exceed the 1100 C (2010F) cyclic 
+oxidation life of René N5/SOTO-PtAl and René N5/Pt-Hf Mod 
+-’ G2P ( 1,600 and 1,100 thermal cycles, respectively; 
+Figure 3).  
+ 
+Post-test cross-sectional SEM analyses indicated that the 
+external surface of the A1D bond coat was relatively planar 
+after 2,100 thermal cycles, which implies that enhanced 
+adherence of applied YSZ TBC layers would occur, as 
+ratcheting or rumpling of the bond coat surface is negligible.  
+Internal detrimental secondary reaction zones (SRZ) were not 
+observed after extended high temperature exposure of the A1D 
+bond coat system. 
+ 
+ 
+ 
+Figure 3  Mass change as a function of cyclic oxidation at 
+1100C (2010F) for diffusion-based bond coat systems 
+ 
+ 
+ 
+ 
+ 
+Figure 4  NASA GRC laser flux test facility 
+Bottom left photo: Coupon exposure in air at 1100C (2010F) 
+Bottom right photo: Coupon exposure in air/steam at 1100C (2010F) 
+ 
+As these materials are projected to experience high steam 
+concentrations (Table 1), and thermal gradients through the 
+thickness of the ceramic-metal architecture as the result of 
+internal cooling that will be required to maintain metal 
+substrate temperatures at <1100 C (<2010 F), further testing 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+5 Copyright © 2012 by ASME was conducted in NASA GRC’s air and steam thermal flux test 
+facilities (Figure 4).  Five te sts were conducted during FY11 
+which maintained the bond co at surface temperature at 
+1100C (2010F) for 1 hour followed by 3 minutes at room 
+temperature, with repeated cycling for a total of 50 hours of 
+testing.  With time, the surf ace temperature of the bond coat 
+increased slightly due to incr eased laser power absorption from 
+the oxide scale which formed.  During testing, slight laser 
+power adjustments were made in order to maintain a constant 
+bond coat surface temperature.  After 50 hours of laser flux 
+testing in either air or steam, the surfaces of the René N5/A1D 
+coupons visually appeared to be intact (i.e., absence of material 
+removal or spallation).   
+ 
+Post-test cross-sectional SEM an alyses of the René N5/A1D 
+coupons indicated that although cracks were intermittently 
+evident in the bond coat after laser thermal flux exposure, 
+little if any evidence of coating failure had occurred, as there 
+was no indication of aluminum depletion in the coating.  The 
+average thickness of the surface oxide that formed after 50 
+hours of exposure in air was 18 µm, while in steam an 
+average 19.6 µm scale thickness was formed.  Surface 
+energy dispersive x-ray an alyses (EDAX) identified the 
+presence of alumina with hafn ium-rich transient oxides. 
+ 
+Thermal flux testing was additionally conducted in air and in 
+steam using René N5/A1D coupons that were coated with 
+250-270 µm commercial 7-8 APS YSZ and 550 µm NASA 
+GRC’s low conductivity ZrO312 coating (ZrO 2-2.8wt%Y 2O3-
+3.3wt% Gd 2O3-3.6wt% Yb 2O3; Figure 5).   A René N5/LPPS 
+MCrAlY/APS YSZ/ZrO312 coupon ( 300 µm MCrAlY) was 
+additionally subjected to laser flux testing.  The external 
+surface temperature of each coupon was maintained at 
+1480C (2700F), with an interface bond coat temperature 
+of 1100C (2010F), and a back surface metal substrate 
+temperature of 1000C (1830F).  During the first hours of 
+exposure at temperature which were followed by cooling to 
+room temperature, the thermal conductivity of the TBC 
+coating increased possibly due to sintering and/or porosity 
+reduction within the topcoat layers.  Thereafter very slight 
+conductivity reduction resulted possibly from defect formation 
+(i.e., gaps; microcracks) within the topcoat or along the TGO 
+interface.  At test termination after being subjected to 50 hours 
+of thermal flux testing in air, the TBC coatings visually 
+appeared to be intact (Figure 6).  Very minor edge buckling or 
+spallation was observed for the MCrAlY coupon.  In contrast, 
+after 49 cycles in steam, the René N5/A1D/APS YSZ/ZrO312 
+coupon experienced spallation along half of the coated coupon 
+surface, possibly as the result of  exposure to the steam thermal 
+flux environment or from stresses imposed along the edge of 
+the coupon by test fixture clamping. 
+ 
+Post-test microstructural charact erization indicted that when 
+the coupons were subjected to thermal flux testing in air, there was little evidence of coating failure.  Specifically, although 
+there were features of aluminum depletion in both the A1D 
+and MCrAlY bond coats, both maintained a continuous 
+alumina TGO surface scale ( 5 µm, and 5-10 µm, 
+respectively).  SEM characteriza tion, however, indicated that 
+the MCrAlY overlay bond coat had more extensive 
+degradation than the A1D diffusion bond coat, that is, the 
+overlay coating had numerous large internal oxide formations 
+(Figure 7), while the diffusion coating did not.  The superior 
+performance of the diffusion coating is considered to be due, 
+at least in part, to a higher aluminum concentration in the 
+silicon-containing β-A1D aluminide coating in comparison to 
+the lower aluminum-containing γ + β MCrAlY coating. 
+ 
+Surface SEM characterization of the air exposed coupons 
+indicated that some flaking of the porous ZrO312 coating had 
+occurred which is characteristic  of plasma sprayed ceramic 
+coatings after thermal cycling.   
+ 
+ 
+ 
+ 
+Figure 5  Cross-sectional micrograph of the René 
+N5/A1D/YSZ/ZrO312 coupon after 50 hrs of thermal flux 
+testing in air at 1100 C (2010F) 
+ 
+ 
+ 
+Figure 6  TBC Coated Coupons after Laser Flux Testing 
+Left photo: René N5/A1D/APS YSZ/ ZrO312; Air at ~1482 C (2700 F),  
+50, 1 hr cycles 
+Middle photo: René N5/LPPS MCrAlY/APS YSZ/ZrO312; Air at ~1482 C 
+(2700 F), 50, 1 hr cycles 
+Right photo: René N5/A1D/APS YSZ/ZrO312; Steam at ~1482 C (2700 F), 
+49, 1 hr cycles 
+ 
+ 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+6 Copyright © 2012 by ASME 
+ 
+ 
+Figure 7  SEM cross-sectional micrograph illustrating 
+internal oxidation of the bond coating of the  
+René N5/LPPS MCrAlY/APS/ZrO312 coupon 
+ 
+When exposed to steam, failure of the René N5/A1D/APS 
+YSZ/ZrO312 coating occurred as a result of cracking in the 
+TBC adjacent to the ceram ic bond coat interface.  
+Investigators in numerous prior studies of plasma sprayed 
+ceramic coatings suggest that this type of failure is the result 
+of thermal mismatch between the bond coat and the TBC.  
+However, if thermal expansion mismatch alone were the cause 
+of the observed failure, then for a given set of cyclic test 
+parameters, all three coupons shoul d have failed, but they did 
+not.  Published information on oxidation in air plus water 
+vapor indicates that water vapor increases the growth rate of 
+alumina at high temperature.  Po st-test characterization of the 
+René N5/A1D coupons identified the formation of a 
+continuous 2 µm and 2.5 µm alumina scale after 50 hours 
+of exposure at 1100 C (2010F) in air and steam, 
+respectively. When coated with  an external TBC layer, an <5 
+µm and 3-7 µm scale formed along the A1D surface of the 
+René N5/A1D/APS YSZ/ZrO312 coupons after 50 hours of 
+exposure in air and steam, respectively.  The slight increase in 
+TGO thickness for coupons with an APS YSZ coating reflects 
+additional exposure time at high temperature during 
+application of the TBC, as well as possible diffusion of 
+oxygen from the YSZ at the bond co at interface.  In contrast 
+an 5-10 µm scale formed along the surface of the René N5/ 
+LPPS MCrAlY/ZrO312 coupon after 50 hours of laser flux 
+testing in air.  If it were suggested that the internal stress in the 
+TBC increases as alumina forms, then coupons with a faster 
+growing oxide would have greater internal stress after the 
+same thermal exposure time, than coupons with a slower 
+growing scale on the bond coat.  If this were the case, then the 
+René N5/LPPS MCrAlY/APS/ZrO312 coating should 
+similarly have failed.  A combination of internal stress, and 
+possibly stress resulting from test fixture clamping are 
+considered as contributors to failure of the René N5/A1D/APS 
+YSZ/ZrO312 coating during high temperature, thermal flux, 
+steam exposure.  
+ 
+ Diffusion Barrier Coating Systems 
+Important criteria for structural materials exposed to the 
+combination of high temperature (i.e., above ~1000°C; 
+~1830ºF) and high steam concentrations include sufficient 
+thermal stability, low vapor pre ssure of the surface materials 
+and/or the reaction product(s) fo rmed, and compatibility of any 
+coating material with the underlying substrate.  As a result, 
+surface protection via an oxidation resistant coating is essential 
+for extended high temperature exposure (i.e., 8,000-30,000 hrs 
+of turbine operating life), with minimal interdiffusion between 
+the substrate and the surface-modi fied region.  The constraint 
+of long-term resistance in steam-containing environments at 
+very high temperatures removes surface modifications that are 
+or react to form silica- or chromia-based products.  A viable 
+engineering solution is to utilize a metallic Al 2O3-scale forming 
+surface coating with an intermedia te diffusion barrier that will 
+essentially preclude coating-substrate interdiffusion and, hence, 
+sustain the protective properties of the coating. 
+ 
+Recent research on rhenium-base alloys has shown a range of 
+Re-Cr-Ni-based compositions can act as a highly effective 
+diffusion barrier layer between a heat resistant alloy and an Al-
+reservoir layer to form and maintain a protective, long lasting 
+Al2O3 scale [6]. Coatings with a two-layer structure comprised 
+of an inner, Re-base alloy layer and an outer β-NiAl layer have 
+been successfully formed on th e nickel-base superalloys and 
+even niobium-base alloys. 
+ 
+With respect to NETL-RUA’s DBC development during FY11, 
+DBC-source powder was prepared at the Ames Laboratory via 
+high-energy mechanical milling (Zoz mill). The -DBCs were 
+deposited at the Caterpiller Inc.’s Technical Center via HVOF 
+deposition onto nickel-based Haynes 230 and Haynes 214 
+substrates which were provided by Haynes International.  The 
+Al-reservoir layer was a standard NiCrAl overlay (Ni-343 from 
+Praxair) that was also deposite d via HVOF.  The advantage of 
+directly depositing the DBC systems by a plasma spray process 
+is that it provides practical tractability and compositional 
+flexibility.  The nominal composition of the NiCrAlY overlay 
+coating was 67Ni-22Cr-10Al-1Y (wt%). 
+ 
+DBC layers that were formed during conduct of this effort had 
+thicknesses of ~20 μm and 45 μm (referred to as “thin” and 
+“thick” respectively; Figure 8).  For the DBCs, the targeted 
+composition was 40Re-40Cr-20Ni (at%); however, EDAX 
+analysis revealed that the av erage composition of the thick 
+DBC was 50Re-24Cr-26Ni (at%); while that of the thin DBC 
+was 72Re-14Cr-11Ni.  The reason(s) for the thin DBC 
+composition being quite different from the targeted 
+composition is currently not understood, but it is noteworthy 
+that such a Re-rich composition corresponds to an (unwanted) 
+equilibrium σ + -Re + -Ni phase constitution.  
+ 
+The general performance of the deposited DBC systems was 
+assessed by conducting thermal exposures at 1100 C and 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+7 Copyright © 2012 by ASME 1200°C ( 2010F and 2190F).  Of particular interest were 
+the stability and effectiveness (in terms of serving as a diffusion 
+barrier) of the DBCs tested. 
+ 
+ 
+ 
+ 
+Figure 8  Representative cross-sec tional micrographs of the 
+as-manufactured (a) thin and (b) thick DBC systems 
+ 
+For the thick DBC deposited on Haynes 214, there was found 
+to be little change in Re c ontent after 100 hrs of thermal 
+exposure at 1100°C ( 2010F); although, a small amount of a 
+Cr-enriched phase formed at the NiCrAlY/DBC interface 
+(Figure 9).  For thin DBCs, some degree of incompatibility 
+between the DBC and the NiCrAl Y overlay was evident. Even 
+so, the DBC was effective.  
+ 
+The thick DBC was also found to be reasonably effective for 
+exposures at 1200°C ( 2190F); although, Re was found to 
+have diffused from the DBC to the NiCrAlY coating and Al 
+from the coating to the DBC, as well as permeability of 
+constituents from the D BC into the Haynes 214 substrate.  As a 
+consequence, there was a meas ureable change in the DBC 
+composition with increasing exposure time at 1200°C 
+(2190F).  For both the thin and the thick DBC systems, there 
+was no evidence of interactions that led to the formation of 
+embrittling topologically closed  packed (TPC) phases. 
+ 
+ 
+ 
+ 
+ 
+Figure 9 – Cross-sectional micrographs of the (a) thin and (b) 
+thick DBC systems after 100 hrs exposure at 1100°C 
+(2010F) 
+ 
+Micro-Indentation Stiffness Evaluation of Thermal Barrier 
+Coated Materials 
+To address extended TBC stability and potential life, unique 
+bench-scale, micro-indentation,  non-destructive test facilities 
+were constructed at West Virginia University.  Durability 
+testing at room temperature was conducted during FY10 on 
+commercially TBC coated René N5 coupons that were 
+subjected to extended high temperature exposure and 
+subsequent micro-indentation characterization to address 
+residual stiffness of the coating, as well as to project potential 
+coating spallation.  Similarly during FY10, the residual stresses 
+generated within the TBC/bond co at interface due to thermal 
+cyclic loadings were correlated to measured indentation 
+stiffness response of TBCs for predicting coating life (i.e., 
+spallation failure) [7-17].  The unloading surface stiffness 
+responses obtained from micro- indentation of TBC coupons 
+subjected to various thermal loadings has proven to be a viable 
+criterion for predicting TBC spallation failure location. Based 
+on a multiple loading/partial unloading procedure, slopes from 
+various loads were able to be evaluated for abnormalities or 
+correlation to thermal loading cycles. Failure locations for both 
+isothermal and cyclically exposed René N5/MCrAlY/APS, as 
+well as René N5/MDL/EB-PVD TBC coupons were correctly 
+predicted.  Finite element analysis of YSZ/TGO/bond coat 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+8 Copyright © 2012 by ASME interface stresses produced upon cooling has provided an 
+explanation to experimentally  observed cracking and failure 
+patterns near and within the debonded/spalled region.   
+ 
+During FY11 research efforts at WVU in collaboration with 
+NETL were focused on the design and construction of the high 
+temperature micro-indentation testing system.   Figure 10 
+shows a schematic and the assembled test facility for high 
+temperature micro-indentation testing of coated coupons in a 
+steam-containing environment.  
+ 
+ 
+ 
+Figure 10  High temperature micro-indentation system 
+ 
+For calibration purposes, commercially as-manufactured René 
+N5/MCrAlY/APS YSZ TBC coupons were first subjected to 
+surface stiffness measurements using a room temperature, 
+table-top, micro-indentation test unit.  The coupon was then 
+mounted in the high temperature micro-indentation test facility, 
+and after proper loading alignment, in-situ  room-temperature 
+micro-indentation tests were performed.  The resulting coating 
+surface stiffness values were shown to be comparable for 
+testing in either micro-indentation test facility (i.e., 21.8 GPa 
+and 19.2 GPa, respectively).  The as-manufactured TBC 
+surface response data serve as the initial or baseline René 
+N5/MCrAlY/APS YSZ TBC stiffness which would be used for 
+comparison during extended high temperature exposure. 
+ 
+In-situ  micro-indentation testing was then conducted on a René 
+N5/MCrAlY/APS coupon after ~100 hrs of exposure to temperatures of 1100ºC ( 2010F).  In-situ  indentation testing 
+was additionally conducted on a second as-manufactured René 
+N5/MCrAlY/APS coupon that was subjected to thermal cyclic 
+loading conditions.  This consisted of heating the TBC coupon 
+to 1100ºC ( 2010F) with in-situ  indentation testing, and then 
+cooling the coupon to room temperature with in-situ  
+indentation testing.  This procedure was subsequently repeated 
+during extended high temperature exposure in air. 
+ 
+Due to the nature of in-situ  high-temperature micro-indentation 
+testing, substantial data noise occurred which is unavoidable.  
+A data selection approach was adopted where only the linear 
+portion of the unloading data is used for the surface stiffness 
+response measurement (i.e., data shown in red; Figure 11).  
+ 
+ 
+ 
+ 
+Figure 11 – In-situ  micro-indentation testing of René 
+N5/MCrAlY/APS at 1100ºC ( 2010F; Cycle 9, Test 9-1; 
+Measured surface stiffness response: 13.9GPa ) 
+ 
+As shown in Figures 12 and 13, during the initial hours of 
+testing there was a substantial increase in the measured surface 
+stiffness response at both room temperature and 1100ºC 
+(2010F).  It was expected that some degree of TBC sintering 
+occurred during initial exposure of the as-manufactured 7-
+8YSZ coupons to temperatures of 1100ºC ( 2010F) (i.e., 
+conditioning of the as-manufactured matrix), leading to an 
+increase in strength.  Noticeab ly there was a substantial 
+increase of measured surface stif fness at room temperature, 
+which can be attributed to residual stress build-up in the TBC 
+(when cooling to room temperature).  However, after 40 to 50 
+hours of high temperature exposure, the measured surface 
+stiffness responses began to decrease.  The reduction in surface 
+stiffness was attributed to strength degradation of the 7-8YSZ 
+as micro-cracking results, thus resulting in a loss of strength, 
+during continued thermal cycling. 
+ 
+Figure 14 shows a cross-sectional micrograph of René 
+N5/MCrAlY/APS TBC coupon after being subjected to 
+~40 hours of thermal cycling (room temperature to 1100ºC 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+9 Copyright © 2012 by ASME (2010F)).  A thin TGO layer was present.  Debonding or 
+spallation at the YSZ/TGO or  bond coat interface was not 
+observed.  As the René N5/MCrAlY/APS TBC coupon is 
+continued to be thermally cycled, the thickness of the TGO 
+layer is projected to increase a nd alter the interfacial residual 
+stress distribution, leading to ev entual interfacial top coat/TGO 
+spallation failure.    
+ 
+ 
+ 
+ 
+Figure 12  Surface stiffness response of the 
+René N5/MCrAlY/APS TBC coupon at room temperature 
+ 
+ 
+ 
+Figure 13  Surface stiffness response of the 
+René N5/MCrAlY/APS TBC coupon at 1100ºC ( 2010F) 
+ 
+ 
+ 
+ 
+Figure 14  Cross-section micrograph of the 
+René N5/MCrAlY/APS coupon after ~ 40                               
+thermal cycles (room temperature to 1100ºC ( 2010F)) 
+ 
+AEROTHERMAL HEAT TRANSFER ENHANCEMENT 
+AND SECONDARY FLOW REDUCTION  
+In addition to the materials and coatings development efforts 
+conducted during FY11 , NETL, the University of Pittsburgh, 
+and Virginia Polytechnic Institute and State University (VT), 
+collaboratively demonstrated increased airfoil internal double 
+wall or skin cooling enhancement through the use of novel pin-
+fin arrays achieving heat transfer improvements of a factor of 
+4.8 over smooth channel architectures for a wide range of 
+Reynolds numbers, as well as a 60-70% enhancement in 
+cooling effectiveness with a 50% reduction in coolant mass 
+flow through the use of tripod cooling holes.  A collaborative 
+research project was also initiated with The Pennsylvania State 
+University (PSU) that is focused on designing and constructing 
+a world-class test facility for testing new cooling improvement 
+strategies for the turbine rotati ng blade platform.  The primary 
+focus of the turbine test facility is to increase turbine 
+efficiencies by using new desi gns in sealing the interfaces 
+between stationary and rotating airfoil components.  The efforts 
+and technical accomplishments in these areas are presented in 
+detail in alternate publications and conference proceedings [18-
+21]. 
+ 
+SUMMARY AND CONCLUSIONS  
+With high temperature, high pressure turbine blade operating 
+life greatly exceeding 1,000 hours, and with the β-phase of the 
+bond coat still remaining, it can be inferred from a knowledge 
+of interdiffusion behaviors that the average metal substrate 
+temperature for current systems is significantly below 1150°C 
+(~2100ºF).  In current engines, maintaining the stability of the 
+metal substrate requires the application of TBCs and the 
+implementation of effective cooling techniques.  The stability 
+of these architectures is, howev er, limited to temperatures of 
+<1300ºC (<2370ºF).  Significant advancements in TBC 
+performance and durability, as well as turbine cooling 
+effectiveness are therefore n eeded as future engines are 
+designed to be operated at TITs approaching  1425-1760 C 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+10 Copyright © 2012 by ASME (2600-3200 F).  As a result, efforts have been focused in the 
+NETL-RUA projects to addre ss potential novel advanced 
+material and airfoil heat transfer  concept development for next 
+generation, high temperature, land-based engines. 
+ 
+Bond Coat System Development and Integration with 
+Extreme Temperature Overlays 
+In our current materials devel opment research effort, cross-
+sectional examination of the we t sprayed, reduced cost, A1D 
+bond coat indicated that the outer layer was predominantly 
+aluminum-enriched (brittle) Ni Al.  Although the A1D coating 
+continued to form a protective alumina surface layer during 
+extended thermal cycling, the A1D bond coating was 
+apparently sensitive to cracking when its surface was directly 
+subjected to laser heating.  When an APS TBC layer was 
+applied along the A1D bond coat surface, crack formations 
+were not observed after laser flux testing. It should also be 
+noted, the laser flux testing is not commonly used in high 
+temperature cyclic oxidation studies, and consequently, there is 
+little if any data available in the technical literature for 
+comparison purposes.   
+ 
+In order to address the potential for extended operation of 
+TBCs systems at temperatures >1300ºC (>2370ºF), René N5 
+coupons were coated with bond coat systems, as well as with 
+commercially applied YSZ, and NASA GRC’s extreme 
+temperature overlay coating.  Fifty hours of laser flux testing 
+was completed, exposing the bi-layer TBC architecture to 
+external coating surface temperature of 1480C (2700F).  
+The influence of water vapor in the high temperature gas phase 
+environment was shown to impact stability and life of the bi-
+layer coatings during thermal flux testing.  Specifically, 
+coupons tested in steam failed while those tested in air did not.   
+ 
+For coupons tested in air, the MCrAlY overlay bond coat was 
+more severely degraded than the A1D diffusion aluminide, 
+which may be a direct result of the lower aluminum 
+concentration in the MCrAlY ove rlay coating compared to the 
+silicon-containing aluminide.  Consequently, the TBC system 
+with the A1D diffusion aluminide bond coat would probably 
+endure more thermal cycles (i.e., longer high temperature life) 
+prior to failure than that with an MCrAlY bond coating.   
+ 
+Diffusion Barrier Coating Systems 
+In order to demonstrate proof-of-concept of deposition and 
+functionality of the DBC system on a nickel-based substrate, 
+Haynes 230 and Haynes 214 were selected for the initial DBC 
+materials development effort.  Results for tests using Haynes 
+230 and Haynes 214 substrates suggest that an HVOF-
+deposited DBC can be effective for a NiCrAlY bond coat 
+overlay, but effectiveness decreases with increasing exposure 
+temperature above 1100°C ( 2010F).  
+ 
+At 1100°C ( 2010F), when primarily of σ-composition, the 
+DBC was adequately stable, showing no obvious decrease in thickness.  The Re-Ni-Cr DBC showed some reaction with Ni-
+22Cr-10Al-1Y (wt%) coating and Haynes 214, forming a Cr-
+rich phase that was inferred to be -Cr.  The thick ( -based) 
+DBC was effective in limiting coating/substrate interdiffusion.  
+ 
+The high-energy mill -powder fabrication followed by the 
+HVOF deposition of that powder is considered to be an 
+effective DBC processing route. Moreover, this route provides 
+the latitude to deposit a range of Al-reservoir overlays, such as 
+the NiCrAlY used in the FY11 study.  
+ 
+Micro-Indentation Stiffness Evaluation of Thermal Barrier 
+Coated Materials 
+As a viable research tool, a  high temperature micro-indentation 
+test facility was successfully de signed and constructed at WVU 
+for determining TBC material properties (i.e., stiffness) during 
+extended exposure at high temperature in air and steam-
+containing environments.  Preliminary tests were conducted for 
+both in-situ  high temperature and room temperature stiffness 
+measurements of René N5/MCrAlY/APS TBC coupons during 
+cyclic oxidation testing in air at 1100ºC ( 2010F).  Test results 
+revealed an increase of surf ace stiffness due to possibly 
+sintering of the top coat duri ng the initial thermal exposure, 
+followed by a reduction in stiffness which is currently 
+attributed to strength degradation of the 7-8YSZ as micro-
+cracking occurs during continued thermal cycling.  Notably, 
+surface stiffness measurements at 1100 C (2010F) are >50% 
+lower than stiffness measurem ents determined at room 
+temperature, indicating the infl uence of temperature on coating 
+system material properties.   
+ 
+ACKNOWLEDGMENTS  
+We acknowledge Mr. Richard Dennis, DOE NETL Turbine 
+Technology Manager, for his technical support.  Efforts are 
+being performed under the NETL Contract DE-FE-
+0004000.5.622.243.001/002. 
+ 
+Tests and metallographic preparations conducted by Dr. Nan 
+Mu at the University of Pittsburgh, now at the National Center 
+for Materials Service Safety (NCM S) in China, are gratefully 
+acknowledged.  We additionally acknowledge Mr. Jeffery 
+Colston and Mr. Ken Murphy at Howmet International for 
+application of the APS YSZ TBC coatings.  The efforts of Dr. 
+Minking Chyu, Mr. Sean Siw, Dr. Pavin Ganmol, Dr. Srinath 
+Ekkad, Mr. Chris LeBlanc, Dr. Karen Thole, and Dr. Michael 
+Barringer are acknowledged for their contributions to the heat 
+transfer and secondary flow technology development aspects of 
+this project. 
+REFERENCES 
+1. Current and Future Technologi es for Gasification-Based 
+Power Generation, Volume 2: A pathway Study Focused 
+on Carbon Capture Advanced Power Systems R&D Using 
+Bituminous Coal , November 25, 2009, DOE/NETL-
+2009/1389. 
+
+This material is declared a work of the U.S. Government and is not subjected to copyright protection in the United States.  
+ Approved for public release; Distribution is unlimited. 
+11 Copyright © 2012 by ASME 2. R.A.Dennis, FE Research Direction – Thermal Barrier 
+Coatings and Health Monitoring Techniques , Workshop 
+on Advanced Coating Materials and Technology for 
+Extreme Environments, Pennsylvania State University, 
+State College, PA, September 12 - 13, 2006.  
+3. B. Gleeson, Journal of Propulsion and Power , 22, 375 
+(2006). 
+4. W.Schlacter, G.H.Gessinger, in E.Bachelet, et al (Eds.) 
+High-Temperature Materials for Power Engineering , 
+Kluwer Academic Publishers, Dordrecht, 1990, p.1. 
+5. M. Konter and M.Thumann, Materials and Manufacturing 
+of Advanced Industrial Gas Turbine Components , J. 
+Materials Processing Technologies, Vol. 117, Issue 3, 
+November 23, 2001, P.386-390. 
+6. Prof. Toshio Narita, Hokkaido University, Japan, 
+communications with Brian Gleeson.   
+7. J.Tannenbaum, K.Lee, B.Kang, and M.A.Alvin, Non-
+Destructive Spallation Prediction of Thermal Barrier 
+Coatings by a Load-Based Micro-Indentation Technique,  
+Materials Science and Technology 2010, Houston, TX, 
+October 17-21, 2010. 
+8. J.Tannenbaum, C.Chou, B.Kang, and M.A.Alvin, A 
+Portable Load-Based Micro-Indentation Technique for On-
+Site Mechanical Property Evaluation of Structural 
+Components, Materials Science and Technology 2010, 
+Houston, TX, October 17-21, 2010. 
+9. J.Tannenbaum, K.Lee, B.Kang, and M.A.Alvin, Non-
+Destructive Thermal Barrier Coating Spallation Prediction 
+by a Load-Based Micro-Indentation Technique,  2010 
+ASME International Mechanical Engineering Congress 
+and Exposition, Vancouver, British Columbia, Canada, 
+November 12-18, 2010. 
+10. K.Lee, J.Tannenbaum, B.Kang, and M.A.Alvin, A Load-
+Based Depth-Sensing Indentation Technique for Elastic-
+Plastic Material Mechanical Property Evaluation , 2010 
+ASME International Mechanical Engineering Congress 
+and Exposition, Vancouver, British Columbia, Canada, 
+November 12-18, 2010. 
+11. J.Tannenbaum, K.Lee, B.Kang, and M.A.Alvin, An 
+Indentation Based Non-Destructive Evaluation Technique 
+for Thermal barrier Coating Spallation Prediction , 35th 
+International Conference and Exposition on Advanced 
+Ceramics and Composites, Daytona Beach, FL, January 
+23-28, 2011. 
+12. J.Tannenbaum, K.Lee, B.S.-J. Kang and M.A.Alvin , 
+Material Performance of TBCs in High Temperature 
+Moisture-Containing Environments Using a Load-based 
+Micro-indentation Technique,  TMS Annual Meeting & 
+Exhibition, San Diego, CA, February 27 – March 3, 2011. 
+13. J.Tannenbaum, B.S.-J.Kang and M.A.Alvin , The 
+Development of a Non-Dest ructive Multiple Partial 
+Unloading Micro-Indentation Technique for Thermal 
+Barrier Coating Spallation Prediction,  TMS Annual 
+Meeting & Exhibition, San Diego, CA, February 27 – 
+March 3, 2011. 14. J.Tannenbaum, B.S.Kang and M.A.Alvin, Material 
+Performance of TBC Systems at High Temperature in 
+Moisture Rich Environments Using a Load-Based Micro-
+Indentation Technique, ASME 2011 International 
+Mechanical Engineering C ongress & Exposition, Denver, 
+CO, November 11-17, 2011. 
+15. K.Lee, J.Tannenbaum, B.S.Kang and M.A.Alvin, A Load-
+Based Depth-Sensing Indentation Technique for Elastic-
+Plastic Material Mechanical Property Evaluation: 
+Numerical and Experimental Investigation, ASME 2011 
+International Mechanical Engineering Congress & 
+Exposition, Denver, CO, November 11-17, 2011. 
+16. B.Kang, J.Tannenbaum and M.A.Alvin, TBC System 
+Performance in Simulated Land-Based Gas Turbine 
+Environments Using a Load-Based Micro-Indentation 
+Technique, MS&T Conference, Columbus, OH, October 
+16-20, 2011. 
+17. K.Lee, J.Tannenbaum, B.Kang and M.A.Alvin, A Multiple 
+Partial Unloading Indentation Technique for Elastic-
+Plastic Mechanical Property Evaluation: Numerical and 
+Experimental Investigation, MS&T Conference, 
+Columbus, OH, October 16-20, 2011. 
+18. S.Siw, M.Chyu, and M.A.Alvin, Heat Transfer 
+Enhancement of Internal Cooling Passage with Triangular 
+and Semi-Circular Shaped Pin-Fin Arrays , ASME Turbo 
+Expo, Copenhagen, Denmar k, June 11-15, 2012 (GT2012-
+69266). 
+19. S.Siw, M.Chyu, and M.A.Alvin, Investigation of Heat 
+Transfer Enhancement and Pressure Characteristics of 
+Zig-Zag Channel , ASME Turbo Expo, Copenhagen, 
+Denmark, June 11-15, 2012 (GT2012-69268). 
+20. C.LeBlanc, S.Ekkad, and M.A.Alvin, Flow Visualization 
+and Film Cooling Effectiveness of Tripod Antivortex 
+Injection Holes on a Flat Plate , ASME Turbo Expo, 
+Copenhagen, Denmark, June 11-15, 2012. 
+21. K.Thole and M.Barringer, Development of a Rotating 
+Turbine Rig at Penn State to Study Secondary Flow 
+Leakages and Aerothermal Cooling, UTSR Conference, 
+September 25-27, 2011, Columbus, OH. 
+ 

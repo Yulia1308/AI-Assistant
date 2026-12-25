@@ -1,0 +1,793 @@
+402 Current Nanoscience, 2012 , 8, 402-409   
+ 1875-6786 /12 $58.00+.00  © 2012 Bentham Science Publishers  Fabrication and Evaluation of Plasma- Sprayed Nanostructured  and Conventional 
+YSZ Thermal Barrier Coatings  
+Hossein Jamali*, Reza Mozafarinia, Reza Shoja Razavi, Raheleh Ahmadi-Pidani and Mohammad  Reza 
+Loghman-Estarki 
+Department of Materials Engineering, Malek-Ashtar University of Technology, Shahinshahr, Isfahan,  Iran 
+Abstract: Yttria stabilized zirconia (YSZ) nanostructured and conventional coatings have been prepared  by atmospheric plasma spraying 
+(APS) on NiCoCrAlY-coated superalloy substrates. Bonding strength test w as carried out based on the ASTM-C-633-01. To evaluate 
+thermal insulation value of coatings, the thermal insulation capability test was des igned and administered. Field emission scan ning elec-
+tron microscope (FESEM) and X-ray diffractometry (XRD) were employed to chara cterize the microstructures and the phase composi-
+tions of the powders and coatings. Nanostructured YSZ coating ex hibited a bimodal microstructure consisting of nanosized particles re-
+tained from the powder and microcolumnar grains formed through the resolidification of t he molten part of powder, whereas the m icro-
+structure of conventional YSZ coating consisted of columnar-grain  splats. Both nanostructured and conventional YSZ coatings con sisted 
+of the non-transformable tetragonal phase. The results revealed that nanostructured coating, due to unique microstructure conta iner of 
+nanozones, presented improved bonding strength and thermal insulation  capability as compared to the conventional coating.  
+Keywords:  Thermal barrier coating, nanostructure, microstructure, YSZ, plasma sprayi ng, bonding strength, thermal insulation capability.  
+1. INTRODUCTION 
+ Thermal barrier coatings (TBCs) are extensively used in gas 
+turbine engines to provide thermal insulation for hot-section metal 
+components and also to increase turbine efficiency. Currently, a 
+typical duplex TBC system is composed of the thermally insulating 
+yttria stabilized zirconia (YSZ) ceramic top coat and an underlying 
+oxidation-resistant bond coat such as MCrAlY (M = Ni and/or Co) 
+overly coatings or aluminide Pt-modified diffusion coatings [1-9]. 
+In practice, zirconia alloyed with 6-8 wt.% Y 2O3 is the composition 
+most commonly used for TBCs due to high durability under thermal 
+cycling [10-15]. The ceramic top coat may be applied using either 
+atmospheric plasma spraying (APS) or electron beam physical va-
+por deposition (EB-PVD) [16-20]. However, because of the high 
+capital cost in setting up a commercial EB-PVD equipment [1] and 
+very low thermal conductivity of plasma-sprayed TBCs [11, 21], 
+plasma spraying process has found high acceptance so far.  
+ The next generation of TBCs is developed for improving the 
+efficiency of gas turbines. Creation of nanostructure is a promising 
+approach to fabricate new ceramics generation [22] and modern 
+TBCs. Recently, nanostructured zirconia based TBCs deposited by 
+atmospheric plasma spraying have been received with high interest 
+because of some extraordinary properties which are not found in 
+conventional counterparts. Researchers have shown that the devel-
+opment of nanostructured YSZ coatings might enhance the per-
+formance of TBCs due to increase of thermal insulation capability 
+[23-27] and improvement of thermal cycling lifetime [26-31]. 
+However, in spite of the importance of this issue, few reports on 
+plasma-sprayed nanostructured TBCs have been published. To the 
+best of our knowledge, to date the built up evolution of nanostruc-
+tured coating by using plasma spraying of agglomerated nanostruc-
+tured powders has not been deeply discussed. Therefore, this work 
+aims to fabricate plasma-sprayed nanostructured zirconia based 
+TBCs and their evaluation by comparing them with the conven-
+tional TBCs, to acquire a better understanding of microstructure, 
+bonding strength and thermal insulation capability of plasma-
+sprayed nanostructured TBCs and to provide some substructure  
+ 
+*Address correspondence to this author at the Department of Materials 
+Engineering, Malek-Ashtar University of Technology, Shahinshahr, Isfahan, 
+Iran; Tel: +98 312 5225041; Fax: +98 312 5228530;  
+E-mail: h.jamali@mut-es.ac.ir (Hossein Jamali) for development of TBCs. The creation mechanism of nanostruc-
+tured TBC using plasma spraying of agglomerated nanostructured 
+zirconia based powders is also discussed. 
+2. EXPERIMENTAL PROCEDURES 
+2.1. Preparation of TBCs 
+ Inconel 738LC Ni-based superalloy was used as the substrate 
+material. In order to enhance the adhesion of the coating and obtain 
+a sharp-peaked surface contour, the substrate was first blasted with 
+alumina grit and then cleaned with acetone. Two ceramic powders 
+of nanostructured ZrO 2-7 wt.% Y 2O3 (Nanox S4007, Inframat 
+Corp., Farmington, CT) and conventional ZrO 2-8 wt.% Y 2O3 
+(Metco 204NS, Sulzer Metco, Westbury, NY) as a feedstock for top 
+coat and commercially Ni-23Co-18Cr-6Al-1Y (wt.%) powder (22 
+SN 6883, S.N.M.I.-Avignon) as a feedstock for bond coat were 
+atmospheric plasma sprayed by the Plasma-Technik A3000S sys-
+tem (Sulzer Metco, Wohlen, Switzerland) with a F4-MB plasma 
+torch (Sulzer Metco AG, Winterthur, Switzerland). Nanox S4007 
+powder consisted of agglomerated nanosized particles 15 to 150 μm 
+in diameter and the Metco 204NS powder had a particle size of 11 
+to 125 μm. Bond coat and conventional YSZ powders were sprayed 
+based on the standard parameters recommended by the Sulzer 
+Metco. The parameters used to spray the nanostructured YSZ coat-
+ing were developed internally. The parameters of plasma spraying 
+were summarized in Table 1. The thickness of the bond coat was 
+125±25 μm, and it was 265±25 μm for the top coat. 
+2.2. Bonding Strength Test 
+ The bonding strength of the coatings was measured according 
+to the ASTM-C-633-01 tensile adhesion test standard. The epoxy 
+adhesive used in this test was SW 2214 (3M Scotch-Weld, bond 
+strength ~70 MPa) which was cured at 130°C for 2 h. The bonding 
+strength value was calculated from testing four samples.  
+2.3. Thermal Insulation Capability Test 
+ To evaluate thermal insulation value of TBCs, the thermal insu-
+lation capability test was designed and administered. The schematic 
+illustration of thermal insulation capability test is shown in Fig. ( 1). 
+To implement the test, electric furnace door with a refractory mulite 
+was replaced. The substrate coated with TBC so that coated surface 
+inside furnace and substrate backsides in air, embedded within the 
+refractory mulite. In order to eliminate the effects of temperature 
+
+Fabrication and Evaluation of Plasma-Sprayed Nanostructured and Conventional  YSZ Current Nanoscience, 2012 , Vol. 8, No. 3    403 
+drop by substrate, cooling the substrate backside by the air and 
+instrumental errors, a similar substrate without TBC was used as 
+voucher sample. Open spaces between the refractory/ furnace and 
+refractory/ sample was closed using high temperature sealant. Three 
+thermocouples were used as sensors, one was located in the furnace 
+to measure the furnace temperatures (T 0) and others were sealed on 
+both sample backsides to monitor the backside temperatures of the 
+coated sample (T 1) and voucher sample (T 2). The thermocouples 
+were linked to thermometer and then computer to record the heating 
+temperature curves (T 0, T 1 and T 2). After installation, the electric 
+furnace was heated to 1000°C with the average rate of 15°C/min. 
+To stabilize temperature conditions, the samples were kept in 
+1000°C for 40 minutes. T 0, T1 and T 2 record from the beginning of 
+the test in one minute time intervals and t-T curves was plotted. 
+Finally, the thermal insulation capability by the temperature drop 
+across TBC ( T = T 2 – T 1) for twenty-end data was calculated. 
+2.4. Characterization 
+ The microstructural characteristics were investigated by a field 
+emission scanning electron microscope (FESEM) (S-4160, Hitachi 
+Ltd., Japan). Phase analysis of the powders and coatings has been 
+carried out with the use of X-ray diffractometry (XRD) (Bruker D8 
+Advance, Germany, Cu K  radiation,  = 1.5406 Å). The surface 
+roughness (R a) of YSZ coatings was measured by a roughness tester 
+(Mitutoyo SJ-201P, Japan). The roughness reported was the aver-
+age of five values scanned from different areas on coating surface. 3. RESULTS AND DISCUSSION  
+3.1. Microstructural Characteristics of the Nanostructured 
+Powder  
+ Fig. ( 2) illustrates the FESEM micrographs of morphology the 
+nanostructured YSZ powder. It is clearly observed from Fig. ( 2a) 
+that the powder particles are spherical. The examination of the sur-
+face of powder particle at higher magnification (Fig. ( 2b)) proved 
+that the nanostructured YSZ powder is porous and reconstituted 
+into micron-sized particle by the agglomeration of individual 
+nanosized YSZ particles, suitable for being fed and sprayed using 
+conventional thermal spray powder feeders. The cross-section view 
+of the nanostructured YSZ powder reveals in Fig. ( 3), the uniform 
+distribution of porosities within agglomerated nanostructured parti-
+cles is noticeably recognized. Microstructural characteristics of 
+conventional YSZ powder can be found elsewhere [32, 33]. 
+3.2. Coatings Microstructure  
+ Fig. ( 4a) shows a typical structure of conventional TBC com-
+posed of the conventional YSZ top coat and NiCoCrAlY bond coat 
+deposited on the superalloy substrate by APS process. Based on the 
+principle of the plasma spraying process, zirconia particles injected 
+into the plasma melt while transiting through the plasma plume. 
+The molten particles, having impact on the substrate surface, are 
+flattened by the force of impact and solidify to form splat [21, 34]. 
+In fact, molten particles continue depositing on previously piled-up  
+ Table 1. Parameters of Plasma Spraying 
+Parameter NiCoCrAlY Conventional YSZ Nanostructured YSZ 
+Current (A) 600 600 600 
+Voltage (V) 75 61 72 
+Primary gas, Ar (slpm) 65 35 35 
+Secondary gas, H 2 (slpm) 14 12 10 
+Carrier gas, Ar (slpm) 2.3 2.6 3.5 
+Powder feed rate (g/min) 40 40 18 
+Spray distance (mm) 120 120 120 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (1).  Schematic illustration of thermal insulation capability test. 
+
+
+404    Current Nanoscience, 2012 , Vol. 8, No. 3 Jamali et al. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (2).  FESEM micrographs of a) agglomerated nanostructured YSZ pow-
+der particle and b) particle of ( a) observed at higher magnification showing 
+individual nanosized YSZ particles. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (3).  FESEM micrographs of the polished cross-section of the agglomer-
+ated nanostructured YSZ powder. solidified splats and coating built as particle-by-particle with char-
+acteristic splat morphology. Fractured cross-section of conventional 
+YSZ coating is shown in Fig. ( 4b), splats have microcolumnar-
+grain structure. This columnar structure has formed by directional 
+solidification at rapid cooling [10, 21]. Also, the presence of intra-
+splat cracks in the splat structure is evident. The formation of these 
+cracks is attributed to residual stresses during the deposition process 
+[21, 35, 36]. The presence of inter-splat voids and pores depends on 
+random depos ition [37], the lack of complete overlap of adjacent 
+splats [38] and gas entrapment during the deposition process [36, 
+39].  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (4).  FESEM micrographs of a) polished cross-section of TBC with 
+conventional YSZ and b) fractured cross-section of conventional YSZ in the 
+TBC. 
+ 
+ Fig. ( 5) shows the top surface of the coating produced by using 
+the agglomerated nanostructured YSZ powder, except for splats 
+formed through solidification of fully molten powders, partially 
+molten powders are also present on the coating surface. The rela-
+tively higher surface roughness (R a) of this coating (9.67 m), as 
+compared to conventional coating (7.05 m), also confirms this 
+because partially molten particles involving in lower deformation 
+impact on the surface as compared to fully molten particles [40, 
+41]. 
+ Fig. ( 6a) shows the polished cross-section of the TBC with 
+nanostructured YSZ top coat. The fractured cross-section micro-
+graph of the nanostructured YSZ coating is shown in Fig. ( 6b). It 
+can be seen that the microstructure of the coating consists of two 
+distinctive structures. One is that the microcolumnar grains result-
+ing from resolidification of the molten part of YSZ powder. The  
+ 
+
+
+Fabrication and Evaluation of Plasma-Sprayed Nanostructured and Conventional  YSZ Current Nanoscience, 2012 , Vol. 8, No. 3    405 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (5).  FESEM micrographs of a) top surface of the coating produced by 
+using the agglomerated nanostructured YSZ powder and b) partially molten 
+zone of ( a) at higher magnification. 
+ 
+other is the loose microstructure retained from the non-molten part 
+of YSZ powder. Fig. ( 6c) shows the non-molten part of powder 
+within coating at high magnification. This zone is called nanozone. 
+The nanozones contain a large volume fraction of pores with the 
+size ranging from several tens to several hundreds of nanometer. It 
+can be perceived that the morphology of the nanozones is similar to 
+the morphology of the as-received nanostructured YSZ powder 
+(Fig. ( 2b)). Therefore, the presence of nanosized particles retained 
+from the powder (nanozones) within the matrix formed through 
+resolidification of the molten part of powder, created bimodal mi-
+crostructure of plasma-sprayed nanostructured YSZ coating. This 
+structure as compared with its conventional counterpart, is unique.  
+ In order to understand the formation of microstructure of 
+plasma-sprayed nanostructured TBC, we need to follow the se-
+quence of events leading to agglomerated nanostructured powder 
+particles with pass through plasma plume depositing on the sub-
+strate. During the plasma spraying of ceramics using the conven-
+tional approaches is essential to melt the degree of powder particles 
+in order to achieve the necessary physical conditions for cohesion 
+and adhesion of coating [35, 42-45]. Therefore, the most important 
+point in the process of plasma spraying of agglomerated nanostruc-
+tured powders is optimization of the spraying parameters, so that 
+only a part of powder particles is melted and a part of nanostructure 
+of feedstock powder as non-molten is embedded in the coating. 
+ One of the characteristics of the plasma is that the temperature 
+drops off very rapidly from the center to the outer periphery of the 
+plume [21, 35]. Therefore, plasma has different temperatures along 
+radial direction [46, 47]. Consequently, each particle experience 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (6).  FESEM micrographs of a) polished cross-section of TBC with 
+nanostructured YSZ, b) fractured cross-section of nanostructured YSZ coat-
+ing and c) non-molten nanoparticles (nanozones) within coating at high 
+magnification. 
+ 
+different heating rate during plasma spraying. Except for this 
+condition, the size of powder particles is also very important. The 
+melting of large particles will be more difficult than the small pa rti-
+cles. Therefore, the existence of more coarse particles in the nanos-
+tructured powder (15-150 μm), as compared to the conventional 
+powder (11-125 μm), will probably tend to difficult to coarse 
+particles melting due to their bigger volumes. In addition, in spite of 
+conventional YSZ powder particles that have relatively dense shell 
+[32], the nanostructured YSZ powder particles are porous (Fig. ( 2b) 
+and Fig. ( 3)). It should be emphasized that the porosity of the 
+
+
+406    Current Nanoscience, 2012 , Vol. 8, No. 3 Jamali et al. 
+nanostructured YSZ powder particles during plasma spraying plays 
+the same role as the porosity in a TBC, i.e., the porosity may create 
+a barrier against heat transfer from the plasma plume to the inner 
+core of the particles [25, 48], making it more difficult for them to 
+melt completely. All these conditions can lead to two different 
+melting states in the plasma plume. In the first state (Fig. ( 7a)), 
+powder particles during the spraying process are fully melted and 
+lose nanostructure. This state for example, occurs for the small 
+particle whose trajectory lies in the high temperature region of 
+plasma plume. The fully molten particles upon impact on substrate, 
+form splats like those found in conventional TBC. In the second 
+state (Fig. ( 7b)) which for example, occurs for coarse particle 
+whose trajectory lies in the relatively low temperature region of 
+plasma plume, only the exterior part of particle is melted and 
+remains intact inside. Therefore, in this state, the non-molten c ore 
+of powder will maintain the nanostructure of powder (nanozones) 
+and the molten part of powder is solidified with microcolumnar 
+structure. This is quite evident in Fig. ( 6b). The zones formed 
+through resolidification of the molten part of powders act as a 
+binder and keep nanozones together, thereby maintaining coating 
+integrity (Fig. ( 6a)). Schematic illustration of the creation mecha-
+nism of nanostructured coating by using plasma spraying of ag-
+glomerated nanostructured zirconia based powders is shown in Fig. 
+(8). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (7).  Schematic illustration of melting states during plasma spraying of 
+agglomerated nanostructured powders. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (8).  Schematic illustration of the creation mechanism of nanostructured 
+coating with bimodal microstructure during plasma spraying of agglomer-
+ated nanostructured zirconia based powders.  
+3.3. Phase Analysis 
+ The XRD patterns of the conventional and nanostructured YSZ 
+powders and coatings are shown in Fig. ( 9). According to XRD 
+patterns shown in Fig. ( 9a), conventional YSZ powder contained 
+mainly non-transformable tetragonal (T') phase of zirconia with a 
+small amount monoclinic phase which disappeared after plasma 
+spraying. The T' phase is typical of plasma-sprayed zirconia, which 
+is formed due to the quenching of molten particles at the substrate [21, 43]. The extremely high cooling rate (~106K/s) in the plasma-
+sprayed particles prevents the harmful phase transformation of zir-
+conia from the tetragonal to the monoclinic and creates the non-
+transformable tetragonal zirconia from the cubic phase by a marten-
+sitic phase transformation [21, 34, 49]. Based on XRD pattern 
+shown in Fig. ( 9b), the nanostructured YSZ powder contains T' 
+phase. Accordingly, the YSZ coating fabricated from nanostruc-
+tured powder contains only T' phase, because molten part of pow-
+der, due to rapid cooling, forms T' phase and non-molten part re-
+tains the T' phase. 
+3.4. Bonding Strength 
+ Table 2 shows the results of bonding strength for the nanostruc-
+tured and conventional coatings. The repeatability of the testing 
+results by using four TBC samples prepared in the same way was 
+verified. The nanostructured TBC exhibits an average bonding 
+strength that is approximately 1.8 times higher when compared to 
+the conventional TBC. The much higher bonding strength of the 
+thermally-sprayed nanostructured coatings, as compared to the 
+conventional coatings, has also been confirmed by other research 
+groups. Lima [45] and Jordan [50] were reported a bonding strength 
+2.4 times higher for the nanostructured titania coatings and 1.8 
+times higher for nanostructured alumina-titania coatings as com-
+pared to their conventional counterparts, respectively. The higher 
+bonding strength of the nanostructured TBC, as compared to the 
+conventional TBC, can be attributed to the coatings microstructure. 
+For the conventional ceramic coatings, cracks tend to propagate 
+along the weak area of the layer, i.e., splat boundaries [51]. In the 
+nanostructured coatings with a bimodal microstructure, the splat-
+boundary structure is periodically interrupted by non-molten parts 
+of powders (nanozones). Therefore, cracks propagating through 
+splat boundaries are arrested and/ or deflected after encountering 
+the nanozones in the nanostructured coating [42, 45, 52], thereby 
+increasing bonding strength of nanostructured coating. 
+3.5. Thermal Insulation Capability  
+ The main task of the TBCs is to reduce the heat transfer to the 
+hot-section metal components. Therefore, the thermal insulation 
+capability is considered as one of the most significant factors in 
+evaluating the performance of TBCs. In this study, the thermal 
+insulation capability of TBCs was evaluated by the temperature 
+drop across TBCs. 
+ Fig. ( 10) presents the recorded heating temperature curves of 
+the electric furnace (T 0), backside of substrate coated with TBC 
+(T1) and backside of substrate without TBC (T 2) versus time for the 
+nanostructured and conventional coatings. Based on the results, 
+thermal insulation capability for conventional and nanostructured 
+TBCs was found to be 119°C and 145°C, respectively. This demon-
+strates that the thermal insulation capability of the nanostructured 
+TBC, as compared to the conventional TBC, is higher.  
+ The ability of thermal insulation of plasma-sprayed YSZ coat-
+ings is attributed to characteristics of crystal structure and micro-
+structure resulting from spraying process. Generally, in the ceramic 
+materials, the lattice vibration controls thermal conductivity by 
+scattering of phonons and thereby hindering the transportation of 
+phonons [23]. In real crystal structures, scattering of phonons oc-
+curs when they interact with lattice defects such as vacancies, grain 
+boundaries, atoms of different masses and other phonons [53]. The 
+low thermal conductivity of bulk YSZ results from the low intrinsic 
+thermal conductivity of zirconia and phonon scattering defects in-
+troduced by the addition of yttria [11]. Adding yttria to the crystal 
+structure of zirconia led to the creation of O2- vacancies and local 
+strain fields in the lattice structure. These vacancies and strain fields 
+directly increase phonon scattering in the lattice [11, 53, 54]. The 
+microstructure of plasma-sprayed TBCs contains a network of mi-
+crocracks and porosities providing low thermal conductivity 
+through thickness [55, 56]. According to McPherson [51], plasma-
+
+
+Fabrication and Evaluation of Plasma-Sprayed Nanostructured and Conventional  YSZ Current Nanoscience, 2012 , Vol. 8, No. 3    407 
+sprayed ceramic conventional coatings exhibit a bimodal distribu-
+tion of porosity including coarse pores resulting from incomplete 
+filling of interstices among previously deposited particles and fine 
+pores resulting from incomplete contact between two piled up 
+splats. It can be seen from Fig. ( 6) that the nanostructured YSZ 
+coating exhibits a trimodal distribution of porosity including the 
+bimodal porosity distribution described, as well as the nanoporosi-
+ties associated with the nanozones (Fig. ( 6c)). Therefore, the pres-
+ence of this extra source of porosity in nanostructured coating in-creased the thermal insulation value. Also, in the nanostructured 
+YSZ coating, the presence of nanosized particles and accordingly, 
+the increasing boundaries contribute to more scattering of the pho-
+nons. On the other hand, with increased phonon scattering, there is 
+a high probability that phonon-phonon interactions will occur 
+whereby thermal conductivity will be further reduced.  
+ According previous explanation, the higher thermal insulation 
+capability of the nanostructured TBC, as compared to the conven- 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (9).  XRD patterns of powders and coatings of a) conventional and b) nanostructured YSZ. 
+Table 2. Bonding Strength of the Nanostructured and Conventional TBCs 
+Bonding strength (MPa) 
+Coating 
+Sample 1 Sample 2 Sample 3 Sample 4 Average 
+Nanostructured 43.46 35.86 45.05 43.83 42.05 
+Conventional 21.72 28.33 24.96 19.59 23.65 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. (10).  Heating temperature curves of furnace (T 0), backside of substrate coated with TBC (T 1) and backside of substrate without TBC (T 2); a) conventional 
+TBC and b) nanostructured TBC. 
+ 
+
+
+408    Current Nanoscience, 2012 , Vol. 8, No. 3 Jamali et al. 
+tional TBC, is attributed to the existence of nanosized particles 
+along with nanoporosity network in nanostructured coating. 
+CONCLUSION  
+ In this study, two kinds of nanostructured and conventional 
+zirconia based thermal barrier coatings were fabricated by atmos-
+pheric plasma spraying, and then evaluated. Some important results 
+can be summarized as follows: 
+1. The plasma-sprayed nanostructured YSZ coating presented a 
+unique bimodal microstructure comprising of nanosized parti-
+cles retained from the powder (nanozones) and microcolumnar 
+grains resulting from the resolidification of the molten part of 
+powder, whereas the microstructure of conventional YSZ coat-
+ing consisted of microcolumnar-grain splats. 
+2. The results of XRD revealed that both the plasma-sprayed 
+nanostructured and conventional YSZ coatings consisted of 
+only the non-transformable tetragonal phase. 
+3. Nanostructured coating, due to the presence of nanozones, ex-
+hibited a much higher bonding strength as compared to the con-
+ventional coating. 
+4. The presence of nanosized particles and nanoporosity network 
+associated with the nanozones in the nanostructured coating re-
+sults in improvement of thermal insulation capability than the 
+conventional coating. 
+ Based on the above results, it can be said that replacing the 
+conventional coatings with nanostructured coatings may be a prom-
+ising approach for TBCs development. However, detailed and sys-
+tematic researches over the behavior of nanostructured TBCs in the 
+operating condition during service seem necessary. 
+CONFLICT OF INTEREST 
+ None declared. 
+ACKNOWLEDGMENTS 
+ The authors would like to acknowledge Malek-Ashtar Univer-
+sity of Technology, department of materials engineering, for the 
+financial support. They would also like to gratefully thank the col-
+laboration of Hossein Zamani, Zia Valefi and Mohsen Jamali. 
+REFERENCES 
+[1] Wang, Y.Q.; Sayre, G. Commercial thermal barrier coatings with a double-
+layer bond coat on turbine vanes and the process repeatability. Surf. Coat. 
+Technol. 2009 , 203, 2186-2192. 
+[2] Morks, M.F.; Berndt, C.C.; Durandet, Y.; Brandt, M.; Wang, J. Microscopic 
+observation of laser glazed yttria-stabilized zirconia coatings. Appl. Surf. 
+Sci., 2010 , 256, 6213-6218. 
+[3] Tsai, P.C.; Lee, J.H.; Chang, C.L. Improving the erosion resistance of 
+plasma-sprayed zirconia thermal barrier coatings by laser glazing. Surf. Coat. 
+Technol. , 2007 , 202, 719-724. 
+[4] Feuerstein, A.; Knapp, J.; Taylor, T.; Ashary, A.; Bolcavage, A.; Hitch-
+man,N. Technical and economical aspects of current thermal barrier coating 
+systems for gas turbine engines by thermal spray and EBPVD: a review. J. 
+Therm. Spray. Technol. , 2008 , 17(2), 199-213. 
+[5] Li, M.H.; Zhang, Z.Y.; Sun, X.F.; Guan, H.R.; Hu, W.Y.; Hu, Z.Q. Oxida-
+tion and degradation of EB-PVD thermal-barrier coatings. Oxid. Met. , 2002 , 
+58(5/6), 499-512. 
+[6] Zhong, X.H.; Wang, Y.M.; Xu, Z.H.; Zhang, Y.F.; Zhang, J.F.; Cao, X.Q. 
+Hot-corrosion behaviors of overlay-clad yttria-stabilized zirconia coatin gs in 
+contact with vanadate-sulfate salts. J. Eur. Ceram. Soc. , 2010 , 30, 1401-
+1408. 
+[7] Gleeson, B. Thermal barrier coatings for aeroengine applications, J. Propul. 
+Power , 2006 , 22, 375-383. 
+[8] Sreedhar, G.; Masroor, A.M.D.; Raja, V.S. Hot corrosion behaviour of 
+plasma sprayed YSZ/Al 2O3 dispersed NiCrAlY coatings on Inconel-718 
+superalloy. Surf. Coat. Technol. , 2009 , 204, 291-299. 
+[9] Peters, M.; Leyens, C.; Schulz, U.; Kaysser, W.A. EB-PVD thermal barrier 
+coatings for aeroengines and gas turbines. Adv. Eng. Mater. , 2001 , 3(4), 193-
+204. [10] Grunling, H.W.; Mannsmann, W. Plasma sprayed thermal barrier coatings 
+for industrial gas turbines: morphology, processing and properties. J. Phys. 
+IV, 1993 , 3, 903-912. 
+[11] Hass, D.D. Directed vapor deposition of thermal barrier coatings . PhD 
+Dissertation, University of Virginia: Charlottesville, 2000 . 
+[12] Guo, S .; Kagawa, Y. Isothermal and cycle properties of EB-PVD yttria-
+partially-stabilized zirconia thermal barrier coatings at 1150 and 1300 °C. 
+Ceram. Int. , 2007 , 33, 373-378. 
+[13] Brandont, J.R.; Taylor, R. Phase stability of zirconia-based thermal barr ier 
+coatings Part I. zirconia-yttria alloys. Surf. Coat. Technol. , 1991 , 46, 75-90. 
+[14] Brandont, J.R.; Taylor, R. Phase stability of zirconia-based thermal barr ier 
+coatings Part II. zirconia-ceria alloys. Surf. Coat. Technol. , 1991 , 46, 91-101. 
+[15] Leoni, M.; Jones, R.L.; Scardi, P. Phase stability of Scandia-yttria-stabiliz ed 
+zirconia TBCs. Surf. Coat. Technol. , 1998 , 108/109 , 107-113. 
+[16] Miller, R.A. Thermal barrier coatings for aircraft engines: histor y and direc-
+tions. J. Therm. Spray. Technol. , 1997 , 6(1), 35-42. 
+[17] Markocsan, N.; Nyle´n, P.; Wigren, J.; Li, X.; Tricoire, A. Effect of ther mal 
+aging on microstructure and functional properties of zirconia-base thermal 
+barrier coatings. J. Therm. Spray. Technol. , 2009 , 18(2), 201-208. 
+[18] Tamarin, Y. Protective coatings for turbine blades , First printed.; ASM 
+International: Ohio, 2002 . 
+[19] Zhou, C.; Song, Y.; Wang, C.; Xu, H. Cyclic-oxidation behavior of thermal-
+barrier coatings exposed to NaCl vapor. Oxid. Met. , 2008 , 69, 119-130. 
+[20] Bai, Y.; Han, Z.H.; Li, H.Q.; Xu, C.; Xu, Y.L.; Wang, Z.; Ding, C.H.; Yang, 
+J.F. High performance nanostructured ZrO 2 based thermal barrier coatings 
+deposited by high efficiency supersonic plasma spraying. Appl. Surf. Sci. , 
+2011 , 257, 7210–7216. 
+[21] Bose, S. High Temperature Coatings , Elsevier Science & Technology 
+Books: Connecticut, 2007 . 
+[22] Shoja Razavi, R.; L oghman-Estarki, M.R.; Farhadi-Khouzani, M.; Barekat, 
+M.; Jamali, H. Large scale synthesis of zinc oxide nano- and submicro-
+structure by pechini's method: effect of ethylene glycol/citric acid mole  ratio 
+on structural and optical properties. Curr. Nanosci. , 2011 , 7, 807-812. 
+[23] Gong, W.B.; Sha, C.K.; Sun, D.Q.; Wang, W.Q. Microstructures and thermal 
+insulation capability of plasma-sprayed nanostructured ceria stabilized zir co-
+nia coatings.  Surf. Coat. Technol. , 2006 , 201, 3109-3115. 
+[24] Lima, R. S.; Marple, B. R. Toward highly sintering-resistant nanostructured  
+ZrO 2-7wt.%Y 2O3 coatings for TBC applications by employing differential 
+sintering. J. Therm. Spray. Technol. , 2008 , 17(5-6), 846-852. 
+[25] Lima, R.S.; Marple, B.R. Nanostructured YSZ thermal barrier coatings 
+engineered to counteract sintering effects. Mater. Sci. Eng. A , 2008 , 485, 
+182-193. 
+[26] Wu, J.; Guo, H.; Zhou, L.; Wang, L.; Gong, S. Microstructure and thermal 
+properties of plasma sprayed thermal barrier coatings from nanostructured 
+YSZ. J. Therm. Spray. Technol. , 2010 , 19(6), 1186-1194. 
+[27] Yu, Q.; Rauf, A.; Wang, N.; Zhou, C. Thermal properties of plasma-sprayed  
+thermal barrier coating with bimodal structure. Ceram. Int. , 2011 , 37, 1093-
+1099. 
+[28] Liang, B.; Ding, C. Thermal shock resistances of nanostructured and conven-
+tional zirconia coatings deposited by atmospheric plasma spraying. Surf. 
+Coat. Technol. , 2005 , 197, 185-192. 
+[29] Liu, C.; Zhang, Z.; Jiang, X.; Liu, M.; Zhu, Z. Comparison of thermal shock 
+behaviors between plasma-sprayed nanostructured and conventional zirconia 
+thermal barrier coatings. T. Nonferr. Metal Soc. , 2009 , 19, 99-107. 
+[30] Zhou, C.; Wang, N.; Xu, H. Comparison of thermal cycling behavior of 
+plasma-sprayed nanostructured and traditional thermal barrier coatin gs. Ma-
+ter. Sci. Eng. A , 2007 , 452-453 , 569-574. 
+[31] Jie, S.; Lili, Z.; Dan, Z. Microstructure and thermal cycling behavior of 
+nanostructured yttria partially stabilized zirconia (YSZ) thermal barrier co at-
+ings. J. Rare Earth. , 2010 , 28, 198-201.  
+[32] Lima, R.S.; Kucuk, A.; Berndt, C.C. Bimodal distribution of mechanical 
+properties on plasma sprayed nanostructured partially stabilized zirconia. 
+Mater. Sci. Eng. A , 2002 , 327, 224-232. 
+[33] Lance, M.J.; Haynes, J.A.; Ferber, M.K.; Cannon, W.R. Monoclinic zirconi a 
+distributions in plasma-sprayed thermal barrier coatings.  J. Therm. Spray. 
+Technol. , 2000 , 9(1), 68-72. 
+[34] Reed, R.C. The superalloys, fundamentals and applications , Cambridge 
+University Press: Cambridge, 2006 . 
+[35] Zhou, H.; Li, F.; He, B.; Wang, J.; Sun, B.-D. Nanostructured yttria stabi-
+lized zirconia coatings deposited by air plasma spraying. T. Nonferr. Metal 
+Soc., 2007 , 17, 389-393. 
+[36] Racek, O.; Berndt, C.C.; Guru, D.N.; Heberlein, J. Nanostructured and 
+conventional YSZ coatings deposited using APS and TTPR techniques. Surf. 
+Coat. Technol. , 2006 , 201, 338-346. 
+
+Fabrication and Evaluation of Plasma-Sprayed Nanostructured and Conventional  YSZ Current Nanoscience, 2012 , Vol. 8, No. 3    409 
+[37] Kucuk, A.; Berndt, C.C.; Senturk, U.; Lima, R.S. Influence of plasma spray 
+parameters on mechanical properties of yttria stabilized zirconia coatings. II: 
+acoustic emission response. Mater. Sci. Eng. A , 2000 , 284, 41-50. 
+[38] Wang, L.; Wang, Y.; Sun, X.G.; He, J.Q.; Pan, Z.Y.; Zhou, Y.; Wu, P.L. 
+Influence of pores on the thermal insulation behavior of thermal barrier coat-
+ings prepared by atmospheric plasma spray. Mater. Design , 2011 , 32, 36-47. 
+[39] Racek, O.; Berndt, C.C. Mechanical property variations within thermal 
+barrier coatings. Surf. Coat. Technol. , 2007 , 202, 362-369. 
+[40] Khan, A.N.; Lu, J. Manipulation of air plasma spraying parameters for the 
+production of ceramic coatings. J. Mater. Process. Tech. , 2009 , 209, 2508-
+2514. 
+[41] Seo, D.; Ogawa, K.; Shoji, T.; Murata, S. Effect of particle size distribution 
+on isothermal oxidation characteristics of plasma sprayed CoNi- and 
+CoCrAlY coatings. J. Therm. Spray. Technol. , 2007 , 16(5-6), 954-966. 
+[42] Lima, R.S.; Marple, B.R. Thermal spray coatings engineered from nanostruc-
+tured ceramic agglomerated powders for structural, thermal barrier and bio-
+medical applications: a review. J. Therm. Spray. Technol. , 2007 , 16(1), 40-
+63. 
+[43] Lima, R.S.; Kucuk, A.; Berndt, C.C. Integrity of nanostructured partiall y 
+stabilized zirconia after plasma spray processing, Mater. Sci. Eng. A , 2001 , 
+313, 75-82. 
+[44] Zhang, Q.; Li, C.J.; Li, Y.; Zhang, S.L.; Wang, X.R.; Yang, G.J.; Li, C.X.  
+Thermal failure of nanostructured thermal barrier coatings with cold-spr ayed 
+nanostructured NiCrAlY bond coat, J. Therm. Spray. Technol. , 2008 , 17(5-
+6), 838-845. 
+[45] Lima, R.S.; Marple, B.R. Enhanced ductility in thermally sprayed titania 
+coating synthesized using a nanostructured feedstock. Mater. Sci. Eng. A , 
+2005 , 395, 269-280. 
+[46] Jiang, X.; Liu, C.; Liu, M.; Zhu, H. Influence of heat treatment on nanocrys-
+talline zirconia powder and plasma-sprayed thermal barrier coati ngs. T. Non-
+ferr. Metal Soc. , 2010 , 20, 2272-2280. [47] Wang, L.; Wang, Y.; Sun, X.G.; Pan, Z.Y.; He, J.Q.; Zhou, Y.; Wu, P.L. 
+Microstructure and surface residual stress of plasma sprayed nanostructured  
+and conventional ZrO 2-8wt%Y 2O3 thermal barrier coatings. Surf. Interface 
+Anal. , 2011 , 43, 869-880. 
+[48] Pawlowski, L. Finely grained nanometric and submicrometric coatings by 
+thermal spraying: a review. Surf. Coat. Technol. , 2008 , 202, 4318-4328. 
+[49] Jiang, X.; Liu, C.; Lin, F. Overview on the development of nanostructured 
+thermal barrier coatings. J. Mater. Sci. Technol., 2007 , 23, 449-456. 
+[50] Jordan, E.H.; Gell, M.; Sohn, Y.H.; Goberman, D.; Shaw, L.; Jiang, S.; 
+Wang, M.; Xiao, T.D.; Wang, Y.; Strutt, P. Fabrication and evaluation of 
+plasma sprayed nanostructured alumina-titania coatings with superior pro per-
+ties, Mater. Sci. Eng. A , 2001 , 301, 80-89.  
+[51] McPherson, R. A review of microstructure and properties of plasma sprayed 
+ceramic coatings. Surf. Coat. Technol. , 1989 , 39/40 , 173-181. 
+[52] Gell, M.; Jordan, E.H.; Sohn, Y.H.; Goberman, D.; Shaw, L.; Xiao, T.D. 
+Development and implementation of plasma sprayed nanostructured ceramic 
+coatings. Surf. Coat. Technol. , 2001 , 146-147 , 48-54. 
+[53] Nicholls, J.R.; Lawson, K.J.; Johnstone, A.; Rickerby, D.S. Methods to 
+reduce the thermal conductivity of EB-PVD TBCs. Surf. Coat. Technol. , 
+2002 , 151/152 , 383-391. 
+[54] Molian, P. Laser nanostructuring of EB-PVD thermal barrier coatings for  
+ultra-low thermal conductivity. J. Mater. Sci. , 2007 , 42, 9491-9494. 
+[55] Golosnoy, I.O.; Cipitria, A.; Clyne, T.W. Heat transfer through plasma-
+sprayed thermal barrier coatings in gas turbines: a review of recent work.  J. 
+Therm. Spray. Technol. , 2009 , 18(5-6), 809-821. 
+[56] Cipitria, A.; Golosnoy, I.O.; Clyne, T.W. A sintering model for plasma-
+sprayed zirconia TBCs. Part I: free-standing coatings. Acta Mater. , 2009 , 57, 
+980-992. 
+
+ 
+Received: September 20, 2011 Revised: October 11, 2011 Accepted: November 22, 2011 
+ 

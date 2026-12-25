@@ -1,0 +1,862 @@
+/BT/CT/D4/D8/CT/CS /C5/CP/D2 /D9/D7/D6/CX/D4/D8
+Improving the lifetime of suspension plasma sprayed thermal barrier coatings
+Mohit Gupta, Nicolaie Markocsan, Xin-Hai Li, Ru Lin Peng
+PII: S0257-8972(17)30942-8
+DOI: doi: 10.1016/j.surfcoat.2017.07.078
+Reference: SCT 22694
+To appear in: Surface & Coatings Technology
+Received date: 27 April 2017
+Revised date: 29 June 2017
+Accepted date: 1 July 2017
+Please cite this article as: Mohit Gupta, Ni colaie Markocsan, Xin-Hai Li, Ru Lin Peng,
+Improving the lifetime of suspension plasma sprayed thermal barrier coatings, Surface &
+Coatings Technology (2017), doi: 10.1016/j.surfcoat.2017.07.078
+This is a PDF ﬁle of an unedited manuscript that has been accepted for publication.
+As a service to our customers we are providing this early version of the manuscript.
+The manuscript will undergo copyediting, typesetting, and review of the resulting proof
+before it is published in its ﬁnal form. Please note that during the production process
+errors may be discovered which could aﬀect th e content, and all legal disclaimers that
+apply to the journal pertain.
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+1 
+ Improving the lifetime of suspension plasma sprayed thermal barrier coatings  
+Mohit Gupta1, Nicolaie Markocsan1, Xin-Hai Li2, and Ru Lin Peng3 
+1University West, 461 86 Trollhättan, Sweden 
+2Siemens Industrial Turbomachinery AB, 612 83 Finspong, Sweden 
+3Linköping University, 581 83 Linköping, Sweden 
+ 
+Abstract  
+Development of thermal barrier coating systems (TBC s) for gas turbine applications allowing 
+higher combustion temperatures is of high interest since it results in higher fuel efficiency and 
+lower emissions. TBCs produced by suspension plasma spraying (SPS) have been shown to 
+exhibit significantly lower thermal conductivity as compared to conventional systems due to 
+their very fine porosity microstructure. However they have not been commercialised yet due 
+to low reliability and life expectancy of the coatings. 
+In addition to the initial topcoat microstructure and its sintering resistance, lifetime of a TBC 
+system is highly dependent on bondcoat chemistry as it influences the growth rate of 
+thermally grown oxide (TGO) layer. To enhance the lifetime of SPS TBCs, fundamental 
+understanding of relationships between topcoat microstructure and its evolution with time, 
+bondcoat chemistry, TGO growth rate, and lifetime is essential. The objective of this work 
+was to study the effect of topcoat microstructure evolution and TGO growth rate on lifetime 
+in SPS TBC system s. Experimental MCrAlY bondcoat powders with different aluminium 
+activities were investigated and compared to a commercial bondcoat powder. High velocity 
+air fuel spraying was used for bondcoat deposition while axial-SPS was used for yttria 
+stabilised zirconia topcoat deposition. Lifetime was examined by thermal cyclic fatigue 
+testing. Isothermal heat treatment was performed to study TGO evolution with time. The 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+2 
+ changes in microstructure of SPS coatings due to sintering under long term exposure at high 
+temperatures were investigated. Different failure modes in SPS TBCs were also examined. 
+The bondcoat with higher aluminium activity resulted in a significantly higher thermal cyclic 
+lifetime of the corresponding TBC as it could have promoted protective alumina layer growth 
+for a longer period of time. The results indicate that the significant changes in topcoat 
+microstructure due to sintering as observed in this work could have a detrimental effect on 
+TBC lifetime. 
+ 
+Keywords 
+Thermal Barrier Coatings (TBCs); Suspension Plasma Spraying (SPS); Lifetime; Sintering; 
+Bondcoat chemistry; Thermally Grown Oxide (TGO).  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+3 
+ 1. Introduction 
+A thermal barrier coating (TBC) system, which consists of an intermetallic bondcoat layer 
+followed by an insulating ceramic topcoat layer, is designed to protect a gas turbine 
+component from high temperatures and harsh environments. Development of TBCs allowing 
+higher combustion temperatures is of high interest for all turbine manufactures since it results 
+in a more complete combustion which in turn results in higher fuel efficiency as well as 
+environmentally cleaner emissions [1, 2]. TBCs produced by suspension plasma spraying 
+(SPS) typically exhibit a very fine porosity microstructure which has been shown to 
+significantly improve their thermal insulation ability [3, 4]. In addition, SPS can produce 
+unique strain tolerant columnar microstructures that are not possible to fabricate with 
+conventional atmospheric plasma spraying (APS) which uses powder as feedstock material [5, 
+6]. SPS is a considerably cheaper technique than commercially used electron beam physical 
+vapour deposition (EB-PVD) to produce columnar TBCs, both in terms of initial investment 
+in equipment cost as well as the running cost due to higher deposition rates. Despite the 
+advantages provided by the SPS technique, SPS TBCs still show some issues such as low 
+reliability and life expectancy of the coatings. Improvements in reliability and lifetime of SPS  
+TBCs which enables an alternative to the EB-PVD process would result in huge cost savings 
+as well as lower emissions. 
+Lifetime of a TBC system is strongly dependent on an interaction among several factors such 
+as topcoat microstructure, bondcoat chemistry, topcoat-bondcoat interface topography, etc. [7-
+10]. There are several mechanisms that may cause the TBC to fail [11-13]. One of the most 
+frequent is cracking in the topcoat close to the topcoat-bondcoat interface due to induced 
+stresses. Mismatch in coefficients of thermal expansion of different layers in a TBC system 
+leads to the development of thermo-mechanical stresses during thermal cycling, which in-turn 
+leads to the formation of detrimental cracks [7, 9]. The mismatch stresses are significantly 
+dependent on the strain tolerance of the topcoat which in turn depends on the topcoat 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+4 
+ microstructure. While the columnar microstructure has been shown to be highly strain tolerant 
+[14, 15], the ceramic topcoat undergoes extensive sintering due to exposure at high 
+temperatures which can change its functional properties substantially [16, 17]. Sintering of the 
+topcoat is significantly dependent on its initial microstructure as well as size of the individual 
+particles/splats in the coating [18, 19]. As compared to the conventional APS topcoats, SPS 
+topcoats exhibit a wide scale of pore sizes and consist of substantially smaller particle sizes 
+signifying that sintering mechanisms in SPS coatings would be different than APS coatings . 
+Therefore, understanding of sintering mechanisms in SPS TBC s is essential to improve their 
+sintering resistance. 
+The stresses near the topcoat-bondcoat interface are significantly increased by the formation 
+of a thermally grown oxide (TGO) layer which forms due to the oxidation of the bondcoat. 
+Alumina is the primary oxide formed with a MCrAlY bondcoat during operation [20]. The 
+bondcoat metallic alloy is designed to act as an aluminium reservoir allowing the formation of 
+slow growing α -alumina which c an protect the substrate from rapid growth of oxide scale . 
+This is due to the fact that alumina has a lower formation energy than the other element s 
+present in the bondcoat such as Ni, Co and Cr [21]. The formation energy of alumina ( ΔG°) is 
+given by the following relationship: 
+ΔG° = R.T.ln(a Al4/3.PO2)                                       (Eq. 1) 
+where R is the gas constant, T is the temperature in Kelvin (bondcoat temperature in this 
+case) , aAl is the activity of aluminium and PO2 is the partial pressure of oxygen. The activity of 
+aluminium depends on the bondcoat composition. 
+The alumina layer is supposed to suppress the formation of other detrimental oxides during 
+extended thermal exposure in service thus improving lifetime of the TBC. However, other 
+oxides such as chromia, spinel oxides and nickel oxide (commonly abbreviated as CSN) are 
+formed later on due to microstructural defects such as cracks present within the alumina layer 
+and/or alumina depletion in the bondcoat. The se mixed oxides grow at a rapid rate and have 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+5 
+ an associated volume expansion that could result in high growth stresses leading to spallation 
+and thus, failure [22, 23]. Eq. 1 shows that increasing the aluminium activity would promote 
+the formation of the desirable alumina layer instead of the detrimental mixed oxides. 
+Therefore, a bondcoat composition with higher aluminium activity could result in longer 
+lifetime. A strong influence of composition and fabrication process of MCrAlX bondcoats in 
+APS TBC systems on cyclic lifetime has been observed in previous studies [24, 25 ]. 
+The objective of this work was to study the effect of topcoat microstructure evolution due to 
+sintering, bondcoat chemistry and TGO growth rate on lifetime in SPS TBCs. For this 
+purpose, two experimental materials with different compositions that showed different 
+aluminium activities were investigated as bondcoats and compared to a commercial bondcoat 
+powder. Same spray parameters were used for all bondcoat powders. The topcoat material and 
+parameters were also kept the same for all samples. The samples were exposed to thermal 
+cyclic fatigue testing to investigate their lifetime and isothermal heat treatment to study 
+topcoat sintering as well as TGO growth rate. The aim of this work was to achieve high cyclic 
+lifetime of SPS TBCs and understand their failure mechanisms. 
+ 
+2. Experimental 
+2.1 Bondcoat feedstock powders 
+Three bondcoat feedstock materials were investigated in this study – one commercial and two 
+experimental. The commercial bondcoat powder used was AMDRY 386 (Oerlikon Metco) 
+while the proprietary experimental powders were D73 and D74 which were provided by 
+Siemens Industrial Turbomachinery AB, Sweden. The main composition of all powders was 
+MCrAlY along with addition of some minor elements. The experimental powders were 
+manufactured by vacuum atomisation process. The only difference in composition between 
+the powders was the iron content, 1.6 wt.% in D73 and 9.6 wt.% in D74. The iron content in 
+D74 powder was increased at the expense of nickel and cobalt. The experimental powders 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+6 
+ were selected based on the aluminium activity in the powders at 1100°C that was calculated 
+using Thermo-Calc software [26]. Aluminium activities of the bondcoat powders at 1100°C 
+calculated using Thermo-Calc software are shown in Table 1. Higher aluminium activity is 
+expected to result in easier formation of the desired alumina TGO layer based on Eq. 1 as 
+compared to the detrimental mixed oxides, therefore resulting in higher TBC lifetime. 
+Particle size distribution (PSD) of the bondcoat powder is an important factor to be 
+considered as it influences the oxidation of particles in-flight during spraying as well as the 
+surface roughness of the bondcoat layer. Both in-flight bondcoat oxidation and bondcoat 
+surface roughness are known to significantly influence TBC lifetime [27-29]. Therefore, the 
+PSD of the experimental bondcoat powders was measured by gravitational X-ray 
+sedimentation using the Micromeritics SediGraph 5100 (Chemical Instruments AB, Sweden). 
+The PSD of the commercial bondcoat powder, which was measured by laser diffraction 
+(Microtrac), was given by the supplier. The PSDs of the three bondcoat powders in the form 
+of approximate D10, D50 and D90 values are shown in Table 2. The results in Table 2 show 
+that the 386 powder had slightly larger particles than the D73 and D74 powders, however the 
+difference was quite small. This indicates that the powder particles would experience similar 
+in-flight conditions when spraying with the same spray parameters. 
+ 
+2.2 Sample preparation 
+The substrate material used in this study was Hastelloy-X. Button shaped substrates in 
+dimensions 25.4 mm diameter x 6 mm thickness were used for microstructure analysis and 
+isothermal heat treatment, while plate substrates in dimensions 50 mm x 30 mm x 6 mm were 
+used for lifetime testing as required by the testing procedure. 
+All bondcoats in this study were deposited by HVAF spraying with the M3 supersonic HVAF 
+spray gun (Uniquecoat Technologies, USA) using the same spray parameters. The target 
+thickness of the bondcoat layers was around 220 μm. After bondcoat deposition, a light grit 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+7 
+ blasting using 80 grit size at 45° angle with a robotized pressure feed grit blasting gun was 
+performed over the samples. The reason for performing the grit blasting step was to smoothen 
+the surface and remove the larger, partially adhered particles on the surface, as these large 
+particles have been shown to create high stresses in the topcoat near the topcoat-bondcoat 
+interface resulting in lower TBC lifetime [10 ].  
+The topcoats in this study were sprayed by SPS using the Mettech Axial III gun with 
+NanoFeed 350 suspension feeder (Northwest Mettech Corp., Canada). The topcoat feedstock 
+material was yttria stabilised zirconia (YSZ) suspension in alcohol with 25% solid load and 
+D50 = 500 nm (Treibacher Industrie AG, Austria). The topcoat thickness was approximately 
+300 μm. Identical topcoat spray parameters were used for all samples. Prior to topcoat 
+spraying, the samples were preheated by the plasma gun without feeding the suspension. Five 
+strokes of the plasma gun were performed over the samples which resulted in a sample 
+surface temperature of approximately 200°C. The temperature was measured using an 
+infrared laser thermometer which provides a rough indication of the sample temperature. 
+ 
+2.3 Surface topography 
+Three-dimensional (3D) topography of the bondcoat samples after grit blasting and before 
+spraying the topcoat layer was measured by white light interferometry technique 
+(MicroXAM, ADE Phase Shift Technology, USA) at Toponova, Sweden according to the 
+ISO 25178 standard. The area covered by each scan was around 800 μm x 600 μm.  The lateral 
+resolution obtained with this technique i s 1.1 μm along the length and 1.3 μm along the width, 
+while the vertical resolution is 1 nm. The captured data was analysed with the software 
+MountainsMAP ver. 6 (DigitalSurf, France) in order to post-process the data as well as to 
+compute the ISO 25178 parameters. 
+ 
+2.4 Microstructure 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+8 
+ For microstructure analysis, the samples were first cold mounted in a low viscosity epoxy 
+resin, then cut using a diamond cutting disc, and then cold mounted again in high viscosity 
+epoxy resin for grinding and polishing. An automatic polishing set-up was used to polish the 
+samples with a Buehler Power Pro 5000 equipment. Th e samples after isothermal heat 
+treatment as well as failed samples after lifetime testing were also prepared in the same way. 
+Microstructure of the samples w as analysed by scanning electron microscopy (SEM) using a 
+Hitachi TM3000 tabletop SEM equipment. 
+ 
+2.5 Thermal cyclic fatigue testing 
+Thermal cyclic fatigue (TCF) testing is performed to analyse the cyclic performance of TBCs 
+under long term exposures at high temperatures. This test is mainly used to test coatings for 
+operation in industrial gas turbines. The test normally results in significant oxide growth due 
+to bondcoat oxidation at the high temperatures and long exposure times. The failure in TCF 
+testing is typically caused due to crack propagation in the topcoat very close to the topcoat-
+TGO interface. Swelling of the TGO layer and mismatch in thermal expansion coefficients of 
+the different layers in TBC system are the major driving mechanisms leading to failure. 
+Additionally, topcoat sintering as well as the thermal fatigue of the topcoat induced by 
+thermal cycling also play a significant role in failure. 
+During this test, the samples are exposed to cycles of firstly isothermal heating up to dwell 
+temperature of 1100°C for one hour, and then cooling down to approximately 100°C in ten 
+minutes with compressed air. The samples are cycled until failure that is determined by 20% 
+spallation of the topcoat. A photograph of the samples is recorded after each cycle in order to 
+determine the failure point. In this study, three samples of each coating were used for TCF 
+testing. 
+ 
+2.6 Isothermal heat treatment 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+9 
+ In order to study the formation of TGO over time in the experimental samples, isothermal 
+heat treatment was performed in a furnace at a dwell temperature of 1100°C for 10 hours, 50  
+hours, 100 hours, and 200 hours in air environment. The samples were heated from room 
+temperature to 1100°C at a rate of 5°C /min. At the end of the dwell time, the samples were 
+cooled down at a rate of maximum 5 °C/min. There was no forced cooling in the furnace. 
+ 
+3. Results 
+3.1 Bondcoat surface topography  
+As discussed in section 1, topcoat-bondcoat interface topography affects the lifetime of TBCs 
+significantly, especially in the case of SPS TBCs where the interface topography could also 
+influence the topcoat microstructure significantly [30]. Therefore, precise measurement of 
+bondcoat surface topography and careful evaluation of the measurement data is essential to 
+understand its influence on failure in TBCs. Measurement of bondcoat surface topography in 
+3D is thus very useful as it provides valuable visualisation and understanding of the surface 
+topography in high resolution both qualitatively and quantitatively. The 3D surface 
+topography data can also provide an indication of the particle deposition conditions (if the 
+surface is analysed in as-sprayed conditions) which is not possible when measuring the 
+surface roughness by two-dimensional (2D) methods such as a profilometer. 
+The bondcoat surface profiles captured using white light interferometry technique after grit 
+blasting of the surfac es are shown in figure 1. No significant differences between the surface 
+profiles shown in figure 1 can be noted indicating that the samples had a similar topography 
+even though the PSD was slightly different between the 386 and D73/D74 feedstock powders. 
+The measured roughness parameters of these samples are shown in Table 3. While Sa is a 
+measurement of the arithmetic mean height in 3D, Sdq is a general measurement of the slopes 
+that comprise the surface and is affected by both texture amplitude and spacing. A surface 
+with a wide spaced texture would result in a lower Sdq value than a surface with the same Sa 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+10 
+ but with fine spaced features. Thus, Sdq may be used to differentiate surfaces with similar Sa. 
+The quantitative data shown in Table 3 confirms the qualitative data shown in figure 1 that the 
+samples in this study had a similar topography as both Sa and Sdq values show only a 
+marginal difference among the samples.  
+Since the PSD of the feedstock was slightly different between the 386 and D73/D74 powders 
+as seen in Table 2, the surface topography of the corresponding samples could have also be en 
+different as the samples were sprayed with same HVAF spray parameters. PSD of the 
+feedstock powder could influence the resulting surface roughness significantly in case of a 
+process with low particle temperatures like HVAF where only partial melting of the particles 
+is achieved, as compared to a process like APS where complete melting of the particles is 
+typical. The reason for similar topographies of the samples in this case even though the PSD 
+of the feedstock powders was slightly different between the 386 and D73/D74 is believed to 
+be the grit blasting step. 
+ 
+3.2 Microstructure  
+SEM microstructure cross-section images of the three samples are shown in figure 2. Images 
+on the left show overview of the TBCs while images on the right show bondcoats at a higher 
+magnification. The topcoat layer shows a typical columnar type microstructure created by 
+SPS in all samples. No significant differences can be observed between the topcoats in the 
+three samples which was expected as the topcoats were sprayed using the same spray 
+parameters and same suspension, and the bondcoats had similar roughness as shown in 
+section 3.1. 
+It can be observed in the bondcoat images at higher magnification shown in figure 2 that all 
+bondcoats had a dense microstructure with similar porosity levels. No significant differences 
+could be observed among the bondcoat microstructures which was also expected as the 
+bondcoats were sprayed using the same spray parameters and the feedstock powders had a 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+11 
+ similar PSD. These results indicate that the main difference between the samples was 
+bondcoat chemistry as desired and not coating microstructure. 
+ 
+3.3 Thermal cyclic fatigue testing  
+The results from TCF testing are shown in figure 3. All samples showed good TCF lifetime 
+that fulfilled the industrial requirements for this type of testing. The samples 386 and D73 
+showed a similar TCF lifetime of around 600 cycles, while the D74 samples showed a 
+significantly higher lifetime of around 850 cycles. Since the topcoat and bondcoat 
+microstructures and thicknesses as well as topcoat-bondcoat interface topography were 
+similar in all samples, bondcoat chemistry is the only factor that differentiates the samples. 
+Therefore, the results indicate that higher aluminium activity is beneficial for TCF lifetime as 
+D74 showed higher aluminium activity than the 386 and D73 powders. 
+Microstructure cross-section images of the samples after failure in TCF testing are shown in 
+figure 4. It can be clearly noted that failure occurred due to spallation of the complete topcoat  
+because of cracking mainly in the topcoat-TGO interface but also in the TGO-bondcoat 
+interface in all samples. This type of failure is very common for TCF testing and has been 
+observed frequently for both APS as well as SPS TBCs in previous studies [15, 30, 31]. This 
+type of failure indicates that failure occurred mainly due to the TGO growth and thermal 
+mismatch close to the interface region during cyclic exposure. 
+The β Ni-Al phase in the bondcoat acts as an aluminium reservoir that promotes the formation 
+of the passivating alumina layer. During service conditions or as in this case during TCF 
+testing when the TBCs are exposed to high temperatures, the beta phase content is gradually 
+reduced due to oxidation of the bondcoat. When the beta phase content is almost depleted, the 
+protective alumina layer growth is no longer favoured and rapid oxidation of other bondcoat 
+constituents such as nickel, chromium, etc. takes place which creates very high stresses 
+resulting in failure of the TBC system [9]. The remaining beta phase content in the bondcoat 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+12 
+ during TCF testing indicates the degree of bondcoat oxidation at that stage and the remaining 
+chemical lifetime of the bondcoat. In an ideal case, it is desired that the sample in TCF testing  
+should fail due to chemical failure of the bondcoat so that the chemical lifetime of the 
+bondcoat is completely utilised. However, earlier failure typically occurs due to influence of 
+several other factors such as topcoat strain tolerance and sintering resistance, topcoat-
+bondcoat interface roughness, bondcoat chemistry, bondcoat microstructure, etc. [9, 10, 12].  
+The thickness of the remaining beta phase layer in the bondcoats after TCF testing is marked 
+in the images shown in figure 4 which can be seen as the darker regions in the bondcoat layer . 
+It can be observed in figure 4 that while the 386 and D73 samples had a similar beta phase 
+content left at failure, the beta phase content in D74 sample was close to being fully depleted 
+at failure indicating that the D74 samples survived to a higher potential chemical lifetime of 
+the bondcoat. Moreover, the distance from the topcoat-bondcoat interface to the beta phase 
+zone was slightly higher in the D74 sample as compared to other samples. This distance 
+shows the length of the diffusion path of aluminium in beta phase to form alumina at the 
+topcoat-bondcoat interface. This distance is normally not extended too much as after a certain 
+depth other elements (Ni, Cr, Fe) present at the much shorter distance from the topcoat-
+bondcoat interface can diffuse quicker up to the interface and form oxides. The longer 
+distance in D74 sample indicates that alumina was favoured for a longer duration in D74 
+samples than in other samples. These results show that the higher aluminium activity in the 
+D74 bondcoat could have been the reason for better utilisation of aluminium in the bondcoat 
+and thus higher TCF lifetime of the D74 samples since the topcoat and bondcoat 
+microstructures and thicknesses as well as topcoat-bondcoat interface topography were 
+similar in all samples. 
+A dense and uniform alumina layer is the desired form of TGO in TBCs as it prevents oxygen 
+penetration through the TGO layer which could otherwise allow oxygen access to other 
+elements in the bondcoat resulting in formation of the detrimental mixed oxides. 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+13 
+ Microstructure images showing the TGO layer at a higher magnification after failure in TCF 
+testing are shown in figure 5. The TGO was mainly composed of a dense alumina layer in all 
+cases which can be seen as the dark grey layer, along with a few mixed oxides which can be 
+seen as the light grey regions as also indicated in the figure. Estimation of correct TGO 
+thickness is quite difficult due to high variations in the thickness across the sample cross-
+section as well as the cracking in the TGO which occurred during failure. The thickness of 
+TGO where it is the thickest is marked in all samples shown in figure 5. While the 386 and 
+D73 samples had a maximum TGO thickness of around 8 μm, the D74 sample had a 
+maximum TGO thickness of around 10 μm. This relates well to the TCF lifetime of these 
+samples as 386 and D73 samples survived exposure at high temperatures for similar durations 
+while the D74 samples survived longer in TCF testing. This results indicates that alumina 
+growth was promoted for a longer duration in the D74 samples than the 386 and D73 samples. 
+As discussed in section 1, alumina is the favoured oxide formed when bondcoat is exposed to 
+high temperatures unless (i) the aluminium reservoir in the bondcoat is close to being fully 
+depleted, and/or (ii) the activity of aluminium is significantly lower than other elements 
+present in the bondcoat. Since the aluminium reservoir in the 386 and D73 bondcoats was not 
+close to being depleted as shown in figure 4, the reason for the earlier failure of 386 and D73 
+samples could have been due to the lower aluminium activity in their bondcoats, growth of 
+other oxides was feasible after long exposure as compared to the D74 sample where it wa s 
+still possible to promote alumina growth even after long exposure at high temperatures due to 
+the higher aluminium activity in D74 bondcoat. 
+The good lifetime results and the presence of a dense alumina layer and very few regions of 
+mixed oxides in all samples as normally desired indicates that HVAF is a suitable process for 
+depositing bondcoats in SPS TBCs in order to achieve high lifetime. 
+ 
+3.4 Isothermal heat treatment  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+14 
+ Microstructure cross-section images showing the TGO evolution with time in the 
+experimental bondcoats under isothermal exposure at 1100°C are shown in figure 6. 
+Spallation of the topcoat was observed after metallographic preparation of the samples treated 
+for 100 hours and 200 hours even though spallation was not observed when the samples were 
+taken out from the furnace. The reason for this is believed to be two-fold: (a) swelling of the 
+TGO could have resulted in stress build-up in the region around TGO causing some cracking 
+close to the topcoat-TGO interface that could have lowered the adhesion of the topcoat, and 
+(b) handling of the samples during metallography and the shrinkage in epoxy resin during 
+mounting of the samples could have created additional stresses in the TBC system resulting in 
+cracking in the already weakened area near the topcoat-TGO interface. 
+It can be observed in figure 6 that a uniform and fairly dense layer of mainly alumina (dark 
+grey regions) was formed during the heat treatment of the samples. A few regions of mixed 
+oxides can also be observed in both samples that were probably formed in the initial 
+‘transient’ stage of oxidation when oxides form at a rapid rate before a uniform layer of 
+protective alumina is created [32]. It can noted that the thickness of the TGO was quite similar 
+in both D73 and D74 samples after all times of heat treatment investigated in this study, with 
+a thickness of around 6 μm after 200 hours.  
+Figure 6 indicates that the initial difference in aluminium activity did not play a significant 
+role even after 200 hours of isothermal heat treatment since the alumina growth rate was quite 
+similar in both samples. As the TGO thickness at failure in TCF testing in D73 and D74 
+samples was ar ound 8 μm and 10 μm respectively , which was thicker than 6 μm after 200 
+hours of isothermal heat treatment, the aluminium activity seems to be play a significant role 
+only after the aluminium content in the bondcoat has been depleted to a certain extent. 
+ 
+4. Discussions 
+4.1 Topcoat sintering with time  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+15 
+ During exposure to high temperatures, TBCs undergo continuous sintering and significant 
+changes in the microstructure usually occur. In APS TBCs, it is well known that sintering 
+usually results in micro-crack healing, improved inter-splat bonding and decrease in pore 
+aspect ratio [16]. Sintering also results in in-plane shrinkage of the ceramic topcoat that 
+generates additional stresses in the TBC and thus contributes to failure [33]. However, 
+changes in microstructure of SPS TBCs due to sintering have not been fully understood due to 
+its complex microstructure consisting of a wide scale of porosity ranging from nanometres to 
+several micrometres. Fundamental understanding of sintering mechanisms in SPS TBCs is 
+essential in order to improve their sintering resistance and thus lifetime. 
+It is typically observed in SPS TBCs that after long exposure at high temperatures, the inter-
+columnar gaps are widened, both after thermal cycling as well as isothermal heat treatment 
+[17, 30, 34, 35]. Also, reduction in fine porosity (measured by image analysis on cross-section 
+microstructure images) due to densification of the pores present within the columns has also 
+been observed after isothermal heat treatment [17]. The combined effect of both these factors 
+influences the overall porosity as well as properties of the coatings [17]. These change s in the 
+microstructure, which are widening of column gaps and reduction in intra-columnar porosity, 
+may be also observed in the TBCs studied in this work when comparing the as-sprayed 
+samples shown in figure 2 and failed samples in figure 4. 
+SEM images showing the top view of the D74 sample topcoat in as-sprayed condition, and 
+after 100 hours and 200 hours of isothermal exposure are shown in figure 7. These 
+representative images were selected from a set of images taken at the centre of randomly 
+selected columns covering only a fraction of the column top surface due to the high 
+magnification, thus avoiding the inter-columnar region. In the as-sprayed condition shown in 
+figure 7a, particles in different size ranges can be observed on the surface. It is quite difficult 
+to clearly distinguish individual splats on the surface as the particle constellations are almost 
+continuously connected to each other without any distinct boundaries between them. A few 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+16 
+ regions that could have been deposited as individual splats have been marked by dotted lines. 
+The splats seem to be composed of agglomerated particles in different size ranges instead of 
+individual particles as typically in the case of APS coatings. Agglomeration of particles could 
+have occurred during treatment of the suspension droplet in-flight while spraying as explained 
+in earlier studies [36]. Several individual spherical shaped particles can be also observed on 
+the surface, some of which are indicated by the arrows in the figure. The spherical shape of 
+these particles indicates that these particles could have been treated in the periphery of the 
+plasma plume, thus experiencing less heating from the plasma and consequently being 
+deposited in partially molten or solid state. 
+When comparing the microstructure in as-sprayed condition shown in figure 7 a to the one 
+after 100 hours of isothermal heat treatment shown in figure 7b, it can be observed that the 
+individual splats have started to fuse together. This effect can be attributed to sintering of the 
+coating. Individual splats can somehow still be distinguished as marked by the dotted lines. 
+The sintering of spherical shaped particles is even more apparent as indicated by the arrows in 
+the figure. These spherical particles have started to develop a cluster by forming links among 
+them rather than existing as separate particles as observed in as-sprayed condition. When 
+comparing figure 7a and figure 7b to the one after 200 hours of isothermal heat treatment 
+shown in figure 7c, it can be observed that the individual splats have fused even more forming 
+a clustered structure with almost no distinguishable boundaries between them. The spherical 
+shaped particles seem to have formed broader links and are also well fused to the splats. 
+It is clear from figure 7 that the topcoat microstructure undergoes a significant change due to 
+sintering at high temperatures when looking at a fine scale. Sintering of the fine particles in 
+the coating would result in decrease in intra-columnar porosity and thus shrinkage of the 
+column. The shrinkage of column across its width due to sintering combined with the effect of 
+in-plane tensile stress on the topcoat induced due to the thermal mismatch in the TBC system 
+could be the reason for the increase in the inter-columnar gap as commonly observed in SPS 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+17 
+ coatings. Increased inter-columnar gap would result in aggressive ingression of oxygen 
+through the topcoat thus resulting in faster oxidation of the bondcoat leading to failure of the 
+TBC. Weak inter-columnar bonding caused due to widening of column gaps may also provide 
+easy paths for crack propagation between the columns during thermal cycling. 
+ 
+4.2 Failure modes in SPS TBCs  
+As discussed in section 2.5 and also observed in section 3.3, failure in TCF testing usually 
+occurs due to failure near the topcoat-TGO interface. During thermal cycling, stresses are  
+generated in this region due to swelling of the TGO as well as thermal mismatch. 
+Additionally, stresses are also generated in the topcoat near the interface due to the roug hness 
+of the bondcoat as discussed earlier. 
+SEM images of the fractured surface of the D74 sample after failure in TCF testing are shown 
+in figure 8. It can be observed that severe sintering of the topcoat has occurred when 
+comparing the microstructure after failure to the as-sprayed microstructure shown in figure 7a 
+(some sintering of topcoat near the topcoat-bondcoat interface could have also occurred 
+during spraying due to heating by deposition of subsequent layers). The individual splats are 
+hardly distinguishable and the spherical shaped particles have almost completely 
+amalgamated to the splats forming a well clustered structure. As this sample survived 861 
+cycles in TCF testing, which means 861 hours of exposure to high temperatures, the level of 
+sintering is also higher when compared to the sample shown in figure 7 c that was treated for 
+200 hours at 1100°C. The severe changes in topcoat microstructure due to sintering could 
+induce high stresses in the ceramic layer resulting in opening up of inter-columnar gaps as 
+well as cracking. 
+A few of the failure modes observed in the images are indicated in figure 8. Figure 8a shows  
+cracking at the topcoat-TGO interface that could have been initiated due to the formation of 
+mixed oxides in this region. Cracking can also be observed in the topcoat near the topcoat-
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+18 
+ TGO interface that could have initiated due to the stresses generated due to the topcoat-
+bondcoat interface combined with the effect of TGO growth and thermal cycling. These 
+failure modes are similar to what has been observed for APS TBCs in previous studies [9]. 
+Figure 8b shows an additional failure mode in SPS TBCs that is cracking in the topcoat that 
+seemed to have initiated from the TGO and then continuing upwards into the topcoat. As 
+discussed at the end of section 4.1, shrinkage of the columns due to sintering could result in 
+weak inter-columnar bonding and thus provide easy paths for crack propagation in the topcoat 
+in between the columns. A similar phenomena has also been observed in EB-PVD topcoats 
+where ‘mud-cracking ’ could occur after the heat treatment induced by the roughness of the 
+topcoat-bondcoat interface [37].  
+ 
+5. Conclusions 
+In this study, one commercial and two experimental bondcoat powders were investigated. The 
+experimental powders were selected based on their aluminium activity determined by 
+Thermo-Calc software. High thermal cyclic lifetimes of the SPS TBCs were achieved in this 
+study. The bondcoat sample with higher aluminium activity resulted in a significantly higher 
+thermal cyclic lifetime as compared to other samples. Since the topcoat and bondcoat 
+microstructures and topcoat-bondcoat interface topography were similar in all samples, higher 
+aluminium activity could have been the reason for higher lifetime as it may have promoted 
+protective alumina layer growth for a longer period of time. Results from isothermal heat 
+treatment of the samples showed that the TGO growth rate was similar up to 200 hours 
+indicating that the aluminium activity plays a significant role only after the aluminium content 
+in the bondcoat has been depleted to a certain extent. 
+The topcoat microstructure showed significant changes due to sintering after both isothermal 
+heat treatment as well as thermal cycling. Several individual spherical shaped particles that 
+were observed in the as-sprayed condition formed links among them and gradually 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+19 
+ amalgamated to the rest of the microstructure due to exposure to high temperatures. Shrinkage 
+of the columns in the topcoat due to sintering could result in weak inter-columnar bonding 
+and thus provide easy paths for oxygen ingress into the topcoat as well as crack propagation 
+in the topcoat between the columns. 
+ 
+Acknowledgements 
+The authors would like to acknowledge The Knowledge Foundation for the funding of this 
+research work, GKN Aerospace, Sweden for sponsoring the joint project as a partner and 
+Treibacher AG for providing the suspension for topcoat spraying. Thanks to Pimin Zhang at 
+Linköping University for the calculation of aluminium activity and fruitful discussions, and 
+Stefan Björklund and Kenneth Andersson at University West for the help with spraying and 
+metallographic preparation respectively.   
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+20 
+ References 
+[1] R. Vassen, A. Stuke, and D. Stöver, Recent Developments in the Field of Thermal Barrier 
+Coatings, J. Therm. Spray Technol. 18 (2009) 181-186. 
+ 
+[2] C.U. Hardwicke, and Y.-C. Lau, Advances in Thermal Spray Coatings for Gas Turbines 
+and Energy Generation: A Review, J. Therm. Spray Technol. 22 (2013) 564-576. 
+ 
+[3] B. Bernard, A. Quet, L. Bianchi, A. Joulia, A. Malié, V. Schick, and B. Rémy , Thermal 
+insulation properties of YSZ coatings: Suspension Plasma Spraying (SPS) versus Electron 
+Beam Physical Vapor Deposition (EB-PVD) and Atmospheric Plasma Spraying (APS), Surf. 
+Coat. Technol. (2016), http://dx.doi.org/10.1016/j.surfcoat.2016.06.010. 
+ 
+[4] L. Łatka, A . Cattini, L. Pawłowski, S . Valette, B. Pateyron, J.-P. Lecompte, R. Kumar, 
+and A. Denoirjean, Thermal diffusivity and conductivity of yttria stabilized zirconia coatings 
+obtained by suspension plasma spraying, Surf. Coat. Technol. 208 (2012) 87-91. 
+ 
+[5] K. VanEvery, M.J.M. Krane, R.W. Trice, H. Wang, W. Porter, M. Besser, D. Sordelet, J. 
+Ilavsky, and J. Almer, Column Formation in Suspension Plasma-Sprayed Coatings and 
+Resultant Thermal Properties, J. Therm. Spray Technol. 20 (2011) 817-828. 
+ 
+[6] P. Sokołowski, S . Kozerski, L. Pawłowski, and A. Ambroziak , The key process 
+parameters influencing formation of columnar microstructure in suspension plasma sprayed 
+zirconia coatings, Surf. Coat. Technol. 260 (2014) 97-106. 
+ 
+[7] R. Vaßen, S. Giesen, and D. Stöver, Lifetime of Plasma-Sprayed Thermal Barrier 
+Coatings: Comparison of Numerical and Experimental Results, J. Therm. Spray Technol. 18 
+(2009) 835-845. 
+ 
+[8] R. Vaßen, F. Traeger, and D. Stöver , Correlation Between Spraying Conditions and 
+Microcrack Density and Their Influence on Thermal Cycling Life of Thermal Barrier 
+Coatings, J. Therm. Spray Technol. 13 (2004) 396-404. 
+ 
+[9] H.E. Evans, Oxidation failure of TBC systems: An assessment of mechanisms, Surf. Coat. 
+Technol. 206 (2011) 1512-1521. 
+ 
+[10] M. Gupta, K. Skogsberg, and P. Nylén, Influence of Topcoat-Bondcoat Interface 
+Roughness on Stresses and Lifetime in Thermal Barrier Coatings, J. Therm. Spray Technol. 
+23 (2014) 170-181. 
+ 
+[11] A.G. Evans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, and F.S. Pettit, Mechanisms 
+controlling the durability of thermal barrier coatings, Prog. Mater. Sci. 46 (2001) 505-553. 
+ 
+[12] K.W. Schlichting, N.P. Padture, E.H. Jordan, and M. Gell, Failure modes in plasma-
+sprayed thermal barrier coatings, Mater. Sci. Eng. A342 (2003) 120-130. 
+ 
+[13] O. Trunova, T. Beck, R. Herzog, R.W. Steinbrech, and L. Singheiser, Damage 
+mechanisms and lifetime behavior of plasma sprayed thermal barrier coating systems for gas 
+turbines —Part I: Experiments, Surf. Coat. Technol. 202 (2008) 5027-5032. 
+ 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+21 
+ [14] C. Leyens, U. Schulz, B.A. Pint, and I.G. Wright, Influence of electron beam physical 
+vapor deposited thermal barrier coating microstructure on thermal barrier coating system 
+performance under cyclic oxidation conditions, Surf. Coat. Technol. 120-121 (1999) 68-76. 
+ 
+[15] N. Curry, K. Van Every, T. Snyder, N. Markocsan, Thermal conductivity analysis and 
+lifetime testing of suspension plasma sprayed thermal barrier coatings, Coatings 4 (2014) 
+630-650. 
+ 
+[16] M. Ahrens, S. Lampenscherf, R. Vaßen, and D. Stöver, Sintering and Creep Processes in 
+Plasma-Sprayed Thermal Barrier Coatings, J. Therm. Spray Technol. 13 (2004) 432-442. 
+ 
+[17] A. Ganvir, N. Markocsan, and S. Joshi, Influence of Isothermal Heat Treatment on 
+Porosity and Crystallite Size in Axial Suspension Plasma Sprayed Thermal Barrier Coatings 
+for Gas Turbine Applications, Coatings 7 (2017) 4. 
+ 
+[18] R.S. Lima, and B.R. Marple, Nanostructured YSZ thermal barrier coatings engineered to 
+counteract sintering effects, Mater. Sci. Eng.  A485 (2008) 182-193. 
+ 
+[19] M.R. Loghman-Estarki, R.ShojaRazavi, and H.Jamali, Thermal stability and sintering 
+behavior of plasma sprayed nanostructured 7YSZ, 15YSZ and 5.5SYSZ coatings at elevated 
+temperatures, Ceram. Int. 42 (2016) 14374-14383. 
+ 
+[20] E.P. Busso, J. Lin, S. Sakurai, and M. Nakayama, A mechanistic study of oxidation-
+induced degradation in a plasma-sprayed thermal barrier coating system. Part I: Model 
+formulation, Acta Mater. 49 (2001) 1515-1528. 
+ 
+[21] K. Yuan, Oxidation and Corrosion of New MCrAlX Coatings: Modelling and 
+Experiments, Ph.D. thesis, No. 1619, Linköping University, Sweden, 2014. 
+ 
+[22] R. Eriksson, M. Gupta, E. Broitman, K.P. Jonnalagadda, P. Nylén, and R.L. Peng, 
+Stresses and Cracking During Chromia-Spinel-NiO Cluster Formation in TBC Systems, J. 
+Therm. Spray Technol. 24 (2015) 1002-1014. 
+ 
+[23] H. Dong, G.-J. Yang, C.-X. Li, X.-T. Luo, and C.-J. Li, Effect of TGO Thickness on 
+Thermal Cyclic Lifetime and Failure Mode of Plasma-Sprayed TBCs, J. Am. Ceram. Soc. 97 
+(2014) 1226-1232. 
+ 
+[24] J.A. Haynes, M.K. Ferber, and W.D. Porter, Thermal Cycling Behavior of Plasma-
+Sprayed Thermal Barrier Coatings with Various MCrAIX Bond Coats, J. Therm. Spray 
+Technol. 9 (2000) 38-48. 
+ 
+[25] J. Toscano, D. Naumenko, A. Gil, L. Singheiser, and W. J. Quadakkers, Parameters 
+affecting TGO growth rate and the lifetime of TBC systems with MCrAlY-bondcoats, Mater. 
+Corros. 59 (2008) 501-507. 
+ 
+[26] N. Saunders, and A.P. Miodownik, CALPHAD (calculation of phase diagrams): a 
+comprehensive guide, Elsevier, 1998. 
+ 
+[27] G. Mauer, D. Sebold, R. Vaßen, E. Hejrani, D. Naumenko, and W.J. Quadakkers, Impact 
+of processing conditions and feedstock characteristics on thermally sprayed MCrAlY 
+bondcoat properties, Surf. Coat. Technol. (2016), 
+http://dx.doi.org/10.1016/j.surfcoat.2016.08.079. 
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+22 
+  
+[28] M.P. Taylor, W.M. Pragnell, and H.E. Evans, The influence of bond coat surface 
+roughness on chemical failure and delamination in TBC systems, Mater. Corros. 59 (2008) 
+508-513. 
+ 
+[29] W. Nowak, D. Naumenko, G. Mor, F. Mor, D.E. Mack, R. Vassen, L. Singheiser, and 
+W.J. Quadakkers, Effect of processing parameters on MCrAlY bondcoat roughness and 
+lifetime of APS –TBC systems, Surf. Coat. Technol. 260 (2014) 82-89. 
+ 
+[30] N. Curry, Z. Tang, N. Markocsan, and P. Nylén, Influence of bond coat surface 
+roughness on the structure of axial suspension plasma spray thermal barrier coatings - 
+Thermal and lifetime performance, Surf. Coat. Technol. 268 (2015) 15-23. 
+ 
+[31] N. Curry, N. Markocsan, L. Östergren, X.-H. Li, and M. Dorfman , Evaluation of the 
+Lifetime and Thermal Conductivity of Dysprosia-Stabilized Thermal Barrier Coating 
+Systems, J. Therm. Spray Technol. 22 (2013) 864-872. 
+ 
+[32] J.A. Haynes, E.D. Rigney, M.K. Ferber, and W.D. Porter, Oxidation and degradation of a 
+plasma-sprayed thermal barrier coating system, Surf. Coat. Technol. 86-87 (1996) 102-108. 
+ 
+[33] A. Cipitria, I.O. Golosnoy, and T.W. Clyne, A sintering model for plasma-sprayed 
+zirconia thermal barrier coatings. Part II: Coatings bonded to a rigid substrate, Acta Mater. 57 
+(2009) 993-1003. 
+ 
+[34] N. Curry, K. VanEvery, T. Snyder, J. Susnjar, and S. Bjorklund, Performance Testi ng of 
+Suspension Plasma Sprayed Thermal Barrier Coatings Produced with Varied Suspension 
+Parameters, Coatings 5 (2015) 338-356. 
+ 
+[35] S. Mahade, R. Li, N. Curry, S. Björklund, N. Markocsan, and P. Nylén, Isothermal 
+Oxidation Behavior of Gd 2Zr2O7/YSZ Multilayered Thermal Barrier Coatings, Int. J. Appl. 
+Ceram. Technol. 13 (2016) 443-450. 
+ 
+[36] L. Pawlowski, Suspension and solution thermal spray coatings , Surf. Coat. Technol.  203 
+(2009) 2807-2829. 
+ 
+[37] V. Lughi, V.K. Tolpygo, and D.R. Clarke, Microstructural aspects of the sintering of 
+thermal barrier coatings, Mater. Sci. Eng. A368 (2004) 212 –221. 
+ 
+ 
+  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+23 
+ Table 1. Aluminium activity of the bondcoat powders at 1100°C calculated using Thermo-
+Calc software. 
+Powder Aluminium activity 
+AMDRY 386 3.76E-07 
+D73 4.76E-07 
+D74 5.97E-07 
+ 
+  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+24 
+ Table 2. Particle size distributions of the bondcoat powders. 
+Powder D10 (μm)  D50 (μm)  D90 (μm)  
+AMDRY 386 11 24 42 
+D73 6 18  36 
+D74 6 17 34 
+ 
+  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+25 
+ Table 3. Surface roughness parameters of the samples with only bondcoat after grit blasting. 
+Sample Sa (Arithmetic mean height ) Sdq ( Root-mean-square gradient ) 
+386 4.81 μm 0.619 
+D73 4.73 μm 0.599 
+D74 4.26 μm 0.589 
+ 
+  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+26 
+ Figure 1. Bondcoat surface profiles captured using white light interferometry technique after 
+grit blasting of the surfaces (a) 386, (b) D73, and (c) D74. 
+Figure 2. Microstructure cross-section images of the samples in as-sprayed condition (a) 386 , 
+(b) D73, and (c) D74. Images on the left show overview of the TBCs while images on the 
+right show bondcoat at a higher magnification. 
+Figure 3. Results from the TCF testing. 
+Figure 4. Microstructure cross-section images of the samples after failure in TCF testing (a ) 
+386, (b) D73, and (c) D74. 
+Figure 5. Microstructure cross-section images showing the TGO layer at a higher 
+magnification after failure in TCF testing (a) 386, (b) D73, and (c) D74. 
+Figure 6. Microstructure cross-section images showing the TGO evolution with time in the 
+experimental bondcoats under isothermal exposure at 1100°C – top D73 and bottom D74. 
+Figure 7. SEM images showing the top view of the D74 sample topcoat (a) in as-sprayed 
+condition, and after (b) 100 hours and (c) 200 hours of isothermal exposure at 1100°C. 
+Figure 8. SEM images of the fractured surface of the D74 sample after failure at 861 cyc les in 
+TCF testing. 
+  
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+27 
+  
+Fig. 1a  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+28 
+  
+Fig. 1b  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+29 
+  
+Fig. 1c  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+30 
+  
+Fig. 2a  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+31 
+  
+Fig. 2b  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+32 
+  
+Fig. 2c  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+33 
+  
+Fig. 3  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+34 
+  
+Fig. 4a  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+35 
+  
+Fig. 4b  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+36 
+  
+Fig. 4c  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+37 
+  
+Fig. 5a  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+38 
+  
+Fig. 5b  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+39 
+  
+Fig. 5c  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+40 
+  
+Fig. 6  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+41 
+  
+Fig. 7a  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+42 
+  
+Fig. 7b  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+43 
+  
+Fig. 7c  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+44 
+  
+Fig. 8a  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+45 
+  
+Fig. 8b  
+
+
+ACCEPTED MANUSCRIPTACCEPTED MANUSCRIPT
+46 
+ Highlights 
+ High lifetime suspension plasma sprayed thermal barrier coatings were achieved 
+ Bondcoat material with higher aluminium activity resulted in higher lifetime 
+ Aggressive sintering was observed in SPS topcoats during high temperature exposure 
+ Shrinkage of columns due to sintering could result in weak inter-columnar bonding 

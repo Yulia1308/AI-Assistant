@@ -1,0 +1,528 @@
+Damage growth triggered by interface irregularities in thermal
+barrier coatings
+Thomas S. Hillea,b, Thijs J. Nijdama,c,1, Akke S.J. Suikerb,
+Sergio Turteltaubb, Wim G. Sloofc,*
+aMaterials nnovation institute (M2i), Delft University of Technology, Kluyverweg 1, 2629 HS Delft, The Netherlands
+bFaculty of Aerospace Engineering, Delft University of Technology, Kluyverweg 1, 2629 HS Delft, The Netherlands
+cDepartment of Materials Science and Engineering, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands
+Received 2 December 2008; received in revised form 19 January 2009; accepted 21 January 2009
+Available online 21 March 2009
+Abstract
+The eﬃciency and reliability of modern jet engines strongly depend on the performance of thermal barrier coatings (TBCs), which
+prevent melting and oxidation of the turbine blades’ structural core. The system’s lifetime is limited by cracks appearing in and in
+the vicinity of an oxide layer that grows in the TBC under thermal cycling. High replacement costs have led to an increased demand
+to identify, quantify and remedy damage in TBCs. An integrated experimental–numerical approach is presented for studying the main
+factors that contribute to damage, particularly interfacial irregularities. Damage at several stages of oxidation in TBCs is analyzed in
+samples with predeﬁned interfacial irregularities. The model predicts the experimentally observed crack patterns, clearly quantifying
+the inﬂuence of imperfections and indicating that damage can be delayed by surface treatment.
+/C2112009 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.
+Keywords: Thermal barrier coating (TBC); Finite element modeling (FEM); Fracture; Diﬀusion; Oxidation
+1. Introduction
+Thermal barrier coatings (TBCs) have been applied to
+turbine blades of modern aircraft jet engines since the
+beginning of the 1980s [1]. They increase both the energy
+eﬃciency of the engine, by allowing for higher operation
+temperatures, and the structural integrity of the blades,
+by protecting the core from the aggressive environment
+during service [2]. The lifetime of TBC systems currently
+lies between 2000 and 4000 thermal cycles (or ﬂights) [3].
+Correspondingly, TBC systems on average need to be
+replaced about four times during the lifetime of an aircraft,
+and these are cost-intensive maintenance operations.TBC systems used for jet engines are composed of vari-
+ous components (see Fig. 1 ), which have speciﬁc functions
+[4]. The topcoat (TC) is an yttrium-stabilized zirconia that
+has a relatively low heat conductivity such that a tempera-
+ture drop of about 150 /C176C across its thickness can be real-
+ized under service conditions. The metallic bond coat (BC)
+is a nNiCoCrAlY alloy that adheres the TBC system to the
+Ni-based single-crystal superalloy substrate [5]and pro-
+vides the aluminum required for the controlled oxidation
+at the interface with the TC at temperatures above
+1000 /C176C[6]. The relatively thin thermally grown oxide layer
+(TGO) resulting from this oxidation process blocks further
+penetration of oxygen into the coating system, such that a
+detrimental chemical reaction with the structural core of
+the blade is prevented [6].
+Most of the failure patterns observed in TBC systems
+originate in the vicinity of the TGO. Damage in terms of
+microcracking is initiated at a relatively early stage of the
+TBC’s lifetime, and upon continued loading develops into
+1359-6454/$36.00 /C2112009 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.
+doi:10.1016/j.actamat.2009.01.022*Corresponding author. Tel.: +31 15 27 84924; fax: +31 15 27 86730.
+E-mail addresses: t.hille@m2i.nl (T.S. Hille), nijdamt@nlr.nl (T.J.
+Nijdam), a.s.j.suiker@tudelft.nl (A.S.J. Suiker), s.r.truteltaub@tudelft.nl
+(S. Turteltaub), w.g.sloof@tudelft.nl (W.G. Sloof).
+1Present address: National Aerospace Laboratory, Marknesse, The
+Netherlandswww.elsevier.com/locate/actamatAvailable online at www.sciencedirect.com
+Acta Materialia 57 (2009) 2624–2630
+
+
+larger cracks that induce a loss of adhesion between the BC
+and TC. Under subsequent coalescence with vertical
+cracks, which develop across the thickness of the TC, parts
+of the TC may spall oﬀ, preluding the end of the coating’s
+lifetime [6,7].
+An issue that has received signiﬁcant attention in the lit-
+erature is the inﬂuence of the BC–TC interface roughness
+on its adhesion properties and thus on the lifetime of the
+coating [8,9]. One viewpoint is that delamination can be
+delayed by introducing irregularities in the geometry of
+the TGO, where an interlocking mechanism with the adja-
+cent TC and BC is generated and the eﬀective interfacial
+toughness is increased (e.g. [10,11] ). An opposing view-
+point is that irregularities are detrimental for the perfor-
+mance of TBC systems, due to the generation of more
+and higher stress concentrations that provoke more crack
+formation (e.g. [12]). In order to develop a better insight
+into this controversial issue, in the present contribution
+the eﬀect of TGO irregularities on damage growth is ana-
+lyzed systematically by studying samples with well-deﬁned
+indentations.
+2. Experimental procedure
+The samples tested are circular disks, composed of a sin-
+gle-crystal nickel-based superalloy (PWA 1484) substrate
+of 2 mm thickness, on which a Ni–23Co–17Cr–24Al–0.2Y
+(at.%) BC of 150 lm thickness is deposited by vacuum
+plasma spraying. The upper surface of the BC is smoothed
+by grinding and polishing. Subsequently, well-deﬁned
+irregularities are applied at the upper surface of the BC
+by drawing ﬁve equidistant scratches with a diamond stylus
+that has a radius of 50 lm. Samples with indentationdepths dof 10, 20 and 32 lm and corresponding widths
+wof 64, 104 and 144 lm are prepared (see Fig. 1 . Hence-
+forth, these will be denoted as the samples with a ‘‘small ”,
+‘‘medium ”and ‘‘large ”irregularity, respectively.
+Prior to the deposition of the TC, all samples were
+annealed and preoxidized for 4 h in pure oxygen at a tem-
+perature of 1100 /C176C, resulting in a continuous alumina
+TGO of about 1 lm thickness. This annealing and oxida-
+tion process fully recovered the BC microstructure, which
+was distorted due to plastic deformation introduced by
+scratching with the diamond stylus. The BC microstructure
+is shown in Fig. 2 A after applying the scratches and in
+Fig. 2 B after combined annealing and oxidation, as
+obtained by electron back-scatter diﬀraction analysis [13]
+of cross-sections executed with scanning electron micros-
+copy (SEM). The gray region appearing in the diﬀraction
+pattern quality map of the BC before annealing ( Fig. 2 C)
+is associated with the lattice distortion caused by disloca-
+tions forming under the diamond stylus. As shown in
+Fig. 2 D, this region has disappeared completely in the dif-
+fraction quality map after annealing (i.e. clear diﬀraction
+patterns were observed), indicating that the lattice distor-
+tion has vanished and dislocations have been annihilated.
+Finally, a 125 lm thick TC of yttria-stabilized zirconia
+(i.e. ZrO 2with 7 wt.% Y 2O3) is applied on top by electron
+beam physical vapor deposition (EB-PVD) (see e.g. [7]).
+In the present study, we grew a part of the TGO prior to
+the deposition of the TC in order to control the composi-
+tion and microstructure of the oxide layer. This is diﬀerent
+from the situation encountered in practice, in which the ini-
+tial TGO is usually grown during and after TC deposition.
+Nevertheless, in both cases the oxide layers are mainly
+composed of alumina ða/C0Al2O3Þ. There may be a
+Fig. 1. (A) A schematization of a jet engine (reprinted with the kind permission of Jeﬀ Dahl). (B) A turbine blade. (C) A cross-section of a speciﬁc TBC
+system used in the present study (note the predeﬁned irregularity at the TC–BC interface.T.S. Hille et al. / Acta Materialia 57 (2009) 2624–2630 2625
+
+diﬀerence in the composition and amount of transient oxi-
+des along the TGO–TC interface [7]. However, this inter-
+face is usually not critical for the development of cracks
+in EB-PVD TBC systems [6]. Conversely, the TGO compo-
+sition at the BC–TGO interface is the same in both cases.
+The adhesion at this interface mainly depends on the pres-ence of impurities in the BC like sulfur, which are usually
+made harmless by the eﬀect of the reactive element Y.
+The testing procedure started by subjecting the samples to
+a thermal cycling process (see Fig. 3 ). Each cycle lasted 1 h,
+starting with a 45 min dwell phase at 1095 /C176C, followed by
+a 15 min cooling and reheating phase when the temperature
+is brought down to 105 /C176C. Samples were taken out of the
+thermal cycle test for analysis after 200, 400, 600 and 800
+cycles. The evolution of cracks and the development of the
+TGO were studied using SEM on TBC cross-sections. To
+avoid any additional damage, these cross-sections were
+prepared by cutting the samples with a thin diamond blade
+after they were encapsulated with an epoxy resin and cured
+under vacuum. Next, the sectioned surface was polished with
+5 keV Ar ions using the JEOL SM-09010 cross-section
+polisher.
+3. Numerical modeling
+The evolution of discrete cracks within the TBC is sim-
+ulated in a two-dimensional setting with the partition of
+unity method [14], which is an extension of the ﬁnite ele-
+ment method that optimizes the objectivity of the emerging
+crack patterns with respect to the underlying spacial dis-
+cretization. Cracks are introduced as cohesive segments
+within ﬁnite elements when the fracture criterion is met
+Fig. 2. Orientation image visualizing the crystal orientations of the grains within the BC close to a medium-sized indentation before (A) and after (B)
+annealing. The associated diﬀraction quality maps indicate that the crystal lattice is distorted under the indenter (C) and is fully recovered after the
+combined annealing and oxidation treatment at 1100 /C176C for 4 h (D). Note that the grain structure under the indenter is not visible in the orientation map
+(A) because the crystal orientation could not be determined from the weak EBSD patterns, which correspond to the gray region in the diﬀraction quality
+map(C).
+0.75 h
+~~ ~~1095
+cycle 1 cycle 2 cycle
+1000
+0θ [°C]
+2.2°C/s -2.2°C/s
+105
+0.75 2 1
+t [h]999 1000
+Fig. 3. An illustration of the thermal cycling history exerted on the
+samples and the modeled domain.2626 T.S. Hille et al. / Acta Materialia 57 (2009) 2624–2630
+
+(i.e. when the maximum principal stress locally exceeds the
+fracture strength [15]). In addition, a crack propagates in
+the direction perpendicular to the direction of the maxi-
+mum principle stress as long as the fracture criterion is
+met at the crack tip. This distinguishes the present model
+from previous numerical studies for cracking in TBC sys-
+tems, which typically restrict crack propagation to prede-
+ﬁned (inter-element) paths, e.g. [10,16] .
+The traction vector t¼ðtn;tsÞat the crack faces consists
+of two components. The subscripts ‘‘n ”and ‘‘s”refer to the
+directions normal and tangential to the crack surface,
+respectively. The traction components depend on the crack
+opening d¼ðdn;dsÞthrough the following relations:
+tn¼dn
+DTifdn>0;
+Kdnifdn<0;(
+ts¼b2ds
+DT;ð1Þ
+where Kis an elastic stiﬀness that characterizes the defor-
+mation resistance during crack face contact and bis a
+weighting factor for mode I and II contributions (i.e. open-
+ing and shear sliding). The cohesive law depicted in Fig. 4
+relates the eﬀective traction Tto the equivalent opening
+D¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+hdni2þb2d2
+sq
+, where the Macauley brackets are de-
+ﬁned as h/C3i¼1
+2ð/C3þj/C3jÞ. At the moment of crack nucle-
+ation, an initial crack opening is computed such that the
+initial traction vector on the cohesive segment agrees with
+the stress state in the surrounding bulk material. More de-
+tails of the cohesive model can be found in Ref. [17].
+The TC is characterized by a columnar microstructure
+of which the orientation-dependent elastic properties are
+accounted for through a transversely isotropic elastic
+model. The ductile response of the metallic BC is simulated
+using a von Mises-type visco-elastoplastic model [18],
+where the viscosity accounts for possible rate-dependent
+eﬀects at elevated temperatures. The TGO is modeled as
+an isotropic linear elastic material.
+The TGO growth is caused by the oxidation of alumi-
+num that is provided by the BC. This phenomenon is mod-
+eled by a diﬀusion–reaction equation as follows:_c/C0r/C1ð DrcÞ¼/C0 M_nwith _n¼Rð1/C0nÞc; ð2Þ
+where cis the concentration of free oxygen, nis the volume
+fraction of the TGO ranging from zero (pure BC material)
+to one (pure TGO material), Dis the diﬀusivity, Mis the
+molar concentration of compounded oxygen atoms in alu-
+mina andRis the oxidation rate parameter. The model
+captures the diﬀusive transport of oxygen to the aluminum
+containing BC, where the sink term in the right-hand side
+of Eq. (2)couples the consumption of free oxygen to the
+formation of the TGO (i.e. alumina). The reaction rate,
+and thus the growth kinetics, depends on the availability
+of the reactants. It is calibrated by means of the oxidation
+rate parameter to yield the evolution of the TGO morphol-
+ogy that is observed experimentally. Inherent to the model
+is the existence of the oxidation zone, a thin transition layer
+containing a mixture of TGO and BC, with volume frac-
+tions between zero and one.
+The initial thickness of the TGO is set equal to that of
+the test samples, i.e. 1 lm. The oxidation reaction only
+occurs during the dwell phase of the thermal cycling pro-
+cess. The boundary conditions of the diﬀusion–reaction
+problem relate to prescribing the oxygen concentration at
+the upper free surface of the TC (which corresponds to
+the upper surface of the TBC system), and setting the ﬂux
+at the lower surface of the BC (which corresponds to the
+interface between the TBC system and the substrate) to
+zero.
+The chemo-thermomechanical coupling is achieved at
+several levels: (i) the material response in the BC–TGO mix-
+ture zone is the average of the responses of the pure TGO and
+BC constituents weighted by their respective volume frac-
+tions; (ii) a volumetric growth strain accompanies the forma-
+tion of the TGO [19]. Its magnitude increases proportionally
+to the TGO volume fraction, and is calibrated such that the
+resulting stresses remain below 1 GPa [6]. The thermal strain
+and the growth strain are subtracted from the total strain
+before computing the stress; and (iii) preferential oxidation
+in cracked regions, as observed and reported in [20],i s
+modeled by a local increase in the diﬀusivity along the crack
+paths.
+In accordance with the experiments conducted, the tem-
+perature ﬁeld is assumed to be uniform across the thickness
+of the TBC system. In addition to the calibration of model
+parameters from the present laboratory experiments, neces-
+sary material data for the above models have been taken
+from the TBC literature [6,10,12,19,21–27] , either by using
+explicitly reported values or by using calibration proce-
+dures to estimate the parameter values from test results.
+4. Results
+The growth of the TGO layer observed in the experi-
+ments is depicted in Fig. 5 , where the error bars indicate
+the standard deviation of the observations. The trend pro-
+vided by these data can be described using a relation of the
+form hTGO¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+kðtdwþtpoÞp
+, where tpois the preoxidation0T
+Unloading
+ReloadingCracking
+Δ κdft
+Gt
+Fig. 4. In the cohesive law, the equivalent crack opening Dis related to an
+eﬀective traction T. The damage history variable jd, the maximum value
+ofDattained during the deformation history, discriminates elastic un-/
+reloading processes from irreversible cracking.T.S. Hille et al. / Acta Materialia 57 (2009) 2624–2630 2627
+
+time, tdwis the accumulated dwell time and kis the
+parabolic growth rate constant. A value of k¼1:9/C2
+10/C017m2/C1s/C01has been found to give an optimal correspon-
+dence with the experimental data, which falls within the
+range of values reported in Ref. [19].
+In the numerical simulations, however, the growth of the
+TGO is determined from the model given by Eq. (2).I n
+order to calibrate this model from the experiments, a series
+of simulations were carried out for diﬀerent values of R.I t
+was found that by adopting the value R¼1:0/C2
+10/C04m3/C1mol/C01/C1s/C01for the oxidation rate parameter, a
+reasonably accurate match with the experimental data
+can be achieved, as shown in Fig. 5 .
+Fig. 6 shows the crack pattern in the region near the
+TGO layer after the application of 600 thermal cycles.
+The upper and lower ﬁgures represent samples with small
+and large TGO irregularities, respectively. The experimen-
+tal and numerical results, presented in juxtaposition, agree
+well in terms of the crack pattern and the thickness growthof the TGO layer. For the sample with the small TGO
+irregularity almost no cracks develop, whereas for the sam-
+ple with the large irregularity substantial cracks appear at
+the crest of the irregularity, which is where the curvature
+of the TGO is maximal. The amount of crack formation
+for the medium TGO irregularity lies between that of the
+small and large TGO irregularities. In addition, a bench-
+mark experimental sample with a nominally ﬂat interface
+showed no cracking up to 1000 cycles. The responses of
+the benchmark sample and the sample with the medium
+irregularity are not depicted here for reasons of brevity.
+Note that in the experimental micrographs the BC does
+not appear, as indicated by the black area below the TGO
+layer. The separation of the BC layer in the experiments
+occurred shortly after the TBC samples were taken out of
+the furnace and put in ambient air. This phenomenon,
+known as ‘‘desktop failure ”, is commonly observed in the
+thermal testing of TBCs, and is assumed to result from
+hydrogen embrittlement of the TGO–BC interface [28].
+Although desktop failure, in principle, may be accompa-
+nied by (additional) cracking in the TGO layer, this eﬀect
+is assumed here to be negligible. This can be motivated
+from the behavior of the sample with the small TGO irreg-
+ularity, which shows a fully separated BC layer in combina-
+tion with virtually no cracking in the TGO layer. Hence,
+for the sample with the large irregularity the crack pattern
+in the TGO layer is supposed to be completely generated
+during the thermal cycling process.
+Fig. 7 illustrates the crack development and TGO
+growth after 200, 400 and 800 thermal cycles for a sample
+with a large TGO irregularity. Clearly, the experimental
+and numerical results are in good correspondence.
+Although after 200 thermal cycles the amount of cracking
+in the TGO layer is still limited, it increases with the num-
+ber of thermal cycles, eventually leading to substantial
+cracking at 800 thermal cycles. As shown by the numerical
+results, some of the TGO cracks penetrate the BC, but only
+to a small extent. The signiﬁcant development of cracks can
+be ascribed to the application of a continuously increasing
+number of thermal cycles, which is accompanied by a0 800 600 400 200 10001234567hTGO [µm]
+Thermal cycles [-]Simulation
+Experiment
+hTGO
+0
+Fig. 5. The evolution of the TGO thickness, obtained with the calibrated
+model (solid line), compared to experimental measurements (crosses with
+error bars). The initial thickness of the TGO layer hTGO
+0refers to the state
+after the preoxidation treatment (and before thermal cycling).
+10  μm 10  μm
+20  μm 20  μm600 cycles
+600 cyclesTC TGO
+BCTC T GO
+cracksvirtually no cracksSimulations Experiments
+Fig. 6. Crack pattern and TGO morphology as obtained after 600 thermal cycles for samples with a small (top) and large (bottom) TGO irregularity. Note
+the diﬀerence in the spatial scales of the two ﬁgures. The experimental and numerical observations are presented at the left and right sides, respectively. In
+the numerical response the cracks are indicated by thick lines and the boundaries of the TGO layer by thin lines.2628 T.S. Hille et al. / Acta Materialia 57 (2009) 2624–2630
+
+considerable growth of the relatively brittle TGO layer.
+Observe from Fig. 7 that the TGO thickness increases by
+about a factor of two over the period between 200 and
+800 thermal cycles, thus making the TBC system substan-
+tially more susceptible for damage formation.
+The amount of damage during thermal cycling is quan-
+tiﬁed using the total crack length, which is shown in Fig. 8
+as a function of the number of thermal cycles. For a small
+TGO irregularity, the amount of cracking after the applica-
+tion of 1000 thermal cycles is still negligible. In contrast,
+noticeable cracking starts to develop after about 200 and
+300 thermal cycles for TGO layers with large and medium
+irregularities, respectively. For these geometries, the total
+crack length increases approximately linearly with the
+number of thermal cycles, with occasional jumps reﬂecting
+accelerated crack growth followed by crack arrest. The
+ﬁnal values attained after 1000 cycles are 4, 60 and
+146lm, respectively. The analysis thus demonstrates thatsmall TGO irregularities are not necessarily problematic
+for the lifetime of a TBC system. However, medium-to-
+large irregularities may substantially decrease the TBC’s
+lifetime, and therefore should be avoided.
+5. Conclusions
+The present experimental–numerical study provides
+comprehensive insight into the complex interaction
+between cracking and growth of the TGO layer in TBC sys-
+tems. In particular, through the implementation of new
+modeling techniques, the damage triggered by interfacial
+irregularities was quantiﬁed. Although the samples ana-
+lyzed relate to well-deﬁned TGO irregularities, the numer-
+ical model can be straightforwardly applied to randomly
+irregular TGO geometries encountered in practice. The sig-
+niﬁcant crack growth for TGO layers with medium-to-
+large irregularities and the near absence of damage for
+the small irregularity suggest that the BC surface should
+be polished carefully before depositing the yttria-stabilized
+zirconia TC during manufacturing. Imperfections with
+sizes similar to those of the medium and large TGO irreg-
+ularities are commonly encountered in TBCs currently
+employed in industry, especially if the TC is applied
+through plasma spraying [6]; the present study indicates
+that this can have serious consequences for the TBC’s life-
+time. Additional manufacturing costs from EB-PVD and
+polishing can potentially be oﬀset by a signiﬁcant reduction
+in inspection and replacement costs. Damage formation in
+TBCs may be further reduced by stronger control of the
+growth of the brittle TGO layer, such that its thickness
+remains limited to the value minimally required for ade-
+quate oxidation protection of the substrate [7,29,30] .
+20  /K6Dm 20  /K6Dm800 cycles
+cracks20  /K6Dm 20  /K6Dm400 cycles
+cracks20  /K6Dm 20  /K6DmTC TGO
+BCTC T GO
+BC200 cycles
+cracksSimulations Experiments
+Fig. 7. Crack pattern and TGO morphology as obtained after 200, 400 and 800 thermal cycles for samples with a large TGO irregularity. The
+experimental and numerical observations are presented at the left and right sides, respectively. In the numerical response the cracks are indicated by thick
+lines and the boundaries of the TGO layer by thin lines.
+Total crack length [ μm]
+Thermal cycles [-]d = 32 μm
+d = 20 μm
+d = 10 μmImperfection depth
+250 500 750 100050150
+100
+0
+Fig. 8. Computed total crack length vs. number of thermal cycles for
+samples where the TGO has a large (dash-dotted line), medium (dashed
+line) and small (solid line) irregularity.T.S. Hille et al. / Acta Materialia 57 (2009) 2624–2630 2629
+
+Acknowledgements
+This research was carried out under the project number
+MC 7.04186 in the framework of the Research Program of
+the Materials innovation institute M2i ( www.m2i.nl ), the
+former Netherlands Institute for Metals Research. The
+authors are indebted to R. Vassen (Forschungszentrum
+Ju¨lich, Germany) for depositing the NiCoCrAlY bond
+coating, U. Schulz (German Aerospace Center) for depos-
+iting the ceramic top coating, and A. Kloosterman
+(National Aerospace Laboratory, The Netherlands) for
+arranging the thermal cycling experiments.
+References
+[1] Kear BH, Thompson ER. Aircraft gas turbine materials and
+processes. Science 1980;208:847–56.
+[2] Nicholls JR. Advances in coating design for high-performance gas
+turbines. MRS Bull 2003;28:659–70.
+[3] Stolle R, Conventional and advanced coatings for turbine airfoils.
+Available from: http://www.mtu.de/en/technologies/engineering_news/ ,
+retrieved in January 2009. MTU Aero Engines, 80995 Mu ¨nchen,
+Germany.
+[4] Padture NP, Gell M, Jordan EH. Materials science – thermal barrier
+coatings for gas-turbine engine applications. Science 2002;296:280–4.
+[5] Wu RT, Kawagishi K, Harada H, Reed RC. The retention of thermal
+barrier coating systems on single-crystal superalloys: eﬀects of
+substrate composition. Acta Mater 2008;56:3622–9.
+[6] Evans AG, Mumm DR, Hutchinson JW, Meier GH, Pettit FS.
+Mechanisms controlling the durability of thermal barrier coatings.
+Prog Mater Sci 2001;46:505–53.
+[7] Nijdam TJ, Marijnissen GH, Vergeldt E, Kloosterman AB, Sloof
+WG. Development of a pre-oxidation treatment to improve the
+adhesion between thermal barrier coatings and NiCoCrAlY bond
+coatings. Oxid Met 2006;66:269–94.
+[8] Pindera M-J, Aboudi J, Arnold SM. The eﬀect of interface roughness
+and oxide ﬁlm thickness on the inelastic response of thermal barrier
+coatings to thermal cycling. Mater Sci Eng A Struct Mater Prop
+Microstruct Process 2000;284:158–75.
+[9] Aktaa J, Sfar K, Munz D. Assessment of TBC systems failure
+mechanisms using a fracture mechanics approach. Acta Mater
+2005;53:4399–413.
+[10] Zhu HX, Fleck NA, Cocks ACF, Evans AG. Numerical simulations
+of crack formation from pegs in thermal barrier systems with
+NiCoCrAlY bond coats. Mater Sci Eng A Struct Mater Prop
+Microstruct Process 2005;404:26–32.
+[11] Guo SQ, Tanaka Y, Kagawa Y. Eﬀect of interface roughness and
+coating thickness on interfacial shear mechanical properties of EB–
+PVD yttria-partially stabilized zirconia thermal barrier coating
+systems. J Eur Ceram Soc 2007;27:3425–31.
+[12] Busso EP, Wright L, Evans HE, McCartney LN, Saunders SRJ,
+Osgerby S, et al. A physics-based life prediction methodology for
+thermal barrier coating systems. Acta Mater 2007;55:1491–503.[13] Nijdam TJ, Sloof WG. Microstructural evolution of a MCrAlY
+coating upon isothermal annealing. Mater Charact 2008;59:1697–704.
+[14] Babus /C21ka I, Melenk JM. The partition of unity method. Int J Numer
+Methods Eng 1997;40:727–58.
+[15] deBorst R, Remmers JJC, Needleman A. Mesh-independent discrete
+numerical representations of cohesive-zone models. Eng Frac Mech
+2006;73:160–77.
+[16] He MY, Hutchinson JW, Evans AG. Simulation of stresses and
+delamination in a plasma-sprayed thermal barrier system upon
+thermal cycling. Mater Sci Eng A Struct Mater Prop Microstruct
+Process 2003;345:172–8.
+[17] Hille TS, Suiker ASJ, Turteltaub S. Microcrack nucleation in thermal
+barrier coating systems. Eng Frac Mech 2009, accepted for
+publication.
+[18] Armero F. Elastoplastic and viscoplastic deformations in solids and
+structures. In: Stein E, deBorst R, Hughes TJR, editors. Encyclopedia
+of computational mechanics, solids and structures, vol. II. John Wiley
+& Sons; 2004. p. 227–66. chapter7.
+[19] Ro ¨sler J, Ba ¨ker M, Volgmann M. Stress state and failure mechanisms
+of thermal barrier coatings: role of creep in thermally grown oxide.
+Acta Mater 2001;49:3659–70.
+[20] Yanar NM, Pettit FS, Meier GH. Failure characteristics during cyclic
+oxidation of yttria stabilized zirconia thermal barrier coatings
+deposited via electron beam physical vapor deposition on platinum
+aluminide an on NiCoCrAlY bond coats with processing modiﬁca-
+tions for improved performance. Metall Mater Trans A Phys Metall
+Mater Sci 2006;37A:1563–80.
+[21] Mumm DR, Evans AG. On the role of imperfections in the failure of
+a thermal barrier coating made by electron beam deposition. Acta
+Mater 2000;48:1815–27.
+[22] Busso EP, Lin J, Sakurai S, Nakayama M. A mechanistic study of the
+oxidation-induced degradation in a plasma-sprayed thermal barrier
+coating system. Part I: model formulation. Acta Mater 2001;49:
+1515–28.
+[23] Busso EP, Qian ZQ. A mechanistic study of microcracking in
+transversely isotropic ceramic-metal systems. Acta Mater 2006;54:
+325–38.
+[24] Sarikaya O, Islamoglu Y, Celik E. Finite element modelling of the
+eﬀect of the ceramic coatings on the heat transfer characteristics in
+thermal barrier applications. MD 2005;26:357–62.
+[25] Gaudette FG, Suresh S, Evans AG, Dehm G, Ru ¨hle M. The inﬂuence
+of chromium addition on the toughness of c/C0Ni=a/C0Al2O3inter-
+faces. Acta Mater 1997;45:3503–13.
+[26] Cruse TA, Johnsen BP, Nagy A. Mechanical properties testing and
+results for thermal barrier coatings. J Therm Spray Technol 1997;6:
+57–66.
+[27] Martienssen W, Warlimont H, editors. Springer handbook of
+condensed matter and materials data. Berlin: Springer-Verlag; 2005.
+[28] Smialek JL, Zhu D, Cuy MD. Moisture-induced delamination video
+of an oxidized thermal barrier coating. Scr Mater 2008;59:67–70.
+[29] Tolpygo VK, Clarke DR, Murphy KS. Oxidation-induced failure of
+EP-PVD thermal barrier coatings. Surf Coat Technol 2001;146–
+147:124–31.
+[30] Nijdam TJ, Sloof WG. Combined pre-annealing and pre-oxidation
+treatment for the processing of thermal barrier coatings on NiCoC-
+rAlY bond coatings. Surf Coat Technol 2006;201:3894–900.2630 T.S. Hille et al. / Acta Materialia 57 (2009) 2624–2630

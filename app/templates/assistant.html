@@ -1,0 +1,633 @@
+{% extends "base.html" %}
+
+{% block title %}ИИ-помощник — FF Pro{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h2>ИИ-помощник по газотермическому напылению</h2>
+    <p>Отвечает на вопросы только по загруженным научным источникам, с номерами ссылок, рисунками и проверкой чисел.</p>
+    <div class="hero-stats">
+        <div class="hero-stat"><b id="statDocs">-</b>документов</div>
+        <div class="hero-stat"><b id="statChunks">-</b>фрагментов текста</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h3>Задать вопрос</h3>
+        <p class="card-hint">Ассистент ищет ответ по статьям, формулам и рисункам одновременно</p>
+    </div>
+    <div style="padding: 20px;">
+        <div class="form-group">
+            <textarea id="question" rows="3" placeholder="Например: что влияет на пористость покрытий?"></textarea>
+        </div>
+        <button class="btn-primary" onclick="askAssistant()">Спросить</button>
+        <button class="btn-ghost" onclick="newChat()" title="Забыть предыдущие вопросы">Новая беседа</button>
+        <div class="chips">
+            <button class="chip" onclick="setQuestion(this.innerText)">Что влияет на пористость покрытий?</button>
+            <button class="chip" onclick="setQuestion(this.innerText)">Покажи микрофотографию среза покрытия</button>
+            <button class="chip" onclick="setQuestion(this.innerText)">Как влияет дистанция напыления на прочность сцепления?</button>
+            <button class="chip" onclick="setQuestion(this.innerText)">Влияние геометрии кромки на отслоение теплозащитного покрытия</button>
+        </div>
+    </div>
+</div>
+
+<div class="card" id="convCard">
+    <div class="card-header">
+        <h3>Беседы</h3>
+        <p class="card-hint">Беседы сохраняются. Откройте прежнюю, чтобы продолжить: ассистент учтёт предыдущие вопросы, так что можно спрашивать коротко («а на твёрдость?»)</p>
+    </div>
+    <div style="padding: 20px;">
+        <div id="convList"><p class="status-message">Загрузка...</p></div>
+        <details style="margin-top:14px;">
+            <summary style="cursor:pointer; font-size:0.875rem;">Настройки ассистента</summary>
+            <div style="margin-top:10px; display:flex; gap:18px; flex-wrap:wrap; align-items:center; font-size:0.875rem;">
+                <label>Сколько последних вопросов учитывать (1-10):
+                    <input type="number" id="setTurns" min="1" max="10" style="width:70px;"></label>
+                <label style="display:flex; gap:6px; align-items:center;">
+                    <input type="checkbox" id="setGeneral"> Предлагать ответ GigaChat из общих знаний, если в статьях ответа нет</label>
+                <button class="btn-secondary" onclick="saveSettings()">Сохранить</button>
+                <span id="setStatus" style="color:var(--text-muted);"></span>
+            </div>
+        </details>
+    </div>
+</div>
+
+<div class="card" id="convView" style="display:none;">
+    <div class="card-header">
+        <h3 id="convViewTitle">Беседа</h3>
+        <div style="margin-top:8px;"><button class="btn-secondary" onclick="exportConversation(convId)">Скачать беседу в Word</button></div>
+    </div>
+    <div style="padding: 20px;">
+        <div id="convMessages"></div>
+        <p style="font-size:0.8125rem; color:var(--text-muted); margin-top:12px;">Чтобы продолжить беседу, задайте вопрос выше.</p>
+    </div>
+</div>
+
+<div id="needKeyBanner" style="display:none; margin-bottom: 20px; padding: 16px 20px; border-radius: 12px; background: #fff7e6; border: 1px solid #f5c26b; color: #6b4a00;">
+    <div style="font-weight: 600; margin-bottom: 6px;">Бесплатные вопросы на сегодня закончились</div>
+    <div id="needKeyText" style="font-size: 0.9rem; line-height: 1.5;"></div>
+    <button class="btn-secondary" onclick="focusKeyInput()" style="margin-top: 12px;">Ввести свой ключ</button>
+</div>
+
+<div class="card" id="keyCard">
+    <div class="card-header">
+        <h3>Ключ GigaChat</h3>
+        <p class="card-hint" id="keyHint">По умолчанию используется ключ сервера. Если токены сервера закончились, введите свой ключ: он хранится только в памяти сервера на время сессии, на диск и в базу не записывается.</p>
+    </div>
+    <div style="padding: 20px;">
+        <div class="form-group" style="margin-bottom: 14px;">
+            <input type="password" id="keyInput" placeholder="Полный API-ключ AI Studio (aisk_…)" autocomplete="off">
+        </div>
+        <button class="btn-secondary" onclick="saveKey()">Сохранить ключ</button>
+        <button class="btn-secondary" id="clearKeyBtn" onclick="clearKey()" style="display: none;">Убрать мой ключ</button>
+        <div id="keyStatus" style="margin-top: 14px; font-size: 0.8125rem; color: var(--text-muted);"></div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h3>Загрузить документы</h3>
+        <p class="card-hint">PDF-статьи анализируются автоматически: текст, формулы, рисунки и режимы напыления попадают в базу знаний. Весь список документов на странице «Документы»</p>
+    </div>
+    <div style="padding: 20px;">
+        <div class="form-group" style="margin-bottom: 14px;">
+            <input type="file" id="fileInput" accept=".pdf" multiple>
+        </div>
+        <button class="btn-secondary" onclick="uploadFiles()">Загрузить</button>
+        <div id="uploadStatus" style="margin-top: 14px; font-size: 0.8125rem; color: var(--text-muted);"></div>
+    </div>
+</div>
+
+<div class="card" id="answerCard" style="display: none;">
+    <div class="card-header">
+        <h3>Ответ</h3>
+    </div>
+    <div style="padding: 20px;">
+        <div id="answer" class="answer-body"></div>
+        <div id="sources" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.8125rem; color: var(--text-muted);"></div>
+        <div id="generalOffer" style="display:none; margin-top:16px; padding:14px 16px; border-radius:10px; background:#eff6ff; border:1px solid #bfdbfe; font-size:0.875rem;">
+            <div style="margin-bottom:10px;">В загруженных источниках ответа нет. Получить ответ GigaChat из его общих знаний?</div>
+            <button class="btn-primary" onclick="askGeneral()">Да</button>
+            <button class="btn-secondary" onclick="declineGeneral()">Нет</button>
+        </div>
+        <div id="answerActions" style="display:none; margin-top:16px; gap:8px;">
+            <button class="btn-secondary" onclick="copyAnswer()">Копировать</button>
+            <button class="btn-secondary" onclick="saveAnswerWord()">Сохранить в Word</button>
+            <button class="btn-secondary" id="xlsxBtn" onclick="saveTablesExcel()" style="display:none;">Таблицы в Excel</button>
+            <button class="btn-secondary" onclick="saveConversationWord()">Сохранить беседу</button>
+            <button class="btn-secondary" onclick="openMatSave()">Сохранить в базу</button>
+            <span id="actionStatus" style="font-size:0.8125rem; color:var(--text-muted); margin-left:8px;"></span>
+        </div>
+    </div>
+</div>
+<dialog id="matDialog" style="border:1px solid var(--border); border-radius:12px; padding:0; width:min(960px,96vw);">
+    <div style="padding:18px 20px; max-height:80vh; overflow:auto;">
+        <h3 style="margin:0 0 6px;">Сохранить в базу материалов</h3>
+        <div id="matBody" class="status-message">Ищу в ответе свойства материала...</div>
+        <div id="matActions" style="display:none; margin-top:16px; gap:8px; justify-content:flex-end;">
+            <button class="btn-secondary" onclick="document.getElementById('matDialog').close()">Отмена</button>
+            <button class="btn-primary" onclick="matSave()">Записать</button>
+        </div>
+    </div>
+</dialog>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        options: { renderActions: { addMenu: [] } }
+    };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js"></script>
+<script>
+
+    // --- Лёгкий рендер markdown (заголовки, жирный, списки), формулы не трогаем ---
+    function renderAnswerHtml(text) {
+        const math = [];
+        const stash = (m) => { math.push(m); return '@@MATH' + (math.length - 1) + '@@'; };
+        let t = String(text || '');
+        t = t.replace(/\$\$[\s\S]+?\$\$/g, stash)
+             .replace(/\\\[[\s\S]+?\\\]/g, stash)
+             .replace(/\\\([\s\S]+?\\\)/g, stash)
+             .replace(/(?<!\$)\$(?![\$\s])[^$\n]{1,120}?(?<=\S)\$(?![\$\d])/g, stash);
+        t = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const inline = (s) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+        const out = [];
+        let list = null;
+        const closeList = () => { if (list) { out.push('</' + list + '>'); list = null; } };
+        let tbl = [];
+        const cell = (c) => inline(c.trim().replace(/&lt;br\s*\/?&gt;/gi, ' '));
+        const flushTable = () => {
+            if (!tbl.length) return;
+            const rows = tbl.filter(l => !/^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(l))
+                .map(l => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|'));
+            tbl = [];
+            if (!rows.length) return;
+            const st = 'border:1px solid var(--border); padding:6px 10px; text-align:left; vertical-align:top;';
+            let h = '<table style="border-collapse:collapse; margin:8px 0; font-size:0.875rem;"><thead><tr>' +
+                rows[0].map(c => '<th style="' + st + ' background:#f1f5f9;">' + cell(c) + '</th>').join('') + '</tr></thead><tbody>';
+            rows.slice(1).forEach(r => { h += '<tr>' + r.map(c => '<td style="' + st + '">' + cell(c) + '</td>').join('') + '</tr>'; });
+            out.push(h + '</tbody></table>');
+        };
+        for (const raw of t.split('\n')) {
+            const line = raw.trimEnd();
+            let m;
+            if (/^\s*\|.*\|\s*$/.test(line)) { closeList(); tbl.push(line); continue; }
+            if (tbl.length) flushTable();
+            if (!line.trim()) { closeList(); continue; }
+            if (/^\s*-{3,}\s*$/.test(line)) { closeList(); out.push('<hr>'); continue; }
+            if ((m = line.match(/^\s*(#{1,6})\s+(.*)$/))) {
+                closeList();
+                const level = Math.min(m[1].length + 2, 6);
+                out.push('<h' + level + ' style="margin:14px 0 6px;">' + inline(m[2]) + '</h' + level + '>');
+                continue;
+            }
+            if ((m = line.match(/^\s*[-*•]\s+(.*)$/))) {
+                if (list !== 'ul') { closeList(); out.push('<ul style="margin:4px 0 4px 20px;">'); list = 'ul'; }
+                out.push('<li>' + inline(m[1]) + '</li>');
+                continue;
+            }
+            if ((m = line.match(/^\s*(\d+)[.)]\s+(.*)$/))) {
+                if (list !== 'ol') { closeList(); out.push('<ol start="' + m[1] + '" style="margin:4px 0 4px 20px;">'); list = 'ol'; }
+                out.push('<li>' + inline(m[2]) + '</li>');
+                continue;
+            }
+            closeList();
+            out.push('<p style="margin:6px 0;">' + inline(line) + '</p>');
+        }
+        flushTable();
+        closeList();
+        return out.join('\n').replace(/@@MATH(\d+)@@/g, (_, i) => math[+i]);
+    }
+
+    async function loadAssistantStats() {
+        try {
+            const resp = await fetch('/assistant/stats');
+            const data = await resp.json();
+            document.getElementById('statDocs').innerText = data.total_documents;
+            document.getElementById('statChunks').innerText = data.total_chunks;
+        } catch (e) {
+            document.getElementById('statDocs').innerText = '?';
+        }
+    }
+
+    async function uploadFiles() {
+        const input = document.getElementById('fileInput');
+        if (!input.files.length) return;
+
+        const formData = new FormData();
+        for (const file of input.files) formData.append('file', file);
+
+        const statusDiv = document.getElementById('uploadStatus');
+        statusDiv.innerHTML = '<span class="badge badge-secondary">Обработка...</span> может занять до минуты на файл';
+
+        try {
+            const resp = await fetch('/assistant/upload', { method: 'POST', body: formData });
+            const data = await resp.json();
+
+            if (!data.results) {
+                statusDiv.innerHTML = `<span class="badge badge-danger">ошибка</span> ${data.error || 'не удалось загрузить'}`;
+                if (data.needs_key) { showNeedKey(data.error || ''); }
+                return;
+            }
+
+            statusDiv.innerHTML = data.results.map(r => {
+                if (r.status === 'done') {
+                    return `<span class="badge badge-success">готово</span> ${r.filename} — ${r.chunks_indexed} фрагментов`;
+                } else {
+                    return `<span class="badge badge-danger">ошибка</span> ${r.filename} — ${r.message}`;
+                }
+            }).join('<br>');
+            if (data.results.some(r => /ключ|токен/i.test(r.message || ''))) { showNeedKey(); }
+
+            loadAssistantStats();
+        } catch (e) {
+            statusDiv.innerHTML = `<span class="badge badge-danger">ошибка</span> ${e}`;
+        }
+    }
+
+    function setQuestion(text) {
+        const q = document.getElementById('question');
+        q.value = text.trim();
+        q.focus();
+    }
+
+    async function askAssistant() {
+        const question = document.getElementById('question').value.trim();
+        if (!question) return;
+
+        const answerCard = document.getElementById('answerCard');
+        answerCard.style.display = 'block';
+        document.getElementById('answer').innerHTML = '<p class="status-message">Думаю...</p>';
+        document.getElementById('sources').innerHTML = '';
+        document.getElementById('generalOffer').style.display = 'none';
+        document.getElementById('answerActions').style.display = 'none';
+        document.getElementById('actionStatus').textContent = '';
+
+        try {
+            const resp = await fetch('/assistant/ask', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ question, conv_id: convId })
+            });
+            const data = await resp.json();
+
+            if (data.error) {
+                document.getElementById('answer').innerHTML = `<p class="status-message">Ошибка: ${data.error}</p>`;
+                return;
+            }
+
+            document.getElementById('answer').innerHTML = renderAnswerHtml(data.answer);
+            if (data.needs_key) { showNeedKey(data.answer); } else { hideNeedKey(); }
+            loadKeyStatus();
+
+            if (window.MathJax) {
+                MathJax.typesetPromise([document.getElementById('answer')]).catch(err => console.error(err));
+            }
+
+            const figuresHtml = (data.figures || [])
+                .map(f => {
+                    const filename = f.image_path.split(/[\\/]/).pop();
+                    const caption = (f.caption || '').trim();
+                    return `
+                        <div class="prop-card" style="text-align: center; margin-top: 14px;">
+                            <img src="/assistant/image/${filename}"
+                                 style="max-width: 100%; border-radius: var(--radius); display: block; margin: 0 auto 8px;"
+                                 onerror="this.closest('.prop-card').style.display='none';">
+                            ${caption ? `<span class="prop-label" style="text-transform: none; letter-spacing: normal; display:block; text-align:center;">Иллюстрация из документа: ${caption}</span>` : ''}
+                        </div>`;
+                })
+                .join('');
+
+            if (figuresHtml) {
+                document.getElementById('answer').innerHTML += figuresHtml;
+            }
+
+            const sources = (data.sources || [])
+                .map(s => `[${s.source_num}] ${s.citation}`)
+                .join('<br>');
+            document.getElementById('sources').innerHTML = sources ? `<b>Источники:</b><br>${sources}` : '';
+
+            if (data.standalone_question) {
+                document.getElementById('answer').insertAdjacentHTML('afterbegin',
+                    `<p style="font-size:0.8125rem; color:var(--text-muted); margin:0 0 8px;">Понял вопрос как: «${escapeHtml(data.standalone_question)}»</p>`);
+            }
+            lastResult = { question: data.standalone_question || question, answer: data.answer,
+                           sources: data.sources || [], figures: data.figures || [], general: false };
+            if (data.conv_id) { convId = data.conv_id; loadConversations(); }
+            document.getElementById('answerActions').style.display = data.needs_key ? 'none' : 'flex';
+            updateTableButton(data.answer);
+            document.getElementById('generalOffer').style.display = data.offer_general ? 'block' : 'none';
+        } catch (e) {
+            document.getElementById('answer').innerHTML = `<p class="status-message">Ошибка запроса: ${e}</p>`;
+        }
+    }
+
+
+    // ---------- Беседа, ответ GigaChat, копирование и сохранение ----------
+    let convId = null;
+    let lastResult = null;
+    const escapeHtml = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+    function newChat() {
+        convId = null; lastResult = null;
+        document.getElementById('answerCard').style.display = 'none';
+        document.getElementById('convView').style.display = 'none';
+        document.getElementById('question').value = '';
+    }
+
+    function declineGeneral() {
+        document.getElementById('generalOffer').style.display = 'none';
+    }
+
+    async function askGeneral() {
+        if (!lastResult) return;
+        document.getElementById('generalOffer').style.display = 'none';
+        const box = document.getElementById('answer');
+        box.insertAdjacentHTML('beforeend', '<div id="generalBlock" class="status-message" style="margin-top:14px;">GigaChat отвечает...</div>');
+        try {
+            const resp = await fetch('/assistant/ask_general', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ question: lastResult.question, conv_id: convId })
+            });
+            const data = await resp.json();
+            const block = document.getElementById('generalBlock');
+            if (data.error) { block.textContent = 'Ошибка: ' + data.error; return; }
+            if (data.needs_key) { showNeedKey(data.answer); block.textContent = data.answer; return; }
+            block.className = '';
+            block.style.cssText = 'margin-top:14px; padding:14px 16px; border-radius:10px; background:#fffbeb; border:1px solid #fde68a;';
+            block.innerHTML = '<div style="font-size:0.8125rem; font-weight:600; margin-bottom:8px;">Ответ GigaChat из общих знаний, не из загруженных статей. Требует проверки</div>' + renderAnswerHtml(data.answer);
+            if (window.MathJax) { MathJax.typesetPromise([block]).catch(() => {}); }
+            lastResult = { question: lastResult.question, answer: data.answer, sources: [], figures: [], general: true };
+            document.getElementById('answerActions').style.display = 'flex';
+            updateTableButton(data.answer);
+            loadConversations();
+            loadKeyStatus();
+        } catch (e) {
+            document.getElementById('generalBlock').textContent = 'Ошибка запроса: ' + e;
+        }
+    }
+
+
+
+    // ---------- Беседы и настройки ----------
+    function updateTableButton(answer) {
+        const has = /^\s*\|.+\|\s*$/m.test(answer || '') && /^\s*\|?\s*:?-{2,}/m.test(answer || '');
+        const b = document.getElementById('xlsxBtn');
+        if (b) b.style.display = has ? '' : 'none';
+    }
+
+    async function downloadFrom(resp, name, okText) {
+        if (!resp.ok) {
+            const err = await resp.json().catch(() => ({}));
+            setActionStatus(err.error || 'Не удалось сохранить');
+            return;
+        }
+        const blob = await resp.blob();
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = name;
+        document.body.appendChild(a); a.click(); a.remove();
+        setActionStatus(okText);
+    }
+
+    async function saveTablesExcel() {
+        if (!lastResult) return;
+        const resp = await fetch('/assistant/export_tables', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ answer: lastResult.answer })
+        });
+        downloadFrom(resp, 'Таблицы_из_ответа.xlsx', 'Таблицы сохранены');
+    }
+
+    async function exportConversation(id) {
+        if (!id) { alert('Беседа ещё не сохранена'); return; }
+        const resp = await fetch(`/assistant/conversations/${id}/export.docx`);
+        if (!resp.ok) { alert((await resp.json().catch(() => ({}))).error || 'Не удалось сохранить беседу'); return; }
+        const blob = await resp.blob();
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'Беседа_с_ассистентом.docx';
+        document.body.appendChild(a); a.click(); a.remove();
+    }
+
+    function saveConversationWord() { exportConversation(convId); }
+
+    async function loadConversations() {
+        const box = document.getElementById('convList');
+        try {
+            const items = (await (await fetch('/assistant/conversations')).json()).items || [];
+            if (!items.length) { box.innerHTML = '<p class="status-message">Бесед пока нет</p>'; return; }
+            box.innerHTML = '<div class="table-wrapper"><table class="data-table"><thead><tr><th>Название</th><th>Вопросов</th><th>Обновлена</th><th></th></tr></thead><tbody>' +
+                items.map(c => `<tr style="${c.id === convId ? 'background:#eff6ff;' : ''}"><td>${escapeHtml(c.title)}</td><td>${c.questions}</td><td>${escapeHtml(c.updated_at)}</td>` +
+                    `<td style="white-space:nowrap;"><button class="btn-secondary" onclick="openConversation(${c.id})">Открыть</button> ` +
+                    `<button class="btn-secondary" onclick="exportConversation(${c.id})">Word</button> ` +
+                    `<button class="btn-ghost" onclick="renameConversation(${c.id})">переименовать</button> ` +
+                    `<button class="btn-ghost" onclick="deleteConversation(${c.id})">удалить</button></td></tr>`).join('') + '</tbody></table></div>';
+        } catch (e) { box.innerHTML = '<p class="status-message">Не удалось загрузить беседы</p>'; }
+    }
+
+    function figuresBlock(figs) {
+        return (figs || []).map(f => {
+            if (f.deleted) return `<div class="prop-card" style="margin-top:14px; font-size:0.8125rem; color:var(--text-muted);">Иллюстрация: документ удалён${f.caption ? ' («' + escapeHtml(f.caption.trim()) + '»)' : ''}</div>`;
+            const filename = String(f.image_path || '').split(/[\\/]/).pop();
+            const caption = escapeHtml((f.caption || '').trim());
+            return `<div class="prop-card" style="text-align:center; margin-top:14px;">
+                <img src="/assistant/image/${filename}" style="max-width:100%; border-radius: var(--radius); display:block; margin:0 auto 8px;"
+                     onerror="this.closest('.prop-card').style.display='none';">
+                ${caption ? `<span class="prop-label" style="text-transform:none; letter-spacing:normal; display:block; text-align:center;">Иллюстрация из документа: ${caption}</span>` : ''}</div>`;
+        }).join('');
+    }
+
+    function sourcesBlock(srcs) {
+        const list = (srcs || []).map(s => `[${s.source_num}] ${escapeHtml(s.citation)}${s.deleted ? ' <span class="badge badge-danger">документ удалён</span>' : ''}`).join('<br>');
+        return list ? `<div style="margin-top:10px; font-size:0.8125rem; color:var(--text-muted);"><b>Источники:</b><br>${list}</div>` : '';
+    }
+
+    const ORIGIN_LABEL = { articles: 'по статьям', gigachat: 'GigaChat, общие знания (не из статей, требует проверки)', advisor: 'советник по подбору' };
+
+    async function openConversation(id) {
+        const data = await (await fetch(`/assistant/conversations/${id}`)).json();
+        if (data.error) { alert(data.error); return; }
+        convId = id; lastResult = null;
+        document.getElementById('answerCard').style.display = 'none';
+        document.getElementById('convViewTitle').textContent = data.title;
+        document.getElementById('convMessages').innerHTML = data.messages.map(m => m.role === 'user'
+            ? `<p style="margin:14px 0 4px;"><b>Вопрос:</b> ${escapeHtml(m.text)}</p>` +
+              (m.standalone_question && m.standalone_question !== m.text ? `<p style="font-size:0.8125rem; color:var(--text-muted); margin:0;">Понято как: «${escapeHtml(m.standalone_question)}»</p>` : '')
+            : `<div style="margin:6px 0 10px; padding:10px 14px; border-radius:10px; ${m.origin === 'gigachat' ? 'background:#fffbeb; border:1px solid #fde68a;' : 'background:#f8fafc; border:1px solid var(--border);'}">` +
+              `<div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:6px;">${escapeHtml(ORIGIN_LABEL[m.origin] || '')}</div>${renderAnswerHtml(m.text)}${figuresBlock(m.figures)}${sourcesBlock(m.sources)}</div>`).join('');
+        document.getElementById('convView').style.display = 'block';
+        if (window.MathJax) { MathJax.typesetPromise([document.getElementById('convMessages')]).catch(() => {}); }
+        loadConversations();
+        document.getElementById('convView').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    async function renameConversation(id) {
+        const title = prompt('Новое название беседы:');
+        if (!title) return;
+        const resp = await fetch(`/assistant/conversations/${id}/rename`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ title }) });
+        if (!resp.ok) { alert((await resp.json().catch(() => ({}))).error || 'Не удалось переименовать'); }
+        loadConversations();
+    }
+
+    async function deleteConversation(id) {
+        if (!confirm('Удалить беседу целиком?')) return;
+        await fetch(`/assistant/conversations/${id}/delete`, { method: 'POST' });
+        if (convId === id) newChat();
+        loadConversations();
+    }
+
+    async function loadSettings() {
+        try {
+            const s = await (await fetch('/assistant/settings')).json();
+            document.getElementById('setTurns').value = s.history_turns;
+            document.getElementById('setGeneral').checked = !!s.general_enabled;
+        } catch (e) { /* настройки не загрузились: поля останутся пустыми */ }
+    }
+
+    async function saveSettings() {
+        const st = document.getElementById('setStatus');
+        const resp = await fetch('/assistant/settings', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ history_turns: document.getElementById('setTurns').value,
+                                   general_enabled: document.getElementById('setGeneral').checked }) });
+        const data = await resp.json();
+        st.textContent = resp.ok ? 'Сохранено' : (data.error || 'Не удалось сохранить');
+        setTimeout(() => { st.textContent = ''; }, 3000);
+    }
+
+    loadConversations();
+    loadSettings();
+
+    // Сохранение характеристик материала из ответа в базу: static/js/assistant_matsave.js
+
+    function setActionStatus(text) {
+        const el = document.getElementById('actionStatus');
+        el.textContent = text;
+        setTimeout(() => { if (el.textContent === text) el.textContent = ''; }, 3000);
+    }
+
+    async function copyAnswer() {
+        if (!lastResult) return;
+        const text = (lastResult.general ? 'Ответ GigaChat из общих знаний, не из загруженных статей. Требует проверки.\n\n' : '') + lastResult.answer;
+        try {
+            if (navigator.clipboard && window.isSecureContext !== false) {
+                await navigator.clipboard.writeText(text);
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = text; document.body.appendChild(ta); ta.select();
+                document.execCommand('copy'); ta.remove();
+            }
+            setActionStatus('Скопировано');
+        } catch (e) { setActionStatus('Не удалось скопировать'); }
+    }
+
+    async function saveAnswerWord() {
+        if (!lastResult) return;
+        try {
+            const resp = await fetch('/assistant/export_answer', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(lastResult)
+            });
+            if (!resp.ok) {
+                const err = await resp.json().catch(() => ({}));
+                setActionStatus(err.error || 'Не удалось сохранить');
+                return;
+            }
+            const blob = await resp.blob();
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'Ответ_ассистента.docx';
+            document.body.appendChild(a); a.click(); a.remove();
+            setActionStatus('Файл сохранён');
+        } catch (e) { setActionStatus('Ошибка: ' + e); }
+    }
+
+    async function loadKeyStatus() {
+        try {
+            const resp = await fetch('/assistant/key/status');
+            const st = await resp.json();
+            const status = document.getElementById('keyStatus');
+            document.getElementById('clearKeyBtn').style.display = st.own_key ? 'inline-block' : 'none';
+            if (st.own_key) {
+                hideNeedKey();
+                status.textContent = `Ключ AI Studio принят.`;
+            } else if (!st.server_key) {
+                status.textContent = 'Ключ сервера не задан: введите свой ключ, чтобы задавать вопросы.';
+            } else if (st.limit) {
+                status.textContent = `Используется ключ сервера. Вопросов сегодня за счёт сервера: ${st.used} из ${st.limit}. Завтра счётчик обнулится.`;
+            } else {
+                status.textContent = 'Используется ключ сервера.';
+            }
+        } catch (e) { /* статус необязателен */ }
+    }
+
+    async function saveKey() {
+        const input = document.getElementById('keyInput');
+        const status = document.getElementById('keyStatus');
+        const key = input.value.trim();
+        if (!key) { status.textContent = 'Введите ключ.'; return; }
+        status.textContent = 'Проверяю ключ...';
+        try {
+            const resp = await fetch('/assistant/key', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ key })
+            });
+            const data = await resp.json();
+            if (!resp.ok) { status.textContent = data.error || 'Не удалось сохранить ключ.'; return; }
+            input.value = '';
+            await loadKeyStatus();
+        } catch (e) {
+            status.textContent = 'Ошибка: ' + e;
+        }
+    }
+
+    async function clearKey() {
+        await fetch('/assistant/key/clear', { method: 'POST' });
+        await loadKeyStatus();
+    }
+
+    function showNeedKey(message) {
+        // заметное уведомление над блоком ключа; страницу не прокручиваем,
+        // чтобы человек видел и свой вопрос, и причину
+        const banner = document.getElementById('needKeyBanner');
+        const title = banner.firstElementChild;
+        const text = document.getElementById('needKeyText');
+        const msg = message || 'Введите свой ключ GigaChat, чтобы продолжить.';
+        title.textContent = /лимит/i.test(msg) ? 'Бесплатные вопросы на сегодня закончились'
+                          : /ключ.*не принят|не принял/i.test(msg) ? 'Ключ не принят'
+                          : 'Нужен ключ GigaChat';
+        text.textContent = msg;
+        banner.style.display = 'block';
+        document.getElementById('keyCard').style.borderColor = '#f5c26b';
+    }
+
+    function hideNeedKey() {
+        document.getElementById('needKeyBanner').style.display = 'none';
+        document.getElementById('keyCard').style.borderColor = '';
+    }
+
+    function focusKeyInput() {
+        document.getElementById('keyCard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('keyInput').focus();
+    }
+
+    loadKeyStatus();
+
+    loadAssistantStats();
+
+    // готовый вопрос из других разделов (например, «Найти с помощью ассистента» в материалах)
+    try {
+        const preset = new URLSearchParams(location.search).get('q');
+        if (preset) document.getElementById('question').value = preset;
+    } catch (e) { /* без готового вопроса */ }
+</script>
+<script src="{{ url_for('static', filename='js/assistant_matsave.js') }}"></script>
+{% endblock %}

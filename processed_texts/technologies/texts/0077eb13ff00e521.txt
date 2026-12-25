@@ -1,0 +1,513 @@
+ 
+ 
+ 
+ 
+Buildup mechanisms of suspension plasma sprayed ZrO 2 + 8 wt. % Y 2O3 coatings  
+ 
+Leszek Łatka, Limoges / F, Sergey B. Goryac hev, Lille / F, Stefan Kozerski, Wroc ław / Pl, Lech Paw łowski, 
+Limoges / F, Thomas Lampke, Chemnitz / D  
+ 
+ 
+Suspension plasma spraying is a process which enables production of finely grained nanometric or submicrometric 
+coatings. The suspensions were formulated with the use of fine powder of ceramic particles of yttria stabilized 
+zirconia in water with alcohol. The present paper focuses on the theoretical analysis of  the formation process of 
+sintering of fine solids impacting the grow ing coating’s surface. The heat flux input to the coatings was estimated 
+and their surface temperature at sprayi ng was measured. The theoretical analysis  of sintering during the coating’s 
+growth was carried out. The different models of sint ering were analyzed and adapted to the suspension plasma 
+spraying conditions. The model of surface diffusion was f ound to be the most appropriate to describe the sintering 
+during suspension plasma spraying. The formation of the necks having the relative size equal to 10 % of the 
+particle diameter was found to be possi ble during the coatings deposition. 
+ 
+ 
+Symbols and acronyms 
+ 
+C - kinetic coefficient  
+D - particle diameter  
+Db – grain boundary diffusivity, Db=Db0 exp[- Qb/(RT)]  
+Db0 – grain boundary diffusion  
+Deff – effective diffusivity 
+Ds – surface diffusivity,  Ds=Ds0 [-Qs/(RT)]   
+Ds0 – surface diffusion  
+Dv – volume diffusivity,  Dv=Dv0 exp[- Qv/(RT)]  
+Dv0 – volume diffusion factor 
+DVS – volume – surface mean diameter 
+k - Boltzmann constant, k=1.38x10-23 J/K 
+m - coefficien in Eq. 1  
+n - coefficient in Eq. 1  
+Qb – grain boundary activation energy, Qb=0.6Qv 
+Qs – surface diffusion activation energy, Qs=0.6Qv 
+Qv – volume diffusion activation energy,  
+R – universal gas constant, R=8.314 J/(mol K) 
+T – temperature 
+t - time 
+X – neck diameter 
+X/D - neck size ratio 
+γ – surface energy 
+įb – width of grain boundary diffusion zone, įb = 
+0.1Ω1/3 
+įs – depth of surface diffusion zone,  įs = 0.1 Ω1/3 
+İ – linear shrinkage  
+ρ - density 
+Ω – atomic volume 
+ 
+1 Introduction 
+ 
+Thermal spraying of suspensions is a group of 
+innovative technologies which use plasma and high 
+velocity combustion torches to manufacture 
+submicrometric and nanometric coatings. The spray 
+processes are reviewed in details elsewhere [1,2]. As 
+far as suspension plasma spraying is concerned, an 
+important difference with regard to the conventional 
+plasma spray processes is the short spray distance and, resulting from that, an im portant heat flux input to 
+growing coating and its high temperature. On the 
+other hand, the experimental  observations of the 
+coatings’ microstructure enable to deduce that among 
+a number of the particles arriving to the substrate in 
+such process there are two important populations of, 
+vizualized in Fig. 1: (i) large in size and molten 
+particles created by an agglomeration of numerous 
+small solids during a flight in plasma jet, and, (ii) solid 
+particles preserving their intial size. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. 1.  Possible trajectories of droplets/particles 
+during suspension plasma spraying with the use of 
+internal continuous-stream injector [3]. 
+ 
+The small solid particles are submitted subsequently 
+to the heat flux measured to be in the range of 0.08 to 
+0.5 MW/m2 in similar experimental conditions [3]. In 
+these conditions, the particles can sinter after being 
+deposited on the substrate. A previous study analyzed 
+the sintering process at suspension plasma spraying 
+of hydroxyapatite and titania coatings [3]. The present 
+paper describes the experiments of suspension   
+ 
+    
+ Large  molten  particles  (i) Small  unmolten  particles  (ii) 
+
+ 
+plasma spraying of yttria - stabilized zirconia and the 
+theoretical analysis of sintering of small particles of 
+this material. 
+ 
+2 Experimental procedure 
+ 
+2.1 Suspension formulation 
+ 
+The commercial powder Metco 204NS of a 
+composition ZrO 2+8 wt. % Y 2O3, prepared by spray 
+drying and successive heat treatment, was used. The 
+volume-surface mean diameter of the coarse powder 
+is equal to dVS= 38 µm powder was submitted to a ball 
+milling for 14 h. The choice of the powder resulted 
+from its popularity for thermal barrier coatings 
+manufacturing. The resulting powder has a mean size 
+equal to dVS= 1 µm and a bimodal size distribution 
+with two maxima at about 0.3 µm and 12 µm. The 
+maxima are easy to recognize in the scanning 
+electron microscope (SEM) image of the powder (Fig. 
+2).  
+ 
+ 
+50 m
+ 
+ 
+Fig. 2 . SEM micrograph (secondary electrons) of ball- 
+milled ZrO 2+8 wt. % Y 2O3 powder used for 
+suspension formulation. 
+ 
+ 
+The prolongation of milling time did not change the 
+distribution in a significant way. The zeta potential of 
+suspensions, prepared using different liquids, was 
+measured with a Zetamaster Malvern 
+(Worcestershire, UK) to be about – 6 mV for a mixture 
+of water with 50 vol. % ethanol. The suspension used 
+for the spray experiments was prepared from 20 wt. % 
+of powder, 40 wt. % of water and 40wt. % of ethanol. 
+The suspensions were supplied from a pneumatic 
+system (reservoir) as described elsewhere [1]. The 
+suspension feed rate of about 17 g/min. The 
+suspension was introduced via internal injection mode 
+using a continuous-stream injector (with an internal 
+diameter of 0.5 mm) installed inside the anode-nozzle 
+of the plasma torch [4]. 
+ 
+2.2 Plasma spraying 
+ Plasma spraying was performed using an SG-100  
+(Praxair S.T., Indianapolis, In, USA) DC single 
+cathode torch mounted on a 5-axis IRB-6  robot of 
+ABB (Zürich, Switzerland)  using an Ar+H 2 (45+5 slpm) 
+plasma gas mixture with electric power of 40 kW. The 
+deposits were sprayed with the torch passes distant 3 
+mm one to another. After each entire torch scan of a 
+substrate having duration of less than 1 min, the 
+deposition was interrupted and the coatings were 
+cooled down to about 40 °C. The suspension spraying 
+was performed in order to obtain coatings with 
+thickness up to 100 µm. Stainless steel plates 
+(15x15x3 mm) initially cleaned with ethanol and sand 
+blasted using corundum grit under a pressure of 0.4 
+MPa were used as substrates. The operational 
+process parameters realized with continuous-stream 
+injector for suspension are summarized in Table 1. 
+ 
+Table 1 Operational processing parameters used to 
+obtain suspension plasma sprayed ZrO 2+8 wt. % 
+Y2O3 coatings  
+ 
+Process parameters Spray parameters runs 1, 2 
+and 3 
+Plasma spray 
+Electric power, kW 40 
+Working gases 
+composition Ar+H 2 
+Working gases flow 
+rate, slpm 45+5 
+Spray distance, mm 60 (run 1); 50 (run 2); and 40 
+(run 3) 
+Number of scans 27 (run 1); 15 (run 2); and 54 
+(run 3) 
+Torch scan speed, 
+mm/s 300 (run 1); 300 (run 2); and 
+500 (run 3) 
+Coatings 
+Thickness, µm 100 (run 1); 70 (run 2); and 
+110 (run 3) 
+Temperature of 
+coatings’ surface, K 543 - 763 (run 1); 693 - 863 
+(run 2); and 573 - 793 (run 3) 
+ 
+2.2 Coatings’ characterization 
+ 
+The cross-sections and surfac es of the coatings were 
+studied using a ZEISS NEON40  field emission 
+scanning electron microscope (SEM). Cross sections 
+were made by mechanical grinding and polishing. 
+Both cross-sections and the surface of the coatings 
+were coated with a carbon film to get electrically 
+conductive samples. X-ray diffraction patterns were 
+performed with a D8 Advance  diffractometer equipped 
+with a fast linear detector Lynxeye  and using 
+monochromatic CuK α1 radiation. 
+ 
+2.3 Theoretical models of sintering at coating 
+deposition 
+ 
+Small grains deposited on the substrate at the 
+coating’s deposition are heated mainly by convective 
+heat flux coming from plasma jet (Fig. 1]. Their initial 
+temperature at impact may be very different but most 
+
+ 
+probably a large part of them have remained at the 
+periphery of jet and have ambient temperature. Let us 
+consider in detail the proc ess of sintering of the 
+particles caught on the surf ace. According to the 
+classical theory of sintering of particles [5], one can 
+distinguish four stages of  this process: adhesion, 
+initial stage, intermediate stage and final one. 
+Adhesion arises almost immediately after mechanical 
+contact between particles occurs. So the starting point 
+is an assembly consisting of contacting particles. The 
+initial stage of sintering corresponds to the period 
+during which the inter-particle contact area increased 
+from the fraction 0 to 0.2 of  the cross-sectional area of 
+the particle and neck size ratio X/D increased from 0 
+to 0.1 (Fig. 3). The main driving force for sintering is 
+the reduction of surface energy of the particles. 
+ 
+ 
+ 
+ 
+Fig. 3.  Sketch of two - particles model of sintering  
+ 
+A few sintering models is available to provide an 
+estimation of the neck’s growth rate for different 
+mechanisms of matter transport of matter from one 
+particle to other. The result can be summarized by a 
+following expression of the neck size vs. sintering time 
+t under isothermal conditions: 
+) 1 () () (/ 1/ 1
+n
+n mn
+t
+DTCt X  
+The mechanisms and corresponding values of the 
+coefficients are summarized in Table 2. This equation 
+can be reformulated to show the time required for the 
+growth of neck diameter up to the value X: 
+) 2 () ()(n m
+DX
+TCDXt 
+
+  
+In the temperatures ranging up to half the melting 
+point of only three mechanisms shown in Table 2 give 
+a significant contribution to t he total rate of sintering. 
+The linear shrinkage and densification are related to 
+the neck size by the equations (3) and (4), 
+respectively [5]: 
+ ) 3 (2412
+
+
+ DX        
+) 4 (243
+) 0 () 0 () (2
+
+
+ 
+DX t
+ 
+ 
+Table 2.   Initial-stage sintering equations [5] 
+ 
+No Mechanism of 
+matter 
+transport   The values of coefficients in 
+equations (1) and (2) 
+n  m   C(T) 
+1 Volume 
+diffusion 5 3 kTDv/80 
+2 Grain boundary 
+diffusion 6 4 kTDbb/ 20 
+3 Surface 
+diffusion 7 4 kTDs s/ 56 
+ 
+ 
+By combing the equations (1) and (3)-(4), one can 
+obtain the shrinkage İ(t) in equation (5) and 
+densification as a function of time in equation (6), 
+supposing initial stage of sintering in isothermal 
+conditions: 
+) 5 () (
+41) (/ 2n
+mDt TCt 
+
+   
+) 6 () (
+43
+) 0 () 0 () (/ 2n
+mDt TC t
+
+ 
+ 
+ 
+It has to be underlined that the surface diffusion 
+mechanism produces neck growth without any 
+shrinkage [5]. In this case, the kinetic coefficient in eq. 
+(1) is equal to C=0.  
+ 
+3.  Results 
+ 
+3.1 Coatings microstructure 
+ 
+The coatings included well-molten grains of large size  
+and deformed after a splash and a small number of 
+small grains being spheroidal in shape (Fig. 4). The 
+coating cross-sections, characterized elsewhere [4], 
+show  that  the crystals inside the lamellas have a 
+columnar or an equi-axed shape in the coatings 
+sprayed in the all experimental runs. The coatings 
+looks generally quite similar to that sprayed with the 
+use of dry feedstock. The initial powder is known to 
+contain about 82 wt. % of tetragonal zirconia [6].  The 
+X-ray diffraction enabled to find out that the coatings 
+contain mainly tetragonal zirconia (about 95 wt. %) 
+and the rest being monoclinic zirconia [4]. 
+ 
+3.2. Calculation of sintering 
+   
+ D 
+X 
+Grain boundary 
+
+ 
+The estimation of effective diffusivity for 8YSZ  was 
+made with the use of the experimental data regarding 
+shrinkage of this material [7] in which the sintering 
+was performed in the temperature range between 
+1473 K and 1673 K. The sintering kinetic process was 
+followed by measuring density as a function of time. 
+Sintering mechanisms cited in Table 2 were applied to 
+fit the experimental data of the first steps of 
+densification [7]. It was obser ved that sintering obeys 
+the mechanism of volume diffusion in the temperature 
+and time and is controlled by Zr cation diffusion, for 
+which the volume diffusion factor Dv0  and volume 
+diffusion activation energy Qv were found (Table 3 as 
+well as the material data needed to calculate the 
+sintering time. 
+ 
+ 
+ 
+Fig. 4. SEM of the coating’s surface (run 3, spray 
+distance of 40 mm). 
+ 
+ 
+Table 3.  Numerical data used for calculation of 
+sintering time of 8YSZ 
+ 
+Parameter
+s Numerical 
+data Commentary and 
+reference 
+Dv0, m2/s 7.4x10-9 Estimated from fitting in 
+[7] 
+įbDb0, m3/s 1.9x10-19 
+ Calculated, as  
+įbDb0= įsDs0= 0.1Ω1/3 
+Dv0 
+[8] įsDs0, m3/s 
+Qv, J/mol 2.23×105 Estimated from fitting in 
+[7] 
+Qb, J/mol 1.34 ×105 Calculated, as 
+Qb= Qs =0.6 Qv  
+[8] Qs, J/mol γ, J/m2 1 [7, 9] 
+Ω, m31.72×10-29 [7] 
+ 
+The results of calculations for all three possible 
+mechanisms of sintering for the 8YSZ  particle size of 
+D = 0.3 µm are shown in Fig. 5 a. The analysis of  this 
+figure enables to find out that the surface diffusion 
+mechanism is predominant. Fig. 5 b shows the 
+calculations, using this mechanism, for different sizes 
+of 8YSZ particles.  
+ 
+ 
+ 
+ 
+(a) 
+ 
+ 
+ 
+(b) 
+ 
+Fig. 5 Sintering time of 8YSZ particles of an initial 
+diameter of D=0.3 µm vs. temperature for three 
+mechanisms of mass-transport: volume, grain 
+boundary and surface diffusion  (a)  and the particles 
+of initial diameter of D=0.1; 0.3 or 1 μm to reach the 
+neck size of X/D= 0.1 vs. temperature for surface 
+diffusion mechanism (b). 
+ 
+4.  Discussion 
+ 
+Suspension plasma sprayed coatings are processed 
+with the use of very short spray distance what results 
+in a great heat flux toward substrate. The flux was 
+estimated to be about 0.1 – 0.5 MW/m2 in the 
+experimental contitions simila r to that used in present 
+paper [3]. Consequently, the small and solid grains 
+falling onto substrate can be submitted to a sintering. 
+The process of sintering may contribute in a 
+significant way to a mechanism of formation of 
+coating. The major mechanism is splashing of molten 
+
+ 
+large particles and their sintering during the short time 
+of solidification and cooling. The calculation of 
+sintering indicate that in  the experimental conditions, 
+i.e. maximal temperature of about 850 K and sintering 
+time less than 1 min, only the particles having size of 
+0.3 µm and less can form a neck of a size equall to 10 
+% of particle diameter (Fig. 5 b). However, the 
+microstructure of coatings  is influenced by the large 
+particles present in the feedstock (see Fig. 2). These 
+particles were well molten, splashed on impact  and 
+could have influence the sint ering or even melting of 
+small particles by energy issuing from of large 
+particles solidification (see Fi g. 4 and figures in [4]).  
+ 
+5.  Conclusions 
+ 
+The suspensions were formulated with fine powder of  
+yttria stabilized zirconia in water with alcohol. The 
+present paper describes the coating build up, and 
+especially, the sintering of fine solids impacting the 
+growing coating’s surface. The heat flux input to the 
+coatings during spray experiments made it possible to 
+reach the coatings surface temperature at spraying as 
+high as 850 K. The theoretical analysis of sintering 
+during the coating’s growth was carried out. The 
+different models of sintering were analyzed and 
+adapted to the suspension plasma spraying 
+conditions. The model of surface diffusion was found 
+to be the most appropriate to describe the sintering 
+during suspension plasma spraying. The formation of 
+the necks having the relative size equal to 10 % of 
+particle diameter was found to be possible during the 
+coatings’ deposition in the used spray conditions for 
+the particles sizes lower than 0.3 µm. 
+ 
+6. Acknowledgments 
+ 
+The part of the study was financed by the Ministry of 
+Science and Higher Education of Poland, grant 
+NN503 134138. The French Embassy in Poland 
+financed the stay of Mr. Łatka in France. The authors 
+are grateful to Dr. Harry Podlesak (Technical 
+University of Chemnitz) for the realization of coatings 
+microstructure observati ons with scanning electron 
+microscope.  
+ 
+7. Literature 
+ 
+[1] Paw łowski, L. Finely grained nanometric and 
+submicrometric coatings by thermal spraying: A 
+review, Surf. Coat. Tec hnol. 202 (18) (2008) pp.  
+4318/28. 
+ 
+[2] Paw łowski, L. Suspension and solution 
+thermal spray coatings, Surf. Coat. Technol. 203 
+(2009) 2807/29. 
+ 
+[3]  Łatka, L., Goryachev, S.B., Kozerski, S., 
+Paw łowski, L.  Sintering of fine particles in suspension 
+plasma sprayed coatings, Materials 3 (2010) (7) pp. 
+3845/66. 
+ [4]  Kozerski, S.,  L. Łatka, L., Paw łowski, 
+Cernuschi, F., Petit, F., Pierlot, Podlesak, H., Laval, 
+J.P., Preliminary study on suspension plasma sprayed 
+ZrO 2+8 wt. % Y 2O3 coatings, submitted to J. Europ. 
+Ceram. Soc. 
+ 
+[5] German, R.M. Sintering Theory and Practice, 
+Wiley, New York, 1996, pp. 67/137. 
+ 
+[6]  Ahmaniemi, S.,  Vuoristo, P., Mäntylä, T., 
+Cernuschi, F., Lorenzoni, L., Modified thick thermal 
+barrier coatings, thermophysi cal characterization, J. 
+European Ceram. Soc. 24 (2004) pp. 2669/79. 
+ 
+[7] Suarez, G., Garrido, L.B., Aglietti, E.F., 
+Sintering kinetics of 8Y–cubi c zirconia: cation diffusion 
+coefficient. Materials Chemistry and Physics,  110, 
+(2008) pp. 370/5. 
+ 
+[8] Frost, H.J., Ashby, M.F.,  Deformation-
+Mechanism Maps, Pergamon Press, Oxford, 1982, 
+pp. 243/57. 
+ 
+[9] Tsoga, A., Nikopoulos, P., Surface and grain-
+boundary energies in yttria-stabilized zirconia (YSZ-
+8mol%), J.Mater. Sci., 1996, pp. 5409/13. 

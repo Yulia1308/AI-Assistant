@@ -1,0 +1,398 @@
+Materials Science andEngineering A397(2005)209–214
+Fracturebehaviour ofthermalbarrier coatings after
+high temperature exposureinair
+Griselda Guidonia,∗, Agata Dudekb, Sophoclis Patsiasc, MarcAngladaa
+aDepartament de Ci` encia dels Materials iEnginyeria Metal •l´urgica (CMEM),
+Universitat Polit´ ecnica de Catalunya(UPC)Barcelona,Spain
+bInstytutInzynieriiMaterialowej, Wydzial InzynieriiProcesowej, Materialoweji FizykiStosowanej,
+PolitechnikaCzestochowska,Poland
+cDepartmentof MechanicalEngineering, Universityof Shefﬁeld,Mappin Street,Shefﬁeld S13JD, UK
+Received 19 April 2004; received in revised form7 February2005; accepted11February2005
+Abstract
+Fourpointbendingtestshavebeencarriedoutonthermalbarriercoating(TBC)specimens.Thesystemstudiedconsistsofaplasmasprayed
+topcoat(TC)ofZrO 26–8wt.%Y 2O3(YSZ),anFeNiCrAlYbondcoat(BC)andamildsteelsubstrate.Tostudytheinﬂuenceoftemperature
+on this system, two heat treatments were adopted. The specimens were held in a furnace for 2h at 580 and 900◦C, and cooled inside the
+furnace to room temperature (RT). In addition, microstructural analyses were carried out after each treatment by using different techniques
+energy dispersive X-ray analysis (EDX); X-ray diffraction (XRD); Raman spectroscopy, and scanning electron microscopy (SEM)). Four
+point bending tests were carried out on heat-treated specimens and the results were compared with those for the as-sprayed condition. In
+situ observation of crack propagation events were carried out during the tests and it was found that cracks propagated through the TC–BC
+interfaceinspecimensheat-treatedat580◦Cheattreatmentandalsointheas-sprayedreferencespecimens.Incontrast,afterthe900◦Cheat
+treatment they propagated across the BC–substrate interface. The drop in BC–substrate adhesion due to heat treatment at 900◦C prevailed
+overthemechanical weaknessinduced attheTC–BCinterface.
+© 2005Elsevier B.V. All rights reserved.
+Keywords: Thermal barriercoatings; Four pointbending test;Heat treatments
+1. Introduction
+Thermal barrier coatings (TBC) are used for protection
+ofmetalliccomponentsingasturbinesanddieselenginesto
+improve performance at high temperatures. A typical TBC
+system consists of an oxidation-resistant metallic layer on
+a substrate and a top coat, which very often is made of a
+partially stabilized zirconia. Typical plasma-sprayed TBC
+systems consist of a top coat for thermal insulation of yttria
+stabilized zirconia (YSZ) (with 6–8 wt.% Y 2O3), an oxida-
+tion resistance MCrAlY bond coat to increase the adhesion
+ofYSZandtoprotectthesubstratefromoxidation(whereM
+denotes Ni and/or Co). During high temperature exposure,
+∗Corresponding author. Tel.:+43 3842 804215;fax: +43 3842 804116.
+E-mailaddress: griselda.guidoni@notes.unileoben.ac.at (G.Guidoni).a continuous protective oxide scale (usually Al 2O3)i s
+formed. This thermally grown oxide (TGO) grows at the
+YSZ/bondcoatinterfaceduetotheoxidationofthebondcoat
+[1–4].
+MostoftheresearchworkonTBCsisconcentratedonsys-
+tems having Ni-based superalloy substrates. However, TBC
+systems with a steel substrate are also often used for diesel
+engines and there is an increasing industrial interest in this
+ﬁeld[1].
+The study presented here is based on the steel substrate
+systemsandrepresentsaﬁrstapproachforevaluatingdegra-
+dationofTBCsafterheattreatmentanditsinﬂuenceontheir
+bendingbehaviour.Inparticular,specialattentionisdevoted
+to the critical events that disrupt continuous operation of
+TBCs, such as coating failure by spalling accompanied by
+delamination.
+0921-5093/$ – seefrontmatter ©2005 ElsevierB.V. Allrights reserved.
+doi:10.1016/j.msea.2005.02.022
+
+210 G.Guidonietal. /Materials Science andEngineering A397 (2005)209–214
+2. Experimentaldetails
+2.1. Sample preparation
+TheTBCsusedinthisstudywereproducedbyPlasmaand
+ThermalCoatingsLtd.,Newport,UK.Thesystemconsisted
+of a plasma spray top coat of ZrO 28wt.% Y 2O3(Y-PSZ)
+(Metco 204), an FeNiCrAlY bond coat and a cold worked
+mild steel base substrate. The roughness (Ra) of the plasma
+sprayedexternalsurface wasapproximately13 /H9262m.
+Thespecimenswerecutwithadiamonddiscfromtheas-
+received sheet. The TBC had been sprayed on both sides
+of the substrate, in such a way that the neutral axis of
+the specimens was located in the geometrical centre of
+the beam. The average dimensions of the specimens were
+4.4mm ×3mm×45mm.Thetopandbondcoatthicknesses
+were∼550and ∼100/H9262m,respectively.
+2.2. Heattreatments andmicrostructure analysis
+Two independent heat treatments were investigated at
+temperatures of 580 and 900◦C. In each case samples were
+held in a mufﬂe furnace for 2h in air. After that, they were
+allowed to cool down inside the furnace. The resulting
+microstructures were analysed by optical microscope
+(Union NCL-2) and scanning electron microscopy (JEOL
+JMS 6400). The images from the former instrument were
+analysed using an image analyser software called “Motic
+Images Advanced 3.0” running on a personal computer. In
+order to observe the microstructure of the system along its
+cross section, metallographic specimens in the as-received
+conditionandafter900◦Cwerepreparedbycuttingperpen-
+dicularly to the surface followed by grinding and polishing
+using standard procedures for thermally sprayed ceramic
+coatings.
+Coating phase structures were characterized by X-ray
+diffractionandRamanmicroprobespectroscopy.Thediffrac-
+tion measurements were performed using an X-ray pulse
+diffractometer Siemens D500 by utilizing the CuK /H9251radi-
+ation.
+A Raman spectrometer Jobin Yvon T64000 was used to
+obtain the Raman spectra. This technique proved to be very
+convenientfordistinguishingbetweencubic,monoclinic,and
+tetragonal zirconia [2,3].
+2.3. Mechanical tests
+An Instron universal testing machine (Model 1341, In-
+stron) with a 1kN load cell was used to perform the four
+point bending tests at a loading rate of 1N/s. The length of
+innerandouterspanswas20and40mm,respectively.Load
+anddisplacementoftheloadingpointswererecordedforeach
+measurementastherawdata.Allthetestswereconductedin
+airatroom temperature.
+In situ observations were carried out during each test by
+using an optical microscope with a long focal distance and
+Fig. 1. SEMmicrograph of cross-sectionof an as-received specimen.
+with 1 /H9262m resolution (QUESTAR QM 100). The tensile lat-
+eral front side of the specimen was observed during the test
+in order to correlate any crack event with changes in the
+load–displacementcurve,suchasdropsinloadorchangesin
+slope.
+3. Results
+3.1. Microstructure
+Figs. 1 and 2 show cross section morphologies of the as-
+receivedspecimensbeforeheattreatment.TheYSZtopcoat
+has a porous, laminar structure and consists of typical splats
+with inter-splat porosity.
+It is instructive to analyse the change in the elemental
+distribution in the bond coat microstructure caused by high
+temperature exposure. From energy dispersive spectroscopy
+(EDX), it was concluded that nickel was concentrated
+Fig. 2. Cross-section micrograph of bond coat after spraying. The arrows
+mark the zones withhighaluminiumconcentration.
+
+G.Guidonietal. /Materials Science andEngineering A397(2005)209–214 211
+Fig. 3. XRD patternof the ceramic topcoat froman as-sprayedspecimen.
+predominantlyinthecoreofthesplats,whilealuminiumhad
+a high tendency to oxidize and was concentrated towards
+the outer surface of the splats (black traces in Fig. 2). The
+number of these black traces increasing with increasing
+heat treatment temperature. The results of the X-ray phase
+analysis of the as-sprayed samples are shown in Fig. 3for
+the full 2 θ-range. In the region from 10–100◦the peaks of
+tetragonal, monoclinic and cubic phases were all observed.
+Thepresenceofthemonoclinic,tetragonalandcubicphases
+was conﬁrmed by Raman spectroscopy. This technique was
+particularly suitable for identiﬁcation of the monoclinic
+doublet at 181 and 192cm−1and tetragonal bands phases at
+148 and 264cm−1in zirconia materials. The evidence from
+Raman spectra is that no phase transformations occured
+in the top coat of heat-treated specimens. The average
+percentage of monoclinic phase in all specimens was
+around20%.
+Finally, the microstructure of the substrate changed with
+thermaltreatments:theas-receivedspecimenshadatextured
+ferrite–pearlite microstructure in the rolling direction with
+about 40% pearlite. After the 580◦C heat treatment, the
+microstructure remained still textured. However, after
+the heat treatment at 900◦C, new recrystalizated grains
+appeared during the process of austenitization with no
+preferential orientation. The specimens heat-treated after
+900◦C presented a new discontinuous layer through the
+BC/metal interface visible even with the naked eye ( Fig. 4).
+Somesubstrateregionswerestillincontactwithsomebond
+coatareas.Inaddition,inBC/TCinterfacehigheraluminium
+content was observed in the specimens heat-treated at
+900◦C.
+BymeansofEDXanalysisitwasfoundthatthenewlayer
+formedinBC/substrateinterfacehadironandoxygenasmain
+elements,andthelayerinBC/TCinterfacewascomposedpri-
+marily of aluminium and oxygen. A backscattered-electron
+image was acquired of this zone, which allowed identify-
+ing the former layer as being very porous, as can be seen in
+Fig. 5.
+Fig.4. SEMmicrographof900◦Cheat-treatedspecimen.Thearrowsmark
+thenewlayerbetweentheBCandmetal,andthealuminalayerbetweenTC
+andBC.
+3.2. Fourpoint bending tests
+Theresultspresentedherearesemi-quantitative.Theanal-
+ysisisjustiﬁedasitrevealstrends,whichcanbeusedtosug-
+geststrategiesfortheenhancementofTBCdurability.Three
+representativeload–displacementcurvesareshownin Fig.6,
+whichcorrespondtoeachheattreatmentcondition.Threedif-
+ferent regions can be seen in these curves which correspond
+alsotodifferenteventsthatcouldbedetectedonthesurfaces.
+3.2.1. Crack propagation intop coat(A)
+Thiscorrespondedtotheappearanceofstraightcrackson
+the ceramic layer subjected to tensile stresses. They prop-
+agated inside this layer and grew up until they reached
+the TC–BC interface. This event occured during the lin-
+ear elastic behaviour and was related to reductions in the
+load–displacementcurveobservedinthisregion,ashasbeen
+reportedinpreviousresearch [4].Thesecracksstoppedatthe
+TC–BCinterface.
+Fig. 5. Backscattered-electron image of the SEM micrograph shown in
+Fig. 4.
+
+212 G.Guidonietal. /Materials Science andEngineering A397 (2005)209–214
+Fig.6. Fourpointbendingtestsforeachheattreatmentcondition.Thecrack
+propagation stages A, B, and C are marked.
+3.2.2. Crack initiation inside bond coat(B)
+After the ﬁrst cracks reached the TC–BC interface, new
+cracks formed and propagated in the TC layer. This process
+took place until the number of cracks tended to reach a con-
+stantvalue.Quianetal. [5]reportedsimilarcrackpropagation
+behaviourinTBCsystemssubjectedtotensiletestsandthey
+relatedthisphenomenonwiththelossinlinearityoftheten-
+silecurve.ThiswouldcorrespondtotheregionmarkedasB 1
+inFig. 6. After this saturation, cracks initiated from valleys
+oftheroughTC–BCinterface,whichhasalsobeenreported
+by Ray et al. [4]. They propagated inside the intermetallic
+layer,untilthesecondinterfacewasreached.Crackpropaga-
+tioninsidethebondcoatwasnotstraight(asintheTClayer)
+butitshoweddeﬂectionandbranching.Aftertheﬁrstcracks
+reached the BC–substrate interface, new cracks formed and
+propagated in the BC layer until this layer saturated (B 2re-
+gion).
+3.2.3. Region (C)
+This region corresponds to the plastic deformation of the
+substrate.Whenitinitiatedthecrackshadalreadyreachedthe
+bondcoat–substrateinterfacewheretheystopped.Inorderto
+growfurther,thereexistvariousmechanismsforloweringthe
+energy of the system. According to the literature [6], these
+mechanismscomprise:
+1. Overcoming the barrier that stops the crack due to crack
+bluntinginducedbyplasticdeformationinthemetalsub-
+strate ahead of the crack tip, and re-initiating the cracks
+inthemetal substrate.
+2. Delaminationatthebond coat–substrate interface.
+3. Delaminationatthetopcoat–bondcoatinterfaceinduced
+by the secondary cracks produced during propagation of
+themain crack.
+In the work presented here, cases 2 and 3 were observed.
+Inordertoanalysethesetwobehaviours,eachheattreatment
+conditionwasconsideredseparately.Eventhoughthecompressionsideofthespecimensduring
+the four point bending tests was not observed in situ, it was
+noticedaftertheteststhatthecoatingbetweentherollershad
+spalled.
+3.3. As-sprayedspecimens
+Tests on the as-received specimens were conducted at
+10N/s and with a load cell of 10kN instead of 1kN used
+for the other tests. Top coat cracks were detected at around
+thesameloadforalltemperatures.Thesecracksgrewacross
+the thickness of the top coat. There were more micro-cracks
+in the BC layer than in the TC layer. The ﬁnal mechanism
+of failure was delamination at the TC–BC interface. Some
+cracksinitiatedinthetopcoatandpropagatedstraighttothe
+substrate, where they stopped as the crack tip was blunted
+by plastic deformation when the substrate was reached. The
+TC–BCinterfacedelaminationcorrespondstotheCregionin
+Fig.6,wherelargeplasticdeformationofthemetalsubstrate
+took place. At the end, the whole coating had delaminated
+betweentheloadingpointsandthebaremetalsupportedthe
+entireload.
+3.4. Heattreatment at580◦Cfor 2h
+ThethreeregionsA,B,andCwereobservedonthecurves
+andcorrelatedwiththecrackeventsexplainedabove.Inthis
+case, the load value at which A, B, and C events started was
+reducedtoalmosthalfthevaluefortheas-receivedspecimens
+(Fig.6).Somecracksbifurcatedandpartiallydelaminatedat
+theTC–BCinterface.AllthecracksintheBClayerreached
+theBC–substrateinterface.However,theﬁnalfailurealways
+tookplaceintheTC–BCinterface.Afterfailure,somezones
+of the TC remained attached to the BC layer. Even though
+not analysed in detail, they seemed to follow a similar crack
+pattern as reported by Evans et al. [7]for isothermal failure
+ofTBCs.
+The coatings remained weakly adhered to the metal sub-
+strateafterthetests.Thetopcoatlayerpresentedmanycracks
+perpendiculartothelayer,inordertoaccommodatetheplas-
+ticdeformation ofthesubstrate, atanequidistantspacing.
+3.5. Heattreatment at900◦Cfor 2h
+The load range at which all the failure mechanisms oc-
+curedwasthreetimeslowerthanintheas-sprayedspecimens,
+andthis heattreatment wasthemost harmful condition.
+The specimens that experienced this heat treatment had
+a different behaviour in the four point bending test, since
+the ﬁnal failure mechanism was delamination through the
+BC–substrate interface. The crack propagated through the
+thickness of the new porous layer (along the BC–substrate
+interface),sinceolebrisofthislayerwasfoundonthespalled
+coatingandontheremainingsubstrate.Somecracksstopped
+and blunted at the BC–substrate interface, and almost none
+grew into the metal substrate; some of the cracks inside the
+
+G. Guidoni et al. / Materials Science and Engineering A 397 (2005) 209–214 213
+BC never reached the BC–substrate interface. The number
+of cracks on the top coat perpendicular to the tensile stress
+waslowerthanthefor580◦Cheattreatment(onlytwowere
+found).
+4. Discussion
+It is clear that three different regions (A, B, and C) are
+present in the bending curves shown in Fig. 6. The limits of
+each of these regions depended on the heat treatment condi-
+tion. In addition, the substrate microstructure changed with
+each heat treatment. In the as-received condition, the sub-
+strate was in cold-worked condition with small grains elon-
+gated along the rolling direction. This explains the higher
+resistance to plastic deformation observed during four point
+bending.Nonetheless,afterannealingat580◦Cfor2h,even
+though there was no phase transformation and the substrate
+microstructure kept the rolling texture, recovery took place
+and there was a lower ﬂow resistance as shown in Fig. 6.
+The heat treatment at 900◦C for 2h promoted the forma-
+tion of austenite in the metal substrate, which implies nu-
+cleation and growth of equiaxed new grains. This change
+in microstructure was responsible for the change in the me-
+chanicalbehaviour.Thephasetransformationthatoccurredin
+themetalsubstrate,whichresultedinvolumechangesinthe
+substrate, could have promoted a discontinuous separation
+between substrate and bond coat in the earlier stages, since
+theadhesionwaspurelymechanicalinthesprayedcoatings.
+Thelocationswherethislossofadhesionwaspromotedwere
+preferentialsitesofsubstrateoxidation.Thesamemechanism
+wasproposedbySchlichtingetal. [8]forTGOgrowth.This
+could explain the high porosity found in this layer and its
+low toughness compared with the initial TBC system. Al-
+though it is true that Khan et al. [9]do not report the pres-
+enceofthisnewlayer,theyshowthatat1050◦Cfor2h,the
+stainlesssteelsubstratewascompletelydelaminatedfromthe
+bond coat, while the Ni-based TBC systems were not. The
+ﬁrst observation could be due to the mechanism identiﬁed
+inthiswork.However,thereasonforthediscontinuoussep-
+arations between the substrate and the coating in Ni-based
+superalloy TBC systems cannot be associated to allotropic
+phasetransformationsinthesealloys [10].Inaddition,Khan
+et al.[11]have found that the relative interfacial toughness
+of bond coat and substrate increased for Ni-based substrates
+with an increase in temperature, in contrast to stainless steel
+substrates, and that this could be due to chemical changes
+occurring at the BC–substrate interface given the chemical
+afﬁnitybetweenthelayers.
+The B region of the curves was related to events at the
+TC–BC interface and inside the BC layer. Roughening and
+separationsoftheTC–BClayersathightemperaturearemore
+pronouncedwiththermalcycling,butalsooccuruponisother-
+malexposures [1].Theseseparationsarecausedbytheinter-
+face ﬂaws that progressively grow in size and link together
+withadjacentonestoallowbucklingandspallation [7].ThispromotesareductioninTC–BCadhesionasthetemperature
+increases. It is not clear why the B zone in Fig. 6does not
+also present the two regions (B 1and B2, respectively). This
+couldberelatedtothefactthatadifferent(lesssensitive)load
+cellwasusedtorecordthelastcurve(aloadcellof10kNin-
+steadof1kNfortheothercurves).Astemperatureincreased
+from580to900◦C,thespecimenspresentedlesstransversal
+cracks in the TC layer and less BC cracks, which reached
+theBC–substrateinterface.Thepresenceofalargernumber
+of cracks in the BC layer in comparison with the TC layer
+mayberelatedtotheTC–BCinterfaceroughnessinstabilities
+andtheirincreaseastemperaturerises [7].Theﬁnalfracture
+stage, well in the plastic regime (C regime), was originated
+fromTC–BCinterfacedelaminationintheas-sprayedandin
+the580◦Cheat-treatedspecimens [1,7,8].Butafterexposure
+to 900◦C the main differential failure mode was delamina-
+tion of BC–substrate interface, and this may be associated
+to the strain misﬁt between the BC and substrate, caused by
+phasetransformations [12,13].
+5. Conclusions
+A correlation between cracking events and mechanical
+responsehasbeenestablishedbyemployinginsituobserva-
+tion of the specimens during four point bending tests. This
+was complemented with X-ray, Raman and SEM observa-
+tion which allowed for a better understanding of the system
+studied.
+The microstructural changes in metal substrate and the
+changeinadhesionamonglayerswerethedominatingfactors
+in TBC behaviour during mechanical testing. The relative
+strength of the bond coat–substrate and top coat–bond coat
+interfacechangedwiththetemperatureoftreatment.Intheas-
+sprayedconditionandafterthe580◦Cheattreatment,failure
+occured through the top coat–bond coat interface whereas
+afterheattreatmentat900◦C,crackspropagatedthroughthe
+bond coat–substrate interface.
+Acknowledgements
+ThisworkwassupportedinpartbytheEuropeanCommu-
+nity’s Human Potential Programme under contract HPRN-
+CT-2002-00203,(SICMAC).GriseldaGuidoniexpressesher
+appreciation to the Ministry of Education and Science of
+SpainforfundingtheMT—2002-00368projectandtheFPU
+scholarship. Agata Dudek also acknowledges the ﬁnancial
+supportprovidedthroughtheEuropeanCommunity’sHuman
+PotentialProgrammeundercontractHPRN-CT-2002-00203
+(SICMAC).
+References
+[1] D.R. Clarke, C.G. Levi, Annu. Rev. Mater. Res. 33 (2003) 383.
+[2] M. Yashima, K. Ohtake, J. Appl. Phys. 74 (1993) 7603.
+
+214 G. Guidoni et al. / Materials Science and Engineering A 397 (2005) 209–214
+[3] A. Sekulic, K. Furic, A. Tonejc, A.M. Tonejc, M. Stubicar, J. Mater.
+Sci. Lett. 16 (1997) 260.
+[4] A.K. Ray, R.W. Steinbrech, J. Eur. Ceram. Soc. 19 (1999) 2097.
+[5] L. Qian, S. Zhu, Y. Kagawa, Kubo Takahiro, Surf. Coat. Technol.
+173 (2003) 178.
+[6] R.W. Hertzberg, Deformation and Fracture Mechanics of Engineering
+Materials, second ed., John Wiley and Sons, New York, 1937, pp.
+353–363.
+[7] G. Evans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, F.S. Pettit,
+Prog. Mater. Sci. 46 (2001) 505.[8] K.W. Schlichting, N.P. Padture, E.H. Jordan, M. Gell, Mater. Sci.
+Eng. A 342 (2003) 120.
+[9] A.N. Khan, J. Lu, H. Liao, Mater. Sci. Eng. A 359 (2003) 136.
+[10] R.B. Ross, Handbook of Metal Treatments and Testing, E. & F. N.
+Spon, London, 1977, pp. 910–912.
+[11] A.N. Khan, J. Lu, H. Liao, Surf. Coat. Technol. 168 (2003) 291.
+[12] L. Singheiser, R. Steinbrech, W.J. Quadakkers, R. Herzog, Mater.
+High Temp. 18 (2001) 249.
+[13] M. Karlson, J.W. Hutchinson, A.G. Evans, Mater. Sci. Eng. A 351
+(2003) 244.

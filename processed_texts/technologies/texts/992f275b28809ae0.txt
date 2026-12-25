@@ -1,0 +1,856 @@
+Contents lists available at ScienceDirect
+Surface & Coatings Technology
+journal homepage: www.elsevier.com/locate/surfcoat
+Evaluation of oxidation and thermal cyclic behavior of YSZ, Gd 2Zr2O7and
+YSZ/Gd 2Zr2O7TBCs
+Kadir Mert Dolekera,b,⁎, Yasin Ozgurluka,b, Hayrettin Ahlatcia, Abdullah Cahit Karaoglanlib
+aMetallurgical and Materials Engineering Department, Karabuk University, 78050 Karabuk, Turkey
+bMetallurgical and Materials Engineering Department, Bartin University, 74100 Bartin, Turkey
+ARTICLE INFO
+Keywords:
+Thermal barrier coating (TBC)
+High velocity oxygen fuel (HVOF)
+Oxidation
+Thermal cyclic
+YSZ
+Gd2Zr2O7(GZ)ABSTRACT
+Thermal barrier coatings (TBCs) are widely used to increase gas turbine e ﬃciency and to prolong the lifetimes of
+superalloy substrates. Yttria (7 –8%) stabilized zirconia (YSZ) is used as a state of the art TBC top coating ma-
+terial. In recent years, rare earth zirconates have drawn interest as top coating materials due to their high phase
+transformation temperature and low thermal conductivity. In the present research, CoNiCrAlY powders were
+sprayed on Inconel 718 superalloy substrates using high velocity oxy fuel (HVOF) deposition technique. YSZ,
+Gd2Zr2O7(GZ) and YSZ/GZ top coats were then deposited on the resulting bond coat using EB-PVD technique.
+The produced TBCs were exposed to isothermal oxidation at 1100 °C for 4 di ﬀerent periods, and furnace thermal
+cyclic tests were conducted at 1150 °C. After thermal loadings, TGO (thermally grown oxide) growth behavior
+and crack surfaces of TBCs were evaluated. Samples were compared with each other using analysis techniques
+like scanning electron microscopy (SEM), energy dispersive sprectrum (EDS) elemental mapping and X-ray
+diﬀraction (XRD) before and after the oxidation tests. The results showed that double layered TBC system is
+more durable against high temperature degradations.
+1. Introduction
+In gas turbine engines that convert combustion energy to kinetic
+energy, TBCs are used to minimize the damage caused by high tem-
+perature e ﬀects. With the use of TBCs, the temperature values of the
+substrate can be signi ﬁcantly reduced along with the contribution of
+cooling systems [ 1,2]. TBCs, that are widely applied to metallic com-
+ponents where high temperature and oxidation are observed, consist of
+three layers. The ﬁrst layer consists of a nickel-based superalloy sub-
+strate with a high creep resistance. The second layer, called bond coat,
+which provide a high degree of adhesion, oxidation and corrosion re-
+sistance, is deposited on the substrate. Generally, MCrAlYX-containing
+metallic coatings are preferred in this layer [ 3,4]. The last layer, top
+coat layer, consists of ceramic-based coatings with low thermal con-
+ductivity, high thermal expansion and high temperature stability. In
+addition to these, a thermally grown oxide (TGO) layer forms at the
+interface between bond and top coat as a result of oxidation under
+operating conditions [ 5].
+Atmospheric Plasma Spray (APS), Suspension Plasma Spray (SPS),
+Plasma Spray Physical Vapor Deposition (PS-PVD) and Electron Beam
+Physical Vapor Deposition (EB-PVD) techniques are used for top coat
+production while thermal spray techniques are preferred for bond coatproduction in the TBC system [ 6–9]. Structures with low oxide and
+porosity content are generally desired in the bond coat, while the top
+coat is supposed to have high strain tolerance and low defects such as
+cracks or discontinuity openings. TBCs are seriously a ﬀected by oxi-
+dation because of the ionic permeability of the top coat under working
+conditions [ 10]. The TGO layer, which is formed by oxidation of the
+metallic bond coat, plays a critical role in the damage of TBCs. For this
+reason, the growth behavior of the TGO layer is of great importance for
+the lifetime of TBCs [ 11,12].
+YSZ is the most preferred top coating material in TBCs. The coe ﬃ-
+cient of thermal expansion for YSZ was determined to be
+10.7 × 10−6–11.6 × 10−6K−1between room temperature and
+1000 °C [ 13,14]. The thermal conductivity of APS YSZ varies from 0.8
+to 1.7 W·(m·K)−1depending on the porosity content of coating, while
+that of EB-PVD deposited TBCs may vary from 1.5 to 2 W·(m·K)−1
+[1,15]. YSZ has one of the highest fracture toughness among the ex-
+isting ceramics. Reportedly, fracture toughness of YSZ coating varies
+between 1 and 2.2 MPa·m1/2depending on the microstructural prop-
+erties of the coating [ 16–18].
+Due to the increased temperatures in modern gas turbine engines,
+top coating materials with better thermal properties have been sought
+as an alternative to YSZ. Among these materials, zirconates, particularly
+https://doi.org/10.1016/j.surfcoat.2018.11.055
+Received 30 August 2018; Received in revised form 1 November 2018; Accepted 19 November 2018⁎Corresponding author at: Metallurgical and Materials Engineering Department, Bartin University, 74100 Bartin, Turkey.
+E-mail address: kmdoleker@bartin.edu.tr (K.M. Doleker).Surface & Coatings Technology xxx (xxxx) xxx–xxx
+0257-8972/ © 2018 Elsevier B.V. All rights reserved.
+Please cite this article as: Doleker, K.M., Surface & Coatings Technolog y, https://doi.org/10.1016/j.surfcoat.2018.11.055
+
+
+GZ, has drawn the attention of researchers due to its remarkable
+properties. It melts at about 2843 K and retains the phase stability up to
+its melting point. The only drawback is the ordered-disordered (pyro-
+chlore- ﬂuorite) transition in GZ structure which is not reported to have
+signiﬁcant eﬀect on its thermal conductivity [ 19]. In literature studies,
+GZ has a very low thermal conductivity value (1.1 W·(m·K)−1) com-
+pared to YSZ at about 1000 °C [ 15]. It has been stated that the thermal
+conductivity value of GZ produced by APS technique varies between 0.6
+and 1.4 W·(m·K)−1depending on the temperature. EB-PVD produced
+GZ TBC has a thermal conductivity coe ﬃcient of about 1.18 W·(m·K)−1
+[20]. It has been reported that the thermal expansion coe ﬃcient of GZ
+varies between 10.4 × 10−6K−1and 10.6 × 10−6K−1[21–23]. The
+fracture toughness values of GZ have been reported to vary between
+approximately 0.93 and 1.22 MPa·m1/2[17]. The disadvantages of GZ
+against YSZ are its lower fracture toughness, lower coe ﬃcient of
+thermal expansion and its chemical incompatibility with TGO. The
+advantages of GZ are high phase stability temperature, coe ﬃcient of
+low thermal conductivity, high sintering resistance, better resistance to
+oxygen permeability, and better resistance against CMAS and hot cor-
+rosion. Taking all these characteristics into consideration, it is under-
+stood that it would be more appropriate to deposit GZ as upper layer on
+the YSZ [ 24–27].
+In this study, the oxidation and thermal cycling behaviours of tra-
+ditionally used YSZ TBC are compared to GZ and YSZ/GZ TBCs. After
+the tests, the performances of TBCs, TGO layers and failures were in-
+vestigated and discussed.
+2. Experimental study
+2.1. Preparation of TBC systems
+Inconel 718 substrates with 25 mm diameter of and 5 mm thickness
+were sandblasted using Al 2O3powders (40 ± 5 μm particle size,
+2.5 bar pressure, 75° angle with horizontal axis). After substrates were
+ultrasonically cleaned, CoNiCrAlY powders (32Ni-21Cr-8Al-0.5Y (wt
+%),−38 + 5.5 μm particle size, Amdry 9951-Sulzer Metco) weredeposited on Inconel 718 via HVOF. During the spraying of the pow-
+ders, O 2(250 slpm), C 3H8(80 slpm) and air (700 slpm) were used as
+combustion gases while N 2(6.5 slpm) was used as the powder carrier
+gas. Feed rate of powders was about 25 g/min and the spray distance
+between the substrate and the gun was about 200 mm. After spraying of
+metallic bond coat, samples were subjected to sandblasting for 2 min by
+Al2O3powders with a particle size of 40 ± 5 μm at 0.2 bar air pressure.
+YSZ and Gd 2Zr2O7ingots with 68.5 mm diameter and 40 –60 mm
+height were evaporated in EB-PVD (UE-202, ICEBT, Ukraine) chamber
+for deposition of top coatings. Substrate temperature was about
+800 ± 20 °C while rotation speed of substrate was adjusted as 25 rpm.
+Vacuum pressure of EB-PVD chamber was between 5 × 10−5and
+1×1 0−4Torr. Condensation rate of YSZ, GZ and YSZ/GZ was about
+4.5, 3.7 and 3.7/3.9 μm/min, respectively. All the deposited TBC sys-
+tems were annealed in vacuum at 1080 °C and 10−5Torr pressure for
+120 min to get a thin α-Al2O3layer at the interface of bond and top coat
+and to enable the formation of β-NiAl phases.
+2.2. Isothermal oxidation and thermal cyclic tests
+Protherm (PLF 130/12, Turkey) high temperature furnace was used
+in the isothermal oxidation tests. All prepared TBC samples were held at
+1100 °C for 8, 24, 50 and 100 h periods. The heating and cooling rate of
+furnace was 8 °C/min and 5 °C/min, respectively.
+Thermal cyclic test was carried out in a Rapid Temperature Furnace
+(1710 BL). The samples were heated up to 1150 ° Сin 7 min, dwelled at
+this temperature for 45 min, and then cooled down to 20 ° Сusing
+pressured air in 8 min. Thermal cycle tests were stopped when 25% or
+more spallation was observed on the coating surface.
+2.3. Characterization
+Image J software program was used for porosity measurement. The
+average of the porosity measurements taken from 10 separate SEM BSD
+(SEM, Tescan, MAIA3 XMU, Czech Republic) images of as-sprayed TBCs
+at 1.5 kx magni ﬁcation was used to get porosity content from each
+Fig. 1. Cross-sectional SEM images of as-deposited YSZ, GZ and YSZ/GZ TBCs.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+2
+
+
+coating layer. Surface roughness of both bond and top coatings were
+measured using SJ-310 Mitutoyo instrument. 5 di ﬀerent measurements
+were carried out to calculate the average roughness of coatings. After
+isothermal oxidation and thermal cyclic tests, TGO thicknesses of TBCs
+were measured using Image Pro Plus 6 software program. Average TGO
+thicknesses of the TBCs were calculated by taking 15 measurements
+from each SEM BSD image at 3kx magni ﬁcation. 10 di ﬀerent images
+were used for the calculation of average TGO thickness. Before and
+after the isothermal oxidation and thermal cycle tests, XRD (Rigaku
+Dmax 2200 PC, Cu K αradiation, Japan) analysis was performed to
+observe whether there was phase transformation in the TBCs.
+3. Results and discussion
+3.1. As-sprayed TBCs
+Fig. 1 shows the cross-sectional SEM images of TBC systems. In the
+bond coat, low amounts of internal oxide (2.5 ± 0.4%) and porosity
+(2 ± 0.5%), which is a characteristic of the HVOF technique, was
+observed. In the top coat, columnar growth can be observed as a
+characteristic of EB-PVD technique. Columnar gaps are seen, which are
+caused by shadowing e ﬀect. This can be explained by structure zone
+model (SZM) which reveals the relationship between columnar struc-
+ture growth and substrate temperature [ 28–32]. Especially in regions
+where roughness is sharper, columnar gaps are more signi ﬁcant. While
+the top coat thicknesses are around 200 μm in total, each layer in theYSZ/GZ system is around 100 μm. The porosity content of top coatings
+are very similar. Porosity values of YSZ, GZ and YSZ/GZ layers are
+measured as 1.6 ± 0.3%, 1.9 ± 0.3% and 1.6 ± 0.3%/1.7 ± 0.3%,
+respectively. The similar porosity values of the top coatings simpli ﬁed
+the comparison of oxidation and thermal cycle test results. When the
+interfaces of the YSZ and GZ layers are examined, separation or other
+deﬁciencies are not observed. Through the e ﬀect of applied vacuum
+heat treatment, TGO structure consisting of alumina was obtained at
+the interface. The main purpose of the heat treatment is to provide a
+coating system which is more resistant to oxidation with the aid of the
+pre-formed alumina layer [ 31,33,34]. In the HVOF CoNiCrAlY bond
+coat production, βphases do not ﬁnd enough time to precipitate be-
+cause of the extreme plastic deformation that occurs during the impact
+of the sprayed particles on the substrate. [ 35,36]. These βprecipitate
+phases formed in the bond coating by the e ﬀect of the vacuum heat
+treatment are homogeneously distributed throughout the coating.
+3.2. Isothermal oxidation behaviours of TBCs
+The oxidation phenomenon occurs by two basic mechanisms in
+TBCs. One of these mechanisms is penetration of oxygen through im-
+perfections such as voids, cracks and porosities that exist in the top
+coating. Another mechanism is the di ﬀusion of oxygen through the
+ionic conductivity of YSZ and GZ top coatings [ 37].
+Due to the oxygen penetration through the top coat, the interface is
+formed entirely of the Al 2O3layer in the initial stages of oxidation [ 38].
+Fig. 2. Cross-sectional SEM images of YSZ, GZ ve YSZ/GZ TBC systems after isothermal oxidation tests depending on increased time.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+3
+
+
+This is attributable to the higher a ﬃnity of yttrium and aluminum
+against oxygen among the elements of bond coating. When we look at
+the elemental weight percent distribution of the CoNiCrAlY bond
+coating, the yttrium element has a ratio of 0.5% and Al has a ratio of
+about 8%. Aluminum is the ﬁrst element to be oxidized predominantly
+during oxidation since the yttrium element has very little concentra-
+tion. Alumina is a stable oxide that grows very slowly during oxidation
+and it provides high resistance to oxygen penetration [ 39,40]. For this
+reason, TGO layer is always desired to consist of thermodynamically
+stable alumina [ 41]. In addition, Y and Al react with each other and, Y-
+Aluminates form at the interface and in the bond coat. The formation of
+Y-Aluminates phases provides better oxide scale adherence. Thus, its
+content is important for the lifetime of TBCs. It does not only depend on
+the initial concentration, but also on the type bond coat composition
+and coating thickness [ 42]. Taylor et al. [ 43] indicated that Y-Alumi-
+nate phases did not form at low temperatures (< 1050 ° С). In addition,
+coating production technique is very important for the formation of
+these phases. Because, Y is a very reactive element and it may be oxi-
+dized easily during the spraying if bond coat was produced by thermal
+spray techniques such as HVOF or APS. For this research, the reached
+temperatures may be su ﬃcient for the formation of Y-Aluminates, but
+the bond coat production technique may have a ﬀected Y-Aluminate
+formation which is limited or not detectable.
+InFig. 2 , the black areas at the interface show the TGO layer con-
+sisting of alumina, while the light gray colors represent mixed oxides.The dark gray regions in the bond coat show aluminum rich β-NiAl
+precipitate phases and the gray colors show the rich γmatrix phase of
+Co, Ni and Cr. An increase in the thickness of the TGO layer was seen
+depending on the time in the SEM images. It is observed that the
+maximum thickness increases is in the ﬁrst stage of oxidation. The TGO
+structure maintains its homogeneity over all oxidation periods and
+predominantly forms in the alumina phase. The alumina phase is
+formed by the oxidation of the Al element, which is di ﬀused from the β
+phases present in the bond coat. Therefore, depending on the time, the
+beta phases also run out. At the end of 50 h, βphases are completely
+depleted in all TBC systems. If the aluminum concentration decreases
+below a critical value or in the case of depletion of βphases, other
+oxides such as (Co, Ni)O, Cr 2O3, (Co, Ni)(Cr, Al) 2O4form in the TGO
+layer. In GZ TBC system, thin crack formations are seen in the top
+coating after 24 h of oxidation. While the TGO layer grows homo-
+geneously, cracks induced by the TGO layer are observed at the end of
+100 h of oxidation. Despite the formation of cracks in GZ top coating, it
+is seen that there is no spallation in the coating system, whereas the
+upper coating shows a little sintering. In both YSZ and YSZ/GZ TBC
+systems, the TGO layer includes almost no other oxides, but the GZ TBC
+includes oxide formations. They grow more stable and with a lower
+growth rate as compared to GZ TBC systems.
+The elemental analysis images taken from TBC systems after 100 h
+oxidation tests at 1100 °C are shown in Fig. 3 . It is clearly seen from the
+elemental SEM analysis images that for all TBC systems, the TGO layer
+Fig. 3. Cross-sectional elemental mapping images of YSZ, GZ and YSZ/GZ TBCs after 100 h isothermal oxidation test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+4
+
+
+formed at the interface predominantly consisted of alumina. In addi-
+tion, traces of other oxides can be seen in very small quantities. The GZ
+TBC system has mixed oxides (such as Cr 2O3, CoO) or spinel phases in
+some regions on the alumina layer. It is known that these undesirable
+oxides are more e ﬀective, especially in crack formations due to their
+high growth rate, brittle structures and di ﬀerent thermal expansion
+coeﬃcient. In the TGO layer of the YSZ and YSZ/GZ TBC systems, trace
+amounts of other oxides were found in smaller quantities compared to
+GZ TBC system.
+The temperature up to 1323 K is so high that Inconel 718 may be
+unstable. Severe elemental interdi ﬀusion occurs between Inconel 718
+and bond coat. However, interdi ﬀusion reaction between substrate and
+bond coat were not detected. Fig. 4 shows the elemental mapping
+images taken from the interface of the bond coat and the substrate after
+100 h oxidation test. According to the mapping analysis, only aluminum
+was oxidized locally. The di ﬀusion or reaction of the other elements in
+the present regions is not observed. This indicates that TBC provides
+good thermal insulation.
+According to the SEM images shown in Fig. 5 , the spallation was not
+observed in the TBC systems. While sintering was observed to be higher
+in the YSZ TBC, columnar separations by the sintering e ﬀect were more
+signiﬁcant. In addition, YSZ and YSZ/GZ TBCs do not include crack
+formation whereas GZ TBC have cracks on the top coating structure.
+The TGO layer of all TBC systems seem to maintain its homogeneity. In
+the YSZ/GZ TBC system, there was no chemical incompatibility be-
+tween the top coating layers. Similarly, for GZ TBC system, chemical
+incompatibility was not observed in its TGO layer. In terms of internal
+oxidation, minimum oxidation was observed in the YSZ/GZ TBC. The
+slowest TGO growth rate was detected in YSZ and YSZ/GZ TBCs, while
+the GZ TBC shows higher TGO growth rate due to early crack formation
+during the oxidation.
+TGO layer grows in a time and temperature dependent manner
+which result in formation of stresses that lead to damage at the inter-
+face. In particular, the faster growth of the oxides other than alumina in
+the TGO layer causes the damage to occur at an even greater pace.
+Greater increases in TGO thickness were detected particularly in the
+initial stages of oxidation. Depending on the increasing temperatureand time, the transformation of Al 2O3intoα-Al2O3structure by several
+phase transformations leads to volumetric changes and rapid growth
+[44–48]. It is also thought that in the oxidation tests conducted in the
+open atmosphere, the high partial pressure of oxygen allows the for-
+mation of other oxides besides alumina [ 49]. Transition oxidation stage
+is the most suitable stage for the formation of other oxides. In this
+study, highest TGO growth was detected in the initial stages of oxida-
+tion for all TBCs. Together with the increasing time, the stresses in the
+TGO layer also increase. In the GZ TBC system, it was observed that the
+cracks that formed during the oxidation allowed higher oxygen pene-
+tration. As a result, the TGO thickness of the GZ TBC is further increased
+and internally oxidized. It is believed that this phenomenon is closely
+related to GZ's signi ﬁcantly low fracture toughness thermal expansion
+coeﬃcient values. In a similar study, it was observed that cracking
+occurs from the same regions after oxidation [ 10]. In other studies,
+slower TGO growth rates were obtained in GZ layer containing TBCs,
+which provide better barrier against oxygen di ﬀusion at the end of the
+conducted oxidation tests [ 24,50,51]. Bobzin et al. [ 52] studied the
+isothermal oxidation behavior of La 2Zr2O7(LZ), GZ, YSZ, YSZ/LZ and
+YSZ/GZ TBCs produced by EB-PVD technique with NiCoCrAlY bond
+coat at 1300 °C for 25 h. They indicated that crack propagation during
+oxidation is faster because of the low fracture toughness of the GZ and
+LZ TBCs. Thermal expansion mismatch and the stresses formed by the
+TGO layer create vertical cracks that accelerate oxygen penetration and
+therefore single-layered systems are quickly damaged. In the YSZ TBC,
+cracks were observed in certain regions due to the e ﬀect of heat and
+sintering.
+According to the XRD analysis in Fig. 6 , it is understood that the
+phase transformation does not occur in the top coating after the oxi-
+dation tests. In the GZ TBC system, the peaks of the α-Al2O3and Cr 2O3
+phases were observed due to the cracks that formed in the coating
+besides the defect ﬂuorite c-GZ phase. The YSZ/GZ TBC system totally
+has the c-GZ phase whereas the YSZ TBC system includes the t-ZrO 2
+phase. In another study, Sohn et al. [ 53] studied isothermal oxidation
+behavior of the EB-PVD YSZ TBC system with di ﬀusion aluminide bond
+coating. At the end of the oxidation test at 1100 °C for 350 h, tetragonal
+ZrO 2phase transforms to monoclinic ZrO 2phase in a very low quantity.
+Fig. 4. Cross-sectional elemental mapping images belonging to interfaces of substrate and bond coating for a) YSZ, b) GZ and c) YSZ/GZ TBCs after 100 h oxidation
+tests.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+5
+
+
+As a result of this phase transformation, they indicated that the coating
+was spalled due to the volumetric expansion occurring in the top
+coating. Although there is not enough temperature for phase transfor-
+mation, it is understood that phase transformation can occur in long-
+term holdings. In our study, no phase transformation was observed in
+YSZ TBCs at similar temperatures. However, t-ZrO 2may transform to
+monoclinic phase in long-term periods. This is the biggest disadvantage
+of YSZ compared to GZ.
+3.3. Thermal cyclic behaviours of TBCs
+Top surface and cross-sectional SEM images of TBC systems were
+given at the end of the thermal cyclic test in Fig. 7 . YSZ TBC was found
+to withstand an average of 93 thermal cycles at the end of the thermal
+cyclic tests. Columnar voids due to surface roughness are observed in
+the image taken before thermal cycling. At the end of the thermal cy-
+cling test, it is seen that the columnar voids become more signi ﬁcant
+due to sintering and stress during thermal cyclic. It is understood that
+the YSZ TBC system is separated due to stresses originating from the
+TGO layer. In addition to this, it is seen that the increased stress with
+the sintering of the top coating brings crack formations. It is also ob-
+served that βprecipitate phases are completely consumed resulting in
+severe internal oxidation in the bond coat. It is understood that the
+formed oxides are more concentrated around the existing porosities.
+This is visible in some regions where the TGO layer has lost its homo-
+geneity and penetrated into the bond coating. When the TGO layer is
+examined, it is understood that the TGO is composed of homogeneouslygrown alumina, as well as some mixed oxides.
+GZ TBC system was found to withstand an average of 79 thermal
+cycles at the end of the thermal cyclic tests. Similar to YSZ for the GZ
+TBC system, columnar voids became evident after thermal cyclic tests.
+Cracks and spallation start from the TGO layer and the surrounding
+areas. It is seen that the spallation of top coat in YSZ TBC was occurred
+completely from TGO layer whereas some regions in GZ TBC are spalled
+from the top of TGO layer. This shows that the damage is a ﬀected from
+the stresses caused by TGO in addition to the e ﬀect of thermal expan-
+sion mismatch. It is seen that the dominant phase in the TGO layer is
+not alumina, and the other oxides are more. The high amount of mixed
+oxides is thought to be related to the early crack formation in GZ due to
+low fracture toughness. A similar situation has been observed in iso-
+thermal oxidation tests. Faster oxygen penetration through the cracks
+on the GZ top coat also caused the TGO growth to be faster. In addition,
+the amount of internal oxidation in the bond coat is quite high as in
+YSZ.
+YSZ/GZ TBC system was found to withstand an average of 120
+thermal cycles at the end of the thermal cyclic tests. Similar to other
+TBC systems, columnar voids became evident after thermal cyclic tests.
+It is seen that the damage began to occur from the TGO layer in a si-
+milar manner as in the YSZ TBC system. However, the internal oxida-
+tion of the bond coat in YSZ/GZ TBC seems to be less oxidized than the
+other TBC systems. The TGO layer appears to be thicker than other TBC
+systems because it is exposed to longer thermal cycling test. It is also
+seen that very thin cracks are found in the TGO layer. In addition, there
+is no separation between YSZ and GZ layers at the end of the thermal
+Fig. 5. Cross-sectional SEM image and TGO growth graph belonging to YSZ, GZ and YSZ/GZ TBCs.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+6
+
+
+cyclic tests.
+In thermal cyclic tests, compressive stresses perpendicular to the
+surface of TGO occur during rapid cooling, while tensile stresses forms
+during the rapid heating. The damage is further accelerated by the in-
+crease in thermal expansion mismatch which causes formation of
+compressive stresses during cooling [ 54]. It is known that columnar
+structure of EB-PVD coatings provides better strain tolerance compared
+to laminar structured coatings such as the PS technique. That is why EB-
+PVD TBC systems exhibit superior resistance to thermal stresses during
+thermal cycles. In furnace thermal cycling tests, damage is often causedby the oxidation of the bond coat. Top coatings of TBC systems are
+therefore desired to have higher resistance against oxygen penetration.
+GZ acts as a better barrier against oxygen penetration compared to YSZ.
+In addition, GZ with lower thermal conductivity coe ﬃcient also pro-
+vides less oxidation of the bond coat. Mahade et al. [ 55] similarly re-
+ported after thermal fatigue tests that damages occurred from the TGO
+layer. The damage at YSZ - GZ interface was attributed to the thermal
+expansion mismatch and low fracture toughness of GZ. Vaßen et al.
+[27] investigated thermal cycling behavior of YSZ, GZ, LZ, YSZ/GZ and
+YSZ/LZ TBCs produced by APS technique. GZ and LZ TBCs exhibited
+Fig. 6. XRD analysis of YSZ, GZ and YSZ/GZ TBCs before oxidation and after 100 h isothermal oxidation test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+7
+
+
+shorter thermal cycling lifetime compared to double-layered TBCs and
+YSZ TBCs. The longest lifetime was obtained in double layered TBCs.
+However, in the present research, the use of EB-PVD technique instead
+of APS method resulted in longer thermal cycle lifetimes and lower
+thicknesses in terms of TGO growth. Similar emphasis was also made by
+Munawar [ 56] in the study of the thermal cycling behavior of YSZ, GZ
+and YSZ/GZ EB-PVD TBCs with NiCoCrAlY bond coating. Similar
+ﬁndings were found in another studies [ 57]. However, the di ﬀerence of
+these studies from our current study is that single-layer GZ has a longer
+life in terms of thermal cycling resistance than other TBC systems. This
+is ascribed to the higher strain tolerance provided by EB-PVD and the
+higher sintering resistance of GZ. Bakan et al. [ 26] studied the thermal
+cycling behavior of YSZ, GZ and YSZ/GZ TBC at 1100 °C. They found
+that YSZ/GZ outperformed single layered TBCs as similar to our study.
+As a result, it can be concluded that the combination of YSZ and GZ has
+provided higher thermal cycling lifetime.
+Fig. 8 shows the images of elemental analysis taken from TGO layers
+at the end of the thermal cycle tests. In the YSZ TBC system, TGO is
+mainly formed from alumina, while other TBC systems are detected to
+occur from both alumina and other oxides. It is seen that the amount of
+other oxides is higher in the GZ TBC system. It is thought that the re-
+action of alumina with other mixed oxides leads to the formation of
+spinel phases. In the YSZ/GZ TBC system, it is considered that the TGO
+layer is thicker due to the longer thermal cycling and therefore the
+amount of mixed oxide and spinel phases is increased. Tolpygo et al.
+[58] pointed out that the critical TGO thickness value was 6 –7μmi ntheir thermal cycling experiments under similar temperature condi-
+tions. At the end of the thermal cycling tests, the TGO layer thicknesses
+were measured as 6 μm, 6.72 μm and 8.43 μm for the YSZ, GZ and YSZ/
+GZ TBC systems, respectively. The lower value of YSZ in terms of TGO
+thickness indicates that the sintering e ﬀect is predominant. The pene-
+tration of oxygen through the sintering e ﬀect decreases as the columnar
+openings and porosities are closed. However, increased stresses induced
+by sintering play an important role in the accelerated pace of damage.
+TGO thickness can be shown as the main cause of damage in YSZ / GZ
+TBC. Zhou et al. [ 59] conducted thermal cycling tests on LPPS NiCrAlY
+bond-coated APS YSZ TBC systems at 1150 °C. They reported that the
+stresses caused by spinel phases are e ﬀective in the damage according
+toﬁnite element analysis. Similar to this result, in our study, it was seen
+that damage in TBCs occurred in regions close to TGO. According to the
+elemental analysis results taken from the interface, it is understood that
+mixed and/or spinel oxides are e ﬀective in damage. Ni et al. [ 60] stu-
+died the ﬁnite element analysis of the furnace thermal cycle tests of
+TBCs. They found that mixed oxide phases caused about 5 times more
+stress than alumina. Especially, it has been observed that the in-
+homogeneity is higher according to stress distributions in the regions
+where these phases exist. They found that the damage originated from
+the TGO layer like the present study. During furnace thermal cycling
+tests, the stresses generated during the growth of Al 2O3, the volumetric
+expansion due to the formation of mixed oxides, the rapid growth of
+these oxides, and the stresses originating from thermal expansion mis-
+match during cooling also indicate that the damage originated from the
+Fig. 7. Top surface and cross-sectional SEM images of YSZ, GZ and YSZ/GZ TBC systems at the end of the thermal cyclic test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+8
+
+
+TGO layer.
+In the GZ TBC system, formation of Gd, Al and O colors were
+overlapped according to results taken from elemental mapping analysis
+with high magni ﬁcation at the end of the thermal cycling test ( Fig. 9 ).
+Leckie et al. [ 61] reported that the GdAlO 3phase occurs at 1100 °C and
+above if the concentration of Gd 2O3is above 32%. Accordingly, GdAlO 3
+phase may have formed at the interface in the present research. In
+addition, Chmiela et al. [ 62] observed GdAlO 3phase via EBSD analysis
+after oxidation tests of GZ TBCs at 1100 °C. Moskal et al. [ 63] also re-
+ported formation of GdAlO 3phase after the reaction of Al 2O3and
+Gd2Zr2O7powders at 1100 °C after XRD analysis. This is also reported
+by other studies in which GdAlO 3formation was observed in GZ TBCs
+that were exposed to furnace thermal cycling, however this was not
+found to have signi ﬁcant e ﬀect on the lifetime of the TBC systems.[56,57]. Because the strain tolerance provided by the EB-PVD tech-
+nique has additionally reduced the thermal expansion mismatch, it has
+been emphasized that the slow sintering of GZ is e ﬀective in having a
+longer thermal cycle lifetime of the GZ TBC system. In our furnace
+cyclic tests, holding time is same with the above studies, while cyclic
+test temperature is 1150 °C. As a result, GdAlO 3phases, which have a
+perovskite structure, may have formed towards the end of the thermal
+cyclic test. These phases form during the reaction between TGO and GZ.
+As a result of the formation of these phases, small porosities are de-
+tected in the top coat regions near TGO. This chemical incompatibility,
+which occurs after the reaction of GZ with TGO, is thought to be not
+very e ﬀective in the damage of GZ TBC. The distribution of GdAlO 3
+phases appears to be rare. However, it is not desirable because this
+phase has a low fracture toughness and cause the formation of
+Fig. 8. Cross-sectional elemental mapping images of YSZ, GZ and YSZ/GZ TBCs at the end of the thermal cyclic test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+9
+
+
+porosities. It can further accelerate the damage of the TGO [ 61].
+At the end of the thermal cycle tests, it appears that there is a
+chemical incompatibility between the YSZ and GZ TBC systems. Fig. 10
+shows the chemical incompatibility between YSZ and GZ interface for
+YSZ/GZ TBC at the end of the thermal cyclic test. It is seen that the Gd
+cations are di ﬀused towards the YSZ layer which led to porosity for-
+mation in the GZ TBC. It is seen that Gd cations migrate towards thin
+column boundary in YSZ due to its higher di ﬀusion coe ﬃcient. This
+chemical incompatibility has not a ﬀected the damage of the TBC
+system. However, these porosity formations have the potential to be
+eﬀective in damage of TBC systems, which can withstand longer
+thermal cycles. He et al. [ 64] pointed out that Y di ﬀuses to the second
+top coating in double-coated YSZ/La 2(Zr0.7Ce0.3)2O7TBC systems. This
+indicated that YSZ would distort stabilization and cause early phase
+transformation. They stated that the sintering of the second top coat
+layer could be the driving force in this situation. Interestingly, we en-
+countered a similar situation in our study. It is understood that the GZ
+layer has porosities in regions near YSZ layer, but the regions above the
+porosities is highly sintered. This sintering-induced densi ﬁcation, high
+temperature e ﬀect and thermal expansion mismatches triggered the
+interface di ﬀusion. Formations of sintered zones may be related to
+Gd2O3and ZrO 2having di ﬀerent vapor pressures and this might have
+causes the ﬂuctuating coating deposition at the beginning of coating
+production. A similar situation was also observed in the oxides of other
+rare earth metals [ 65]. Dai et al. [ 66] found that temperature of 1250 °C
+was insu ﬃcient for the chemical incompatibility problem between YSZ
+and LZ. However, there is an e ﬀect of the time and the stress for the
+formation of this incompatibility. Because, it was stated that althoughthe temperature was 1100 °C, the phenomenon was observed in
+6734 cycles [ 64]. Both the exposure time to heat increased and the
+stresses that occurred during the cycle increased due to the long
+thermal cycle. Therefore, time and test temperatures are the de-
+termining factors in the occurrence of these events. In another study
+[67], Sm 2Zr2O7, YSZ and YSZ/Sm 2Zr2O7TBCs were found to have the
+best resistance to double layered coating after furnace thermal cycling
+tests. It has been observed that some amount of Sm is di ﬀused to YSZ
+after coating production. After thermal cycling tests, condensation and
+porosity occurrences were observed just above the interface between
+Sm2Zr2O7and YSZ as in our study. It is stated that this is related to high
+diﬀusion coe ﬃcient of Sm. On the other hand, it was also emphasized
+that YSZ inhibited the possible reaction of TGO and Sm by providing a
+barrier against Sm di ﬀusion in double layered TBC system. Similar
+comments are valid in our study for double layered TBC system. A si-
+milar situation for YSZ/GZ TBCs of our current study was also observed
+in the study performed by Munawar et al. [ 56]. They reported that the
+chemical incompatibility between YSZ and GZ is not e ﬀective in the
+thermal cycle lifetime of YSZ/GZ TBC. They also reported that this
+incompatibility caused porosity formations in GZ layer and, porosities
+in the YSZ layer were completely closed.
+Fig. 11 shows the XRD analysis results at the end of the thermal
+cycle tests. According to performed XRD analyses, no phase transfor-
+mation occurs in the top coats of TBC systems while peaks are detected
+in the phases of the TGO layer due to the cracks in the GZ TBC system.
+Ke and et al. [ 68,69] found that YSZ exhibits phase transformation from
+tetragonal phase to monoclinic phase after thermal shock tests at
+1050 °C and 1100 °C. They ascribed this to the thermal shock e ﬀect and
+Fig. 9. GdAlO 3formation in GZ TBC at the end of the thermal cyclic test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+10
+
+
+high compressive stresses caused by the increase in the thermal ex-
+pansion mismatch. Such a transformation has not been observed in our
+study because of the strain tolerance provided by the EB-PVD technique
+and the thermal shock e ﬀect is much less.
+4. Conclusions
+On the Inconel 718 substrate material, YSZ, GZ and YSZ/GZ TBC
+systems were produced using EB-PVD technique after the production of
+CoNiCrAlY bond coating using HVOF technique. The thermal cycling
+and oxidation performances of the TBCs were analyzed and compara-
+tively discussed. General results obtained after the experimental studies
+made are brie ﬂy described as follows:
+1. After deposition of CoNiCrAlY powders on successfully on Inconel
+718 material using HVOF technique, YSZ, GZ and YSZ/GZ top coats
+by EB-PVD technique were successfully deposited. By application of
+vacuum heat treatment after the production of TBC, stabilization of
+the coating, formation of the thin layer α-Al2O3and aluminum-rich
+β-NiAl phases at the interface were ensured.
+2. It has been observed that there is no spallation after the isothermal
+oxidation tests in the produced TBC systems. It has been determined
+that the TGO layer is thickened in all TBC systems depending on
+time and temperature. It has been also determined that the GZ TBC,
+which has a low thermal expansion coe ﬃcient and low fracture
+toughness, contains cracks during oxidation. In the XRD analyzes,
+no phase transformation was not observed for all top coatings. It was
+determined that β-NiAl phases are consumed after 50 h in TBCs. In
+terms of TGO content, it was determined that in other systems ex-
+cept GZ TBC, mixed oxides and spinel phases are present in small
+amounts. It has been seen that YSZ/GZ and YSZ are close to each
+other in terms of TGO layer thickness. YSZ/GZ TBC system is less
+oxidized in terms of internal oxidation. GdAlO 3phase formation was
+not observed at the GZ TBC interface. Porosity formation was notobserved between YSZ and GZ layers in the YSZ/GZ TBC system.
+Interdi ﬀusion reaction between the substrate and the bond coat
+were not detected for all TBC systems.
+3. In the result of furnace thermal cycling tests, it is determined that
+the longest lifetime was obtained in the YSZ/GZ TBC system. The
+minimum cycle lifetime is observed in the GZ TBC system. Low
+thermal expansion coe ﬃcient and low fracture toughness is the
+main reason premature crack formation in GZ TBCs during thermal
+cycling. In the performed analysis, it is seen that, the spallation in all
+TBC systems occurred from the TGO layer. It is seen that the spal-
+lation in the GZ TBC are above the TGO layer in some regions. This
+is thought to be depending on the thermal expansion mismatch. In
+the YSZ/GZ system, the internal oxidation was minimal, whereas the
+TGO thickness was highest due to the long thermal cycling. It has
+been observed that at the end of the thermal cycle, mixed oxide and
+spinel phases formed at the TGO layer of all TBC samples. These
+phases are thought to be particularly e ﬀective in the spallation oc-
+curred from the TGO layer. At the end of the thermal cycling tests,
+no phase transformation was not observed in all the top coatings.
+GdAlO 3phase formations were detected in GZ TBC systems at the
+end of thermal cycling tests. These phases were found to cause very
+small porosity formation and very thin cracks. However, it is
+thought that there is not a predominant e ﬀect on the thermal cycling
+lifetime. At the end of the thermal cycling tests, di ﬀusing towards
+the YSZ layer of Gd cations at the interface of the YSZ/GZ top coat,
+small porosity formations occurred. From the damage point of view,
+it has been determined that the TGO layer has more e ﬀect on the
+thermal cycle lifetime, and the chemical incompatibilities in the
+interface are not very e ﬀective in damage.
+Acknowledgements
+This investigation was ﬁnancially supported by The Scienti ﬁc and
+Technological Research Council of Turkey (TUBITAK, 113R049) and
+Fig. 10. YSZ and GZ interface in YSZ/GZ TBC at the end of the thermal cyclic test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+11
+
+
+Scienti ﬁc Research Projects (BAP) Coordinator ship of Karabuk
+University with project code of KBUBAP-17-DR-202.
+References
+[1] N.P. Padture, Thermal barrier coatings for gas-turbine engine applications, Science
+296 (2002) 280 –284, https://doi.org/10.1126/science.1068609 (80-.).
+[2] R.T. Wu, K. Kawagishi, H. Harada, R.C. Reed, The retention of thermal barrier
+coating systems on single-crystal superalloys: e ﬀects of substrate composition, Acta
+Mater. 56 (2008) 3622 –3629, https://doi.org/10.1016/j.actamat.2008.03.046 .
+[3] Z. Xu, Z. Wang, G. Huang, R. Mu, L. He, Thermal cycling behavior of EB-PVD TBCs
+on CVD platinum modi ﬁed aluminide coatings, J. Alloys Compd. 637 (2015)
+226–233, https://doi.org/10.1016/j.jallcom.2015.02.177 .
+[4] X. Zhou, Z. Xu, R. Mu, L. He, G. Huang, X. Cao, Thermal barrier coatings with adouble-layer bond coat on Ni3Al based single-crystal superalloy, J. Alloys Compd.
+591 (2014) 41 –51,https://doi.org/10.1016/j.jallcom.2013.12.040 .
+[5] A.C. Karaoglanli, K.M. Doleker, Y. Ozgurluk, State of the art thermal barrier coating
+(TBC) materials and tbc failure mechanisms, in: A. Öchsne, H. Altenbach (Eds.),
+Adv. Struct. Mater, Springer, Singapore, 2017, pp. 441 –452, , https://doi.org/10.
+1007/978-981-10-1602-8_34 .
+[6] B. Bernard, A. Quet, L. Bianchi, A. Joulia, A. Malié, V. Schick, B. Rémy, Thermal
+insulation properties of YSZ coatings: suspension plasma spraying (SPS) versus
+electron beam physical vapor deposition (EB-PVD) and atmospheric plasma
+spraying (APS), Surf. Coat. Technol. 318 (2017) 122 –128, https://doi.org/10.1016/
+j.surfcoat.2016.06.010 .
+[7] N. Schlegel, S. Ebert, G. Mauer, R. Vaßen, Columnar-structured Mg-Al-spinel
+thermal barrier coatings (TBCs) by suspension plasma spraying (SPS), J. Therm.
+Spray Technol. 24 (2014) 144 –151, https://doi.org/10.1007/s11666-014-0138-6 .
+[8] R. Vaßen, M.O. Jarligo, T. Steinke, D.E. Mack, D. Stöver, Overview on advanced
+Fig. 11. XRD analysis of YSZ, GZ and YSZ/GZ TBCs before and end of the thermal cyclic test.K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+12
+
+
+thermal barrier coatings, Surf. Coat. Technol. 205 (2010) 938 –942, https://doi.org/
+10.1016/j.surfcoat.2010.08.151 .
+[9] S.H. Liu, C.X. Li, H.Y. Zhang, S.L. Zhang, L. Li, P. Xu, G.J. Yang, C.J. Li, A novel
+structure of YSZ coatings by atmospheric laminar plasma spraying technology, Scr.
+Mater. 153 (2018) 73 –76,https://doi.org/10.1016/j.scriptamat.2018.04.022 .
+[10] K.M. Doleker, A.C. Karaoglanli, Comparison of oxidation behavior of YSZ and
+Gd2Zr2O7 thermal barrier coatings (TBCs), Surf. Coat. Technol. 318 (2017)
+198–207, https://doi.org/10.1016/j.surfcoat.2016.12.078 .
+[11] W.R. Chen, X. Wu, B.R. Marple, D.R. Nagy, P.C. Patnaik, TGO growth behaviour in
+TBCs with APS and HVOF bond coats, Surf. Coat. Technol. 202 (2008) 2677 –2683,
+https://doi.org/10.1016/j.surfcoat.2007.09.042 .
+[12] Q. Shen, L. Yang, Y.C. Zhou, Y.G. Wei, N.G. Wang, Models for predicting TGO
+growth to rough interface in TBCs, Surf. Coat. Technol. 325 (2017) 219 –228,
+https://doi.org/10.1016/J.SURFCOAT.2017.06.001 .
+[13] X.Q. Cao, R. Vassen, D. Stoever, Ceramic materials for thermal barrier coatings, J.
+Eur. Ceram. Soc. 24 (2004) 1 –10,https://doi.org/10.1016/S0955-2219(03)
+00129-8 .
+[14] M.G. Gok, G. Goller, Microstructural evaluation of laser remelted gadolinium zir-
+conate thermal barrier coatings, Surf. Coat. Technol. 276 (2015) 202 –209, https://
+doi.org/10.1016/j.surfcoat.2015.06.074 .
+[15] R. Vassen, A. Stuke, D. Stöver, Recent developments in the ﬁeld of thermal barrier
+coatings, J. Therm. Spray Technol. 18 (2009) 181 –186, https://doi.org/10.1007/
+s11666-009-9312-7 .
+[16] R. Vassen, X. Cao, F. Tietz, D. Basu, D. Stover, Zirconates as new materials for
+thermal barrier coatings, J. Am. Ceram. Soc. 83 (2000) 2023 –2028, https://doi.
+org/10.1111/j.1151-2916.2000.tb01506.x .
+[17] G. Dwivedi, V. Viswanathan, S. Sampath, A. Shyam, E. Lara-Curzio, Fracture
+toughness of plasma-sprayed thermal barrier ceramics: in ﬂuence of processing,
+microstructure, and thermal aging, J. Am. Ceram. Soc. (2014), https://doi.org/10.
+1111/jace.13021 .
+[18] D. Naumenko, V. Shemet, L. Singheiser, W.J. Quadakkers, Failure mechanisms of
+thermal barrier coatings on MCrAlY-type bondcoats associated with the formation
+of the thermally grown oxide, J. Mater. Sci. 44 (2009) 1687 –1703, https://doi.org/
+10.1007/s10853-009-3284-3 .
+[19] J. Wu, X. Wei, N.P. Padture, P.G. Klemens, M. Gell, E. García, P. Miranzo,
+M.I. Osendi, Low-thermal-conductivity rare-earth zirconates for potential thermal-
+barrier-coating applications, J. Am. Ceram. Soc. 85 (2004) 3031 –3035, https://doi.
+org/10.1111/j.1151-2916.2002.tb00574.x .
+[20] S.M. Lakiza, M.I. Grechanyuk, O.K. Ruban, V.P. Redko, M.S. Glabay,
+O.B. Myloserdov, O.V. Dudnik, S.V. Prokhorenko, Thermal barrier coatings: current
+status, search, and analysis, Powder Metall. Met. Ceram. 57 (2018) 82 –113, https://
+doi.org/10.1007/s11106-018-9958-0 .
+[21] H. Lehmann, D. Pitzer, G. Pracht, R. Vassen, D. Stöver, Thermal conductivity and
+thermal expansion coe ﬃcients of the lanthanum rare-earth-element zirconate
+system, J. Am. Ceram. Soc. 86 (2003) 1338 –1344, https://doi.org/10.1111/j.1151-
+2916.2003.tb03473.x .
+[22] E. Bakan, Yttria-stabilized Zirconia/Gadolinium Zirconate Double-layer Plasma-
+sprayed Thermal Barrier Coating Systems (TBCs), Forschungszentrum Jülich GmbH,
+2015 .
+[23] R. Vaßen, M.O. Jarligo, T. Steinke, D.E. Mack, D. Stöver, Overview on advanced
+thermal barrier coatings, Surf. Coat. Technol. 205 (2010) 938 –942, https://doi.org/
+10.1016/j.surfcoat.2010.08.151 .
+[24] K.M. Doleker, H. Ahlatci, A.C. Karaoglanli, Investigation of isothermal oxidation
+behavior of thermal barrier coatings (TBCs) consisting of YSZ and multilayered
+YSZ/Gd2Zr2O7 ceramic layers, Oxid. Met. 88 (2017) 109 –119, https://doi.org/10.
+1007/s11085-016-9690-4 .
+[25] M. Frommherz, A. Scholz, M. Oechsner, E. Bakan, R. Vaßen, Gadolinium zirconate/
+YSZ thermal barrier coatings: mixed-mode interfacial fracture toughness and sin-
+tering behavior, Surf. Coat. Technol. 286 (2016) 119 –128, https://doi.org/10.
+1016/J.SURFCOAT.2015.12.012 .
+[26] E. Bakan, D.E. Mack, G. Mauer, R. Vaßen, Gadolinium zirconate/YSZ thermal
+barrier coatings: plasma spraying, microstructure, and thermal cycling behavior, J.
+Am. Ceram. Soc. 97 (2014) 4045 –4051, https://doi.org/10.1111/jace.13204 .
+[27] R. Vaßen, D. Stöver, New thermal barrier coatings based on pyrochlore/YSZ double
+layer systems, Ceram. Eng. Sci. Proc. 26 (2005) 3 –10,https://doi.org/10.1111/j.
+1744-7402.2004.tb00186.x .
+[28] G. Moskal, L. Swad źba, M. Hetma ńczyk, B. Witala, Characteristics of phenomena in
+powders type RE2Zr2 < O 7-Al2O3 in high temperature annealing conditions,
+Defect Di ﬀus. Forum. 312 –315 (2011) 583 –588, https://doi.org/10.4028/www.
+scienti ﬁc.net/DDF.312-315.583 .
+[29] J.A. Thornton, In ﬂuence of apparatus geometry and deposition conditions on the
+structure and topography of thick sputtered coatings, J. Vac. Sci. Technol. 11
+(1974) 666 –670, https://doi.org/10.1116/1.1312732 .
+[30] D.D. Hass, P.A. Parrish, H.N.G. Wadley, Electron beam directed vapor deposition of
+thermal barrier coatings, J. Vac. Sci. Technol. A 16 (1998) 3396 –3401, https://doi.
+org/10.1116/1.581492 .
+[31] B.A. Movchan, Y.K. Yu, High-temperature protective coatings produced by EB-PVD.
+J. Coat. Sci. Technol. 1 (2014) 96 –110. http://www.lifescienceglobal.com/
+journals/journal-of-coating-science-and-technology .
+[32] U. Schulz, B. Saruhan, K. Fritscher, C. Leyens, Review on advanced EB-PVD ceramic
+topcoats for TBC applications, Int. J. Appl. Ceram. Technol. 1 (2005) 302 –315,
+https://doi.org/10.1111/j.1744-7402.2004.tb00182.x .
+[33] X. Li, Q. Yang, X. Huang, Z. Tang, Isothermal oxidation behavior of VC and co-
+lumnar structured thermal barrier coatings deposited by suspension plasma spray
+technology, J. Therm. Spray Technol. 24 (2015) 1060 –1070, https://doi.org/10.
+1007/s11666-015-0265-8 .[34] B.A. Movchan, K.Y. Yakovchuk, Graded thermal barrier coatings, deposited by EB-
+PVD, Surf. Coat. Technol. 188 –189 (2004) 85 –92,https://doi.org/10.1016/j.
+surfcoat.2004.08.006 .
+[35] P. Richer, A. Zúñiga, M. Yandouzi, B. Jodoin, CoNiCrAlY microstructural changes
+induced during cold gas dynamic spraying, Surf. Coat. Technol. 203 (2008)
+364–371, https://doi.org/10.1016/j.surfcoat.2008.09.014 .
+[36] P. Richer, M. Yandouzi, L. Beauvais, B. Jodoin, Oxidation behaviour of CoNiCrAlY
+bond coats produced by plasma, HVOF and cold gas dynamic spraying, Surf. Coat.
+Technol. 204 (2010) 3962 –3974, https://doi.org/10.1016/j.surfcoat.2010.03.043 .
+[37] A.C. Fox, T.W. Clyne, Oxygen transport by gas permeation through the zirconia
+layer in plasma sprayed thermal barrier coatings, Surf. Coat. Technol. 184 (2004)
+311–321, https://doi.org/10.1016/j.surfcoat.2003.10.018 .
+[38] N. Birks, G.H. Meier, F.S. Pettit, Introduction to the High-temperature Oxidation of
+Metals, 2nd ed., Cambridge University Press, Cambridge, 2006, https://doi.org/10.
+1017/CBO9781139163903 .
+[39] M. Daroonparvar, M.A.M. Yajid, N.M. Yusof, M.S. Hussain, H.R.B.- Rad, Formation
+of a dense and continuous Al2O3 layer in nano thermal barrier coating systems for
+the suppression of spinel growth on the Al2O3 oxide scale during oxidation, J.
+Alloys Compd. 571 (2013) 205 –220, https://doi.org/10.1016/j.jallcom.2013.03.
+168.
+[40] J. Yao, Y. He, D. Wang, H. Peng, H. Guo, S. Gong, Thermal barrier coating bonded
+by (Al2O3-Y2O3)/(Y2O3-stabilized ZrO2) laminated composite coating prepared
+by two-step cyclic spray pyrolysis, Corros. Sci. 80 (2014) 37 –45,https://doi.org/10.
+1016/j.corsci.2013.10.006 .
+[41] J.J. Tang, Y. Bai, J.C. Zhang, K. Liu, X.Y. Liu, P. Zhang, Y. Wang, L. Zhang,
+G.Y. Liang, Y. Gao, J.F. Yang, Microstructural design and oxidation resistance of
+CoNiCrAlY alloy coatings in thermal barrier coating system, J. Alloys Compd. 688 (
+(2016) 729 –741, https://doi.org/10.1016/j.jallcom.2016.07.018 .
+[42] J. Toscano, R. Vaßen, A. Gil, M. Subanovic, D. Naumenko, L. Singheiser,
+W.J. Quadakkers, Parameters a ﬀecting TGO growth and adherence on MCrAlY-
+bond coats for TBC's, Surf. Coat. Technol. 201 (2006) 3906 –3910, https://doi.org/
+10.1016/j.surfcoat.2006.07.247 .
+[43] R.D. Jackson, M.P. Taylor, H.E. Evans, X.H. Li, Oxidation study of an EB-PVD
+MCrAlY thermal barrier coating system, Oxid. Met. 76 (2011) 259 –271, https://doi.
+org/10.1007/s11085-011-9253-7 .
+[44] K. Ma, J.M. Schoenung, Isothermal oxidation behavior of cryomilled NiCrAlY bond
+coat: homogeneity and growth rate of TGO, Surf. Coat. Technol. 205 (2011)
+5178–5185, https://doi.org/10.1016/J.SURFCOAT.2011.05.025 .
+[45] V.K. Tolpygo, D.R. Clarke, Microstructural study of the thêta-alpha transformation
+in alumina scales formed on nickel-aluminides, Mater. High Temp. 17 (2000)
+59–70,https://doi.org/10.1179/mht.2000.011 .
+[46] S. Widjaja, A.M. Limarga, T.H. Yip, Oxidation behavior of a plasma-sprayed func-
+tionally graded ZrO2/Al2O3 thermal barrier coating, Mater. Lett. 57 (2002)
+628–634, https://doi.org/10.1016/S0167-577X(02)00842-X .
+[47] J.L. Smialek, R. Gibala, Structure of transient oxides formed on nicrai alloys, Metall.
+Trans. A. 14 (1983) 2143 –2161, https://doi.org/10.1007/BF02662381 .
+[48] W. Zhao, Z. Li, B. Gleeson, A new kinetics-based approach to quantifying the extent
+of metastable→stable phase transformation in thermally-grown Al2O3 scales,
+Oxid. Met. (2013) 361 –381, https://doi.org/10.1007/s11085-013-9365-3 .
+[49] D. Salehi Doolabi, M.R. Rahimipour, M. Alizadeh, S. Pouladi, S.M.M. Hadavi,
+M.R. Vaezi, E ﬀect of high vacuum heat treatment on microstructure and cyclic
+oxidation resistance of HVOF-CoNiCrAlY coatings, Vacuum 135 (2017) 22 –33,
+https://doi.org/10.1016/j.vacuum.2016.10.014 .
+[50] S. Mahade, R. Li, N. Curry, S. Björklund, N. Markocsan, P. Nylén, Isothermal oxi-
+dation behavior of Gd2Zr2O7/YSZ multilayered thermal barrier coatings, Int. J.
+Appl. Ceram. Technol. 13 (2016) 443 –450, https://doi.org/10.1111/ijac.12527 .
+[51] P. Carpio, M.D. Salvador, A. Borrell, E. Sánchez, Thermal behaviour of multilayer
+and functionally-graded YSZ/Gd2Zr2O7 coatings, Ceram. Int. 43 (2017)
+4048–4054, https://doi.org/10.1016/J.CERAMINT.2016.11.178 .
+[52] K. Bobzin, N. Bagcivan, T. Brögelmann, B. Yildirim, In ﬂuence of temperature on
+phase stability and thermal conductivity of single- and double-ceramic-layer EB-
+PVD TBC top coats consisting of 7YSZ, Gd2Zr2O7 and La2Zr2O7, Surf. Coat.
+Technol. 237 (2013) 56 –64,https://doi.org/10.1016/j.surfcoat.2013.08.013 .
+[53] Y.H. Sohn, R.R. Biederman, R.D. Sisson, Isothermal oxidation of physical vapor
+deposited partially stabilized zirconia thermal barrier coatings, J. Mater. Eng.
+Perform. 3 (1994) 55 –60,https://doi.org/10.1007/BF02654499 .
+[54] A.G. Evans, D.R. Mumm, J.W. Hutchinson, G.H. Meier, F.S. Pettit, Mechanisms
+controlling the durability of thermal barrier coatings, Prog. Mater. Sci. 46 (2001)
+505–553, https://doi.org/10.1016/S0079-6425(00)00020-7 .
+[55] S. Mahade, N. Curry, S. Björklund, N. Markocsan, P. Nylén, Thermal conductivity
+and thermal cyclic fatigue of multilayered Gd2Zr2O7/YSZ thermal barrier coatings
+processed by suspension plasma spray, Surf. Coat. Technol. 283 (2015) 329 –336,
+https://doi.org/10.1016/j.surfcoat.2015.11.009 .
+[56] A.U. Munawar, U. Schulz, G. Cerri, H. Lau, Microstructure and cyclic lifetime of Gd
+and Dy-containing EB-PVD TBCs deposited as single and double-layer on various
+bond coats, Surf. Coat. Technol. 245 (2014) 92 –101, https://doi.org/10.1016/j.
+surfcoat.2014.02.047 .
+[57] A.U. Munawar, U. Schulz, M. Shahid, Microstructure and lifetime of EB-PVD TBCs
+with Hf-doped bond coat and Gd-zirconate ceramic top coat on CMSX-4 substrates,
+Surf. Coat. Technol. 299 (2016) 104 –112, https://doi.org/10.1016/j.surfcoat.2016.
+05.005 .
+[58] V.K. Tolpygo, D.R. Clarke, K.S. Murphy, Oxidation-induced failure of EB-PVD
+thermal barrier coatings, Surf. Coat. Technol. 146 –147 (2001) 124 –131, https://
+doi.org/10.1016/S0257-8972(01)01482-7 .
+[59] C. Zhou, C. Wang, Y. Song, Evaluation of cyclic oxidation of thermal barrier coat-
+ings exposed to NaCl vapor by ﬁnite element method, Mater. Sci. Eng. A 490 (2008)K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+13
+
+
+351–358, https://doi.org/10.1016/j.msea.2008.01.050 .
+[60] L.Y. Ni, C. Liu, H. Huang, C.G. Zhou, Thermal cycling behavior of thermal barrier
+coatings with HVOF NiCrAlY bond coat, J. Therm. Spray Technol. 20 (2011)
+1133–1138, https://doi.org/10.1007/s11666-011-9647-8 .
+[61] R.M. Leckie, S. Krämer, M. Rühle, C.G. Levi, Thermochemical compatibility be-
+tween alumina and ZrO2 –GdO3/2 thermal barrier coatings, Acta Mater. 53 (2005)
+3281–3292, https://doi.org/10.1016/j.actamat.2005.03.035 .
+[62] B. Chmiela, M. Soza ńska, G. Moskal, Application of EBSD method for the in-
+vestigation of microstructure and crystallographic orientation in RE 2 Zr 2 O 7 TBC,
+IOP Conf. Ser. Mater. Sci. Eng. 32 (2012) 012006, , https://doi.org/10.1088/1757-
+899X/32/1/012006 .
+[63] G. Moskal, L. Swad źba, M. Hetma ńczyk, B. Witala, B. Mendala, J. Mendala,
+P. Sosnowy, Characterization of microstructure and thermal properties of Gd 2Zr
+2O 7-type thermal barrier coating, J. Eur. Ceram. Soc. 32 (2012) 2025 –2034,
+https://doi.org/10.1016/j.jeurceramsoc.2011.11.043 .
+[64] L. He, X. Zhou, B. Zhong, Z. Xu, R. Mu, G. Huang, X. Cao, Phase evolution, inter-
+diﬀusion and failure of La2(Zr0.7Ce0.3)2O7/YSZ thermal barrier coatings prepared
+by electron beam-physical vapor deposition, J. Alloys Compd. 624 (2015) 137 –147,
+https://doi.org/10.1016/j.jallcom.2014.10.094 .[65] W. Ma, S. Gong, H. Xu, X. Cao, The thermal cycling behavior of lanthanum-cerium
+oxide thermal barrier coating prepared by EB-PVD, Surf. Coat. Technol. 200 (2006)
+5113–5118, https://doi.org/10.1016/j.surfcoat.2005.05.033 .
+[66] H. Dai, X. Zhong, J. Li, Y. Zhang, J. Meng, X. Cao, Thermal stability of double-
+ceramic-layer thermal barrier coatings with various coating thickness, Mater. Sci.
+Eng. A 433 (2006) 1 –7,https://doi.org/10.1016/j.msea.2006.04.075 .
+[67] H. Zhao, M.R. Begley, A. Heuer, R. Sharghi-Moshtaghin, H.N.G. Wadley, Reaction,
+transformation and delamination of samarium zirconate thermal barrier coatings,
+Surf. Coat. Technol. 205 (2011) 4355 –4365, https://doi.org/10.1016/j.surfcoat.
+2011.03.028 .
+[68] P.L. Ke, Y.N. Wu, Q.M. Wang, J. Gong, C. Sun, L.S. Wen, Study on thermal barrier
+coatings deposited by detonation gun spraying, Surf. Coat. Technol. 200 (2005)
+2271–2276, https://doi.org/10.1016/j.surfcoat.2004.07.107 .
+[69] P.L. Ke, Q.M. Wang, M.H. Guo, J. Gong, C. Sun, Y.C. Zhou, Failure mechanism of D-
+gun sprayed thermal barrier coatings subjected to thermal shock cycling, PRICM 5
+Fifth Paci ﬁc Rim Int. Conf. Adv. Mater. Process. 2005, pp. 3977 –3980 http://www.
+scopus.com/inward/record.url?eid=2-s2.0-17044365463&partnerID=40&md5=
+37e7331b480fc63b387af6d2efc846af .K.M. Doleker et al. Surface & Coatings Technology xxx (xxxx) xxx–xxx
+14

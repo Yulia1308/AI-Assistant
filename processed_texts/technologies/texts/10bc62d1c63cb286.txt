@@ -1,0 +1,489 @@
+Hot corrosion behavior of Al 2O3laser clad plasma sprayed YSZ thermal
+barrier coatings
+Zohre Soleimanipoura, Saeid Baghshahia,n, Reza Shoja-razavib, Mehdi Salehic
+aDepartment of Materials Engineering, Science and Research Branch, Islamic Azad University, Tehran, Iran
+bDepartment of Materials Engineering, Malek-Ashtar University of Technology, Shahinshahr, Isfahan, Iran
+cDepartment of Materials Engineering, Isfahan University of Technology, Isfahan, 84154 Iran
+article info
+Article history:
+Received 30 June 2016
+Received in revised form
+15 August 2016
+Accepted 15 August 2016
+Available online 16 August 2016
+Keywords:
+Laser clad
+Thermal barrier coating
+Hot corrosion
+Air plasma spray
+YSZabstract
+In the present study, the laser cladding of Al 2O3on the top surface of air plasma sprayed (APSed) yttria
+stabilized zirconia (YSZ) coatings was carried out to improve the hot corrosion resistance of the thermal
+barrier coatings (TBCs) in the presence of molten salts. The coatings with and without laser cladding
+were subjected to a hot corrosion test at 1000 °C for 30 h in which a mixture of 55 wt% V 2O5and 45 wt%
+Na2SO4was used as the corrosive salt. SEM micrographs and EDS analysis con ﬁrmed the formation of
+YVO 4rod-shaped crystals dispersed on the surface of the APSed YSZ coatings after hot corrosion test,
+while these crystals were hardly detected in the laser clad coatings. The SEM micrograph of the cross
+section of the APSed YSZ coatings revealed cracks and a thermally grown oxide (TGO) layer in the bond
+coat/top coat interface, which led to the complete delamination of the coatings. Supporting the SEM
+micrographs, XRD patterns indicated the transformation of metastable tetragonal zirconia (t′-ZrO 2)t o
+monoclinic zirconia (m-ZrO 2) after hot corrosion test. This structural transformation was due to the
+reaction of the molten salts with Y 2O3(zirconia stabilizer) which destabilized the t′-ZrO 2. To compare the
+hot corrosion resistance of the APSed YSZ and the laser clad coating, the volume percentage of the
+undesirable m-ZrO 2was then calculated after the hot corrosion test. This calculation revealed a higher
+amount of m-ZrO 2in YSZ (about 70 vol%) compared to that of the laser clad coating (about 13 vol%).
+&2016 Elsevier Ltd and Techna Group S.r.l. All rights reserved.
+1. Introduction
+Thermal-barrier coatings (TBCs) are advanced refractory oxide
+ceramic coatings applied to the surfaces of metallic components of
+gas-turbine engines, enabling them to operate at higher tem-
+peratures [1–4]. As an insulator, TBCs reduce oxidation and ther-
+mal fatigue. They also increase the lifespan and the operating
+temperature and consequently improve the ef ﬁciency of gas tur-
+bines. Due to the mentioned points, TBCs have been the focus of
+signiﬁcant research and development efforts during the last dec-
+ade and there were a great attempt to develop new and advanced
+TBCs [5–8].
+TBCs typically consist of two layers: a metallic bond coat and a
+ceramic top coat [1,3,8]. The former is mostly made of NiCrAlY or
+NiCoCrAlY alloys, which are more oxidation resistant than the
+substrate and play a key role in the improvement of adhesion of
+the metallic substrate to the ceramic top coat [9,10]Among all
+materials used as ceramic topcoat, yttria-stabilized zirconia (YSZ)has attracted more attention due to its unique properties such as
+low thermal conductivity, high melting temperature and high
+coefﬁcient of thermal expansion [7,11]. A thermally grown oxide
+(TGO) layer also forms during the service at elevated temperatures
+between the bond coat and the top coat and acts as an oxygen
+diffusion barrier [6,12].
+Despite the advantages, YSZ provides poor hot corrosion re-
+sistance, especially in an atmosphere consisting of vanadium, so-
+dium and sulfur, as in the case of impure fuels used in industrial
+gas turbines [13 –16]. During combustion in the gas turbine at
+elevated temperatures, sodium sulfate (Na 2SO4) forms as a result
+of a chemical reaction between sulfur (from impure fuel) and so-
+dium chloride. Vanadium also reacts with oxygen and produces
+V2O5. Then Na 2SO4and V 2O5condense on the YSZ layer, react with
+yttria and lead to the depletion of Y 2O3from YSZ. This depletion
+destabilizes the metastable tetragonal zirconia (t′-ZrO 2) and
+transforms it to monoclinic zirconia (m-ZrO 2). The t′/uni2192m-ZrO 2
+transformation is introduced as the main factor of delamination
+and degradation of TBCs [13,15].
+To improve the hot corrosion resistance of TBCs, many attempts
+have been made and different methods have been used byContents lists available at ScienceDirect
+journal homepage: www.elsevier.com/locate/ceramintCeramics International
+http://dx.doi.org/10.1016/j.ceramint.2016.08.090
+0272-8842/ &2016 Elsevier Ltd and Techna Group S.r.l. All rights reserved.
+nCorresponding author.
+E-mail address: baghshahi@eng.ikiu.ac.ir (S. Baghshahi).Ceramics International 42 (2016) 17698 –17705
+
+researchers. One of the promising approaches is to more stabilize
+the t′-ZrO 2via adding more acidic stabilizers such as CeO 2,I n 2O3,Sc2O3and YTaO 4to YSZ [14,17–19]. Laser glazing is another
+method which makes TBCs impermeable, by providing a dense
+and pore-free layer, which reduces molten salt in ﬁltration [20 –22].
+Ahmadi-Pidani et al. [23] investigated the effect of laser glazing of
+ceria-yttria stabilizes zirconia (CYSZ) on the hot corrosion re-
+sistance of the coating in the presence of Na 2SO4and V 2O5molten
+salt. Their results revealed a more than twofold enhancement of
+hot corrosion resistance. Deposition of an alumina overlay on the
+surface of the YSZ coating by EB-PVD [24], APS [25] and dip
+coating method [26] has recently investigated, which improved
+the hot corrosion and thermal shock resistance of TBCs. Afrasiabi
+et.al [5]evaluated the hot corrosion behavior of particle and layer
+composites of Al 2O3-YSZ applied to the surface of Inconel 738 via
+plasma spray. Their results indicated minor structural transfor-
+mation of tetragonal to monoclinic zirconia, which con ﬁrm the
+improvement of hot corrosion resistance of TBCs in contact with
+Na2SO4and V 2O5molten salts.
+Although adding alumina to YSZ has been studied before
+[22,25,26], laser cladding of Alumina on the surface of YSZ has not
+been investigated. In the present study, due to the excellent cor-
+rosion resistance of Al 2O3and its very low solubility in molten
+salts [27], the authors tried to increase the hot corrosion resistance
+of APSed TBCs via laser cladding of Al 2O3(as a protector of YSZ) on
+the outer surface of YSZ. The hot corrosion behavior of the TBCs in
+the presence of Na 2SO4and V 2O5molten salts after laser cladding
+Fig. 1. The FESEM micrographs of (a) the NiCoCrAlY, (b) the conventional YSZ and (c) the Al 2O3spray powders.
+Table 1
+The plasma spraying parameters.
+Parameters NiCoCrAlY YSZ
+Current (A) 600 500
+Voltage (V) 75 80
+Primary gas, Ar (SLPMa)6 5 3 5
+Secondary gas, H2 (SLPM) 14 12
+Carrier gas, Ar (SLPM) 2.3 2,6
+Powder feed rate (g/min) 40 20
+Spray distance (mm) 120 120
+aStandard liter per minute.
+Table 2
+The laser cladding parameters.
+Parameter value
+Average power (W) 60
+Pulse frequency (Hz) 30
+Scanning speed (mm/s) 5
+Argonﬂow rate (SLPMn) 10
+Powder carried gas ﬂow rate (l/min) 20
+Powder feeding rate (g/min) 0.35
+Fig. 2. The SEM micrographs of: (a) the top surface and (b) the cross section of the APSed YSZ.Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17699
+
+was then discussed and compared to that of the conventional
+APSed YSZ.2. Materials and methods
+2.1. Materials
+The TBC system, composed of a bond coat (125 725mm
+thickness) and a top coat (260 725mm thickness), was deposited
+on the INC 738 via APS process using Sulzer Metco AG F4-MB gun.
+To enhance the adhesion between the TBC coating and the sub-
+strate, the surface of INC 738 with the dimension of
+2c m/C22c m/C21 cm was grit-blasted with alumina particles before
+APS. The powder used for bond coat was 22SN6883, S.N.M.I.
+Avignon (Ni-23C0-18Cr-6Al-1Y (wt%)) with particle size of 38 –
+75mm(Fig. 1 -a). The ceramic top coat was Sulzer Metco 204 NS
+trade mark YSZ (7 wt% Y 2O3–ZrO 2) with particle size of 11 –125mm
+(Fig. 1 -b). In this study, alumina powder with particle size of 40 –
+100mm(Fig. 1 -c) was injected on the coating surface by a powder
+feeder.
+2.2. APS and laser cladding process
+Table 1 lists the APS parameters applied in the present study.
+A powder feed device was used to divide the powder stream
+Fig. 3. The SEM micrographs of (a) the top coat and (b) the cross section of the laser clad coating.
+Fig. 4. The XRD patterns of (a) the conventional YSZ and (b) the laser clad layer before the hot corrosion test.
+Fig. 5. The macroscopic image of (a) the conventional YSZ and (b) the laser clad
+coating, after 30 h hot corrosion test.Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17700
+
+into four equal streams, which was then driven out by a 4-way
+coaxial nozzle with four particular powder streams. Argon was
+utilized as the powder carrier gas. The surface of the coated
+samples was scanned by a laser beam. The laser was Nd: YAG
+pulsed laser, model IQL-10 with a mean power of 400 W and
+standard square shaped pulses. The laser and powder feed para-
+meters used in the present study are listed in Table 2 .
+2.3. Hot corrosion test
+To study the hot corrosion behavior of the applied coatings, a
+mixture of 55 wt% V 2O5(Merck, Melting Point: 690 °C) and 45 wt%
+Na2SO4(Merck, Melting Point: 888 °C) as the corrosive salt was
+spread over specimens in a concentration of 20 mg/cm2. To avoid
+the edge effect, the corrosive mixture was kept 5 mm from the
+edge. The coated samples were then heated in an electric furnace
+at 1000 °C for of 30 h. Upon heating, the corrosive salt mixture
+melted on the coating surface. The specimens were then removedfrom the furnace and cooled naturally in the air.
+2.4. Characterization
+X-ray diffraction (AW-XDM300, diffractometer with Cu K αra-
+diation ( λ¼1.15406 nm)) was utilized for phase identi ﬁcation and
+examination of the corrosion products. The range of 2 θangles was
+20–90°, at a scan speed of 0.03 °/s. Surface morphology and cross-
+sectional microstructure were studied to identify the corrosion
+products and to investigate the corrosion mechanisms. For this
+purpose, a ﬁeld emission scanning electron microscope (FESEM;
+MIRA3-TESCAN, Czech Republic, operated at an accelerating vol-
+tage of 15 kV) equipped with an energy dispersive spectroscope
+(EDS; SAMX) was used. Image analysis was utilized to study the
+porosity ratio of the different layers in the TBCs.
+The surface roughness (Ra) of the TBC coating was measured by
+a Mitutoyo Surftest pro ﬁlometer (Mitutoyo SJ-201P, Japan). The
+roughness reported is the average of three values scanned from
+Fig. 6. The SEM micrographs of (a) the top surface of the region S and (b) the cross section of the separated layer, (c) the EDS analysis of the region B and (d) the EDS analysis
+of the region A.Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17701
+
+different areas on the coating surface.
+To study the mechanical properties (hardness, Young's mod-
+ulus, etc.) of the TBCs before and after laser cladding, a na-
+noindentation Compact Platform with Berkovich indenter was
+used. The maximum load, the loading and the unloading rates, and
+the dwell time at the maximum load were 10 mN, 20 mN/min,
+20 mN/min and 30 s, respectively.
+3. Results and discussion
+3.1. Microstructure of the as sprayed and the laser clad coatings
+Fig. 2 displays the top surface and cross section of the con-
+ventional YSZ applied on the substrate by APS. As obvious in Fig. 2 -
+a, the surface of the APSed coatings has a high roughness (R a)
+which was measured to be about 9.51 mm. This high roughness is
+typical in APSed coating, due to the splats that are deposited on
+the surface with different ﬂattening parameters [23].Fig. 2 -b
+shows that the APSed YSZ structure is consisted of columnar
+grains, formed during directional solidi ﬁcation. The YSZ top coat
+also contains typical defects such as pores, voids, inter-splat cracks
+(horizontal cracks between splats) as well as intra-splat cracks
+(vertical cracks between splats). These defects are considered as
+penetration paths of the corrosive molten salts which are the main
+reason for the low hot corrosion resistance of the sprayed TBCs.
+Fig. 3 shows the top surface and the cross section of the Al 2O3
+laser clad coating. Compared to that of the APSed coating, the
+surface of the laser clad coating was smooth and denser ( Fig. 3 -a).
+The roughness of this surface was measured to be about 7.49 mm.
+The typical defects observed in the sprayed coatings are vanished
+after laser cladding. The porosity ratio of the laser clad coating was
+measured to be about 4.2%, while this ratio in the YSZ layer was
+about 11.2%. This is another evidence that the pores can be
+eliminated by laser cladding treatment. However, still a con-
+tinuous network of segmented cracks is visible on the surface.
+These cracks probably were generated because of the small molten
+pool, fast cooling and localized temperature gradient which gen-
+erate residual stresses after laser cladding [28,29]. At a higher
+magniﬁcation ( Fig. 3 -b), it is observed that the cracks areperpendicular to the surface. It has been reported that these cracks
+increase thermal shocks resistance and are expected to be bene-
+ﬁcial for accommodating the oxidation and the mismatch stresses
+[30].
+Fig. 4 shows the XRD patterns of the APSed YSZ and the laser
+clad layer. Pattern (a) belongs to the YSZ which indicates the
+presence of t′-ZrO 2crystal structure, a common phenomenon after
+plasma spraying of YSZ. As seen in pattern (b) (The XRD pattern of
+the Al 2O3laser clad layer), the dense layer contained t′-ZrO 2and
+the rhombohedral phase of Al 2O3. This pattern con ﬁrms the for-
+mation of in situ Al 2O3-YSZ composite with the thickness of about
+45mm on the top of the sprayed YSZ. This composite probably is
+formed due to the partial melting of the YSZ layer and mixing with
+molten alumina during laser cladding. To prove formation of the
+Al2O3/ZrO 2composite layer, Grazing Incidence X-ray Diffraction
+was utilized ( Fig. 4 -c).
+3.2. Hot corrosion evaluation
+The hot corrosion response of the TBCs was studied with SEM,
+EDS and XRD. Fig. 5 , is a macroscopic image of the conventional
+and the laser clad coating samples after 30 h exposure in the hot
+corrosion test. As observed, while the conventional YSZ was
+completely delaminated, no spallation observed in the laser clad
+coating.
+Fig. 6 (a and b) demonstrate the TBC failure of the conventional
+YSZ after the hot corrosion test. It is clear that the spallation oc-
+curred in the YSZ/bond coat interface, and the YSZ top layer
+completely separated from the TBC. Fig. 6 -a is a high magni ﬁcation
+micrograph of the region S displayed in Fig. 5 -a. As observed, the
+delamination of the YSZ layer has occurred and a wide area of the
+bond coat has become uncovered. The EDS analyses from regions B
+and A ( Fig. 6 C and D), prove that the separated layer and the layer
+remained on the substrate are YSZ and bond coat, respectively.
+Fig. 6 -b shows the YSZ layer separated from the TBC.
+The spallation of TBCs in the YSZ/bond coat interface has been
+reported by other researchers. Different mechanism are in-
+troduced as the TBC failure mechanism, which consists of cracking
+in the TBC, cracking in the TGO layer near the TBC, or cracking at
+the TGO-bond coat interface which are caused by the release of the
+Fig. 7. (a) The SEM micrograph of the bond coat/top coat interface and the cracks formed in this region, (b) the EDS analysis of the region A.Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17702
+
+stored elastic strain energy [1,31].
+Due to complete spallation in conventional YSZ after 30 h hot
+corrosion test, the cross sectional observation via SEM was not
+helpful to see any cracks of TGO. Therefore the authors decided to
+observe the samples before complete failure to identify if any
+cracks or TGO have been formed during hot corrosion test. Thus
+the samples after 18 h hot corrosion test were selected to observe
+via SEM.
+Fig. 7 -a shows the high magni ﬁcation of the TBC in the inter-
+face of the bond coat and the YSZ coating after 18 h hot corrosion
+test. This micrograph clearly shows the delamination mechanism
+of the YSZ. An interfacial crack has formed in the top coat near the
+interface of the bond coat and the YSZ, where the EDS result
+(Fig. 7 -b), conﬁrmed the formation of TGO. The effect of the cor-
+rosion products and the phase transformation on delamination is
+discussed at following sections.
+Fig. 8 (a and b) illustrate the SEM micrographs of the top surfaceof the conventional YSZ and the laser clad coating, respectively,
+after the hot corrosion test. As seen, after 30 h of hot corrosion
+test, rod-type crystals have formed on the conventional YSZ
+coating. The EDS analysis ( Fig. 8 -c) proves that this elongated
+phase is rich in yttrium and therefore is formed as a result of the
+reaction of yttria with the molten salt at elevated temperature,
+showing poor resistance of the YSZ coating. In contrast, these
+elongated features are scarce on the surface of the laser clad
+coating ( Fig. 8 -b), proving signi ﬁcant improvement of the hot
+corrosion resistance of the TBCs after laser cladding of alumina on
+the surface of YSZ as a result of the formation a dense imperme-
+able layer on the top surface of the YSZ coating. The elimination of
+the imperfections such as voids and cracks after laser cladding,
+reduces the penetration paths of molten salts into the YSZ layer.
+The smooth layer of the TBCs after laser cladding (having lower
+roughness) also decreases the effective contact surface between
+the YSZ and the molten corrosive salts. The fact that no
+Fig. 8. The SEM micrographs of (a) the top surface of the conventional YSZ and (b) the laser clad coating after the hot corrosion test. (c) and (d) are the EDS results of the
+regions A and B, respectively.Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17703
+
+delamination and spallation occurred in the laser clad coating is
+due to the dense composite layer on the top surface of TBC, which
+not only sealed the penetration paths of the molten salts, but also
+decreased the oxygen diffusion and formation of a TGO layer. The
+results of EDS analysis of A and B areas in Fig. 8 -a show that the
+rod shaped crystals (the region A) contain O, V and Y and the re-
+gion B contains O, Y, Zr.
+XRD patterns support the EDS analysis and SEM micrographs.
+Fig. 9 shows the XRD results of the conventional YSZ and the laser
+clad coating after hot corrosion test. Pattern (a) belongs to the
+conventional YSZ. It is obvious from this pattern that after hot
+corrosion test, the conventional YSZ contains phases such a t′-ZrO 2
+m-ZrO 2and YVO 4(rod shaped crystals in Fig. 8 ). Peaks of, m-ZrO 2
+and YVO 4(as corrosion products) are so sharp in this pattern
+which is indicative of the low hot corrosion resistance of the
+coating. Pattern (b) is the XRD analysis of the laser clad coating
+after the hot corrosion test. The corrosion products are also pre-
+sent in this pattern, however, the peaks in the pattern of laser clad
+coating are shortened which indicates the improved hot corrosion
+resistance of the TBC after laser cladding. the peak intensity of
+YVO 4before laser cladding is almost 2 times of peak intensity after
+laser cladding. It was mentioned earlier that during reactions be-
+tween yttria and the molten salts, yttria will be leached out from
+the YSZ, resulting in destabilization of the t′-ZrO 2and formation of
+the m-ZrO 2. This transformation is accompanied by a large de-
+structive volume change [5]. The stresses resulting from the vo-
+lume change cause the delamination and spalling of the coating.
+In order to quantitatively compare the hot corrosion resistance
+of the conventional YSZ and the laser clad coating, the amount of
+m-ZrO 2(known as a very important criterion for TBCs destabili-
+zation) was measured in both coatings using the XRD patterns.
+Following equation was utilized to calculate the percentage of the
+undesirable m-ZrO 2phase volume fraction: [32]:
+()
+()()
+()()=¯ +
+¯ ++×
+()mII
+III111 111
+111 111 111100
+1ZrOmm
+mmt2
+where, Imrepresents the diffraction intensity of the respective
+Fig. 9. The XRD results of (a) the conventional YSZ and (b) the laser clad coating
+after the hot corrosion test.
+Fig. 10. The XRD patterns of (a) the conventional YSZ and (b) the laser clad coating
+after the hot corrosion in the 2 θrange of 27 –33°.
+Fig. 11. Load versus indentation depth for indentation (a) conventional YSZ coating and (b) laser alumina clad coating.Table 3
+Summary of the best- ﬁt values of nano indentation test.
+Samples S ¼dp/dh (mN/
+nm)Young's modulus: E
+(Gpa)Hardness: H
+(Gpa)H/E
+YSZ 0.255 308.161 15.159 0.05
+Laser clad 0.188 290.586 23.143 0.08Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17704
+
+lattice planes and Itis the peak intensity of t′-ZrO 2from (111)
+plane. Fig. 10 demonstrates the t′-ZrO 2and m-ZrO 2peaks more
+speciﬁcally in the conventional YSZ and the laser clad coatings. In
+this way the volume percent of the m-ZrO 2formed in the coatings
+after hot corrosion test was calculated to be about 70% for the
+conventional YSZ and about 13% for the laser clad coatings, which
+proves the signi ﬁcant improvement of the hot corrosion resistance
+of the TBCs after alumina laser cladding.
+3.3. Mechanical properties of THE TBCS before and after laser
+cladding
+Fig. 11 illustrates the load-displacement curves of TBC before
+and after laser cladding. The average value of different parameters
+obtained from Fig. 11 , are given in Table 3 . The S parameter is the
+slop of curves ( dp/dh) upon unloading. E and H are Young's
+modulus and hardness, respectively. As obvious from Table 3 , the
+H/E values for TBC after laser cladding increased compared to that
+of the conventional YSZ due to the existence of alumina in the
+laser clad layer.
+4. Conclusions
+Alumina laser cladding of air plasma sprayed YSZ on the
+In738LC was successfully performed in the current investigation.
+Hot corrosion behavior of both coatings was evaluated at 1000 °C
+for 30 h in the presence of a mixture of 55 wt% V 2O5þ45 wt%
+Na2SO4molten salts. The following conclusions may be drawn
+from the investigation:
+1. An Al 2O3/ZrO 2rigid composite layer with the thickness of about
+45mm was formed on the surface of the YSZ top coat.
+2. APSed typical defects such as pores, voids, inter- and intra- splat
+cracks were eliminated after laser cladding and a dense, smooth
+and impermeable layer was formed on the surface.
+3. Due to the reaction of the molten salts with yttria, the stabilizer
+was leached out of the zirconia solid solution, resulting in de-
+stabilization of the zirconia from the tetragonal to the mono-
+clinic phase and therefore the destruction of the coating.
+4. YVO 4rod shaped crystals were formed on the surface of the
+coatings as the corrosion products.
+5. After the hot corrosion test of the conventional YSZ, a TGO layer
+was formed in the bond coat/top coat interface and cracks were
+observed on the YSZ top coat near the TGO layer.
+6. The structural transformation of zirconia, formation of YVO 4
+and cracks led to the complete delamination of the conventional
+YSZ and failure of TBC.
+7. The amount of the undesirable monoclinic zirconia in the con-
+ventional YSZ was about 70%, while that of the laser clad
+coating was about 13%, which is indicative of a considerable
+improvement in hot corrosion resistance of the TBCs after laser
+cladding.
+References
+[1]M.R. Begley, H.N.G. Wadley, Delamination resistance of thermal barrier coat-
+ings containing embedded ductile layers, Acta Mater. 60 (2012) 2497 –2508 .
+[2]H. Bolt, F. Koch, J.L. Rodet, D. Karpov, S. Menzel, Al 2O3coatings deposited by
+ﬁltered vacuum arc-characterization of high temperature properties, Surf.
+Coat. Technol. 116 –119 (1999) 956 –962.
+[3]C. Ren, Y.D. He, D.R. Wang, Cyclic oxidation behavior and thermal barrier effect
+of YSZ –(Al2O3/YAG) double-layer TBCs prepared by the composite sol –gel
+method, Surf. Coat. Technol. 206 (2011) 1461 –1468 .[4]R. Ahmadi-Pidanin, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Laser surface
+modiﬁcation of plasma sprayed CYSZ thermal barrier coatings, Ceram. Int. 39
+(2013) 2473 –2480 .
+[5]A. Afrasiabi, M. Saremi, A. Kobayashi, A comparative study on hot corrosion
+resistance of three types of thermal barrier coatings: YSZ, YSZ þAl2O3and YSZ/
+Al2O3, Mater. Sci. Eng. A 478 (2008) 264 –269.
+[6]C. Chen, H. Guo, S. Gong, X. Zhao, P. Xiao, Sintering of electron beam physical
+vapor deposited thermal barrier coatings under ﬂame shock, Ceram. Int. 39
+(2013) 5093 –5102 .
+[7]G. Di Girolamo, F. Marra, C. Blasi, E. Serra, T. Valente, Microstructure, me-
+chanical properties and thermal shock resistance of plasma sprayed nanos-
+tructured zirconia coatings, Ceram. Int. 37 (2011) 2711 –2717 .
+[8]J. Gao, Y. He, D. Wang, Preparation of YSZ/Al 2O3micro-laminated coatings and
+their inﬂuence on the oxidation and spallation resistance of MCrAlY alloys, J.
+Eur. Ceram. Soc. 31 (2011) 79 –84.
+[9]N. Wang, C. Zhou, S. Gong, H. Xu, Heat treatment of nanostructured thermal
+barrier coating, Ceram. Int. 33 (2007) 1075 –1081 .
+[10] Y. Bai, L. Zhao, J.J. Tang, S.Q. Ma, C.H. Ding, J.F. Yang, L. Yu, Z.H. Han, In ﬂuence of
+original powders on the microstructure and properties of thermal barrier
+coatings deposited by supersonic atmosph spheric plasma spraying, (part II):
+properties, Ceram. Int. 39 (2013) 4437 –4448 .
+[11] H.J. Huang, M.C. Wang, The phase formation and stability of tetragonal ZrO 2
+prepared in a silica bath, Ceram. Int. 39 (2013) 1729 –1739 .
+[12] Y. Li, Y. Xie, L. huang, X. Liu, X. Zheng, Effect of physical vapor deposited Al 2O3
+ﬁlm on TGO growth in YSZ/CoNiCrAlY coatings, Ceram. Int. 38 (2012)
+5113 –5121 .
+[13] R. Ahmadi-Pidanin, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Evaluation of
+hot corrosion behavior of plasma sprayed ceria and Yttria stabilized zirconia
+thermal barrier coatings in the presence of Na 2SO4þV2O5molten salt, Ceram.
+Int. 38 (2012) 6613 –6620 .
+[14] R.L. Jones, Some aspects of the hot corrosion of thermal barrier coatings, J.
+Therm. Spray Technol. 6 (1997) 77 –84.
+[15] Z. Chen, N.Q. Wu, J. Singh, S.X. Mao, Effect of Al 2O3overlay on hot-corrosion
+behavior of yttria-stabilized zirconia coating in molten sulfate-vanadate salt,
+Thin Solid Films 443 (2003) 46 –52.
+[16] L. Singheiser, R. Steinbrech, W.J. Quadakkers, R. Herzog, Failure aspects of
+thermal barrier coatings, Mater. High Temp. 18 (2001) 249 –259.
+[17] R.L. Jones, India as a hot corrosion-resistant stabilizer for zirconia, J. Am.
+Ceram. Soc. 75 (1992) 1818 –1821 .
+[18] R. Jones, C. Williams, S. Jones, Reaction of vanadium compounds with ceramic
+oxides, J. Electrochem. Soc. 133 (1986) 227 –230.
+[19] M.R. Loghman-Estarki, H. Edris, R. Shoja-razavi, H. Jamali, R. Ghasemi,
+M. Pourbafrany, et al., Spray drying of nanometric SYSZ powders to obtain
+plasma sprayable nanostructured granules, Ceram. Int. 39 (2013) 9447 –9457 .
+[20] R. Ghasemi, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, M. Hajizadeh-Oghaz,
+R. Ahmadi-Pidani, The in ﬂuence of laser treatment on hot corrosion behavior
+of plasma-sprayed nanostructured yttria stabilized zirconia thermal barrier
+coatings, J. Eur. Ceram. Soc. 34 (2014) 2013 –2021 .
+[21] M. Nejati, M.R. Rahimipour, I. Mobasherpour, Evaluation of hot corrosion be-
+havior of CSZ, CSZ/micro Al 2O3and CSZ/nano Al 2O3plasma sprayed thermal
+barrier coatings, Ceram. Int. 40 (2014) 4579 –4590 .
+[22] K.M. Jasim, Laser sealing of zirconia-yttria-alumina plasma sprayed coating, J.
+King Saud Univ. –Eng. Sci. 25 (2013) 11 –20.
+[23] R. Ahmadi-Pidani, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Improving the hot
+corrosion resistance of plasma sprayed ceria –yttria stabilized zirconia thermal
+barrier coatings by laser surface treatment, Mater. Des. 57 (2014) 336 –341.
+[24] Z. Chena, N.Q. Wua, J. Singhb, S.X. Mao, Effect of Al 2O3overlay on hot-corro-
+sion behavior of yttria-stabilized zirconia coating in molten sulfate-vanadate
+salt, Thin Solid Films 443 (2003) 46 –52.
+[25] A. Keyvania, M. Saremib, M. Heydarzadeh Sohib, Z. Vale ﬁc, M. Yeganehb,
+A. Kobayashi, Microstructural stability of nanostructured YSZ –alumina com-
+posite TBC compared to conventional YSZ coatings by means of oxidation and
+hot corrosion tests, J. Alloy. Compd. 600 (2014) 151 –158.
+[26] R. Liu, S. Yuan, Z. Wang, Y. Zhao, M. Zhang, L. Shi, Graded YSZ/ Al 2O3hot
+corrosion resistant coating with enhanced thermal shock resistance, RSC Adv.
+3 (2013) 17034 –17038 .
+[27] M.G. Lawson, F.S. Pettit, J.R. Blachere, Hot corrosion of Al 2O3, J. Mater. Res. 8
+(1993) 1964 –1971 .
+[28] C. Batista, A. Portinha, R.M. Ribeiro, V. Teixeira, M.F. Costa, C.R. Oliveira, Surface
+laser-glazing of plasma-sprayed thermal barrier coatings, Appl. Surf. Sci. 9
+(2005) 247 –313.
+[29] R. Ahmadi-Pidani, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Improving the
+thermal shock resistance of plasma sprayed CYSZ thermal barrier coatings by
+laser surface modi ﬁcation, Opt. Lasers Eng. 50 (2012) 780 –786.
+[30] J.H. Lee, P.C. Tsai, C.L. Chang, Microstructure and thermal cyclic performance of
+laser-glazed plasma-sprayed ceria-yttria-stabilized zirconia thermal barrier
+coatings, Surf. Coat. Technol. 202 (2008) 5607 –5612 .
+[31] N.M. Yanar, G.H. Meier, F.S. Pettit, The in ﬂuence of platinum on the failure of
+EBPVD YSZ TBCs on NiCoCrAlY bond coats, Scr. Mater. 46 (2002) 325 –330.
+[32] C. Batista, A. Portinha, R.M. Ribeiro, V. Teixeira, C.R. Oliveira, Evaluation of
+laser-glazed plasma-sprayed thermal barrier coatings under high temperature
+exposure to molten salts, Surf. Coat. Technol. 200 (2006) 6783 –6791 .Z. Soleimanipour et al. / Ceramics International 42 (2016) 17698 –17705 17705

@@ -1,0 +1,732 @@
+Contentslistsavailableat ScienceDirect
+JournaloftheEuropeanCeramicSociety
+journal homepage: www.elsevier.com/locate/jeurceramsoc
+EffectofenvironmentalpressureonthemicrostructureofYSZth ermal
+barriercoatingviasuspensionplasmaspraying
+ShimingXiea,b,ChenSongb,*,ZexinYua,ShaowuLiua,FrédéricLapostollea,DidierKleina,
+ChunmingDengb,MinLiub,HanlinLiaoa
+aICB UMR 6303, CNRS, Univ. Bourgogne Franche-Comté, UTBM, F-90010, Belfort, France
+bTheKeyLabofGuangdongforModernSurfaceEngineeringTechnology,NationalEngineeri ngLaboratoryforModernMaterialsSurfaceEngineeringTechnology,Institute
+of New Materials, Guangdong Academy of Sciences, Guangzhou 510651, China
+ARTICLEINFO
+Keywords:
+Thermalbarriercoatings
+Suspensionplasmaspray
+Environmentalpressure
+CoatingmicrostructureABSTRACT
+Suspensionplasmaspraying(SPS)asapotentialtechniquetoprepareth ermalbarriercoatings(TBCs)hasbeen
+attractingmoreandmoreattention.However,mostreportsonSPSwerec arriedoutintheatmosphere.Giventhe
+uniquefeaturesofin-flightparticlesandplasmajetsunderlowpre ssure,theresultingcoatingsareexpectedtobe
+differentfromthoseunderatmosphericpressure.Inthisarticle,yttr ia-stabilizedzirconia(YSZ)thermalbarrier
+coatingswerepreparedusingsuspensionplasmasprayingunderdifferen tenvironmentalpressures.Theresults
+show that as the environmental pressure decreased, the column-like str uctural coating turned into a vertical
+cracksegmentedstructure,aswellasadramaticdecreaseinsurfac eroughness.Morenanoparticleagglomerates
+wereformedinthecoatingunderlowerenvironmentalpressures.Ther ealporosityofthecoatingincreasedwith
+adecreaseinenvironmentalpressure.
+1. Introduction
+Thermalbarriercoatings(TBCs)arewidelyappliedinaircraften-
+ginesandgasturbinestoimprovetheirefficiencyanddurability .The
+typicalTBCsaredesignedwithadouble-layerstructure:innermeta llic
+bond coating and top ceramic coating. The former plays the roles of
+oxidationprotectionaswellasbondingbetweenthetoplayerandsu-
+peralloy substrate [ 1,2]. The latter is primarily used for thermal in-
+sulation, which can reduce the heating temperature by 300K along
+with the internal cooling system of the superalloy component. The
+failures of TBCs are mostly related to the spallation of the top layer
+caused by the mismatch of thermal expansion between the top layer
+andthebondinglayeratseverelyelevatedtemperatures.Theref ore,the
+preparation of the top layer with both low thermal conductivity and
+excellent thermal barrier resistance has become a hot spot in the re -
+searchofTBCs.
+Atpresent,thetwomostwidelyappliedmethodsforpreparingthe
+top layer of TBCs are electron beam physical vapour deposition (EB-
+PVD)[3,4]andatmosphericplasmaspraying(APS)[ 5–7].Thecoatings
+prepared via EB-PVD typically possess a specific columnar structure,
+whichcaneffectivelyreleasethethermalstraininthehigh-te mperature
+work environment [ 8]. However, the excessive intercrystallineinterfaces and the open columnar structure are not favourable to t he
+thermal insulation of the coating [ 9]; Moreover, EB-PVD coating ex-
+hibitslowdepositionefficiencyandhighcost,whichgreatlylimitsit s
+applicationinindustry.IncomparisonwithEB-PVD,APSismuchmore
+economical. The resulting coating generally possesses lower thermal
+conductivityaswell[ 10].However,thelamellarstructureoftheAPS
+coatingresultsinalargenumberoflateralmicrocracksinthecoa ting.
+Suchcracksareeasytoexpandduetothermalstressduringtheservic e
+process, which can lead to premature failure for the coating at last
+[11,12].
+Therefore,thereisanurgentneedtodevelopasuitabletechniqu e
+thatcomprehensivelytakesintoaccountboththeeconomicefficiency
+and the performance of the resulting coating. Among all attempts,
+suspensionplasmaspraying(SPS)hasbeenattractingmoreandmore
+researchers' attention. It is considered as one of the most promising
+approachestopreparingTBCsfortheindustry.AtypicalSPSsystemis
+achievedsimplybyassemblingthespecialfeedingsystemontheAPS
+platform.Therefore,theeconomiccostofSPSisaslowasthatofAPSto
+somedegree.AlthoughthedepositionrateofSPSislowerthanthatof
+APS,itisstillmuchhigherthanEP-PVD.Besides,itisavailableforSPS
+techniquetodirectlydepositthenano-structuralcoatingsusingna no-
+metric or submicrometric powders through a liquid feeding system.
+https://doi.org/10.1016/j.jeurceramsoc.2020.08.022
+Received4June2020;Receivedinrevisedform8August2020;Accepted10Au gust2020⁎Correspondingauthor.
+E-mail address: phd.songchen@gmail.com (C.Song).Journal of the European Ceramic Society 41 (2021) 535–543
+Available online 13 August 2020
+0955-2219/ © 2020 Elsevier Ltd. All rights reserved.
+T
+
+Commonly speaking, a nano-structure can significantly improve the
+thermal shock resistance of the coating and reduce its thermal con-
+ductivityduetothenano-sizeeffect[ 13–16].However,APScanonly
+use powders of tens of micrometres due to the requirement of the
+feedingsystemusinggastodeliverpowders,whichgreatlylimitsthe
+applicationofthistechniqueinthepreparationofthenano-struc tural
+coating.Althoughthisproblemcanbesolvedtosomedegreebyusing
+coarse agglomerated powders composed of nano-powder, it will in-
+evitablyleadtoanincreaseincost;moreover,theresultingcoatin gis
+usuallyinhomogeneous.
+Nevertheless,asanewtechnology,SPSisnotyetfullymature.The
+resulting coating typically shows a considerable variation of the mi-
+crostructureunderdifferentpreparationconditions.Inordertounder-
+standthedepositionmechanismofthistechnology,manyresearchers
+investigatedtheeffectsoftheassociatedpreparationparameters onthe
+coating,includingsolidloading,liquidmedium,powdersize,substrate
+roughness,etc.[ 17–20].However,mostSPSreportswerecarriedoutin
+the atmosphere. In fact, the environmental pressure has a significa nt
+effectontheresultingcoatingmicrostructure,whichhasbeendemon -
+stratedinthecoatingsviaLPPS(low-pressureplasmaspraying)/VPS
+(vacuumplasmaspraying)[ 21–23].Underlowenvironmentalpressure,
+the velocity of in-flight particles is much higher [ 24], which can sig-
+nificantlyeliminatethefataldefectsinthecoating,suchasla rgeholes,
+cracks,etc.Furthermore,theexpandedplasmajetunderlowpressure
+also allows in-flight particles to be heated more sufficiently, which
+enables the coating to possess higher bonding strength [ 25]. Besides,
+unliketheshortsprayingdistance(30mm–50mm)ofconventionalSPS
+[26],theincreasedsprayingdistanceunderlowpressureismoreben-
+eficialforthecoatingpreparationonthecomplexpartssuchasturb ine
+blades[27].
+Inourprevious work[ 28],YSZ(Ytria-StabilisedZirconia)coating
+wassuccessfullypreparedusingSPSunderverylowpressure.There-
+sultingcoatingexhibitedadensestructure,whichisexpectedto beused
+intheelectrolyteofSOFC(SolidOxideFuelCell).However,thecoating,
+inthatcase,presentedanextremely lowdepositionefficiency,which
+greatly limits the preparation of thick TBCs via SPS under low en-
+vironmental pressure. Given that, it is necessary to clarify the m e-
+chanismofcoatingdepositionunderdifferentenvironmentalpressures.
+Inthisstudy,theeffectofenvironmentalpressureonthemicrostructu re
+of the YSZ coating prepared by suspension plasma spraying was in-
+vestigated.Theauthorsarecommittedtodevelopinganoveltechniq ue
+– low-pressure suspension plasma spraying (LPSPS). It is expected to
+furtherdevelopSPSandbroadenitsapplicationareas.
+2. Experiments
+2.1. Materials
+Inconel 738 in size of Ф 25mm×5mm was used as a substrate.
+PriortothedepositionofYSZcoating,aNiCoCrAlYTabondingcoating
+(120μm in thickness) was prepared by air plasma spraying using F4
+plasma torch (Oerlikon Metco, Suisse), the powder used is the com-
+mercial NiCoCrAlYTa powder (Sulzer-Metco, Amdry 997, 5−37μm).
+The spraying parameter for the boding coating is shown in Table 1.
+Commercially available 8wt% YSZ (8wt% Y 2O3+ ZrO2) powder
+(Qingdao Tianyao Industry Company Ltd, Qingdao, China) in size of
+D50=250nm was used to prepare the YSZ coating. Since the sus-
+pensionofhighsolidcontentwaseasilyblockedunderrelativelyhigh
+pressuresduringsprayingprocess,twodifferentsolidcontentsuspen-
+sions (15wt% and 25wt%) were used in the study, where 15wt%
+suspensionwasusedunder980mbarand600mbar,25%suspension
+wasusedunder400mbarand200mbar.Inordertostabilisethesus-
+pension,thedispersant(DOLAPIXET85,Zschimmer&Schwarz,Ger-
+many)wasaddedinthesuspension.Afterasedimentationtestlasting
+24h,1.5wt%(relativetoYSZmass)waschosenastheoptimumvalue
+in both suspensions. The preparation process of the suspension was:Firstly, the dispersant was dissolved in ethanol and then mixed with
+magnetic stirring for 5min. Thereafter, the YSZ powders were added
+intothepreparedsolutionwithacontinuousmagneticstirring.At last,
+thesuspensionwasagitatedbyultrasoundfor15min.Duringthepre-
+paration process of the YSZ coating, the suspension was continually
+stirredbythemagneticstirrerdeviceuntiltheendoftheexperi ment.
+2.2. Coating deposition
+The experimental schematic of this study is shown in Fig. 1. A
+peristalticpumpwasusedtodeliverthesuspension.Astheplasmajet
+expandsunderlowpressure,itisdifficulttodeliverpowder(especially
+nanopowder) into the plasma jet by conventional radial injection
+method.Furthermore,theexpansionoftheplasmajetreducesitsen-
+ergydensity,whichisnotbeneficialtoadequateheatingofthepow-
+ders;Therefore,alow-pressureplasmasprayingtorchusuallyrequire s
+higherpowerthananatmosphericsprayingtorch.Giventhat,thea u-
+thorsdesignedabi-cathodeaxialfeedingplasmaspraytorchinorderto
+achieve high efficient deposition of the coating at a high power. The
+plasmatorchiscomposedoftwoindependentcathodesbysharingone
+anode.Thetwocathodesareplacedatacertain
+angle, where a suspension injector with an internal diameter of
+0.7mm is installed between the cathodes. The working gas(Ar/H 2)is
+injected from the bottom of both cathodes. Then, two independent
+plasma jets converge in front of the injector nozzle to form a
+strengthened plasma jet which finally ejects from the nozzle of the
+plasma torch together with the suspension. More details of the torch
+canbefoundinourpreviouswork[ 29].
+Inordertoachievedifferentworkingenvironments(≤atmospheric
+pressure),avacuumsystemwasintroduced.Fortheexperimentunder
+atmosphericpressure(980mbar),thevacuumchamberwasopen.For
+theexperimentsunderlowpressures(from600mbarto200mbar),the
+vacuumchamberwasfirstlypumpedtotheminimalpressureof1mbar
+prior tothe coatingdeposition. Thereafter, argonwas addedinto the
+chamber until the set pressures. During the deposition process, the
+pressuresinthevacuumchamberwereautomaticallymaintained bya
+specific gas valve. The substrate was preheated at 600°C using the
+plasmajetwithoutfeedingthesuspension.Thesuspensionwassubse-
+quently injected to deposit the coatings. The detailed experimenta l
+parametersforYSZcoatingarepresentedin Table2.
+2.3. Experimental characterisation of the coating
+ThesubstratetemperaturewastestedwithaK-typethermocouple
+incontactwiththebackofthesubstrate.Thesurfaceroughnessofthe
+coatings was measured by surface roughness tester (SJ-210 SERIES,
+Mitutoyo, Japan). Each coating was measured 10 times in different
+regions;theaveragevalueoftheaboveresultswastakenasthefina l
+surfaceroughnessofthecoating.Thecoatingsurface/cross-sectional
+morphologieswereobservedusingtheopticalmicroscopeandscanning
+electron microscope (JSM-7800F, JEOL, Japan). The phase composi-
+tion of the coating and feeding powder were characterised by X-ray
+diffraction (Bruker AXS D8 Focus, Germany) with CoKα radiationTable 1
+AirplasmasprayingparametersforNiCoCrAlYTabond
+coating.
+Sprayingparameters
+Current(A) 600
+Voltage(V) 72
+Ar(L/min) 65
+H2(L/min) 11
+Carriergas(Ar)(L/min) 2
+Feedingrate(g/min) 43
+Sprayingdistance(mm) 110S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+536
+
+(λ=1.7889Å). The coating porosity was calculated through image
+analysisbythesoftwareImageJ.Inthisprocess,theimageswereset to
+ahighcontrastdegreetomakesurethattheporeswereshowninwhite,
+and the matrix was shown in black. The porosity was defined as the
+pixelratioofthewhiteareatotheentireimage.Foreachmeasure ment,
+10 cross-sectional images of the coating at 1000× magnification in
+differentregionswerecapturedbySEM.Inordertoreduceerrors,the
+cracksandthecolumninterfacesinthecoatingwerenotconsidered in
+themeasurementofthecoatingporosity.
+3. Result and discussion
+3.1. Characteristics of the plasma jet shapes under diﬀerent environment al
+pressures
+Fig.2showstheshapesoftheplasmajetswiththesuspensionunder
+different environmental pressures. It can be seen that there are sig-
+nificantdifferencesamongtheplasmajets.Theplasmajetisbroadened
+and elongated with a decrease in environmental pressure. The thin
+surroundinggasunderlowenvironmentalpressureweakenstheenergy
+dissipationoftheplasmajetandreducesthedisturbancetotheplasma
+jetaswell[30].Consequently,from980mbarto200mbar,theplasma
+jetshowsanincreasedlengthfromabout170mm–450mmaswellasa
+weakenedairdisturbanceatthefringe( Fig.2aandd).Thisobservation
+issimilartothoseofconventionallow-pressureplasmaspayingsusing
+dry powdersas feedstock,indicatingthestrong effectof theenviron-
+mentalpressureontheplasmajetshape[ 31].3.2. Microstructures of the coatings
+Fig. 3shows the surface morphologies of the coatings under dif-
+ferent environmental pressures. For the coating under 980mbar
+(Fig. 3a), the surface exhibits a cauliflower-shaped morphology like
+most reports concerning YSZ coatings via SPS [ 9,19,32,33]. As the
+environmental pressure decreases, the cauliflower-shaped feature dis-
+appears. In turn, the coating under low pressures (from 600mbar to
+200mbar)showsaflatsurface,whichisobviouslydifferentfromthat
+under980mbar.Inthemagnifiedmorphologies( Fig.3a'–d'),itcanbe
+observedthatthedepositedparticlesofthecoatingsmainlyconsistof
+melted splats (MS), sintered particles (SP) and nano-zones (NZ).
+Moreover,astheenvironmentalpressuredecreases,thenumberofthe
+nano-zoneincreases,whereasthemeltedsplatandthesinteredpar ticle
+decreases.
+Fig.4showsthesurfacemorphologyofthecoatingathighermag-
+nification.Itcanbeobservedthatthenano-zones(NZ)arecomposedof
+unmelted nanoparticle agglomerates, which are the products of in-
+sufficientlyheatedpowders. Iftheseagglomeratesare thoroughlyhe-
+ated,theyaretransformedintosinteredparticles(SP)whentheyi mpact
+thesubstrateatlow-velocity,orthemeltedsplat(MS)whentheyim-
+pactthesubstrateathigh-velocity.Theaboveresultindicatesth atthe
+reducedpressurecausesaninadequateheatingoftheparticlesint he
+plasmajet.Ontheonehand,thelengthoftheplasmajetisincreased
+underlowpressure,allowingtheparticlestoobtainalongerdwellti me.
+Thisenablestheparticlestobemorefullyheated.Ontheotherha nd,
+underthepremiseofthetorchpowerremainingconstant,theplasma
+energy density tends to decrease as the environmental pressure de-
+creasesduetotheexpansionoftheplasmajet[ 24],whichwillleadto
+insufficient heating of the particles. In this study, the latter one is
+probablythedominatingfactorresultinginmoreunmeltedagglomer -
+ates formed on the coating under lower pressure. Although there are
+related reports regarding the ceramic coating preparation based on
+unmelted sub-micron/nano-sized powder via vacuum cold spraying
+[34–36],theparticlevelocityinthisstudyisobviouslyunabletoreach
+the critical value of coating formation due to relatively higher e n-
+vironmental pressure and lower working gas flow compared to the
+vacuumcoldspraying.Thisconclusionshowsthatmostagglomerates
+existing on the coatings under low pressures should possess good
+bondingstrength.Otherwise,theywouldbeeasilyblownawaybythe
+high-velocity plasma jet under low pressure. In other words, the ag-
+glomerates should be sintered to some degree as well, but not yet
+densifiedduetoinadequateheating.Inthatcase,thebondingbetwee n
+Fig. 1.ExperimentalsystemofSPSunderlowenvironmentalpressure.
+Table 2
+Experimental parameters of SPS YSZ coating under different environmen tal
+pressures.
+Parameters 980mbar 600mbar 400mbar 200mbar
+Current(A) 1400 1400 1400 1400
+Voltage(V) 54 54 54 54
+Ar(L/min) 80 80 80 80
+H2(L/min) 20 20 20 20
+Solidloading(wt%) 15 15 25 25
+Flowrate(mL/min) 55 55 35 35
+Powderfeedingrate(g/min) 8 8 8 8
+Sprayingdistance(mm) 50 60 80 100
+Substratetemperature( ℃) 650−720 650−720 650−720 650−720
+Sprayingtime(min) 13 13 13 13S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+537
+
+thenanoparticlesisnota“soft”bondingbasedontheVanderWaals
+force and the Coulomb force like the agglomeration of the ultra-fine
+powder,buta“hard”bondingbasedonmetallurgicalbondingbetween
+particles.
+Fig. 5displays the surface roughness (Ra) of the coatings under
+differentpressures.Thesurfaceroughnessofthecoatingdramaticallydecreases from 12.12μm to 2.43μm as the environmental pressure
+declines from 980mbar to 200mbar. The low surface roughness will
+helpimprovetheaerodynamicsofthebladesandreducetheaccumu-
+lation of corrosive media on the coating. As TBCs not only work at
+elevatedtemperatureenvironmentbutarealsosubjectedtothea ttack
+ofenvironmentalparticulates,includingflyash,sand,volcanicashet c.
+Fig. 2.Theshapesoftheplasmajetsunderdifferentenvironmentalpressuresw iththesuspension:(a)980mbar,(b)600mbar,(c)400mbar,(d)200mbar.
+Fig. 3.SurfacemorphologiesofSPSYSZcoatingsunderdifferentenvironmentalpr essures:(a)(a')980mbar,(b)(b')600mbar,(c)(c')400mbar,(d)(d')200mbar.
+Fig. 4.MagnifiedsurfacemorphologyofSPSYSZcoatingunder400mbar.
+Fig. 5.Surface roughness of SPS YSZ coatings under different environmental
+pressures.S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+538
+
+The main components of these particulates are CaO-MgO-Al 2O3-SiO2
+(CMAS). At operating temperatures (>1200 ℃), the molten CMAS
+easily invades TBCs through the pores and cracks in the top coating,
+causing extra stress and reducing strain tolerance of the ceramic
+coating. As the mechanical properties decline, the spallation of t he
+coatingisaccelerated[ 37].Fromthispointofview,200mbarcoatingis
+anappropriatetypeforTBCs.
+Fig.6showsthecross-sectionmorphologiesofthecoatingsunder
+differentpressures.Allofthecoatingsshowathicknessrangingfrom
+400μm to 600μm. It is worth noting that commonly speaking, de-
+creasingenvironmentalpressureshouldtechnicallyleadtoadecre ase
+indepositionefficiencyofthecoating.Atypicalexamplecanbefound
+between APS and VPS, where the deposition efficiency of APS even
+exceedsthatofVPSbymorethanoneorderofmagnitude.However,in
+this study, the deposition efficiency does not largely decline as the
+environmental pressuredecreases. Itshouldbe attributedto the rel a-
+tively high set pressures (>200mbar) in this study. In our previous
+work[28],whentheenvironmentalpressurewaslowenough(downto
+100Pa), the plasma jet dramatically expanded. As a result, once the
+powdersejectedfromthenozzle,theyexpandedrapidlyaswellrathe r
+thanbetrappedintheplasmajet.Inthatcase,mostpowderswerenot
+able to reach the substrate, which dramatically reduced the coati ng
+depositionefficiency.
+Besides, since the low environmental pressure exhibits lower gas
+resistance to the in-flight particles than high environmental pr essure,
+themomentumlossofthedepositedparticlesduringthein-flightpro-
+cessunderlowenvironmentalpressureisrelativelylessthanthatu nder
+highenvironmentalpressure.Asaresult,thedepositedparticlesa restill
+able to reach the substrate with high momentum in a relatively lon g
+sprayingdistance[ 38,39].Forthatreason,althoughthesprayingdis-
+tance(100mm)ofthecoatingunder200mbaristwicethat(50mm)of
+the coating under 980mbar, the thickness of the former is still com-
+parabletothatofthelatter.ItshouldbenotedthatconventionalSP S
+techniques generally possess a very short spraying distance(30mm–50mm)duetothesuperfine-sizelimitofthepowder.Itlargely
+limitsitsapplicationtothepreparationofthecoatingonthecomp lex
+structural components such as turbine blades. The low-pressure en-
+vironments in this study provide a feasible approach to solve this
+technicalchallenge.
+Inadditiontothecoatingdepositionprocess,themicrostructureof
+thecoatingalsoshowsabigdifferenceastheenvironmentalpressure
+varies.Forthecoatingunder980mbar,acolumn-likestructuremixed
+withsegmentedcrackscanbeclearlyobservedin Fig.6a.Inthatcase,
+theinteriorofthecolumnshowsaporousmicrostructure( Fig.6a').The
+pores in the coating can be roughly classified into three categories:
+coarse pores (5−10μm), fine pores (1−5μm) and nano-pores
+(<1μm).Astheenvironmentalpressuredecreases,thecoatingtendsto
+transform from a column-like structure to a vertical crack segment ed
+structure accompanied by the decrease of the coarse pores in the
+coating(Fig.6a'–d').Asmentionedabove,theparticlescanimpactthe
+substrateathighermomentumunderlowenvironmentalpressure.Such
+acharacteristicofdepositedparticlescancauseatampingeffecton the
+coating,whichrestrainstheappearanceofcoarsepores.
+Interestingly,theregionsbetweensegmentedcracksinthecoat ings
+underlowpressureappeartopossessanincrediblyhighdensityatlow
+magnification ( Fig. 6b–d), which distinctly differs from the porous
+structureofthecoatingunder980mbar.However,athighermagnifi-
+cation (Fig. 6b”–d”), a number of “fine” pores but filled with nano-
+particles can still be observed, which makes them invisible at low
+magnification. Moreover, as the environmental pressure decreases,
+more and more fine pores are covered by the nanoparticles. Particu-
+larly,inthecaseofthecoatingunder200mbar,noobviousbarepores
+can be observed anymore. In fact, those nanoparticles existing in th e
+fineporesexactlycorrespondtothenano-zones(NZ)observedonthe
+coatingsurface( Fig.3).
+Fig.6.Cross-sectionmorphologiesofSPSYSZcoatingsunderdifferentenvironmentalp ressures:(a)(a')(a”)980mbar,(b)(b')(b”)600mbar,(c)(c')(c”)400mbar,(d)
+(d')(d”)200mbar.S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+539
+
+3.3. Porosities of the coatings
+Sincetheinteriorofthefilledporesisnotcompletelydense,strictly
+speaking,theystillbelongtoauniqueporousmicrostructuretosome
+extent.Fig. 7displays the porosities of the coatings under different
+environmentalpressures.Inthatcase,thefilledporeswereregarde das
+realporestocalculate
+theporosities.Itcanbeseenthattheporosityofthecoatingshowsa
+nearlylinearincreaseinenvironmentalpressure.Indetails,the coating
+under 200mbar possesses a high porosity of 29.69 %, which is more
+thantwicethat(12.74%)ofthecoatingunder980mbar.
+Oncethesuspensionisinjectedintotheplasmajet,itisfirstfrag-
+mented into the liquid droplets,and then the solvent is subsequentl y
+vaporised.Atlast,mostoftheexposednanopowdersinthedropletare
+clusteredtogethertoformlargeagglomeratesundertheactionofsta tic
+electricity.Theseagglomeratewillcontinuetobeheatedbyth eplasma
+jet until they impact on the substrate. This evolution process of the
+suspensionissimilartothatofthespray-dryingprocess[ 40,41].These
+agglomerates,asthefinaldepositsformingthecoating,playakeyrol e
+in the porosity of the coating. Commonly accepted, the final deposit
+withahighdegreeofmeltingandhighmomentumisbeneficialtofor m
+a dense coating since the final deposit, in that case, can be easily
+transformedintomeltedsplat(MS)whenimpactingonthesurfaceof
+the substrate. This conclusion is verified by comparing the surface
+morphologyofthedifferentcoatingsin Fig.3,wherethecoatingunder
+980mbarcontainsthelargestnumberofmeltedsplats(MS);asaresult,
+itpossessesthelowestporosity.
+Therearesomefactorsthatcanaffecttheporosityofthecoating,
+suchasparticlevelocity,powdersize,solidcontentetc.Normally,t he
+high solid content tends to decrease the porosity of the coating. This
+conclusionhasbeendemonstratedbymostreportsconcerningtheSPScoating [17,42,43]. The reason is that high solid content favours the
+formationofthelargeagglomerateaftersolventevaporation.Thela rge
+agglomeratehasahighmomentumwhenimpactingonthesubstrate,
+therefore easily forming the dense coating. However, there is still a
+special case existing. V. Carnicera et al. [ 44] reported that when the
+solidcontentwastoohigh(from∼34wt%to∼66wt%),moreun-
+meltedparticlescouldbeproducedduetotheexcessofparticlesin the
+plasmajet.Inturn,theporosityoftheresultingcoatingwouldbein-
+creased.
+Althoughtherearetwodifferentsolidcontents(15wt%and25wt
+%)inourstudy,thesolidcontentshouldhavealimitedinfluenceonthe
+porosityofthecoating.Ontheonehand,byseparatelycomparingthe
+coatingsunder980mbar/600mbarorthecoatings400mbar/200mbar
+inFig.3,itcanbeclearlyobservedthattheincreaseinunmeltedpar-
+ticles (NZ) is strongly due to the decrease in environmental pressure
+ratherthansolidcontentbecausethesolidcontentisconstantinboth
+cases above. In other words, the increase in the coating porosity is
+mainlyduetothereducedenvironmentalpressureratherthanthesol id
+content.Ontheotherhand,bothsolidcontentsinourstudyareinthe
+normal range (15wt%-35wt%) used in SPS processes. If the solid
+content is the dominant factor affecting the porosity, the coating of
+25wt%solidcontentshouldexhibitalowerporositythanthatof15wt
+%solidcontentbasedonthegeneralrule.However,theresultofour
+studyiscontrarytothisrule.Accordingtotheaboveexplanation,i tis
+reasonable to believe that the environmental pressure should be the
+dominantfactoraffectingtheporosityofthecoating.
+TheporosityisanimportantpropertytoevaluateTBCs.Itreflects
+the thermal insulation of the coating. Commonly speaking, a coating
+with a high porosity possesses a low thermal conductivity. From this
+point of view, the coating under 200mbar should possess the lowest
+thermalconductivityofallthecoatings.Inaddition,someresearchers
+Fig. 7.PorosityofSPSYSZcoatingsunderdifferentenvironmentalpressures.S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+540
+
+reportedthefavourableeffectsofthenanoparticlesintheporeson the
+performanceofthecoating.B.Bernardetal.[ 9]pointedoutthatthe
+nanoparticles in the pores can enhance phonon scattering, which i s
+expectedtofurtherreducethethermalconductivityofthecoatin g.R.S.
+Lima et al. [45] reported that the nanoparticles in the pore counter-
+actedtheincreasesinthermaldiffusivityorelasticmoduluscausedb y
+thesinteringeffectsinhigh-temperatureenvironments.
+3.4. Phase compositions of the original powder and the coatings
+Fig. 8shows the XRD patterns of the original powder and the
+coatings under different environmental pressures. The coatings and
+originalpowdercontainthesamemainphaset'-ZrO 2,whereasthepeak
+intensity of the coatings is much stronger than that of the original
+powder.Thisindicatesthatthepowdersaresufficientlyheatedinthe
+plasmajet,thusincreasingthecrystallinityofthedepositedparti cles.
+Thisresultisingoodagreementwith Fig.4,wheremostagglomerates
+inthecoatingunderlow-pressureshouldbesinteredbutnotyetden-
+sified.Besides,itisalsoworthmentioningthatacertainamountofZrO
+is detected in the coatings under low pressures (from 600mbar to
+200mbar).Furthermore,thediffractionpeakofZrOisapparentlyin-
+tensified as the environmental pressure increases. Since the coating s
+under low pressures were prepared in an oxygen-free environment
+(argon filling), ZrO 2in the powder was quite easy to lose O and
+transformintoZrOattheultra-hightemperatureoftheplasmajet [46].
+Inaddition,theplasmajetunderahigherpressurepossessesahigher
+plasmadensity,whichmakestheheattransferbetweentheplasmaje t
+andthepowdermoreintense.Asaresult,thetransformationofZrO 2to
+ZrOiseasilyachievedunderhigherpressure.Therefore,thediffra ction
+peakofZrOinthecoatingunder600mbaristhestrongestone.Asthe
+coatingunder980mbarwerepreparedintheatmosphere,thesufficient
+oxygencouldrestraintheabovetransformation.Hence,noZrOisde-
+tectedinthecoatingunder 980mbar.Infact,suchaphenomenonof
+oxygen deficiency is sometimes also observed in 3D printed zirconia
+andsinteredzirconia,whichcanbesolvedafterproperheattreat ment
+inanoxidisingatmosphere.
+3.5. Characteristics of the cracks in the coating under low pressure and the
+coating under atmospheric pressure
+Fig.9showsthecross-sectionalmicrostructuresofthecoatingunder
+low pressure (200mbar) and the coating under atmospheric pressure
+(980mbar)withtheincreasedradialdistancefromtheplasmacentreto
+the fringe. In order to obtain related coated samples, a specificexperiment is shown in the schematic diagram in Fig. 9. The plasma
+torchwasfirstlyadjustedtomakeitsaxialcenterlineperpendicul arto
+the surface of the substrate, thereafter the plasma torch was moved
+backandforthinthesamehorizontalplane.Finally,thecoatedsamp les
+weresectionedalongtheplaneverticaltothemovingdirectionofth e
+plasma torch. As shown in Fig. 9, both coatings possess a decreased
+thickness with an increase in radial distance of the plasma jet. The
+coatingthicknessatthefringeoftheplasmajetislessthanhalfth eone
+at the centre of the plasma jet. It is interesting to note that the or-
+ientationsofthesegmentedcracksinthecoatingunderlowpressurea re
+all vertical to the substrate surface, whereas the ones in the coat ing
+underatmosphericpressurepropagatealongthein-flighttrajectories of
+thedepositedparticles.Extensivereferencesreportedtheexisten ceof
+segmentedcracksintheYSZcoatingspreparedusingAPSandSPS.Itis
+commonlybelievedthattheformationofthesegmentedcrackisrela ted
+tothereleaseoftensilestressofthecoatingsurfaceduringthecoatin g
+deposition process [ 47]. The factors affecting the formation of the
+segmented crack include deposition temperature, coating thickness,
+coating microstructure, droplet properties and so on. Guo et al. [ 6]
+reportedthatthedensityofsegmentedcrackincreasedasthesubstra te
+temperature or coating thickness increase. Ganvir et al. [ 48] pointed
+outthatthecoatingdepositedwithhigherdropletsmomentumtended
+to turn into a lamellar/vertical cracked structure. Vaßen et a l. [49]
+consideredthatthesegmentedcrackwasmoreeasilyformedintheSPS
+coating than in the APS coating since the APS coating contained a
+higheramountofmicro-crackwhichcanrelaxtensilestressduringsp lat
+cooling.Asamatteroffact,theverticalcracksarebeneficialt oTBCs
+sincetheyhaveahightolerancetothethermalstrainwhenexper ien-
+cingtheharshhigh-temperatureenvironments.Forthecoatingunde r
+lowpressure,thebodystructureofthecoatingshowsanon-preferred
+orientation. Therefore, the segmented cracks tend to propagate i n a
+directionperpendiculartothetensilestress(coatingsurface).Howev er,
+asforthecoatingunderatmosphericpressure,thebodystructureofthe
+coating possesses the preferred orientation–the columnar structure.
+Thus, the cracks preferentially propagate along the gap betwee n the
+columns.
+3.6. Deposition mechanisms of the coating under low pressure and the
+coating under atmospheric pressure
+The huge difference of the body structure between the coating
+underlowpressureandthecoatingunderatmosphericpressureisat-
+tributedtothedifferenceintheirdepositionmechanism.Asthepla sma
+jetreachesthesubstrate,theplasmajetshiftsitsmovementdirecti on
+fromthedirectionperpendiculartothesurfacetothedirectionpar allel
+tothesurface.Inordertocharacterisethebehaviourofparticles sus-
+pendedintheplasmajet,adimensionlessnumberofStokesnumber( St)
+isintroducedasshowninEq. (1):
+=Sd v
+µ l18td
+g20
+(1)
+wheredistheparticledensity, distheparticlediameter, v0isthefluid
+velocityoftheflow(plasmajet), listhecharacteristicdimensionofthe
+obstacle(substrate),and µgisthegasdynamicviscosity(plasmavisc-
+osity).Thelower Stis,themore likelytheparticlesaretofollowthe
+plasma jet.Fig. 10shows the schematic diagram of the SPS coating
+depositions between the coating under low pressure and the coating
+underatmosphericpressure.Inthecaseunderatmosphericpressure, d
+andv0arerelativelylow,whereas µgisrelativelyhigh.Hence,witha
+relativelylow St,theparticleseasilyfollowtheplasma jetstreamline
+parallel to the substratesurface to deposit onthe sides of surface as-
+perities.Suchashadoweffectofthesurfaceasperitiescanresultinth e
+prominentgrowthofthecoatingontheasperities.Afterafewpassesof
+theplasmajet,thecolumnarstructureisbuiltup[ 38].However,inthe
+caseunderlowpressure,theplasmajetexhibitsmuchhighervelocity v0
+Fig. 8.XRDpatternsofSPSYSZcoatingsunderdifferentenvironmentalpres-
+sures.S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+541
+
+and lower viscosity µg. In that case, Stis much higher than that of
+atmosphericpressure.Inotherwords,underlowpressure,theparticles
+easilydetachfromtheplasmajetstreamline,thenverticallyimpa cton
+thesubstrateundertheinertialeffect.Inthatcase,afterafewp asses,
+the build-up of the coating is relatively uniform. As a result, no c o-
+lumnar structure is formed in the coating under low pressure, which
+alsogreatlydecreasetheroughnessoftheresultingcoating.
+4. Conclusion
+MicrostructuralvariationsofYSZthermalbarriercoatingsviaSPS
+were achieved in this article by varying the environmental pr essure.
+Thisinvestigationistofigureoutthemicrostructuraldifferences ofthe
+coatings prepared under different environmental pressures. It is ex -
+pected to provide a theoretical basis for the development of low-pressure suspension plasma spraying (LPSPS). The main conclusions
+drawnfromthisworkaresummarisedasfollows:
+1 Withinacertainrange,decreasingtheenvironmentalpressurec an
+increasetheeffectivesprayingdistancewithoutsacrificingthede-
+positionefficiencyofthecoating
+2 Astheenvironmentalpressuredecreases,thecoatingistransformed
+fromacolumn-likestructuretoaverticalcracksegmentedstruct ure,
+aswellasadramaticdecreaseinthesurfaceroughness
+3 Comparedtothecoatingunderatmosphericpressure,thecoatings
+under low environmental pressure contain fewer coarse pore
+(5μm–10μm).Morenanoparticleagglomerateswereformedinthe
+coatingunderlowerenvironmentalpressure.
+4 For the coating under low pressure (200mbar), the orientation of
+the segmented cracks in the coating is consistently vertical to th e
+surface of the substrate. However, as for the coating under atmo-
+sphericpressure(980mbar),thecracksareparalleltothedirection
+ofthein-flightparticletrajectories.
+Declaration of Competing Interest
+The authors declare that we have no financial and personal re-
+lationshipswithotherpeopleororganizationsthatcaninappropria tely
+influenceourwork,thereisnoprofessionalorotherpersonalinterestof
+anynatureorkindinanyproduct,serviceand/orcompanythatcould
+beconstruedasinfluencingthepositionpresentedin,orthereviewof,
+the manuscript entitled “Effect of environmental pressure on the mi-
+crostructure of YSZ thermal barrier coating via suspension plasma
+spraying”
+Acknowledgements
+Theauthorswouldliketoacknowledgethefinancialsupportfrom
+theNationalKeyR&DProgramofChina(No.2018YFB1502600),the
+Fig. 9.Cross-sectional morphologies of SPS YSZ coatings under 200mbar and under 980mbar a long the radial direction of the plasma jet: (a) 200mbar, (b)
+980mbar.
+Fig. 10.Schematicdiagramofthecoatingdepositionunderlowpressureand
+atmosphericpressure.S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+542
+
+Scientific Research Project of Guangdong Academy of Sciences (No.
+2020GDASYL-20200103111,2018GDASCX-0402),andtheScienceand
+TechnologyPlanProjectofGuangzhoucity(No.202007020008),the
+ChinaScholarshipCouncil(CSC-No.201701810083),
+References
+[1]M.Daroonparvar,M.A.M.Yajid,C.M.Kay,H.Bakhsheshi-Rad,R.K.Gupta,
+N.M.Yusof,H.Ghandvar,A.Arshad,I.S.M.Zulkifli,EffectsofAl2O3diffusion
+barrierlayer(includingY-containingsmalloxideprecipitates)an dnanostructured
+YSZtopcoatontheoxidationbehaviorofHVOFNiCoCrAlTaY/APSYSZcoatingsat
+1100°C,Corros.Sci.144(2018)13–34 .
+[2]S.Xie,M.Dai,S.Lin,Q.Shi,C.Song,H.Hou,W.Qiu,Y.Wang,Effectofbias
+voltageontheoxidationresistanceofNiCoCrAlYTacoatingspreparedbyar cion
+plating,Corros.Sci.147(2019)330–341 .
+[3]B.S.UweSchulz,KlausFritscher,ChristophLeyens,ReviewonadvancedEB-P VD
+ceramictopcoatsforTBCapplications,Int.J.Appl.Ceram.Technol.1 (4)(2004)
+302–315.
+[4]R.Naraparaju,M.Hüttermann,U.Schulz,P.Mechnich,Tailoringth eEB-PVDco-
+lumnarmicrostructuretomitigatetheinfiltrationofCMASin7YSZther malbarrier
+coatings,J.Eur.Ceram.Soc.37(1)(2017)261–270 .
+[5]A.Ashofteh,M.M.Mashhadi,A.Amadeh,S.Seifollahpour,Effectoflayerthic kness
+onthermalshockbehaviorindouble-layermicro-andnano-structured ceramictop
+coatAPSTBCs,Ceram.Int.43(16)(2017)13547–13559 .
+[6]H.B.Guo,R.Vaßen,D.Stöver,Atmosphericplasmasprayedthickthermalb arrier
+coatingswithhighsegmentationcrackdensity,Surf.Coat.Technol.186 (3)(2004)
+353–363.
+[7]R.Sobhanverdi,A.Akbari,Porosityandmicrostructuralfeaturesofpl asmasprayed
+YttriastabilizedZirconiathermalbarriercoatings,Ceram.Int.41 (10)(2015)
+14517–14528 .
+[8]M.Li,X.Sun,W.Hu,H.Guan,ThermalshockbehaviorofEB-PVDthermalba rrier
+coatings,Surf.Coat.Technol.201(16-17)(2007)7387–7391 .
+[9]B.Bernard,A.Quet,L.Bianchi,A.Joulia,A.Malié,V.Schick,B.Rémy,T hermal
+insulationpropertiesofYSZcoatings:suspensionplasmaspraying(SPS)versus
+Electronbeamphysicalvapordeposition(EB-PVD)andatmosphericplasma
+spraying(APS),Surf.Coat.Technol.318(2017)122–128 .
+[10]N.Curry,N.Markocsan,X.-H.Li,A.Tricoire,M.Dorfman,Nextgener ationthermal
+barriercoatingsforthegasturbineindustry,J.Therm.SprayTec hnol.20(1-2)
+(2010)108–115 .
+[11]L.Wang,J.S.Yang,J.X.Ni,C.G.Liu,X.H.Zhong,F.Shao,H.Y.Zhao,S.Y.T ao,
+Y.Wang,InfluenceofcracksinAPS-TBCsonstressaroundTGOduringthermal
+cycling:anumericalsimulationstudy,Surf.Coat.Technol.285(2016)98–112 .
+[12]M.R.Tabatabaeian,R.Rahmanifard,Y.SeyedJalili,Thestudyofphasesta bilityand
+thermalshockresistanceofaScandia–Ceriastabilizedzirconiaasanew TBCma-
+terial,Surf.Coat.Technol.374(2019)752–762 .
+[13]A.Bacciochini,G.Montavon,J.Ilavsky,A.Denoirjean,P.Fauchais,Porou sarchi-
+tectureofSPSthickYSZcoatingsstructuredatthenanometerscale(∼50n m),J.
+Therm.SprayTechnol.19(1-2)(2009)198–206 .
+[14]N.C.A.Ganvir,S.Bjorklund,N.Markocsan,P.Nylen,Characterizationof micro-
+structureandthermalpropertiesofYSZcoatingsobtainedbyAxialSu spension
+Plasmaspraying(ASPS),J.Therm.SprayTechnol.24(2015)1195–1204 .
+[15]K.V.N.Curry,T.Snyder,N.Markocsan,Thermalconductivityanalysisa ndlifetime
+testingofsuspensionplasma-sprayedthermalbarriercoatings,Coating s4(2014)
+630–650.
+[16]Y.Zhao,D.Li,X.Zhong,H.Zhao,L.Wang,F.Shao,C.Liu,S.Tao,Thermalsh ock
+behaviorsofYSZthickthermalbarriercoatingsfabricatedbysuspe nsionandat-
+mosphericplasmaspraying,Surf.Coat.Technol.249(2014)48–55 .
+[17]M.Shahien,M.Suzuki,Y.Tsutai,Controllingthecoatingmicrostructure onaxial
+suspensionplasmasprayprocess,Surf.Coat.Technol.356(2018)96–107 .
+[18]M.Gupta,N.Markocsan,X.H.Li,B.Kjellman,Developmentofbondcoatsfor high
+lifetimesuspensionplasmasprayedthermalbarriercoatings,Surf.Coa t.Technol.
+371(2019)366–377 .
+[19]A.Ganvir,S.Joshi,N.Markocsan,R.Vassen,Tailoringcolumnarmicrostruc tureof
+axialsuspensionplasmasprayedTBCsforsuperiorthermalshockperformanc e,
+Mater.Des.144(2018)192–208 .
+[20]M.Gizynski,X.Chen,N.Dusautoy,H.Araki,S.Kuroda,M.Watanabe,Z.P akiela,
+Comparativestudyofthefailuremechanismofatmosphericandsuspensionp lasma
+sprayedthermalbarriercoatings,Surf.Coat.Technol.370(2019)163–176 .
+[21]X.Fan,G.Darut,M.P.Planche,C.Song,H.Liao,G.Montavon,Preparati onand
+characterizationofaluminum-basedcoatingsdepositedbyverylow- pressure
+plasmaspray,Surf.Coat.Technol.380(2019) .
+[22]D.T.L.N.N.Zhang,Y.L.Li,Y.Zhang,M.P.Planche,H.L.Liao,C.Coddet ,F.Y.Dong,
+In-flightparticlecharacterizationandcoatingformationunderlow pressureplasma
+spraycondition,J.IronSteelRes.Int.24(2017)306–312 .
+[23] J.Mao,M.Liu,Z.Deng,K.Wen,C.Deng,K.Yang,Z.Chen,Coatingdeposit ionregularitydependedonorientationdifferenceinPS-PVDplasmajet,Chin .J.
+Aeronaut.(2020), https://doi.org/10.1016/j.cja.2019.11.017 .
+[24]M.G.J.L.Dorier,Ch.Hollenstein,Plasmajetpropertiesinanewsprayin gprocessat
+lowpressureforlargeareathinfilmdeposition,InternationalThermal Spray
+Conference(2001)28–30 .
+[25]Z.Salhi,D.Klein,P.Gougeon,C.Coddet,Developmentofcoatingbytherm al
+plasmasprayingunderverylow-pressurecondition<1mbar,Vacuum77(2)
+(2005)145–150 .
+[26]G.Darut,H.Ageorges,A.Denoirjean,P.Fauchais,Tribologicalperf ormancesofYSZ
+compositecoatingsmanufacturedbysuspensionplasmaspraying,Surf.Coat .
+Technol.217(2013)172–180 .
+[27]X.F.Zhang,K.S.Zhou,M.Liu,C.M.Deng,C.G.Deng,J.Mao,Z.Q.Deng,
+MechanismsgoverningthethermalshockandtensilefractureofPS-PVD 7YSZTBC,
+Ceram.Int.44(4)(2018)3973–3980 .
+[28]P.He,H.Sun,Y.Gui,F.Lapostolle,H.Liao,C.Coddet,Microstructureandprop-
+ertiesofnanostructuredYSZcoatingpreparedbysuspensionplasmasprayi ngatlow
+pressure,Surf.Coat.Technol.261(2015)318–326 .
+[29]C.Song,Y.Wang,X.-j.Fan,S.-m.Xie,M.Liu,K.-s.Zhou,C.-m.Deng,C.-g. Deng,H.-
+l.Liao,Microstructureandmechanicalpropertyofdenseyttria-stabi lizedzirconia
+coatingfabricatedbyanaxialbi-cathodeplasmatorchunderveryl owpressure,
+Ceram.Int.46(7)(2020)9507–9511 .
+[30]N.Zhang,F.Sun,L.Zhu,M.P.Planche,H.Liao,C.Dong,C.Coddet,Electron
+temperatureanddensityoftheplasmameasuredbyopticalemissionspect roscopy
+inVLPPSconditions,J.Therm.SprayTechnol.20(6)(2011)1321–1327 .
+[31]K.vonNiessen,M.Gindrat,Plasmaspray-PVD:anewthermalsprayprocessto
+depositoutofthevaporphase,J.Therm.SprayTechnol.20(4)(2011)736–743 .
+[32]W.Fan,Y.Bai,Reviewofsuspensionandsolutionprecursorplasmasprayed
+thermalbarriercoatings,Ceram.Int.42(13)(2016)14299–14312 .
+[33]M.Gupta,N.Markocsan,X.H.Li,L.Östergren,Influenceofbondcoatsprayproc ess
+onlifetimeofsuspensionplasma-sprayedthermalbarriercoatings,J.T herm.Spray
+Technol.27(1-2)(2017)84–97 .
+[34]L.S.Wang,C.X.Li,K.Ma,S.L.Zhang,G.J.Yang,C.J.Li,La0.8Sr0.2Ga0.8Mg0. 2O3
+electrolytespreparedbyvacuumcoldsprayunderheatedgasforimp rovedper-
+formanceofSOFCs,Ceram.Int.44(12)(2018)13773–13781 .
+[35]S.Q.Fan,C.J.Li,C.X.Li,G.J.Liu,G.J.Yang,L.Z.Zhang,Prelimi narystudyof
+performanceofdye-sensitizedsolarcellofNano-TiO2coatingdepositedby vacuum
+coldspraying,Mater.Trans.47(7)(2006)1703–1709 .
+[36]S.Q.Fan,G.J.Yang,C.J.Li,G.J.Liu,C.X.Li,L.Z.Zhang,Characte rizationofmi-
+crostructureofnano-TiO2coatingdepositedbyvacuumcoldspraying,J.T herm.
+SprayTechnol.15(4)(2006)513–517 .
+[37]L.Guo,Z.Yan,Y.Yu,J.Yang,M.Li,CMASresistancecharacteristicsofLaP O4/YSZ
+thermalbarriercoatingsat1250°C–1350°C,Corros.Sci.154(2019)111–122 .
+[38]K.VanEvery,M.J.M.Krane,R.W.Trice,H.Wang,W.Porter,M.Besser,D.Sor delet,
+J.Ilavsky,J.Almer,Columnformationinsuspensionplasma-sprayedcoatin gsand
+resultantthermalproperties,J.Therm.SprayTechnol.20(4)(2011)817–828 .
+[39]A.Joulia,G.Bolelli,E.Gualtieri,L.Lusvarghi,S.Valeri,M.Vardell e,S.Rossignol,
+A.Vardelle,Comparingthedepositionmechanismsinsuspensionplasmaspray
+(SPS)andsolutionprecursorplasmaspray(SPPS)depositionofyttria-stabilised
+zirconia(YSZ),J.Eur.Ceram.Soc.34(15)(2014)3925–3940 .
+[40]X.Q.Cao,R.Vassen,S.Schwartz,W.Jungen,F.Tietz,D.Stoever,Spray-dryi ngof
+ceramicsforplasma-spraycoating,J.Eur.Ceram.Soc.20(2000)2433–2439 .
+[41]D.Sen,S.Mazumder,J.S.Melo,A.Khan,S.Bhattyacharya,S.F.D’Souza,
+Evaporationdrivenself-assemblyofacolloidaldispersionduringspraydrying:
+volumefractiondependentmorphologicaltransition,Langmuir25(12)(2009)
+6690–6695.
+[42]P.Sokołowski,P.Nylen,R.Musalek,L.Łatka,S.Kozerski,D.Dietrich,T .Lampke,
+L.Pawłowski,Themicrostructuralstudiesofsuspensionplasmasprayedzir conia
+coatingswiththeuseofhigh-energyplasmatorches,Surf.Coat.Techn ol.318
+(2017)250–261 .
+[43]N.Curry,K.VanEvery,T.Snyder,J.Susnjar,S.Bjorklund,Performancetesti ngof
+suspensionplasmasprayedthermalbarriercoatingsproducedwithvar iedsuspen-
+sionparameters,Coatings5(3)(2015)338–356 .
+[44]V.Carnicer,M.J.Orts,R.Moreno,E.Sánchez,Influenceofsolidsconcentrationon
+themicrostructureofsuspensionplasmasprayedY-TZP/Al2O3/SiCcomposite
+coatings,Surf.Coat.Technol.371(2019)143–150 .
+[45]R.S.Lima,B.R.Marple,NanostructuredYSZthermalbarriercoatingsen gineeredto
+counteractsinteringeffects,Mater.Sci.Eng.A485(1-2)(2008)182–193 .
+[46]R.W.Rice,Commenton“blackcolorinpartiallystabilizedzirconia”, J.Am.Ceram.
+Soc.74(7)(1991)1745–1746 .
+[47]S.V.Shinde,E.J.V.Gildersleeve,C.A.Johnson,S.Sampath,Segmentationcrac k
+formationdynamicsduringairplasmasprayingofzirconia,ActaMater. 183(2020)
+196–206.
+[48]A.Ganvir,R.F.Calinas,N.Markocsan,N.Curry,S.Joshi,Experimentalvisu aliza-
+tionofmicrostructureevolutionduringsuspensionplasmasprayingoftherm al
+barriercoatings,J.Eur.Ceram.Soc.39(2-3)(2019)470–481 .
+[49]R.Vaßen,H.Kaßner,G.Mauer,D.Stöver,Suspensionplasmaspraying:process
+characteristicsandapplications,J.Therm.SprayTechnol.19(1-2)(2009)219–225 .S. Xie, et al. Journal of the European Ceramic Society 41 (2021) 535–543
+543

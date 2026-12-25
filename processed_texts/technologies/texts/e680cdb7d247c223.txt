@@ -1,0 +1,995 @@
+Accepted Manuscript
+The microstructural studies of suspension plasma sprayed zirconia
+coatings with the use of high-energy plasma torches
+Paweł Sokołowski, Per Nylen, Radek Musalek, Leszek Łatka,
+Stefan Kozerski, Dagmar Dietrich, Thomas Lampke, Lech
+Pawłowski
+PII: S0257-8972(17)30264-5
+DOI: doi: 10.1016/j.surfcoat.2017.03.025
+Reference: SCT 22194
+To appear in: Surface & Coatings Technology
+Received date: 31 August 2016
+Revised date: 16 February 2017
+Accepted date: 10 March 2017
+Please cite this article as: Paweł Sokołowski, Per Nylen, Radek Musalek, Leszek Łatka,
+Stefan Kozerski, Dagmar Dietrich, Thomas Lampke, Lech Pawłowski , The
+microstructural studies of suspension plasma sprayed zirconia coatings with the use of
+high-energy plasma torches. The address for the corresponding author was captured as
+affiliation for all authors. Please check if appropriate. Sct(2017), doi: 10.1016/
+j.surfcoat.2017.03.025
+This is a PDF file of an unedited manuscript that has been accepted for publication. As
+a service to our customers we are providing this early version of the manuscript. The
+manuscript will undergo copyediting, typesetting, and review of the resulting proof before
+it is published in its final form. Please note that during the production process errors may
+be discovered which could affect the content, and all legal disclaimers that apply to the
+journal pertain.
+
+ACCEPTED MANUSCRIPT 
+1 
+ The microstructural studies of suspension plasma sprayed zirconia coatings with 
+the use of high-energy plasma torches 
+ 
+Paweł Sokołowski1, 2,*, Per Nylen3, Radek Musalek4, Leszek Łatka1, Stefan Kozerski1, 
+Dagmar Dietrich5, Thomas Lampke5, Lech Pawłowski2 
+ 
+1 – Faculty of Mechanical Engineering, Wroclaw University of Science and 
+Technology, ul. Łukasiewicza 5, 50 -371 Wrocław, Poland  
+2 – Laboratory of SPCTS, UMR CNRS 7315, University of Limoges, 12 rue Atlantis, 
+87068 Limoges, France 
+3 – Department of Engineering Science, University West, Gustava Melins Gata 2, 461 
+86 Trollhättan, Sweden 
+4 - Department of Materials Engineering, Institute of Plasma Physics CAS, v.v.i. , Za 
+Slovankou 3, 18200 Prague, Czech Republic 
+5 – Institute of Materi als Science and Engineering, Chemnitz University of 
+Technology, D -09107 Chemnitz, Germany 
+* – Corresponding author, Paweł Sokoł owski 
+(pawel.sokolowski@pwr.edu.pl)  
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+2 
+ Abstract 
+The presented studies are focused on the microstructure characterization of zirconia-based 
+coatings deposited by two types of high-energy plasma torches: (i) Axial III; and, (ii) hybrid 
+version of Water-Stabilized Plasma (WSP) torch. The suspensions were formulated using 
+solid dispersed phase of: (i) zirconia stabilized with 14 wt.% of Y 2O3 and (i i) zirconia 
+stabilized with 24 wt.% of CeO 2 + 2.5 wt.% of Y 2O3 and continuous phase of water with 
+ethanol. The spray process parameters were optimized for each plasma set-up individually. 
+The in-flight observations (shadowgraphy) were performed to optimize the injection of the 
+liquid feedstock into the plasma jet. Then the coating ’s morphology and coating/substrate 
+interface were characterized using conventional light microscopy and scanning electron 
+microscopy (SEM). The results showed that through the change of deposition parameters 
+various coatings microstructures could be obtained, in particular columnar and two-zones 
+structures. The EDS/EDX and XRD studies showed that there was no significant change in 
+chemical/phase composition of zirconia material before and after spraying. Electron 
+Backscatter Diffraction (EBSD) method allowed to analyze the grain size in the coating 
+microstructure  as well as crystallographic orientation of individual grains. The results showed 
+that coatings were characterized by submicrometric microstructure what corresponded to the 
+size of powder particles used to formulate suspension. No texture was observed in the 
+coatings microstructure. The surface topography analysis which was performed by confocal 
+scanning laser microscopy (CSLM) and Shape From Shading (SFS) technique proved the 
+great influence of suspension concentration on the coating structure. 
+Keywords:  water-stabilized plasma (WSP), gas-stabilized plasma (GSP), suspension 
+injection, columnar microstructure, two-zones microstructure, electron backscatter diffraction  
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+3 
+ 1. Introduction  
+The surface of an engineering element  plays often a key role affecting its operation 
+reliability and service time . The surface is, in fact, the place exposed to the stresses 
+resulting from mechanical, thermal or tribological interactions . Such interactions occur 
+in many industri es such as automotive, aerospace, power or machinery etc. [1–3]. For 
+example the power and fuel efficiency of gas turbines are currently limited by the 
+properties of materials that are used for parts fabrication, especially by the insufficient 
+resistance to high temperatures caused by the fuel combustion  process [4]. The coating 
+processes are among the wide range of technologies that can serve to enhance the 
+surface properties. That is why, e.g. Thermal Barrier Coating systems (TBC’s)  are in 
+common use in the aviation industry. The main reason why the coating industry has 
+been growing very fast in recent decades results from the economical considerations . 
+In accordance to analysis by Matthews [5], the UK coating industry was worth over ₤ 
+10.8bn. But at the same time the affected products were  worth over ₤ 140bn.  
+Afterwards, thermal spraying and powder coatings themselves were priced over £ 1bn. 
+This clearly shows that coating industry is an important part of the production 
+worldwide.  
+One of the latest and extensively studied coating methods is the Suspension Plasma 
+Spraying (SPS). This process is derived from conventional powder plasma spraying 
+and was developed in order to deposit fine grained feedstock that cannot be applied by 
+APS [6,7]. Currently, Suspension Plasma Spraying (SPS) seems to be one of the most 
+versatile methods among thermal spray processes. But SPS method includes many 
+important deposition parameters that can influence coating’s microstructure. The latter 
+can be influenced by : ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+4 
+  torch position and dynamics (spray distance, scan speed, scan off-set studied 
+by Łatka et al. [8]); 
+ suspension  injection (injection mode, injection angle, feed rate etc.[9,10]); 
+ suspension properties (powder size and rheological properties of  the 
+suspension investigat ed by e.g. Rampon et al.  [11]); 
+ substrate preparation and temperature  [12,13]; 
+ plasma properties related to the type of torch, as it is presented in this study; 
+ and many others. 
+In our prev ious works  [12,14] the application of low-energy plasma torches (SG-100 
+and Triplex) for Suspension Plasma Spraying was presented and discussed in details. 
+In this work, two different high-energy plasma spray torches (called Axial III and 
+WSP-H 500) were tested for the production of stabilized zirconia coatings having 
+various microstructures. The present paper is focused on microstructural features and 
+zirconia -based coating formation mechanisms in Suspension Plasma Spraying. 
+2. Materials and methods  
+2.1. Powders and suspensions characterization 
+Yttria -stabilized zirconia (YSZ) and yttria/ceria- stabilized zirconia (YCeSZ) powders 
+were used for suspension formulation. The properties of the solid phase were as 
+follows: 
+ YSZ - the submicrometer- sized powder produced by Tosoh (Tosoh TZ-8YS, 
+Tokyo, Japan) having a chemical composition of ZrO 2 + 14 wt.% Y 2O3. The 
+powder had fully cubic structure according to the XRD and Rietveld analysis 
+[12]. The powder particle size (Zetasizer Nano ZS, Malvern Instruments Ltd, ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+5 
+ Worcestershire, UK) was d v10=0.36 µm, dv50=0.53 µm, and d v90=0.95 µm. The 
+morphology analysis performed by scanning electron microscopy showed 
+irregular microstructural features in this YSZ powder. The powder grains 
+formed longitudinal and heterogeneous aggregates (the SEM micrographs of 
+YSZ  powder particles were  show n elsewhere [14]). 
+ YCeSZ - the powder produced by Oerlikon Metco having a chemical 
+composition of ZrO 2 + 24 wt.% CeO 2 + 2.5 wt.% Y 2O3 (Metco 205NS, 
+Oerlikon Metco, Switzerland). The XRD studies showed that this powder had 
+complex phase composition (mostly tetragonal but the appearance of cubic and 
+monoclinic components was observed also)[12]. In fact, the powder was 
+originally designed for conventional Powder Plasma Spraying, so the particles 
+were micrometer-sized and spherical in the as-produced state. For the purpose 
+of Suspension Plasma Spraying the powder was pre- treated according to  a 
+previously established methodology. The 3-hours mechanical ball-milling 
+process (moliNEx, Netzsch, Selb, Germany), performed in an ethanol bath, 
+allowed to obtain submicrometer-sized YCeSZ powder particles. The laser 
+diffraction granulometry studies (Horiba Partica LA -950V, Kyoto, Japan) of the 
+crushed powder showed monomodal size distribution, where d v10=0.41 µm , 
+dv50=0.75 µm, and d v90=1.80 µm. The final powder particles were angular but 
+non-agglomerated (see YCeSZ  powder SEM micrographs in ref. [15]).  
+Each  formulated suspension was a mixture of: (i) solid particles, (ii) solvent and (iii) 
+surfactant. Three different loads of YSZ and YCeSZ powders were used for 
+suspension s formulation (10, 20 and 30 wt.%). As a result six various mixtures were 
+tested  for spraying. Ethanol and water were mixed in ratio 1:1 and used as a solvent ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+6 
+ each time. In order to stabilize the suspensions and prevent the powder particles 
+against the agglomeration , the surfactant Beycostat C213 (CECA, La Garenne-
+Colombes, France) was added. The procedure of suspension preparation was similar as 
+showed  in the previous studies, where less concentrated suspension s (2.5, 5, 10 wt.% 
+of solid) were sprayed by using low-energy plasma torches [12]. The formulation of 
+each suspension  is summarized in Table 1. 
+2.2. Substrate preparation 
+Besides the suspension concentration, another variable in the coating deposition 
+process was the substrate topography. Three different procedures, namely: (i) grit-
+blasting, (ii) laser texturing, and (iii) grinding, were applied in order to create surfaces 
+having different roughness and features. Grit-blasted substrates had the highest 
+roughness (Ra=7.8 μm ) and very irregular surface. Laser- treated substrates still had 
+medium roughness (Ra=3.2 μm) but the surface peaks were this time distributed very 
+regularly  (see Fig. 1b). The laser pre-treatment was used to create fine grooves at the 
+steel substrate (one-dimensional linear pattern). The grinded substrates were the 
+smoothest ones (Ra=0.5 μm). All substrates were 2 mm thick 304L stainless steel 
+coupons  with a diameter of 10 mm or 25.4 mm (depending on the substrate pre-
+treatment procedure). The surface profiles (Form Talysurf 120l, Taylor Hobson Ltd, 
+Leicester, UK)  are shown in Fig. 1. The details of substrate preparation and 3D images 
+presenting the surface topography of each kind of substrate were presented in our 
+previous work [12]. 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+7 
+ 2.3. Spray process description 
+The spray process was realized with the use of two different high-energy plasma 
+torches called Axial III from Mettech, North Vancouver, Canada (at University West, 
+Sweden) and WSP-H 500 at Institute of Plasma Physics CAS, Prague, Czech 
+Republic. The spray tests were performed in the framework of the ProjectSoft HK a.s., 
+Hradec Kralove, Czech Republic. The two plasma torches were different in terms of 
+their constructions, operating rules, feedstock injection etc. Consequently, all spray 
+parameters had to be set individually for WSP-H 500 and Axial III plasma torches as 
+shown in Table 2. The selected  deposition parameters were the same for all 
+suspensions.  
+The configuration of both spray set ups was as follow: the plasma torch was mounted 
+on an arm of 6-axis industrial robot, whereas the substrates were mounted on a 
+rotational  carousel. The linear movement of the robot arm determined the spraying 
+path and the offset between consecutive plasma torch passes, whereas the rotation of 
+the carousel corresponded to the plasma torch scan speed. The arrangement of spra y 
+set-ups is given as example in Fig. 2. 
+As mentioned previously, the presented studies were the continuation of a wider 
+research plan. The microstructural features of zirconia coatings sprayed by two low-
+energy plasma torches can be found in previous publications [12,14]. In this work two 
+high-power plasma torches were used. The detailed characteristics (summarized in 
+Table 2) of both set-ups were  as follows: 
+ WSP-H 500 plasma torch is the latest hybrid version of water stabilized plasma 
+torch (WSP) operating with dual (both gas and water) stabilization modes. It ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+8 
+ uses a very low working gas flow rate (15 slpm Ar ). In addition, the torch 
+consumes about 2 liters of water per hour of torch operation. The water is 
+partially decomposed into hydrogen, oxygen and OH groups and these gases 
+form also the plasma jet. But the torch provides at the same time a high arc 
+power (150 kW) resulting in much higher temperature and enthalpy of  the 
+plasma than in gas stabilized units [16]. The partial stabilization with Ar also 
+provides a benefit of increased plasma density when compared to the previous 
+WSP torches without hybrid stabilization, which may be also used for 
+suspension spraying  [17]. This is expected to provide more effective 
+momentum transfer on the fragmented liquid.  
+The suspension feeding was realized using conventional pneumatic system . The 
+feeder was also equipped with a magnetic stirrer. The slurry was introduced to 
+the plasma jet by the external injection mode. The optimization of appropriate 
+injection angle and pressure was done by the application of  the SprayCam 
+system (Control Vision Inc., Sahuarita, USA). The shadowgraphy method was 
+also used for a visualization of the liquid feedstock stream break-up and drop 
+fragmentation in the plasma jet (Fig. 3). The injection pressure was adjusted in 
+the range of 3 to 3.2 bars depending on the powder material and suspension 
+formulation. This corresponded to a suspension flow rate of 90 to 100 ml/min.  
+ Axial III plasma torch is the three-cathode, three- anode  (assembled together in 
+a 120° geometry) and gas-stabilized plasma torch. During the coating 
+deposition, the total plasma power of 120 kW (40 kW per each cathode-anode 
+pair) was used. Ar + H 2 + N 2 were chosen as the plasma gas mixture providing ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+9 
+ high temperature and enthalpy of the plasma jet, which is important when 
+spraying refractory materials. The total gas flow was 245 slpm. 
+The suspension feeding was realized by the NanoFeed system  (Mettech, North 
+Vancouver, Canada)  dedicated for Axial III. The system was equipped with 
+peristaltic pump and mass flow controller. The suspension injection rate was set 
+as 45 ml/min. The suspension was mixed during spraying by internal 
+mechanical stirrer. Moreover, Axial III enabled fully axial suspension injection 
+so the optimization of the injection point was not necessary  here . The slurry 
+was introduced directly in the center of three separated plasma jets, which 
+joined into one in a common exit nozzle of the torch. 
+2.4. Coating m icrostructure characterization  
+The characterization of zirconia coatings was made by light-microscopy observation 
+(Nikon  Eclipse LV100, Tokyo, Japan), which was used to measure the thickness of 
+coatings . Five measurements in three different parts of the coating cross-section (15 
+values at all) were taken to calculate the average thickness. The aimed thickness of 
+both kinds of zirconia coatings was 150 µm. 
+Then , the SEM and EDS studies were performed using Philips XL30 microscope 
+(Eindhoven, Netherlands) equipped with energy-dispersive spectrometer (Oxford 
+Instruments, Oxfordshire, UK). Scanning Electron Microscopy observations allowed 
+to analyze the morphology of coatings. The surface and cross-sectional observations 
+were performed as well. The SEM micrographs (magnification of 1600x) were used 
+also to calculate the porosity of the coatings. The image editing made by Image J 
+software was done in at least five different regions of each coating (Table 3). The ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+10 
+ energy-dispersive spectroscopy studies were done in order to qualitatively evaluate the 
+chemical composition of the coating s. 
+The phase composition analysis of deposited coatings was performed by the XRD 
+method using Bruker D8 Advance diffractometer (Billerica, MA, USA). The 
+measurements were carried out under Bragg-Brentano geometry with Cu K α1 
+radiation  over the 2θ range 15 –120° with 0.03° step. The collected diffractograms 
+were analyzed with dedicated Diffrac+ EVA Software using reference patterns from 
+JCPDS -ICDD database. 
+The microstructural-crystallographic studies were followed by the electron back -
+scattered diffraction analysis . First, the selection of appropriate coating area was done 
+under SEM Neon 40ESB (Carl Zeiss GmbH). Then, the area was scanned by 
+DigiView EBSD camera  (EDAX Inc, New Jersey, USA). The coating cross-section 
+was measured with a step size in the range of 100-150 nm and scan speed of 6 to 10 
+points per second depending on the test area. The data collection and analysis was 
+done by OIM Analysis 6.1 software provided by EDAX. By using the EBSD method, 
+the detailed orientation of grains, grain shape and grain size was investigated.  
+Finally, the analysis of the coating surface topography  was performed. The roughness 
+of the samples was evaluated with non-contact confocal laser scanning microscopy 
+(Olympus LEXT OLS4000, Tokyo, Japan). The free-surface of the coating s was also 
+investigated  by using Shape From Shading (SFS) method. The 3D views of the coating 
+surfaces reconstructed by SFS  gave another insight on the surface profile and 
+morphology. The 3D models were  created automatically due to the assembling of four 
+local  SEM micrographs which  were taken by symmetrically located BSD detectors ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+11 
+ (Phenom G2 pro, Phenom-World B.V., Eindhoven, The Netherlands). Supplementary 
+information about the SFS procedure can be found elsewhere [14]. 
+3. Results  
+3.1. Coatings sprayed by WSP-H 500 plasma 
+3.1.1.  Morphology of coatings 
+YSZ 
+The thickness of  YSZ  coatings sprayed by the hybrid water -stabilized plasma torch 
+was measured to be between 170 and 180 µm. The coatings had porosity ranging from 
+13 to 27% depending on the coating morphology (Table 3). Two different types of 
+microstructures were observed when spraying submicrometer YSZ suspension .  
+The first one was columnar- like structure with typical vertical (intercolumnar) voids . 
+The width of separated columns was not uniform, usually having a few tenths of 
+micrometers. The column ar-like coatings were having also the highest closed  porosity 
+among all produced samples (ranging between 21% and 27%.). The single  pores were 
+usually round and irregularly distributed in the coating structure. The typical size of 
+the single pores was submicrometric, whereas the clusters of pores reached the total 
+size of several micrometers. Those coatings were having also typical “cauliflower” 
+surface (Fig. 4 a, b). The columnar- like coatings were achieved only for the fine 
+grained YSZ powder and suspension having the lowest content of solid phase (10 
+wt.%).  Those coatings were produced for all three kinds of substrate topographies that 
+were prepared. Furthermore, it should be stressed that the columnar-like coatings were 
+successfully achieved also on flat, grinded, substrate. In this case the  most porous 
+coatings were obtained  (due to the most turbulent coating growth-up mechanism, more ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+12 
+ details are given in the discussion) and coating- substrate interface did not show  also 
+any signs of delamination.  
+The coatings sprayed by using more concentrated YSZ  suspensions (20-30 wt.% 
+concentration ) were characterized by much denser and so called two-zones  
+microstructures. The coatings had porosity in the range of 13 to 17% and the porosity 
+decreased when the substrates with lower surface roughness were used as well as the 
+suspension  concentration increased. The size of closed pores was similar as in case of 
+columnar-like YSZ coatings. Single vertical cracks  were  also observed within the 
+coating structure, especially for grit -blasted substrates . In the case of the coatings 
+sprayed onto polished or laser treated steel coupons, a local delamination began to 
+occur at the coating- substrate interface . But the coatings were much more 
+homogeneous. The majority of the coating structure consisted of well melted lamellas. 
+However, aggregations of fine, sintered or unmelted, powder particles occurred 
+(marked by arrows on Fig. 5 a, b). The coating surface was also smoother than in case 
+of columnar-like coatings. This was observed especially when spraying 30 wt.% 
+concentrated suspensions.  
+YCeSZ 
+The YCeSZ coatings were 145 to 186 µm thick depending on the spray conditions. 
+The calculated average porosity of the coatings ranged from 7 to 12% only and was 
+slightly influenced by the substrate topography (the coating porosity was higher when 
+the substrate surface roughness was greater). Similar to the YSZ coatings, the number 
+of pores decreased with the increase in the solid content of the suspension. The 
+coatings sprayed using  10 wt.% suspension showed localized clusters of pores ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+13 
+ (arranged in a cone -like structure), which were almost  perpendicular to the substrate 
+surface (see Fig. 6 a). The use of more concentrated suspensions (30 wt.% of powder) 
+caused pores to become more separated  and much finer. But at the same time, some 
+microcracks appeared as well. This was observed especially for grinded or laser 
+treated substrates, where a local delamination was also formed along the coating-
+substrate interface.  But despite the wider distribution of powder particles size than in 
+case of YSZ, the YCeSZ coatings seemed to be much more homogeneous and better 
+heat- treated in the  plasma jet. All coatings showed well-melted lamellar 
+microstructure. The single powder aggregates were observed only on the coatin g 
+surface (marked by arrows on Fig. 6 a, b). The surface micrographs showed also the 
+fine-grained structure of YCeSZ coatings. 
+3.1.2.  Electron back-scatter diffraction analysis 
+The electron back -scatter diffraction method was used as an advanced method for the 
+microstructural effects investigations. Thanks to the application of EBSD it was 
+possible to see the orientation and shape of grains in the coating structure. 
+YSZ 
+In the case of columnar-like coatings deposited on the laser-textured substrates 
+(coating WT102 from Fig. 7 a- c was taken as a representative sample), the orientation 
+and morphology of the grains was very random. The coatings consisted of two 
+different types of grains : spherical and longitudinal . The first ones were deposited 
+above the substrate peaks that was formed by the laser treatment. The o ther grains had 
+deform ed shape and were no longer rounded. Those grains were more longitudinal 
+(labelled by  arrows on Fig. 7 b) and were located between the substrate patterns. This ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+14 
+ phenomenon was also observed in our previous work [14]. The columnar coatings 
+sprayed onto grit-blasted or grinded substrates did not show the mentioned dual nature 
+of crystals - all of them were nearly rounded. Moreover, t he columnar-like coatings 
+were characterized by the highest porosity. The pores were also visible on the EBSD 
+map after filtering the data. Furthermore, the EBSD  analysis showed that the analyzed 
+coating consisted mostly of grains of about 0.86 µm (volume-based analysis, see Fig. 7 
+c). But at the same time, there were many very fine grains in the coating structure 
+having mean diameter of 0.43 µ m (number-based analysis). The results corresponded 
+well to the particle size of as-produced YSZ powder used for SPS spraying. 
+YCeSZ 
+The EBSD analysis of YCeSZ coating deposited by WSP-H 500 torch showed much 
+more homogeneous structure than that of the YSZ  coatings  (Fig. 8). The shape of 
+grains was much more uniform. A substantial area of the coating consisted of fine 
+spherical grains. But several larg er crystals could be seen also. This corresponded to 
+the grain size plots. According to the volume-based distribution, the medium size of 
+grains was equal to 0.65 µm (Fig. 8 c). On the other hand, the number-based 
+distribution suggested that coating was built mainly by finer grains having a diameter 
+of 0.37 µm. This can be explained by the powder preparation method. The YCeSZ was 
+milled prior to spraying, so many very fine powder particl es were created. At the same 
+time, some coarser powders were not milled properly (see powder size distribution in 
+Table  1). As in case of columnar coatings, no preferred plane of crystal growth was 
+found. The pore size was also significantly lower but the pore clusters were still 
+detectable by EBSD after appropriate data filtering. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+15 
+ 3.1.3.  Topography analysis 
+The results of roughness measurements that were carried out by confocal scanning 
+laser microscopy (CSLM) confirmed the previously observed microstructural features 
+of the coatings . The most irregular surf ace was a domain of columnar-like coatings, 
+which had even two times greater roughness than the other samples (see Table 3). T he 
+coating roughness was also highly influenced by the suspension concentration. This 
+phenomenon was observed for YSZ and YCeSZ powders alike. The higher amount of 
+solid in the suspension resulted in  smoother and more uniform coating surface. 
+Moreover, the substrate preparation was another important parameter affecting the 
+coating structure. The highest Ra values of the coating surfaces were observed for the 
+most irregular, grit-blasted, substrates. The roughness of coatings sprayed onto laser  
+treated or grinded substrates was comparable.  
+Other observations were performed by Shape From Shading (SFS) method. The 3D 
+models of the coating surfaces were reconstructed and investigated. This technique 
+was found to be a very useful tool in order to analyze columnar-like coatings (Fig. 9) . 
+By using SFS, the column he ight and width were  easily measured. The width of 
+columns was in a range of 70 to 90 µm. 
+3.2. Coatings sprayed by Axial III plasma torch 
+3.2.1.  Morphology of coatings 
+YSZ 
+In opposition to the WSP-H 500 plasma torch, the use of Axial III plasma torch caused 
+the formation of YSZ coatings that were very similar in terms of porosity and 
+morphology regardless to the deposition conditions. The columnar-like microstructure ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+16 
+ was not achieved with the Axial III torch even when spraying the fine YSZ powder. 
+The porosity of the coatings was in the range of 10 to 16%. However, the pores had a 
+very small diameter (hundreds of nanometers) and they were homogenously 
+distributed in the whole coating structure (see Fig. 10). The pores did not form bigger 
+aggregates as in  the case of coatings sprayed by the hybrid water -stabilized  plasma 
+torch. Moreover, t he suspension concentration did not affect the coating structure and 
+porosity (Table 3). Furthermore, the substrate preparation did not influence the coating 
+morphology at all , only the slight decrease of porosity was observed when the 
+smoothest (grinded)  substrate s were used. The coating surface was wavy and 
+confirmed a fine grained nature of YSZ coatings. The coating- substrate interface was 
+free of defects. But in case of laser treated or grinded substrates , the bonding was 
+much weaker. The coatings had a tendency to delaminate and much more careful 
+metallographic preparation was needed. 
+YCeSZ 
+The YCeSZ coatings sprayed by Axial III were the dense st and most homogeneous of 
+all the produced layers (Fig. 11). The porosity was around 5 % only (Table 3) and was 
+found to be independent of the deposition parameters. Individual pores were very fine, 
+spherical  and seemed to be not interconnected (as observed on a few cross-sections of 
+each sample). 
+The single, isolated, vertical cracks in the YCeSZ coating structure (AC101, labelled 
+by arrow on Fig. 11 a) were also observed. But the coatings adhered to the laser treated 
+and grinded substrates (Fig. 11 b) much better than in case of YSZ coatings. The 
+coating -substrate interface was found to be defect-free. The influence of the feedstock ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+17 
+ and substrate preparation on the coating structure was observed not to be so 
+pronounced as in the case of hybrid water-stabilized plasma torch. Furthermore, the 
+surface investigations  showed that the coatings were very smooth (almost flat, see Fig. 
+11 a, c) and fine grained.  
+3.2.2.  Electron back-scatter diffraction analysis 
+YSZ 
+The EBSD studies confirmed that YSZ coatings deposited by Axial III torch had a 
+very fine grained and uniform structure. The inverse pole figure (IPF) presented in Fig. 
+12 b showed the homogeneous shape and size of grains. Even the use of laser treated  
+substrate s did not affect the grain morphology . Longitudinal grains ( as they occurred 
+in the columnar- like coatings such as sample WT102) were not observed. The volume-
+based mean grain size was of about 0.80 µm (Fig. 12 c) and the number-based mean 
+size of 0.57 µm. The difference was not that significant as for WSP-H, which also 
+suggest s much more uniform grain size. Furthermore, the pores size and pores number 
+was too small to be revealed by the electron back-scatter diffraction analysis with a 
+step size of 100  nm.  
+YCeS Z 
+Similar results of EBSD analysis were obtained for coatings sprayed using YCe SZ 
+powders (Fig. 13) . The coatings were very dense and homogeneous, which could be 
+seen on the grains orientation map (Fig. 13b). Only a slight  dispersion in the grain size 
+and grain morphology appeared . The results of grain size measurements were as 
+follows: d v50=0.81 µm and d n50=0.39 µm. But as stated previously for hybrid WSP 
+coating , this wider distribution was a consequence of powder milling  needed for ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+18 
+ suspension preparation. Similar to the case of dense YSZ coatings, the very fine 
+porosity of the coatings was not revealed on EBSD maps. 
+3.2.3.  Topography analysis 
+The coatings sprayed by Axial III system were much more homogeneous in 
+comparison to those produced by WSP-H 500 plasma torch. It was clearly visible also 
+when comparing the surface roughness of both sets of coatings produced by the two 
+torches . In the case of YSZ coatings produced by Axial III, the roughness was even up 
+to 3 times lower, whereas for YCeSZ coatings usually up to 2 times lower. 
+For YSZ coatings, an influence of the substrate preparation on the surface roughness 
+was observed. The coatings sprayed onto grit-blasted substrates were characterized by 
+almost two times greater Ra value than coatings deposited on laser- treated or grinded 
+substrate. On the other hand, t he effect of substrate preparation and suspension 
+concentration  on the coating roughness was negligible in the case of YCeSZ coatings. 
+The difference in roughness was very low. All YCeSZ coatings were characterized by 
+Ra in range of 1.8 µm up to 2.6 µm.  
+Shape From Shading method was not applied for coatings  sprayed by Axial III. There 
+was no need to reconstruct 3D models by SFS method because the coatings had almost 
+flat surface with negligible asperities . 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+19 
+ 3.3. Phase and chemical composition of the coatings sprayed by WSP- H 500 
+and Axial III torches 
+The results of XRD and EDS studies are presented together as there was no significant 
+difference between both torches. 
+The phase composition of YSZ and YCeSZ coatings was almost not changing when 
+comparing to the raw powder material and deposited coatings. According to X-Ray 
+diffraction analysis, the YSZ coatings were  characterized by fully -cubic structure, 
+whereas YCeSZ coatings crystallized in tetragonal lattice with a small contribution of 
+monoclinic ZrO 2. The XRD plots were not presented as they were very similar as in 
+case of samples sprayed by low-energy plasma torches and can be seen in previous 
+publication [12].  
+The analysis performed by Energy Dispersive Spectroscopy (EDS) method also did 
+not show any significant difference between the chemical composition of the coatings 
+and that of the corresponding feedstock powders. The content of elements in the 
+coating structure was as follows:  
+- For YSZ coatings: (i) 13-17 wt.% of yttrium; (ii) 56-60 wt.% of zirconium and 
+(iii) 23 -28 wt.% of oxygen,  
+- For YCeSZ coatings: (i) 3-5 wt.% of yttrium; (ii) 16-20 wt.% of cerium; (iii) 
+58-63 wt.% of zirconium and (iv) 20-22 wt.% of oxygen. 
+The results of EDS studies were very similar for all studied coatings. The percentage 
+chemical composition of raw YSZ and YCeSZ powders was calculated and discussed 
+previously [14].  
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+20 
+ 4. Discussion  
+The use of two high-energy plasma torches for suspension spraying allowed to 
+produce YSZ and YCeSZ coatings. However, the WSP-H 500 and Axial III plasma 
+torch es enabled to obtain a large variety of coatings in terms of their microstructures . 
+According to the presented stud y, substantial differences in the coating morphology, 
+porosity and surface topography were achieved.  
+During spraying by hybrid water -stabilized plasma torch, there was a possibility to 
+obtain coatings characterized by different microstructures - starting from columnar u p 
+to very dense two-zones structures . On the other hand, the coatings deposited by the 
+Axial III system were very homogeneous with much lower porosity, especially in the 
+case of YCeSZ. At the same time, none of the deposition conditions used for the Axial 
+III torch resulted in the formation of columnar-like coatings. The explanation of this 
+difference seems to be the difference in the design and operation principles of both 
+systems: 
+- plasma characteristics : the dual stabilization mode in WSP-H 500 torch enables 
+producing a plasma jet having much higher power, enthalpy, temperature and 
+velocity when comparing to conventional gas- stabilized torches  [18]. This 
+means, that the generated droplets of liquid feedstock can be heat-treated well. 
+The fragmentation of droplets in the plasma jet is also effective. However,  the 
+suspension was injected radially at the distance of 30  mm downstream from the 
+torch nozzle, where the plasma flow is more turbulent due to its interaction with 
+surroundi ng atmosphere, which can explain the more heterogeneous 
+morphology of the deposited coatings, ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+21 
+ - injection mode:  if the injection is realized fully axially (as for Axial III torch), 
+then the suspension can be introduced exactly in the same direction as the 
+plasma flow. Furthermore, the dispersion angle of the particles travelling in the 
+plasma jet is very narrow. This means also that there is a much smaller number 
+of particles travelling in the plasma periphery. Additionally, the particles flow 
+together in a small space of a narrow plasma jet [19,20]. As a result, the 
+mechanism of fragmentation of the injected stream into fine droplets may be 
+less intensive than it is in the case of radial injection mode with much more 
+pronounced shearing of the liquid. As a result, all those phenomena cause 
+powder particles to interact easily with one another in the plasma jet. 
+Consequently, the particles can form bigger aggregates . Moreover, it was 
+presented already [12,14] that the interactions between: (i) powder particles and 
+plasma jet as well as (ii) powder particles and substrate are influenced by the 
+adhesion and drag forces (called F A and F D respec tively). For bigger particles 
+travelling in the core of the plasma jet, it typically occurs F A>FD, and for 
+smaller  particles moving in the plasma periphery, F D>FA. For the outlined 
+conditions, the adhesion force seems to be much bigger than the drag force. As 
+a result, the molten particles having narrower distribution of temperature and 
+velocity hit the substrate and form dense and homogeneous structures (see Fig. 
+14).  
+Moreover, columnar -like coatings were not observed when using the Axial III 
+torch  even with the laser- treated substrate. The regular peaks of this substrate 
+significantly promote the growth of columns as they intensify the shadowing 
+effect. This was observed in our previous studies [12] and discussed in details ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+22 
+ by VanEvery et al. [21]. But the characteristic deformations of grains (see for 
+example sample WT102 and longitudinal grains in the coating structure) d id not 
+occur in coatings sprayed by Axial III torch. This proves that the particles travel 
+mostly in the hot regions of the plasma and do not follow the plasma swirls. 
+The key process parameter, which can be especially important in the case of Axial III 
+torch , is the powder particle size. As presented by Curry et al. [22], the decrease in the 
+powder particle size promotes the growth of the columnar coatings. The smaller the 
+particles are, the harder for them to maintain the trajectory in the center of the plasma 
+jet. The particles travelling in the plasma periphery seem to be therefore needed for the 
+deposition of columnar coatings. In this study, both powders were submicrometer 
+ones. They seem to be to coarse , especially for axial injection mode, as the particles 
+cannot  reach the plasma periphery and follow the plasma swirls. 
+The feedstock preparation can be another important point when discussing the SPS 
+coatings growth mechanisms. Suspension optimization and selection of the appropriate 
+dispersant was done based on zeta potential measurements [12]. But this is not the 
+only parameter, which gives information about the colloid behavior. Other properties , 
+like sedimentation velocity or viscosity, may play a substantial role in the spray 
+process. Furthermore, the two used experimental set-ups had two different suspension 
+transportation and mixing systems. So the suspension could be also subjected to 
+various phenomena before being injected into the plasma flame. So the influence of 
+suspension transportation should be considered also.  
+Another interesting issue is the deposition rate during the spray process depending on 
+the powder material but also on the suspension preparation (content of the solid ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+23 
+ phase). The results for the presented study are shown i n Fig. 15 . Please note that 
+different sample-torch trajector ies had to be used for the WSP-H torch than for the 
+Axial III in order to prevent overheating of the samples and the sample holder. The 
+suspension feed rate was not the same for both torches also.  As the result, the 
+deposition rates in terms of thickness increase per deposition pass are only informatory 
+and not mutually comparable for both torches. However, regardless of the setup, a 
+deposition rate of up to 2 µm/pass was achievable. It can be clearly seen that the 
+deposition rate is in both cases influenced by the suspension preparation and powder 
+material. Coatings are formed much faster when more concentrated suspensions were 
+used. The dependency between the deposition rate and suspension concentration is 
+almost linear. The results also show that there are differences in the deposition rate 
+when powders having various morpholog ies and particle size distributions are sprayed. 
+Furthermore, i t seems that axial injection mode is less sensitive to the differences in 
+powder particle size . When spraying YCeSZ powder (characterized by broader particle 
+size distribution) the deposition rate was noticeably higher than in case of WSP-H 500 
+torch with radial injection mode (see Fig. 15 b). Finally, the deposition efficiency plot 
+proves that SPS may be a very effective technology for the production of fine-grained 
+coatings and can be very competitive with other technologies, like for example vapor 
+deposition methods. 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+24 
+ 5. Conclusion s 
+In this study, the application of two high-energy plasma torches (Axial III and WSP- H 
+500) for Suspension Plasma Spraying was analyzed and discussed. The application of 
+both spraying set-ups allowed deposition of YSZ and YCeSZ coatings from ethanol-
+water mixture-based suspensions. The d eposition of coatings with various 
+microstructures was achieved. The coatings were  characterized  either by a columnar-
+like morphology, by the porous lamellar structures or by a very dense microstructure. 
+The microstructural studies showed an important influence of selected spray variables 
+on the coating microstructure. The suspension concentration was one of the crucial 
+parameters affecting the coating morphology and the surface topography. With lower 
+solid load content , the coatings were more heterogeneous and their surface rough er. 
+Furthermore, only the lowest concentration of YSZ powder allowed producing 
+columnar coatings using the WSP-H 500 torch. The powder particle size was another 
+important spray parameter. The suspensions with greater powder particles created 
+denser and more  homogeneous structures. EBSD studies confirmed also a strong 
+correlation between the feedstock particle size and grain size in the coating structures. 
+The fine-grained microstructures of zirconia-based coati ngs were also revealed using 
+back- scatter electron diffraction. Laser confocal scanning microscopy (CSLM) showed 
+that there was also strong correlation between the substrate preparation and the coating 
+roughness. Finally, Shape From Shading was found to be a sufficient method for the 
+quantitative analysis of coatings having columnar- like structure .  
+The findings in this study shed light on the application of high -power plasma torches 
+for the purpose of Suspension Plasma Spraying. In order to deeply understand the ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+25 
+ coating growth mechanisms, other tests are planned. The use of less viscous ethanol 
+suspensions and the application of nanometer-sized powders are the most important 
+ones. This allows better understanding of the dependences betw een the coating 
+microstructure and spraying conditions.  
+6. Acknowledgements 
+The help of Stefan Bjorklund and Jonas Olsson (University West, Sweden) as well as 
+Marek Janata, Jiri Kotlan and Jan Medricky (Institute of Plasma Physics, Czech 
+Republic) within the spraying process is thankfully acknowledged. French Embassy in 
+Poland enabled the stay of Paweł Sokołowski at University of Limoges in  frame of 
+joint PhD ‘‘Co -tutelle’’ program . The part of work realized by the Polish team work  
+was financed by the National Science Centre (Poland) in frame of grant Sonata, UMO-
+2013/11/D/ST8/03400. The spraying of coatings realized at IPP Prague was supported 
+by the grant GA15-12145S "Physical aspects of plasma spray deposition from liquid 
+feedstock".   ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+26 
+ References 
+[1] D. Zhu, H.-T. Lin, Y. Zhou, Advanced Ceramic Coatings and Materia ls for 
+Extreme Environments: Ceramic Engineering and Science Proceedings, 
+Volume 32, John Wiley & Sons, 2011 
+[2] M. Wieland, M. Merklein, Wear Behavior of Uncoated and Coated Tools 
+under Complex Loading Conditions, Tribol. Ind., (2012), 11–17 
+[3] S.C. Cha, A. Erdemir, Coating Technology for Vehicle Applications, 
+Springer, 2015. 
+[4] D.R. Clarke, M. Oechsner, N.P. Padture, Thermal-barrier coatings for more 
+efficient gas-turbine engines, MRS Bull. 37, (2012), 891–898 
+[5] A. Matthews, The UK surface engineering market, Trans. IMF., 89, (2011), 
+69–70 
+[6] F. Gitzhofer, E. Bouyer, M.I. Boulos, Suspension plasma spray, US56099 21 
+A, 1997 
+[7] J. Karthikeyan, C.C. Berndt, J. Tikkanen, J.Y. Wang, A.H. King, H. Herman , 
+Preparation of nanophase materials by thermal spray processing of liqu id 
+precursors, Nanostructured Mater., 9, (1997), 137 –140  
+[8] L. Łatka, A. Cattini, L. Pawłowski, S. Valette, B. Patey ron, J.-P. Lecompte, 
+R. Kumar, A. Denoirjean, Thermal diffusivity and conductivity of yttri a 
+stabilized zirconia coatings obtained by suspension plasma s praying, Surf. 
+Coat. Technol., 208, (2012), 87–91, ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+27 
+ [9] S. Kozerski, L. Pawlowski, R. Jaworski, F. Roudet, F. Petit, Two zones 
+microstructure of suspension plasma sprayed hydroxyapatite coat ings, Surf. 
+Coat. Technol., 204, (2010), 1380 –1387 
+[10] A. Killinger, R. Gadow, G. Mauer, A. Guignard, R. Vaßen, D. Stöver, 
+Review of New Developments in Suspension and Solution Precurs or 
+Thermal Spray Processes, J. Therm. Spray Technol., 20, (2011), 677 –695 
+[11] R. Rampon, O. Marchand, C. Filiatre, G. Bertrand, Influence of 
+suspension characteristics on coatings microstructure obtained  by suspension 
+plasma spraying, Surf. Coat. Technol., 202, (2008), 4337 –4342 
+[12] P. Sokołowski, S. Kozerski, L. Pawłowski, A. Ambroziak, The key 
+process parameters influencing formation of columnar microstructure in 
+suspension plasma sprayed zirconia coatings, Surf. Coat. Technol., 260, 
+(2014), 97–106 
+[13] A. Joulia, W. Duarte, S. Goutier, M. Vardelle, A. Vardelle, S. Rossignol, 
+Tailoring the Spray Conditions for Suspension Plasma Spraying, J. Therm. 
+Spray Technol.. 24. (2014) 24 –29 
+[14] P. Sokołowski, L. Pawłowski, D. Dietrich, T. Lampke, D . Jech, Advanced 
+Microscopic Study of Suspension Plasma-Sprayed Zirconia Coatings wi th 
+Different Microstructures, J. Therm. Spray Technol., 25, (2015), 94–104 
+[15] P. Sokołowski, L. Łatka, L. Pawłowski, A. Ambroziak, S. Kozerski, B. 
+Nait-Ali, Characterization of microstructure and thermal properties of YCSZ 
+coatings obtained by suspension plasma spraying, Surf. Coat. Tech nol., 268, 
+(2015), 147–152 ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+28 
+ [16] M. Hrabovsky, Water-stabilized plasma generators, Pure Appl. Chem.  - 
+PURE APPL CHEM., 70, (1998), 1157 –1162 
+[17] R. Mušálek, G. Bertolissi, J. Medřický, J. Kotlan, Z. Pala, N. Curry, 
+Feasibility of suspension spraying of yttria-stabilized zirc onia with water-
+stabilized plasma torch, Surf. Coat. Technol., 268, (2015), 58–62 
+[18] M. Hrabovský, Generation of thermal plasmas in liquid-stabili zed and 
+hybrid dc-arc torches, Pure Appl. Chem., 74, (200 2) 
+[19] P. Fauchais, A. Vardelle, Solution and Suspension Plasma Sprayin g of 
+Nanostructure Coatings, in: H. Salimi Jazi (Ed.), Adv. Plasma Spray Appl.,  
+InTech, 2012 
+[20] A. Ganvir, Microstructure and Thermal Conductivity of Liquid  Feedstock 
+Plasma Sprayed Thermal Barrier Coatings, University West, PhD thesis,  
+2016 
+[21] K. VanEvery, M.J.M. Krane, R.W. Trice, H. Wang, W. Porter, M. Besser, 
+D. Sordelet, J. Ilavsky, J. Almer, Column Formation in Suspension Plasma-
+Sprayed Coatings and Resultant Thermal Properties, J. Therm. Spray 
+Technol., 20, (2011), 817 –828 
+[22] N. Curry, K. VanEvery, T. Snyder, J. Susnjar, S. Bjorklund, Performance 
+Testing of Suspension Plasma Sprayed Thermal Barrier Coatings Produced 
+with Varied Suspension Parameters, Coatings, 5, (2015), 338 –356 
+ 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+29 
+ List of Tables 
+Table 1 The characteristics of feedstock and suspension formulations 
+Suspension 
+details Powder 
+dv10 (µm) Powder 
+dv50 (µm) Powder 
+dv90 (µm) Suspension 
+concentration 
+(wt.% of solid) Solvent type Chemical 
+agent 
+YSZ based 
+suspension  0.36  0.53  0.95  10 ; 20 ; 30 water/ethanol 
+(50:50) Beycostat 
+C213 
+YCeSZ 
+based 
+suspension  0.41  0.75  1.80  10 ; 20 ; 30 water/ethanol 
+(50:50) Beycostat 
+C213 
+ 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+30 
+ Table 2 The details of spray process performed by using WSP-H 500 and Axial III plasma 
+torches 
+Torch WSP-H 500 Axial III 
+Process parameters, units Values Values 
+Electric power, kW ~150 ~120 
+Working gases composition Ar + H 2O decomposition products* Ar + H 2 + N 2 
+Total plasma gases flow 
+rate, slpm 15 Ar + H 2O decomposition 
+products* 245 
+Stand-off distance, mm 100 75 
+Relative torch scan speed, 
+mm/s ~900 ~1000 
+Offset between plasma 
+torch passes, mm 30 5 
+Nozzle injector internal 
+diameter, mm 0.35 0.50 
+Suspension injection 
+system Pneumatic system; continuous 
+stream injector Peristaltic pomp; continuous 
+stream injector 
+Suspension injection rate, 
+ml/min 90-100 ** 45 
+Injector type Nozzle outside the torch, injection 
+realized radially Nozzle inside the torch, 
+injection realized axially 
+ 
+* Hydrogen, oxygen and OH groups were formed from the water vortex ionization during the 
+torch operation (the torch consumed 2-3 liters of water per hour of torch operation) 
+** Depending on the optimized feeding pressure 
+ 
+ 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+31 
+ Table 3 The details of spray process performed by using WSP-H 500 and Axial III plasma 
+torches 
+ WSP-H 500 torch Axial III torch 
+Powder Suspension 
+concentrat. 
+[%] Substrate WSP- H 
+500 
+sample Porosity 
+[%] Roughness 
+Ra ; St. 
+dev.  
+[µm] Axial III 
+sample Porosity 
+[%] Roughness 
+Ra ; St. 
+dev.  
+[µm] 
+YSZ 10 GB WT101 21.0 14.1 ; 1.6 AT101 10.3 4.5 ; 0.5 
+YSZ 10 LT WT102 23.5 6.4 ; 0.8 AT102 10.1 1.9 ; 0.2 
+YSZ 10 G WT103 27.3 9.7 ; 0.3 AT103 9.7 2.0 ; 0.3 
+YSZ 20 GB WT201 16.3 6.0 ; 0.4 AT201 16.1 3.9 ; 0.6 
+YSZ 20 LT WT202 16.6 3.9 ; 0.4 AT202 15.6 1.8 ; 0.2 
+YSZ 20 G WT203 16.0 3.7 ; 0.4 AT203 15.2 1.6 ; 0.1 
+YSZ 30 GB WT301 13.1 3.9 ; 0.6 AT301 15.8 3.1 ; 0.5 
+YSZ 30 LT WT302 13.8 3.3 ; 0.2 AT302 14.7 1.9 ; 0.2 
+YSZ 30 G WT303 12.6 4.2 ; 0.4 AT303 12.6 1.7 ; 0.2 
+YCeSZ 10 GB WC101 10.2 9.0 ; 1.5 AC101 5.2 2.4 ; 0.4 
+YCeSZ 10 LT WC102 9.8 3.1 ; 0.1 AC102 5.3 2.1 ; 0.3 
+YCeSZ 10 G WC103 9.7 6.2 ; 0.6 AC103 4.9 1.9 ; 0.2 
+YCeSZ 20 GB WC201 11.6 6.3 ; 0.4 AC201 5.2 2.6 ; 0.2 
+YCeSZ 20 LT WC202 11.3 3.5 ; 0.5 AC202 5.4 1.9 ; 0.2 
+YCeSZ 20 G WC203 10.6 4.9 ; 1.1 AC203 5.0 1.8 ; 0.3 
+YCeSZ 30 GB WC301 7.9 6.7 ; 0.7 AC301 5.6 2.5 ; 0.4 
+YCeSZ 30 LT WC302 7.4 3.1 ; 0.4 AC302 5.4 2.0 ; 0.2 
+YCeSZ 30 G WC303 7.0 3.3 ; 0.5 AC303 5.1 2.0 ; 0.3 
+GB - grit blasted, LT - laser treated, G - grinded ;  
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+32 
+ List of figure captions 
+ 
+Fig. 1. The substrates’ surface roughness profiles: (a) grit- blasted, (b) laser 
+treated and (c) grinded 
+Fig. 2. The configuration of spray set-ups (the given example based on WSP- H 
+500 plasma torch)  
+Fig. 3. The optimization of suspension injection conditions by usi ng 
+shadowgraphy (SprayCam) 
+Fig. 4. The morphology of columnar-like YSZ coatings sprayed by WSP-H500 
+torch: (a) WT101 sample sprayed onto grit-blasted substrate, (b) WT103 samp le 
+sprayed onto grinded substrate 
+Fig. 5. The example of dense YSZ structures sprayed by WSP-H 500 torch: (a) 
+WT201 sample sprayed onto grit-blasted substrate, (b) WT302 sample sprayed 
+onto laser treated substrate 
+Fig. 6. The dense YCeSZ structures sprayed by WSP-H 500 torch: (a) WC101 
+sample sprayed onto grit-blasted substrate, (b) WC301 sample sprayed onto grit-
+blasted substrate 
+Fig. 7. The EBSD analysis of columnar-like WT102 sample sprayed by WSP- H 
+500 torch: (a) selection of area, (b) crystallographic orientation map and (c) 
+grain size distribution 
+Fig. 8. The EBSD analysis of dense WC301 sample sprayed by WSP-H 500 
+torch: (a) selection of area, (b) EBSD map and (c) volume grain size distribution 
+Fig. 9. The reconstruction of WT103 coating surface made by Shape From 
+Shading technique: (a) 3D model, (b) the example of column width analysis ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+33 
+ Fig. 10. The example of dense YSZ structures sprayed by Axial III plasma 
+torch: (a) AT101 sample sprayed onto grit-blasted substrate, (b) AT301 sample 
+sprayed onto grit-blasted substrate 
+Fig. 11. The example of dense YCeSZ structures sprayed by Axial III plasma 
+torch: (a) AC101 sample sprayed onto grit-blasted substrate, (b) AC303 samp le 
+sprayed onto grinded substrate 
+Fig. 12. The EBSD analysis of dense AT102 sample sprayed by Axial III torch: 
+(a) selection of area, (b) grains orientation map and (c) grain size distribution 
+Fig. 13. The EBSD analysis of dense AC202 sample sprayed by Axial III torch: 
+(a) selection of area, (b) crystallographic orientation map and (c) grain size 
+distribution 
+Fig. 14. The coating formation for: (a) axial injection and (b) radial injection 
+(inspired by [14, 20,21])  
+Fig. 15. The deposition rate (coating thickness/deposition pass) for both 
+spraying platforms when spraying YSZ and YCeSZ suspensions 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+34 
+  
+Fig. 1 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+35 
+  
+Fig. 2 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+36 
+  
+Fig. 3 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+37 
+  
+Fig. 4 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+38 
+  
+Fig. 5 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+39 
+  
+Fig. 6 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+40 
+  
+Fig. 7 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+41 
+  
+Fig. 8 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+42 
+  
+Fig. 9 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+43 
+  
+Fig. 10 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+44 
+  
+Fig. 11 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+45 
+  
+Fig. 12 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+46 
+  
+Fig. 13 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+47 
+  
+Fig. 14 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+48 
+  
+Fig. 15 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+49 
+ Highlights  
+1. High -energy plasma torches are useful for Suspension Plasma Spraying 
+2. The suspension concentration strongly influences the coating microstructure  
+3. Water stabilized  plasma torch gives the possibility to modify the coating 
+microstructure by changing spray parameters  
+4. The microstructure of coatings obtained with torches having axial injection of 
+suspension is not sensitive to the change of spraying par ameters 
+5. Shape From Shading method is a useful method for quantitative analysis of 
+columnar-like coatings ACCEPTED MANUSCRIPT

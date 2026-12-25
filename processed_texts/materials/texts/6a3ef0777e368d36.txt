@@ -1,0 +1,547 @@
+Bull.  Mater.  Sci.,  Vol.  28,  No.  7,  December  2005,  pp.  689– 696.  ©  Indian  Academy  of  Sciences.  
+  689A new high temperature resistant glass –ceramic coating for  
+gas tu rbine engine components  
+SOMESWAR  DATTA*  and  SUMANA  DAS  
+Glass -Ceramic Coating Division, Central Glass and C eramic Research Institute, Kolkata 700  032, India  
+ 
+MS received 17 August 2004; re vised 29 September 2005  
+Abstract.  A new high temperature and abrasion resi stant glass –ceramic coating system (based on MgO –
+Al2O3–TiO 2 and ZnO –Al2O3–SiO 2 based glass systems) for gas turbine engine comp onents has been developed. 
+Thermal shock r esistance, adherence at 90° -bend test and stat ic oxidation resistance at the required working  
+temperature (1000°C) for continuous service and abrasion resistance are eval uated using suitable standard  
+methods. The coating materials and the resultant coatings are characterized using differential thermal  anal y-
+sis, differential thermogravimetric analysis, X -ray diffraction analysis, optical microscopy and scanning ele c-
+tron microscopy. The pro perties evaluated clearly showed the suitability of these coatings for protection of  
+different hot zone components i n different types of engines. XRD analysis of the coating materials and the   
+resultant coatings showed presence of a number of microcrystalline phases. SEM micrographs indicate strong  
+chemical bonding at the metal –ceramic interface. Optical micrographs sho wed smooth glossy impervious   
+defect free surface finish.  
+Keywords.  Coatings; glass –ceramic; hot corrosion; abrasion; vitreous enameling; high temperature resi s-
+tance.  
+  
+1. Introduction  
+The development of jet aero -engines and rapid advanc e-
+ments in aeronautical, aerospace, automobile and a dvanced  
+power generation industri es created demands for high  
+temperature structural materials (Huminik 1963). The  
+service temperature of existing materials was limited by  
+oxidation, chemical phenomena, erosion and melting. In  
+modern aero -engines, base alloys (substrate) have been  
+designed  primarily for light weight and high temperature  
+strength and these advanced materials may not provide  
+optimal corrosion or oxidation resistance. In such cases,  
+the only option is to rely on effective surface coatings to  
+prevent or minimize sulphidation an d corrosion problems  
+(Meetham 1986, 1989). Ceramic coatings have found use,  
+not as a substitute for metals and alloys, but to compl e-
+ment metal characteristics by adding further refractor i-
+ness, thermal insulation, erosion resistance, ox idation and 
+corrosion  resistance characteristics.  
+ In modern gas turbine engines, critical mat erial failures 
+and deterioration problems result from chemical attack,  
+thermal shock, erosion and differences in thermal expa n-
+sion coefficients. There are five basic reasons, as given here,  
+for using coatings at high te mperature (Huminik 1963):  
+(i) For oxidation or corrosion or diffusion control (chem i-
+cal), (ii) for erosion or abrasion resistance (mechan ical), 
+(iii) for electrical applications as a conductor or i nsulator (electrical), (iv) for emittance control (r adiation) and (v)  
+for conductive heat transfer control (the rmal).  
+ Most coatings serve more than one of the above fun c-
+tions, and overall performance is always a compr omise. 
+For high temperature oxidation resistance, a coa ting should  
+(a) resist oxygen and metal ion diffusion, (b) have a low  
+vapour pressure at the operatin g temperature, (c) have a  
+melting point above the operating temperature, (d) have  
+low reactivity with the substrate, and (e) have low rea c-
+tivity with the high temperature environment.  
+ There are two basic coating systems: ceramic coatings  
+(Donald 1993) and  diffusion coatings (Chatterji  et al  
+1976), which are currently being used in gas turbines to  
+provide improved corrosion resistance and thereby e xtend 
+component life (Biswas et al  1986; Datta 1995, 1998,  
+1999a,b, 2003; Datta  et al  1998).  
+ In the present pa per, the method of preparation and  
+processing of two novel glass –ceramic coating mat erials, 
+their process of application, characterization and evalu a-
+tion of coatings are described in brief.  
+2. Experimental  
+High temperature resistant glass based ceramic coa tings 
+preparation by vitreous enameling technique (Andrews  
+1961;Vargin 1966; Maskal and White 1986) involve se v-
+eral sequential stages. These are: (i) preparation of the  
+coating materials, (ii) proces sing of the coating materials, 
+(iii) preparation of the s ubstrate surface to be coated, (iv) 
+application of the coating materials, (v) firing and heat   
+*Author for correspondence ( sdatta @cgcri.res.in ) 
+
+Someswar  Datta  and  Sumana  Das 
+ 690
+treatment of the coatings, (vi) inspection of the coatings  
+and (vii) chara cterization and evaluation of the coatings.  
+2.1 Preparation of coating materials  
+The coating material compositions (composition ranges  
+in wt% shown in table 1) are based on inorganic oxides and  
+prepared by the conventional frit manufacturing process  
+by melting a suitably prepared homogeneous batch of  
+various raw materials and subsequently quenc hing the  
+molten homogeneous glass melt in air on a water cooled  
+stainless steel tray to yield frit (a friable glassy material).  2.2 Coating material characterization  
+The fusion temperature of the coating material  is dete r-
+mined by heating a small lump or a small amount of  
+powdered frit in an electrically heated muffle furnace in  
+an oxidizing atmosphere. The coefficient of thermal e x-
+pansion of the coating material is measured in a Shim a-
+dzu Thermal Analyzer DT -30 mod el dilatometer.  
+ The powdered coating material was analysed by diffe -
+rential thermal analysis technique (Netzsche STA 409C  
+model instrument) to determine the crystallization te m-
+peratures for su bsequent crystallization. The typical DTA  
+and TGA curves are shown in figure 1.  
+ The coating materials were heat treated at diffe rent heat  
+treatment schedules as identified from the DTA analysis  
+to identify various glass cera mics by XRD analysis. The  
+typical XRD pattern of heat -treated ARDB -3 coating   
+material is shown in figure 2. Properties of the coating  
+materials are shown in table 2.  
+2.3 Coating material processing (slip making)  
+The frit is further processed to make a thick paint like  
+slurry to enable its uniform and thin application on the  
+clean metal parts by conventional spra ying or dipping  
+processes. In order to make sprayable slurry, the frit is  Table 1.  Approximate oxide compositions of coating materials  
+studied.        
+Oxide  ABK -13 ARDB -3       
+SiO 2 30–40  40–50  
+MgO  10–20  1–3 
+ZnO  – 30–40  
+Al2O3 15–25  10–20  
+TiO 2 10–20  – 
+B2O3  5–15  1–3 
+CoO  – 0–1 
+NiO – 0–1 
+R2O (R  = Na, K)   5–10  –       
+ 
+Figure 1.  DTA pattern of coating material based on ZnO –Al2O3–SiO 2 glass.  
+ 
+
+High  temperature  resistant  glass –ceramic  coating  for  gas  turbine  engine  components  
+ 691
+milled in a porcelain ball mill along with various mill  
+additions and water (shown separately in table 3). The  
+rheological properties of the coating material slips are  
+very important  for ensuring proper application of the  
+coating on the substrate. The slip is characterized by  
+measuring its specific gravity, particle size distribution and  
+viscosity. The specific gravity of the aged slip is mea -
+sured using an electronic weighing balance  (Shim adzu 
+LIBROR AE -210). The normal specific gravity of a sta n-
+dard slip suitable for spraying a thin coating (100 –150  µ) 
+is in the range of 1 ⋅4–1⋅6. The particle size distr ibution of 
+the slip is measured by Sedigraph technique. The average  
+particle size of the milled coating materials in the slip form  
+is in the range of 4 ⋅4–4⋅6 µ. The viscosity is mea sured  
+at ambient condition with a Fann cup and bob type   
+viscometer. The results of viscosity measurement at  
+diffe rent stress levels are shown in table 4.  
+2.4 Metal surface preparation  
+Before application of the coating material slip on the metal  
+substrate (thermal expansion, 138  × 10–7/°C from RT to  
+600°C), the metal surface needs to be cleaned thoroughly  
+by thermal degreasing and sand blasting to r emove al l 
+contaminants to ensure proper bonding of the coating  
+material with the metal surface.  2.5 Coating application  
+The coating material in the slip form is applied on the  
+clean metal surface by spraying up to the required thic k-
+ness (50 –70 µ) and dried initial ly in ambient condition  
+and subsequently in an air oven to remove moisture. The  
+dried coated sample is then fired in a preheated electrical  
+muffle furnace at 1150 –1200°C for a few min, the coa t-
+ing material then fuses and reacts with the clean metal  
+surface to form a strongly adherent coating. The coating  
+is vis ually examined and the same operation is repeated  
+to build up required thickness of 100 –120  µ on the metal  
+surface. The coating is again examined visually for any  
+proces sing defects.  
+2.6 Coating characterization  
+The thickness of the resultant coating was measured by  
+an eddy current based thickness -measuring instrument  
+(Pulsecho systems) with ND -2 type probe, suitable for  
+non-ferrous alloys. The resultant coating surface has been 
+character ized by optical microscope (Leitz Ortholux pol -
+BK optical microscope). The typical optical micrographs  
+of ARDB -3 coating without heat treatment (magnific a-
+tion, 500×) and heat -treated ABK -13 coating (magnific a-
+ 
+Figure 2.  XRD pattern of a typical heat treated ARDB -3 coating m aterial.  
+ 
+Table 2.  Properties of coating materials studied.        
+Property  ABK13  ARDB -3       
+Fusion temperature  1160°C  1200°C  
+Heat treatment sche dule 880°C/1  h & 1020°C/1  h 980– 1000°C/1  h 
+Thermal expansion RT to 600°C (× 10–7) 72–76/°C  44–46/°C  
+Phase o btained from XRD analysis  Magnesium aluminium titanate,  
+aluminiu m titanate and magn esium silicate  Willemite, cristobalite and  
+gahnite       
+ 
+
+Someswar  Datta  and  Sumana  Das 
+ 692
+tion 200×) are shown in figures 3 and 4, respect ively. 
+Phase analysis of the resultant coatings before or after  
+heat treatment was done by X -ray diffraction analysis  
+(Philips PW1710 X -ray diffractometer). Depending on  
+the availability of the target material, CuK α (Ni -filter) 
+was used. Goniometer speed w as selected at ~ 6°/min for  
+different samples. Figure 5 shows a typical XRD pattern  
+of heat -treated ABK -13 coating sample. Figure 6 shows a 
+typical XRD pattern of heat -treated ARDB -3 coated  
+sample. The coating surface was characterized by sca n-
+ning electron  microscope (SE 440 Leo -Cambridge). The  
+samples for SEM study were prepared by suitably etching 
+the surface with very dilute HF solution to reveal the e x-
+act microstructure. Some typical scanning electron m i-
+crographs of different coating systems studied are  shown  
+in figures 7 –8. To characterize the coating metal inte r-
+face, small chips of coated samples was cut perpendicular 
+to the coating plane using a slow speed cutting machine  
+(Isomet, 11 –1180, Bucher Ltd., USA) with the help of  
+diamond blades. Figure 9 sh ows a typical SEM micr o-
+graph of the coating metal interface.  
+2.7 Coating properties evaluation  
+The abrasion resistance property of the coatings was mea -
+sured as per IS: 3972 –1968 standard in P.E.I. Abr asion 
+tester equipment and the results are expressed in terms of  
+loss in weight of the coating material against 50,000 cy-
+cles of abrasion. The bond strength of the resultant coa ting 
+with the substrate was measured indirectly by measuring  
+adherence at 90° -bend test. A 4 ″ long, 2″ wide and 2  mm 
+thick coated specimen was forced to bend in the middle  
+to make an angle of ~ 90°, the amount of coa ting material 
+chipped off from the bend edge qualit atively indicate the  
+bond strength of the coating.   To determine the thermal shock resistance property as  
+per IS: 3972 –1968, coated metallic coupons are heated to 
+the desired temperature in an electrically heated furnace  
+and allowed to soak for 5 –10 min to attain the thermal  
+equilibrium, then taken out and  instantly quenched in  
+cold water at room temperature. Then the sample is e xa-
+mined for any surface damage. The process is repeated  
+till any damage occurs or it passes 10 such cycles. The  
+high te mperature resistance of the coating was measured  
+by the rmal e ndurance test at a specific temperature. For  
+thermal endurance test, weighed samples were heated in  
+an ox idizing atmosphere to the desired temperature and  
+allowed to soak for a certain period of time (25 –100  h). 
+After that it is taken out, cooled to room t emperature and 
+weighed to measure any weight change to indicate oxid a-
+tion of metal. Oxidation rates were obtained from gr a-
+vimetric measurements at selected time intervals. Weight  
+change data were normalized to the total surface area to  
+obtain weight change  per unit area. For the cycled sa m-
+ples, the time out of the furnace, which included both  
+cooling and weighing, was ~ 15 min. The balance used for  
+gravimetric analysis was estimated to have an unce rtainty 
+of ±  0⋅1 mg. 
+3. Results and discussion  
+3.1 Magnesium –aluminium –titanate based  
+glass –ceramic system  
+The coating material (ABK -13) developed is a magn esium –
+aluminium –titanate based glass –ceramic compos ition (as  
+observed in figure 7) which can be applied on nickel base 
+super alloys by vitreous enameling technique. The coa t-
+ing material has a blue colour with white tinges. The fi r-
+ing temperature of the coating material slip is ~ 1160°C 
+which is below the scaling temperature of the substrate  Table 3.  Details of mill additions in wt% used with different  
+coating systems.        
+Mill additions (g)  CG-ABK -13 ARDB -3       
+Frit ( – 20 mesh) powder  100⋅0 100⋅0 
+Fume silica  0⋅0–3⋅0 0⋅0–3⋅0 
+Washed Cr 2O3 0⋅0–5⋅0 0⋅0–5⋅0 
+Cobalt oxide  0⋅0–0⋅50 0⋅0–0⋅50 
+Washed China clay  0⋅0–5⋅0 0⋅0–5⋅0 
+Water   50–70   50–70  
+Milling time   40 h  48 h       
+ 
+Table 4.  Viscosity measurement data of ARDB -3 slip.          
+rpm Deflection  Average  Viscosity  
+(c. poise)            
+600 7 7 7   3⋅5 
+300 4⋅5 5 4⋅75   4⋅75 
+200 3 3⋅5 3⋅25   4⋅875 
+100 2 2⋅5 2⋅25   3⋅75           
+ 
+Figure 3.  Optical micrograph of ARDB -3 virgin coating at  
+500 × magnification.  
+ 
+
+High  temperature  resistant  glass –ceramic  coating  for  gas  turbine  engine  components  
+ 693
+metal. After proper firing the r esultant coating shows a  
+glossy bluish steel gray colour without any visible d e-
+fects, which after proper heat treatment becomes a glass –
+ceramic with dirty gray colour and less glossy (fi gure 5).  
+The thermal expansion coefficient of the coating material  
+from room temperature to 600°C is ~ 70 × 10–7 which is  
+quite low in comparison with that of nickel based super  
+alloys (138  × 10–7). However, this gives a very good a d-
+herent coating when thin coating (100 –150  µ) is a pplied. 
+The processing parameters (milling t ime, milling charge,  
+mill additions etc) for the prepar ation of coating material  
+slip are standardized to obtain the optimum properties  
+(particle size and specific gravity) to get the required thin 
+coating without any defect. Because of this large diffe r-
+ence in the linear thermal expansion coeff icient between  
+coating material and metal substrate, the coating has been applied in two stages of application to avoid generation  
+of excessive stress within the glass (coating) –metal inte r-
+face and achieve the desire d thic kness and finish.  
+ The DTA pattern of the coating material showed two  
+transitions, one endothermic at 880°C, the nucleation tem -
+perature and the other exothermic at 1020°C, the growth  
+temperature. The heat -treatment of the resultant glassy  
+coating yielded one glass –ceramic coating. The XRD  
+analysis of the resultant glass –ceramic coating i ndicates 
+magnesium aluminium titanate as the major phase along  
+with magnesium silicate and aluminium titanate as minor  
+phases. The sca nning electron micrograph of heat treated  
+coating (Biswa s et al  1986) indicates a homogeneous  
+microstructure with predominant dispersion of tiny (1 –
+2 µ) magnesium –aluminium –titanate micro -crystals. This  
+unique microstructure is responsible for the exce llent 
+abrasion resistance property of the resultant heat tre ated 
+coatings. The micr ostructure showed impervious nature  
+of the coa ting which accounts for the oxidation and hot  
+corrosion resistance of the coating, because the coating  
+acts as a physical barrier between the enviro nment and  
+the metal substrate even at h igh operating te mperature.  
+ The Vicker’s microhardness of the coating u sing 100  g 
+load is ~ 840 HV and abrasion resi stance measured in a  
+PEI abrasion tester is 0 ⋅6 mg/cm2 loss in weight after  
+50,000 cycles. The thermal shock resistance of the glass –
+ceramic coating was found to be mo re than 10 cycles when  
+repeatedly heated to 750°C and immed iately quenched in  
+cold water and examined for any chipping or spalling  
+defects. The 90° -bend test showed only traces of coating  
+chipping off from the most convex surface which ind icates  
+strong adh erence of coating with the alloy su bstrate. The  
+operating temperature of this coating system is limited to  
+750°C and cannot be used successfully at engines having  
+higher operating temperature like 1000°C.  
+ 
+Figure 4.  Optical micrograph of heat -treated ABK -13 coating 
+at 200  × magnification.  
+ 
+ 
+ 
+Figure 5.  XRD pattern of heat treated ABK -13 coating.  
+ 
+
+Someswar  Datta  and  Sumana  Das 
+ 694
+3.2 Study of ZnO –Al2O3–SiO 2 based coating system  
+In order to achieve a coating system having similar m e-
+chanical and thermal properties which can o perate at  
+higher working temperature like 1000°C, some new co m-
+positions were formulated based on ZnO –Al2O3–SiO 2 
+system. The reason of selection of this type of glass sy s-
+tems is manifold, as shown below (Donald 1993).   
+• The glasses in this system can be melted at suitably  
+lower temperatures ( ~ 1450°C).  
+• The constituent oxides possess a relatively low v apour 
+pressure at desired working temperature of the coa ting 
+(1000°C).  
+• These glasses can be suitably heat treated to generate a 
+variety of glass ceramics having superior set of pro -
+perties and desired thermal expa nsion coefficients.   
+ Based on the literature data (Donald 1993), sui table 
+glass compositions are designed for having thermal st a-
+bility for continuous use at 1000°C and also having co m-
+parable mechanical and thermal properties. A number of  
+glass compos itions (ARDB -3 in table 1)  have been mel -
+ted and studied to generate different glass –ceramics. The  
+typical DTA curve (figure 1) showed number of nucle a-
+tion and growth temperatures at ~  600, 660, 952, 1040  
+and 1160°C, respectively. The typical linear thermal e x-
+pansion coefficient of  the coa ting material is 44 –46 × 
+10–7/°C from RT to 600°C. Subsequent heat trea tment of  
+the amorphous coating materials using different heat  
+treatment schedules resulted in a variety of glass –ceramics,  
+which were characterized by XRD analysis (powder di f-
+fraction file 1967).  
+ These coating materials can be processed and applied as  
+a coating on metal substrates at a te mperature of 1200°C. 
+But the resultant coatings are porous and not very glossy  
+because of higher m aturing temperature and porosity.  Further hea t-treatment or prolonged exposure to working  
+temperature (1000°C) reduced the abrasion r esistance of  
+the resultant coating and increased crystal content which  
+adversely affected thermal expansion coefficient and r e-
+sulted in premature failure of the coating  in thermal shock  
+measurement test.  
+ Further, the coating upon thermal endurance test at  
+1000°C for 25  h became matt and the co lour changed  
+from greenish gray to steel black and increase of weight  
+is observed. This colour change may be due to excessive  
+oxidation of the base alloy caused by e xcessive perme a-
+tion of oxygen through the pores present in the coating  
+followed by diffusion of resultant metal oxide in the  
+coating matrix. To increase the amount of glassy phase in 
+the resultant coating (in order to lower down the matu r-
+ing temperature an d reduce porosity in the resultant coa t-
+ings) as well as to improve workability, the above zinc  
+ 
+ 
+Figure 6.  XRD pattern of heat -treated ARDB -3 coating.  
+ 
+ 
+Figure 7.  SEM micrograph of virgin CG -ABK -13 coating.  
+ 
+
+High  temperature  resistant  glass –ceramic  coating  for  gas  turbine  engine  components  
+ 695
+alumino sil icate based coating material is blended along  
+with some standard high temperature resistant coating  
+compositions like ABK -103 (a BaO –MgO –SiO 2 glass),  
+B-55A (a BaO –SiO 2 glass) and ABK -13, respectively.  
+The resultant coatings in all the three cases after firing at  
+1200°C were found to possess glossy appearance, chara c-
+teristics of a vitreous coating. At the first instance, the  
+abrasion resistance property of these coatings was mea s-
+ured. The results indicate that in case of mixed coat with  
+ABK -13 the resultant coating (ARDB -3) exhibits a loss  
+in weight value of ~ 0⋅4–0⋅5 mg/cm2. In the other two cases,  
+the abrasion resistance of the resultant coatings was  
+found to deteriorate as compared with the starting coa t-
+ings and these compositions were not persuaded any fu r-
+ther. The resultant coating ARDB -3 has good glossy  
+surface finish without any porosity and the processing is  
+simple. The thermal shock resi stance tes t carried out at  
+1000°C for 10 cycles also indicates its suitability. By  
+studying the abrasion resistance property of resultant  
+coatings over a wide compositional variation, the opt i-
+mized composition of this mixed coating system was  
+found to belong to a 50  : 50 wt/wt ratio.  
+3.3 Study of thermal endurance and thermal shock  
+resistance of resultant mixed coating (ARDB -3) 
+The thermal properties of the resultant coa tings (ARDB -
+3) are as targeted. Thermal shock resistance is 1000°C/10 
+cycles and thermal endur ance test at 1000°C/100  h 
+showed no chipping and negligible weight gain as shown  
+in figure 10. One nickel based super alloy su bstrate of  
+similar dimension and weight was used as a control du r-
+ing the thermal endurance test. The changes in weight of  
+the samp les were plotted with time and the result shows  
+that the coating provides oxidation resistance to the u n-
+derlying substrate metal. Moreover change in working  
+temperature by 50°C does not effectively change the ox i-dation resistance of the coating. Only compl ete crystall i-
+zation along with change of colour of the coating is  
+observed.  
+3.4 Characterization of coating  
+The XRD analysis reveals presence of only gahnite as the 
+major crystal phase in the coating (shown in figure 6)  
+although, in the heat treated coatin g material, willemite  
+and cristobalite phases are also present as major phases.  
+This new glass –ceramic is absolutely unique in nature,  
+because zinc alumino silicate, magnesium aluminium  
+titanate and magnesium zinc silicate glass ceramics are  
+all well stud ied in the literature but report of any glass –
+ceramic with gahnite as major phase has not been r e-
+ported earlier (Donald 1993). This apparently unusual  
+change in the resultant microstructure could possibly be  
+due to the presence of significant amount of mag nesium –
+aluminium –titanate -based glass in conjunction with highly  
+crystallizable zinc alumino silicate glass ceramic in the  
+coating matrix. In fact, presence of the second glassy  
+matrix possibly helped to increase the amorphous nature  
+ 
+Figure 8.  SEM micrograph of heat treated ARDB -3 coating.  
+ 
+ 
+Figure 9.  SEM micrograph of ARDB -3 coating interface.  
+ 
+ 
+Figure 10.  Results of thermal endurance test at 1000° C for  
+100 h (ARDB -3H indicates similar test at 1050°C for same  
+time).  
+
+Someswar  Datta  and  Sumana  Das 
+ 696
+ of the resultant coati ng (as evident from the glossy nature 
+of the coating) and induces magnesium aluminium tita -
+nate crystallites during firing of the coating. These cry s-
+tallites or nucleuses prompt the selective formation of  
+gahnite crystal phases having similar crystal struc ture (at  
+the expense of willemite and cristobalite crystal phases)  
+in the resultant coating during subsequent heat treatment.  
+The coated samples were examined by optical micro scopy  
+and SEM (figures 3 and 8). These micr ographs showed  
+homogeneous impervious microstructures which also  
+corro borates with the above explanation and experime n-
+tally observed data (Sen  et al  1989; Majumdar and Jana  
+2001). Figure 9 shows the SEM micrograph of the coa t-
+ing metal interface, which showed a continuous graded  
+interface with  highly corroded metal surface ind icating 
+strong chemical bonding and excellent adherence of coa t-
+ing with the metal substrate.  
+4. Conclusions  
+(I) Two new glass compositions (based on magn esium –
+aluminium –titanate and ZnO –Al2O3–SiO 2 glass sy stems) 
+suitable f or appl ication on nickel base super alloys has  
+been developed.  
+(II) The process of application of the developed coating  
+materials to yield high temperature resistant coa tings on  
+nickel base super alloys for gas turbine applic ation has  
+been standardized.  
+(III) The ZnO –Al2O3–SiO 2 based coating (ARDB -3) is  
+suitable for continuous use at 1000°C te mperature.  
+(IV) The developed coatings exhibit high abrasion resi s-
+tance (loss in weight value of 0 ⋅4–0⋅6 mg/cm2 in 50,000  
+cycles in P.E.I. abrasion tester).  
+(V) The c oatings exhibit high thermal shock resi stance 
+(no chipping or spalling) on 10 c ycles of thermal shock  
+between room temperature and the working te mperature.  
+(VI) The ZnO –Al2O3–SiO 2 based coating (ARDB -3) ex -
+hibits negligible increase in weight a fter 100  h of static  
+oxidation test at 1000 –1050°C.  
+Acknowledgements  
+The authors wish to thank Dr (Mrs) S Sen for SEM, Dr   A Chakravorty for XRD analysis and Dr D Basu for  
+DTA.  
+References  
+Andrews A I 1961 Porcelain enamels (Illinois, USA: The   
+Garard Press)  
+Biswas  K K, Datta S , Das S K, Ghose  M C, M azumdar A and  
+Roy N 1986 Trans . Ind. Ceram . Soc. 45 43 
+Chatterji D, DeVries R C and Romeo G 1976 Protection of  
+superalloys for turbine application , in Advances in corrosion 
+science and techno logy (eds) M G Fontana and R W S taehle 
+(New York: Plenum Press) Vol. 6 , pp 1 –87 
+Datta Someswar 1995 Handbook of ceramics (ed.) S Kumar  
+(Calcutta: Kumar & Associates) Vol. II , pp 289 –299  
+Datta S 1998 Bull. Mater . Sci. 21 421 
+Datta  S 1999a High temperature resistant coatings for aer o-
+nautic al application , in National seminar on coating , plating 
+and paints -99 (Koraput: H.A.L.)  
+Datta  S 1999b High temperature resistance coa tings for gas  
+turbine components for aeronautical applications , in National  
+seminar on engineering ceramics : Prospects in t he new mi -
+llennium  (Kolkata: CGCRI)  
+Datta S 2003 A synergistic composition useful for making ther -
+mally stable non -metallic coating on metals, Patent applic a-
+tion no. 98/DEL/03  
+Datta S, Guha A K, Sarkar S and Majumdar A 1998 Silico -
+aluminising and heat tre atment protective coatings deve loped  
+at CGCRI, Kolkata , in National seminar on indigeniz ation 
+and vendor develo pment  (Koraput: H.A.L.)  
+Donald I W 1993 J. Mater . Sci. 28 2841  
+Huminik J Jr 1963 High temperature inorganic coatings  (New  
+York: Rei nhold Publish ing Corporation) pp 68 –69 
+Majumdar A and Jana S 2001 Bull. Mater . Sci. 24 69 
+Maskal K A and White D 1986 Vitreous ename lling: A guide to 
+modern enamelling practice (London: Institute of Ceramics,  
+Pergamon Press)  
+Meetham G W 1986 Mater . Sci. Technol . 2 290 
+Meetham G W 1989 Recent advances and d evelopments in  
+coatings , in Seminar on advances in plating and coating tech -
+nology , Bangalore  
+Powder diffraction file (Revised) 1967 Pub. Joint Co mmittee 
+on Powder Diffraction Standards  
+Sen R, Datta S, Das S K and Basu  S K 1989 Wear  130 249 
+Vargin V V 1966 Technology of enamels (London: Maclaren  
+and Sons Ltd)  
+ 

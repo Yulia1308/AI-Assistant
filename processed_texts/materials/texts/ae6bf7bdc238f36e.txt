@@ -1,0 +1,454 @@
+Author’s Accepted Manuscript
+Comparison of hot corrosion behavior of
+nanostructured ScYSZ and YSZ thermal barrier
+coatings in the presence of molten sulfate and
+vanadate salt
+M.R. Loghman-Estarki, R. Shoja Razavi, H. Edris,
+S.R. Bakhshi, M. Nejati, H. Jamali
+PII: S0272-8842(16)00190-5
+DOI: http://dx.doi.org/10.1016/j.ceramint.2016.01.14 7
+Reference: CERI12123
+To appear in: Ceramics International
+Received date: 8 December 2015
+Revised date: 13 January 2016
+Accepted date: 21 January 2016
+Cite this article as: M.R. Loghman-Estarki, R. Shoj a Razavi, H. Edris, S.R.
+Bakhshi, M. Nejati and H. Jamali, Comparison of hot  corrosion behavior of
+nanostructured ScYSZ and YSZ thermal barrier coatin gs in the presence of
+molten sulfate and vanadate salt, Ceramics International,
+http://dx.doi.org/10.1016/j.ceramint.2016.01.147
+This is a PDF file of an unedited manuscript that h as been accepted for
+publication. As a service to our customers we are p roviding this early version of
+the manuscript. The manuscript will undergo copyedi ting, typesetting, and
+review of the resulting galley proof before it is p ublished in its final citable form.
+Please note that during the production process erro rs may be discovered which
+could affect the content, and all legal disclaimers  that apply to the journal pertain.
+www.elsevier.com /locate/ceri
+
+Comparison of hot corrosion behavior of nanostructured ScYSZ and 
+YSZ thermal barrier coatings in the presence of molten sulfate and 
+vanadate salt 
+M. R. Loghman-Estarkia,1, R. Shoja Razavia, H. Edrisb, S. R. Bakhshia, M. Nejatic , H. Jamalia 
+aDepartment of Materials Engineering, Malek Ashtar University of Technology, Isfahan, Ira n 
+bDepartment of Materials Engineering, Isfahan University of Technology, Isfahan, Ira n 
+cDepartment of Ceramics, Materials and Energy Research Center, P.O. Box 31787-316, Kara j, Iran 
+ 
+ 
+Abstract 
+Hot corrosion behavior of nanostructured scandia (3.6 mol%) and yttria (0.4 mol%) stabilized 
+zirconia (4ScYSZ) and yttria stabilized zirconia (4YSZ) were investigated. Thus, duplex 
+TBCs (thermal barrier coatings), composed of a bond coat (NiCrAlY) and a top coat 
+(4ScYSZ or 4YSZ), were deposited on the IN738LC Ni-based supperalloy by atmospheric 
+plasma spraying (APS). Hot corrosion studies of plasma sprayed TBCs were conducted in 45 
+wt% Na 2SO 4 + 55 wt% V 2O5 molten salt at 910 °C for different times. Based on the results, it 
+was revealed that ScYSZ coating has more hot corrosion resistance than YSZ coatings. 
+Moreover, the mechanisms of degradation of both TBCs under corrosion salt were suggested. 
+ 
+Keywords : Nanostructured Thermal barrier coating; Hot corrosion; Atmospheric plasma 
+spray; ScYSZ, YSZ 
+ 
+1. Introduction 
+Thermal barrier coatings (TBCs) are being used in turbines blades in order to increase 
+operation temperature and efficiency of gas turbine [1-5]. Nowadays, 4 mol.% (~7 wt %) 
+yttria doped zirconia (4molYSZ or 7wt.YSZ) is widely used as standard TBC topcoat 
+material  [11,12]. Yttria stabilized zirconia in presence of fuels impurities (vanadium and 
+sodium), display a poor hot corrosion resistance  [8-10].  One of the strategies to improve hot 
+corrosion resistance of YSZ is co-doping some rare earth material in YSZ material such as 
+In2O3, Sc 2O3, CeO 2, YTaO 4, etc [2, 3, 10]. 
+The ScYSZ coating has superior phase stability and strength and fracture toughness to the 
+YSZ coating [14, 15]. In many research, often hot corrosion resistance of traditional YSZ 
+                                                           
+1Corresponding author. Tel.:+98 312 522 5041; fax: +98 312 522 8530. 
+  E-mail address: loghman57@gmail.com (M.R. Loghman). 
+
+coatings was evaluated, however little attention has been paid to the comparison of hot 
+corrosion behavior of nanostructured ScYSZ and conventional YSZ coating.  
+It have been reported that nanostructured TBCs show supperior resistance to wear, erosion, 
+corrosion, thermal insulation and mechanical properties as compared to their conventional 
+counterparts  [16-19 ].  
+In this study, both nanostructured 4ScYSZ and 4YSZ TBCs were sprayed onto Inconel 738 
+supperalloy by atmospheric plasma spraying. Then, hot corrosion behavior of both TBCs in 
+the presence of V 2O5 + Na 2SO 4 molten salt is reported.  
+2. Materials and method 
+2. 1. Materials 
+Ni-based supperalloy (Inconel 738, Ni-15Cr-8.5Co) was used as the substrate with the 
+dimension of 10mm×10mm×10mm. Two types of powders were used: Amdry 962 (Ni –
+22Cr –10Al –1Y, - 106+52 μm) as bondcoat and S cYSZ and YSZ nanopowders that were 
+prepared in large scale by the polymeric route [20 ,21] as TBC or ceramic topcoat layer. 
+2. 2. Granulation of 4ScYSZ and 4YSZ Nano powders 
+For improving flow ability of nanopowder in plasma jet, before plasma spraying, nano 
+powders must be granulated by spray drying method . To this end,  we previously optimized 
+condition of granulation and published in ISI journals [22, 23]. Some specifications of 
+powders used for plasma spraying are shown in Table 1. 
+2. 3. Air plasma spraying 
+Prior to plasma spraying process, the substrates were grit blasted by alumina particles with 
+the size of 125 μm. Plasma spraying was carried out with a Plasma -Technik AG; Switzerland 
+F4-MB gun (Sulzer-Metco; Switzerland) in air. Argon and hydrogen were the primary and 
+secondary plasma gas, respectively. Plasma spraying parameters are shown in Table 2. 
+ 
+2. 4. Hot corrosion test 
+In order to evaluate hot corrosion behavior of coatings, a mixture of 55 wt%V 2O5 and 45 
+wt%Na 2SO 4 powders was poured over the surface of coatings in a 3 mg/cm2 concentration. 
+The specimens were heated in air atmosphere at 910 °C for different times and then cooled 
+down inside the furnace. The specimens were inspected at 6, 12, 18, 30, 100 and 300 hour. 
+2. 5. Coating characterization 
+The coatings were characterized by a field emission scanning electron microscopy (F ESEM; 
+S-4160, Hitachi Ltd., Japan). The phase analysis of coatings was done by X-ray 
+diffractometry (XRD: BrukerD8 Advance diffractometer, Germany), operating with Cu- Kα 
+radiation (0.15406). The surface roughness (R a) of substrates prior to spraying was measured 
+
+by a roughness tester (MitutoyoSJ-201P, Japan). The measured surface roughness (R a) of 
+substrates was 9.10 μm.  The highly reflective coating material and the high contrast 
+difference between the dim voids meant that the porosity inside the topcoat microstructure 
+could likely be distinguished by image analysis software. Therefore, 20 polished cross-
+sections of the as-sprayed ScYSZ and YSZ coating SEM micrographs at various 
+magnifications were selected to identify the relative porosity fraction. 
+3. Results and discussion  
+3.1. morphologies of the ScYSZ and YSZ nanogranules 
+Fig. 1 shows the morphologies of both ScYSZ and YSZ nanogranules after spray drying 
+process. As can be observed, both agglomerated YSZ (Fig. 1a) and ScYSZ (Fig. 1b) g ranules 
+show semispherical shape with different sizes ranging from 20 μm to 130 μm. Fig. 1 ( c, d) 
+exhibit the high magnification view of top surface of YSZ and ScYSZ granules. As can be 
+seen, each granule is composed of a large number of nanoparticles with diameter of 40-50 
+nm. Fig. 2 displays the XRD patterns of the YSZ and ScYSZ nanogranules. According to this 
+pattern, both nanopowders, was consisted of tetragonal (t) phase.  
+3.2. Characterization of as sprayed coatings 
+Fig. 3 shows the polished cross section of the as- sprayed nanostructured YSZ and ScYSZ 
+coatings. Topcoat and NiCrAlY bond coat layer clearly observed in this figure. The porosity 
+within the microstructure of YSZ and ScYSZ coatings, estimated by image analysis, equals to 
+13±3% and 11±2%, respectively.  
+Fig. 4(a, b) show the SEM micrographs of top surface of as sprayed YSZ and SYSZ coa tings. 
+As can be seen, top surface of both coatings are very rough due to splats that deposited on 
+surface with different flattening parameters. Pores, microcracks, splat boundaries and un-
+melted particles are also observable on the top surface of coatings. Fig. 4(c, d) shows that the 
+YSZ and ScYSZ have a bimodal microstructure including the fully molten and semi-molten 
+nanostructured agglomerates. The percentage of nano-zones embedded in YSZ and ScYSZ 
+coatings structure was approximately 21±2% and 20±3%, respectively. 
+Fig. 5 illustrates the XRD patterns of as-plasma sprayed YSZ and ScYSZ coatings. 
+According to these patterns, YSZ and SYSZ layers consisted of non-transformable tetragonal 
+(t׳ )phase. The t ׳ phase has lower c and c/a compared with the normal tetragonal (t) phase 
+(where a, c denote the lattice parameters) [24-26]. 
+3.3. Characterization of YSZ and ScYSZ coatings after hot corrosion 
+Fig. 6a shows the FESEM images of top surface of YSZ coating after different hot corrosion 
+test. As clearly shown in this figure, after 6 h of hot corrosion test, the rod-type crystals (B) 
+were clearly observed on the coating surface. With increasing time of hot corrosion test from 
+6 h to 30 h, the length and diameter of these rod-like crystals were increased from 2 µm and 
+200 nm to 6 µm and 500 nm, respectively.  
+
+Fig. 6b shows the FESEM images of top surface of ScYSZ coating after 6- 300 h of hot 
+corrosion test. As can be seen in this figure, small amount of the rod-type crystals (B), afte r 
+18 h of hot corrosion test, have been created on the coating surface (A).  
+The XRD patterns of both coatings after hot corrosion test are shown in Fig. 7. According to 
+these patterns (Fig. 7b), after 30 hour of hot corrosion test, ScYSZ coating maintain the t´ 
+phase but YSZ coating (Fig. 7a), suffer  t     m transformation. Moreover, even after 100 h 
+and 300 h of hot corrosion test, little amount of tetragonal phase transformed to the 
+monoclinic phase (m-phase) in the ScYSZ coating. Also, no reflections corresponding to the 
+YVO4 or ScVO4 were observed after 300 h of hot corrosion (Fig. 7b). Research show that 
+ceria, yttria stabilized zirconia (CYSZ) coating in the presence of vanadate-sulfate salt caused 
+mineralization effect. It means CeO 2 compound depleted from zirconia structure [3]. 
+However, this phenomenon did not occur for ScYSZ coating. 
+The formation and growth rate of hot corrosion products (YVO 4 crystals and monoclinic 
+ZrO 2) can be display the rate of destabilization in hot corrosion test. The volume fractions of 
+monoclinic ZrO 2 in both TBCs were calculated by the following equation [27-29]: 
+/g1839%= I(111)+ /g1835(1−11)
+I(111)+ /g1835(1−11)+ /g1846 ×100  
+Where I(111)  and /g1835(1−11)  are the intensity of monoclinic ZrO 2 (111) and (1-11) 
+reflections, respectively, and T is the intensity of tetragonal ZrO 2 (101) reflection in XRD 
+patterns after hot corrosion test. The quantities of destabilized zirconia phase (M%) have 
+been compared in Table 3. This table shows the M% of ScYSZ sample was increased up to 
+1.8-5.6%, as hot corrosion time was increased up to 300 h, but in the case of YSZ coating, 
+M% was increased from 10% to 24 percent with increasing corrosion duration from 6 to 30 h. 
+Moreover, for nanostructured YSZ coating, there was high amount of YVO 4 composition 
+(main reflection is at 2θ= ~25°) during the hot corrosion test, while for the ScYSZ one, XRD 
+result didn’t show YVO 4 formation. This is due to low amount of dopant (below 1wt.%) in 
+zirconia structure. It should be noted that the amount of Y 2O3 was doped in ScYSZ coating is 
+0.4 mol. %. 
+Fig. 8 presents FESEM micrographs of the polished cross section of YSZ and SYSZ coatings 
+after 30 and 300 h of hot corrosion test, respectively. According to this image, the 
+degradation and loosening of both coatings along localized cracks due to formation of hot 
+corrosion products is clearly seen. The ScYSZ coating, after 300 h, easily separated from 
+substrate while this happening did not occur after 100 h of hot corrosion test. Fig. 8 (b) shows 
+that from total thickness of NiCrAlY layer (120 to 140 microns), after 300 h of hot corrosion 
+test, approximately 50 to 60 microns of NiCrAlY has been remained on the substrate. This 
+means that spallation of ScYSZ sample has occurred within NiCrAlY layer. Also, the 
+presence of vanadium within NiCrAlY layer, according to the X-ray map and EDS analysis 
+of bondcoat layer (show ref. 30), can be confirm infiltration of corrosive salts into NiCrAlY 
+layer after 300 h of hot corrosion test. Fig. 9 shows XRD pattern of bond coat layer of ScYSZ 
+sample after 300 h of corrosion test. According to this figure, formation of NiCr 2O4 and 
+
+NiAl 2O4 mixture was confirmed in this layer. The formation of spinel compound that is 
+accompanied rapid volume increase which generates localized stress and leads to the 
+spallation of ceramic topcoat layer from the bondcoat.  
+Porosities and defects (intra-splat cracks, inter-splat voids) in plasma sprayed TBCs provide 
+the possibility of infiltration of corrosive salts into TBCs structure and then according to the 
+possible reactions, these corrosive salts can react with stabilizers of partially stabilized 
+zirconia coating and caused damage of zirconia coating via stresses arise from formation of 
+hot corrosion products and transformation of tetragonal to monoclinic zirconia. This stresses 
+in YSZ layer as a top coating was significantly more than ScYSZ layer due to the more 
+YVO 4 formation and t     m transformation. 
+Therefore according to these results, hot corrosion behavior and failure mechanism of ScYSZ 
+TBCs in the present study comprises the following steps: 
+(1) Diffusion of molten salts through coating's defects within NiCrAlY layer. 
+(2) Formation of small amounts of YVO 4 rod-type crystals due to the Chemical reaction 
+of molten salts with yttria stabilizer of ScYSZ coating. 
+(3) Phase transformation of t'-ZrO 2 to m-ZrO 2 due to the ScYSZ coating stabilizer (yttria) 
+depletion which is accompanied by a large destructive volume expansion. 
+(4) Formation of horizontal microcracks in SYSZ topcoat due to the stresses arises from 
+formation of monoclinic ZrO 2 and rod-type crystals of YVO 4. 
+(5) By continuing penetration, interaction of molten salts with Cr and Al elements of 
+NiCrAlY bondcoat that can cause to form destructive mixture of spinel compounds 
+within bondcoat that resulted in stresses and spallation in NiCrAlY layer.  
+However, For YSZ coating, the Y 2O3 of YSZ, with reactions progression, depleted from 
+zirconia structure resulted in phase transformation from t'- to m-ZrO 2 [29, 31]. The process of 
+t′ to m -ZrO 2 is a martensitic-type phase transformation which accompanies the 3-5% volume 
+expansion [29]. In addition, the formation and growth YVO 4 crystals to the outward of 
+surface (Fig. 6a) will led to additional stresses in the coating. These stresses, together the 
+volume expansion stresses, can lead to cracking and degradation of YSZ TBCs in upon 
+cooling. 
+Conclusions 
+In summary, the hot corrosion behavior of scandia, yttria co doped zirconia, was compared to 
+the traditional YSZ coating. Results indicated that the hot corrosion mechanisms of 
+nanostructured YSZ and ScYSZ coatings were dissimilar. Results show that the degradation 
+of 4SYSZ sample was occurred within the bondcoat after 300 h of hot corrosion test due to 
+the formation of destuctive compound such as CrAl 2O4, and NiAl 2O4, while for 4YSZ TBC, 
+degradation was occurred in top coat layer due to the creation of stresses resulting from 
+reaction between corrosive salt and Y 2O3 (rod –like YVO 4 formation) and detrimental phase 
+transformation (t      m).  
+ 
+
+ 
+ 
+ 
+References 
+1. [1] A.G. Evans, D. Mumm, J. Hutchinson, G. Meier, F. Pettit, Mechanisms 
+controlling the durability of thermal barrier coatings, Progress in materials science 46 
+(2001) 505-553. 
+2. [2] R.L. Jones, D. Mess, India as a Hot Corrosion -Resistant Stabilizer for Zirconia, 
+Journal of the American Ceramic Society 75 (1992) 1818-1821. 
+3.  [3] R.L. Jones, Some aspects of the hot corrosion of thermal barrier coatings, Journal 
+of thermal spray technology 6 (1997) 77-84. 
+4. [4] B. Nagaraj, D. Wortman, Burner rig evaluation of ceramic coatings with 
+vanadium-contaminated fuels, Journal of Engineering for Gas Turbines and Power 
+112 (1990) 536-542. 
+5. [5] I. Gurrappa, Thermal barrier coatings for hot corrosion resistance of CM 247 LC 
+superalloy, Journal of materials science letters 17 (1998) 1267-1269. 
+6.  [6] H. Zhou, F. Li, B. He, J. Wang, B.-d. Sun, Nanostructured yttria stabilized 
+zirconia coatings deposited by air plasma spraying, Transactions of Nonferrous 
+Metals Society of China 17 (2007) 389-393. 
+7. [7] L. Wang, Y. Wang, X. Sun, J. He, Z. Pan, C. Wang, Thermal shock behavior of 
+8YSZ and double-ceramic-layer La2Zr2O7/8YSZ thermal barrier coatings fabricated 
+by atmospheric plasma spraying, Ceramics International 38 (2012) 3595-3606. 
+8.  [8] P. Mohan, B. Yuan, T. Patterson, V.H. Desai, Y.H. Sohn, Degradation of 
+yttria -stabilized zirconia thermal barrier coatings by vanadium pentoxide, 
+phosphorous pentoxide, and sodium sulfate, Journal of the American Ceramic Society 
+90 (2007) 3601-3607. 
+9. [9] P. Mohan, T. Patterson, B. Yao, Y. Sohn, Degradation of thermal barrier coatings 
+by fuel impurities and CMAS: thermochemical interactions and mitigation 
+approaches, Journal of thermal spray technology 19 (2010) 156-167. 
+10. [10] R. Jones, C. Williams, S. Jones, Reaction of vanadium compounds with ceramic 
+oxides, Journal of the Electrochemical Society 133 (1986) 227-230. 
+11.  [11] M.R. Loghman-Estarki, R. Shoja Razavi, H. Edris, H. Jamali, Life time of new 
+SYSZ thermal barrier coatings produced by plasma spraying method under thermal 
+shock test and high temperature treatment, Ceramics International 40 (2014) 1405-
+1414. 
+12.  [12] J. Jang, K. Dae-Joon, D. Lee, Unusual calcination temperature dependent 
+tetragonal monoclinic transitions in rare earth-doped zirconia nanocrystals, J. Mater. 
+Sci. 36 (2001) 5391. 
+13. [13] M. Leoni, R. Jones, P. Scardi, Phase stability of scandia –yttria-stabilized zirconia 
+TBCs, Surface and coatings technology 108 (1998) 107-113. 
+14. [14] R.L. Jones, Experiences in Seeking Stabilizers for Zirconia Having Hot 
+Corrosion-Resistance and High Temperature Tetragonal (t') Stability, DTIC 
+Document, 1996. 
+15.  [15] R. Jones, Scandia-stabilized zirconia for resistance to molten vanadate-sulfate 
+corrosion, Surface and Coatings Technology 39 (1989) 89-96. 
+16. [16] H. Chen, C. Ding, Nanostructured zirconia coating prepared by atmospheric 
+plasma spraying, Surface and Coatings Technology 150 (2002) 31-36. 
+
+a. [17] H. Jamali, R. Mozafarinia, R. Shoja Razavi, R. Ahmadi-Pidan,  
+comparision of hot corrosion behavior of nanostructrued and 
+convensional YSZ TBCs, Journal of European Ceramic Technology 34 
+(2014) 485-492  
+ 
+17.  [18] H. Jamali, R. Mozafarinia, R. Shoja Razavi, R. Ahmadi-Pidani, M. Reza 
+Loghman-Estarki, Fabrication and evaluation of plasma-sprayed nanostructured and 
+conventional YSZ thermal barrier coatings, Current Nanoscience 8 (2012) 402-409. 
+18.  [19] V. Chawla, B.S. Sidhu, D. Puri, S. Prakash, State of art: Plasma sprayed 
+nanostructured coatings: A review, Materials Forum, 2008, pp. 137-143. 
+19. [20] M.R. Loghman-Estarki, R.S. Razavi, H. Edris, Large scale Synthesis of Scandia, 
+Yttria Stabilized Zirconia (SYSZ) Nanoparticles and its APS coating, Cermaic 
+intentaional 39 (2013) 7817-7829 
+20. [21] M.R. Loghman-Estarki, R.S. Razavi, H. Edris, comarative studied on YSZ and 
+SYSZ solid solution, Crystal Engineering Communication 15 (2013) 5898-5909 . 
+21. [22] M.R. Loghman-Estarki, H. Edris, H. Jamali, R. Ghasemi, M. Pourbafrany, M. 
+Erfanmanesh, M. Ramezani, Spray drying of nanometric SYSZ powders to obtain 
+plasma sprayable nanostructured granules, Ceramics International 39 (2013) 9447-
+9457. 
+[23] M.R. Loghman-Estarki, H. Edris, H. Jamali, R. Ghasemi, M. 
+ourbafrany, M. Erfanmanesh, M. Ramezani, preparation of 
+plasmasprayable YSZ  nanogranules, Ceramics International 40 (2014) 
+3721-372 9  
+22. [24] R.S. Lima, B.R. Marple, Thermal spray coatings engineered from nanostructured 
+ceramic agglomerated powders for structural, thermal barrier and biomedical 
+applications: a review, Journal of Thermal Spray Technology 16 (2007) 40-63. 
+23.  [25] S. Park, J. Kim, M. Kim, H. Song, C. Park, Microscopic observation of 
+degradation behavior in yttria and ceria stabilized zirconia thermal barrier coatings 
+under hot corrosion, Surface and Coatings Technology 190 (2005) 357-365. 
+24. [26] M. Nejati, M. Rahimipour, I. Mobasherpour, Evaluation of hot corrosion 
+behavior of CSZ, CSZ/micro Al 2O3 and CSZ/nano Al 2O3 plasma sprayed thermal 
+barrier coatings, Ceramics International 40 (2014) 4579-4590. 
+25. [27] A. Afrasiabi, M. Saremi, A. Kobayashi, A comparative study on hot corrosion 
+resistance of three types of thermal barrier coatings: YSZ, YSZ+ Al 2O3 and 
+YSZ/Al2O3, Materials Science and Engineering: A 478 (2008) 264-269. 
+26. [28] X. Chen, Y. Zhao, L. Gu, B. Zou, Y. Wang, X. Cao, Hot corrosion behaviour of 
+plasma sprayed YSZ/LaMgAl11O19 composite coatings in molten sulfate –vanadate 
+salt, Corrosion Science 53 (2011) 2335-2343. 
+27. [29] R. Ahmadi-Pidani, R. Shoja-Razavi, R. Mozafarinia, H. Jamali, Evaluation of hot 
+corrosion behavior of plasma sprayed ceria and yttria stabilized zirconia thermal 
+barrier coatings in the presence of Na2SO4+ V2O5 molten salt, Ceramics 
+International 38 (2012) 6613-6620. 
+28. [30] M. R. Loghman-Estarki, et.al., Evaluation of hot corrosion behavior of plasma 
+sprayed scandia and yttriaco-stabilized nanostructured thermal barrier coatings, 
+Journal of the European Ceramic Society 35 (2015) 693 –702 
+29. [31] S. Bose, High temperature coatings, Butterworth-Heinemann, 2011. 
+ 
+ 
+ 
+
+ 
+Fig. 1- SEM images of YSZ (a, c) and ScYSZ (b, d) nanogranules with different 
+magnifications. 
+Fig. 2 - XRD patterns of the YSZ (a) and ScYSZ (b) nanogranules. 
+Fig. 3- SEM images of polished cross section of the as sprayed nanostructured YSZ (a) and 
+SYSZ (b) coatings. 
+Fig. 4- SEM micrographs of top surface of as sprayed YSZ (a, c) and ScYSZ (b, d) coatings. 
+Fig. 5 - XRD patterns of as- plasma sprayed YSZ (a) and ScYSZ (b) coatings. 
+Fig. 6- FESEM micrographs of top surface of YSZ (a) and ScYSZ (b) coatings after different 
+times of hot corrosion test. 
+Fig. 7- The XRD patterns of YSZ (a) and ScYSZ (b) coatings after different times of hot 
+corrosion test. 
+Fig. 8 - FESEM micrographs of the polished cross section of YSZ (a) and ScYSZ (b) 
+coatings after 30 and 300 h of hot corrosion test, respectively. 
+Fig. 9- The XRD analysis of bondcoat layer of ScYSZ coating after 300 h of hot corrosion 
+test.  
+ 
+
+ 
+ 
+ 
+Table 1. Some specifications of powders used for plasma spraying. 
+Manufactured 
+method, purchase Morphology Particle size 
+before and 
+after 
+agglomeration Type of 
+material 
+Inframat 
+company Semi-
+Spherical 50-60 nm, 20-
+95 µm YSZ 
+Sol-gel, spray 
+drying and 
+calcination Semi-
+Spherical 40-50 nm, 20-
+130 µm  ScYSZ 
+Sulzer metco, 
+Gas atomized Spherical 45-90 µm NiCrAlY 
+    
+ 
+  
+
+ 
+Table 2. Plasma spraying parameters and coating thickness (* is standard liter per minute). 
+Nozzle 
+and 
+injector 
+diameter 
+(mm) Powder 
+feed 
+rate 
+(g/min) Spray 
+distance 
+(mm) 
+Spray 
+angle (°) Carrier 
+gas 
+(Ar) 
+SLPM* Primary gas 
+(Ar) 
+Secondary 
+gas (H 2) 
+SLPM*  Current 
+(A) 
+Voltage 
+(V) Top and 
+bond coat 
+thickness 
+(µm) Type of 
+material 
+6, 1.8 18 120, 90 3.5 35, 10 600, 72 200±13, 
+110±10  YSZ 
+6, 1.8 18 120, 90 3.5 35, 10 600, 72 200±13, 
+110±10 ScYSZ 
+6, 2.5 40 
+120, 90 2.3 65, 14 600, 75 45-90 
+(particle 
+size) NiCrAlY 
+ 
+  
+
+ 
+ 
+ 
+Table 3. The volume fractions of m-ZrO 2 (%m) during high temperature thermal treatment  
+ 
+Time 
+(h)  %m(YSZ) %m(S cYSZ)  
+0 0 0 
+6 2.7 0 
+12 5.25 0 
+18 12.85  0 
+30 24.3 0 
+100 ---  3.9 
+300 ---  5.6 
+ 
+
+ 
+  
+
+
+ 
+  
+
+
+ 
+Fig. 3 
+
+
+ 
+ 
+Fig.4 
+  
+
+
+ 
+Fig. 5 
+  
+
+
+Fig6 
+
+
+ 
+ 
+Fig. 7 
+  
+
+
+ 
+Fig. 8 
+  
+
+
+ 
+Fig. 9 
+ 

@@ -1,0 +1,703 @@
+Accepted Manuscript
+Functional performance of Gd2Zr2O7/YSZ multi-layered thermal
+barrier coatings deposited by suspension plasma spray
+Satyapal Mahade, Nicholas Curry, Stefan Björklund, Nicolaie
+Markocsan, Per Nylén, Robert Vaßen
+PII: S0257-8972(16)31350-0
+DOI: doi: 10.1016/j.surfcoat.2016.12.062
+Reference: SCT 21919
+To appear in: Surface & Coatings Technology
+Received date: 25 April 2016
+Revised date: 25 November 2016
+Accepted date: 17 December 2016
+Please cite this article as: Satyapal Mahade, Nicholas Curry, Stefan Björklund, Nicolaie
+Markocsan, Per Nylén, Robert Vaßen , Functional performance of Gd2Zr2O7/YSZ multi-
+layered thermal barrier coatings deposited by suspension plasma spray. The address for
+the corresponding author was captured as affiliation for all authors. Please check if
+appropriate. Sct(2016), doi: 10.1016/j.surfcoat.2016.12.062
+This is a PDF file of an unedited manuscript that has been accepted for publication. As
+a service to our customers we are providing this early version of the manuscript. The
+manuscript will undergo copyediting, typesetting, and review of the resulting proof before
+it is published in its final form. Please note that during the production process errors may
+be discovered which could affect the content, and all legal disclaimers that apply to the
+journal pertain.
+
+ACCEPTED MANUSCRIPTFunctional performance of Gd 2Zr2O7/YSZ multi-layered thermal barrier 
+coatings deposited by suspension plasma spray  
+Satyapal Mahade a,*, Nicholas Curry b, Stefan Björklund a, Nicolaie Markocsan a, Per Nylén a, 
+Robert Vaßen c 
+a Department of Engineering Science, University West, Sweden 
+b Treibacher Industrie AG, Austria 
+c Institute of Energy and Climate Research (IEK-1), Forschungszentrum Jülich GmbH, Germany 
+ 
+Abstract 
+7-8 wt% yttria stabilized zirconia (YSZ) is the standard ceramic t op coat material used in gas 
+turbines to insulate the underlying metallic substrate. However, at h igher temperatures 
+(>1200 ºC), phase stability and sintering becomes an issue for YSZ. At these temp eratures, 
+YSZ is also susceptible to CMAS (calcium magnesium alumino silicates) i nfiltration. New 
+ceramic materials such as pyrochlores have thus been proposed due to their excel lent 
+properties such as lower thermal conductivity and better CMAS attack resist ance compared 
+to YSZ. However, pyrochlores have inferior thermo mechanical properties compared to YSZ. 
+Therefore, double-layered TBCs with YSZ as the intermediate layer an d pyrochlore as the top 
+ceramic layer have been proposed . In this study, double laye r TBC comprising gadolinium 
+zirconate (GZ)/YSZ and triple layer TBC (GZdense/GZ/YSZ) comprising relatively dens er GZ 
+top layer on GZ/YSZ were deposited by suspension plasma spray. Also, single layer 8YSZ TBC 
+was suspension plasma sprayed to compare its functional performance with t he multi-
+layered TBCs. Cross sections and top surface morphology of as sprayed TBCs were  analyzed 
+by scanning electron microscopy (SEM). XRD analysis was done to identify phases formed in 
+the top surface of as sprayed TBCs. Porosity measurements were made using water intrusion 
+and image analysis methods. Thermal diffusivity of the as sprayed TBCs was measure d using 
+laser flash analysis and thermal conductivity of the TBCs was calculated . The multi-layered 
+GZ/YSZ TBCs were shown to have lower thermal conductivity than the single l ayer YSZ. The 
+as sprayed TBCs were also subjected to thermal cyclic testing at 1300 ºC. The double and 
+triple layer TBCs had a longer thermal cyclic life compared to YSZ . The thermo cycled 
+samples were analyzed by SEM. 
+Keywords:  
+Columnar microstructure, Gadolinium zirconate, Multi-layered thermal barrier coati ng, 
+Suspension plasma spray, Thermal conductivity, Thermal cyclic test, Yttria st abilized zirconia ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT1. Introduction 
+Thermal barrier coatings are applied on metallic components of gas turbin e engine (blades, 
+vanes etc.) in order to insulate them from hot gases. The efficiency of a gas turbine can be 
+increased by increasing the operating temperature [1-2]. Improvement in the gas turbine 
+efficiency will also reduce harmful emissions and increase fuel economy [3]. However, with 
+an increase in operating temperature, several issues related to the TBC need t o be 
+addressed such as phase stability, sintering, CMAS infiltration and enhan ced bond coat 
+oxidation. 
+YSZ is the standard top coat ceramic material used in gas turbines due to its excellent 
+thermal properties. But, a t elevated temperatures (>1200 °C), phase stability and sintering 
+becomes an issue for YSZ which can result in shorter service life [4-6]. Above 1200 ºC, YSZ 
+also becomes susceptible to CMAS attack, which results in stiffening of the ceramic coating 
+and eventually leading to catastrophic failure of the coating [7-18]. New ceramic materials 
+which can address CMAS attack problem are thus desirable. Gadolinium zirconate is one 
+such material with lower thermal conductivity, excellent phase stability and better ability to 
+resist CMAS attack [12-13 , 19]. However, Gd 2Zr2O7 (GZ) has a tendency to react with 
+alumina (Al 2O3) at higher temperature to form GdAlO 3 [20] , which is not desirable as the 
+protective alumina layer (TGO) is being consumed. Also, GZ has a lower fracture tough ness 
+than YSZ. Due to these reasons, single layer GZ TBCs  show ed poor thermal cyclic lifetime 
+compared to single layer YSZ [21]. Therefore, a double layer TBC with YSZ as the 
+intermediate layer and GZ as the top layer has been proposed [22-28]. 
+Suspension plasma spray (SPS) makes use of nano or submicron sized powder feed stocks. 
+These small sized powders are difficult to be deposit ed as solid feedstock . Nano sized and 
+submicron sized powders have been shown to have superior thermo mechanic al properties 
+compared to micron sized powders [29-31]. Additionally, SPS deposit ed coatings can mimic 
+the relatively expensive EB-PVD process by generating columnar microstructures [32-34]. 
+Columnar microstructures are believed to improve the strain tolerance of the coat ing 
+leading to improved thermal cyclic life. 
+SPS is a relatively new TBC processing technique and  gadolinium zirconate (GZ) has not been 
+previously studied, besides S.Mahade et al [28]. In this previous study , SPS sprayed GZ/YSZ 
+double and triple layer TBCs were evaluated and compared with a single layer YSZ at ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTtemperatures below 1200 ºC. In this study, single layer YSZ, GZ/YSZ double and 
+GZdense/GZ/YSZ triple layered TBCs were deposited by SPS and evaluated at 1300 °C. The 
+purpose of the dense top GZ layer in the case of triple layer TBC is that i t should improve the 
+CMAS & erosion resistance.  
+2. Experimental  Details  
+2.1 Specimen preparation 
+Hastelloy- X plates (25mm x 25mm x 1.54mm ) and IN-738 alloy round coupons ( 30mm 
+diameter x 3mm) were used. Before spraying, the substrates were grit blasted usin g alumina 
+particles to obtain a surface roughness profile of 3 µm on R a scale. The samples were then air 
+blasted to remove alumina particles sticking on the surface of substrates. AMDRY 386- 2 
+(Ni18Co13Cr10Al0.1Y composition with powder size distribution of -88 µm to +18 µm) & 
+AMDRY 386-0 (Ni18Co13Cr10Al0.1Y composition with powder size distribut ion of -63 µm to 
++5 µm) obtained from Oerlikon Metco, Switzerland, bond coats of NiC rAlY composition with 
+an approximate thickness of 230 µm were thereafter deposited by high velocity air fuel 
+(HVAF) process using the M3 gun  (Uniquecoat; Richmond, USA). Shorter nozzle (3L2) and a 
+spray distance of 350 mm with nitrogen as the carrier gas was used to deposit  the bond coat 
+on the substrates. 
+2.2 Suspension plasma spray parameters 
+For this study, two commercial suspensions and one experimental suspension w ere provided 
+by Treibacher Industrie AG (Althofen, Austria). The commercial suspensions co nsisted of an 
+8wt.% YSZ suspension (8YSZ) and a gadolinium zirconate (GZ) suspension. In b oth cases the 
+suspensions had a solids load of 25 wt.% in ethanol and a median particle size D 50 of 500 nm.  
+These suspensions have been optimized to produce columnar TBC coat ings. The 
+experimental suspension consisted of GZ with a median particle size D 50 of 1 µm suspended 
+in ethanol and a solid load content of 40 wt.%. This experimental  suspension was developed 
+to deposit denser, non-columnar SPS coatings. 
+An Axial III plasma gun and Nanofeed 350 suspension feeding system (Northwest Mettech 
+Corp., North Vancouver, Canada) were used for depositing the single, double and  triple layer 
+TBCs. Two different spray parameters were chosen for this study, as shown in  Table. I. Both 
+sets of parameters cannot be considered fully optimized for coating d eposition. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTDeposition of coatings was performed using a combined robot and tur ntable system from 
+ABB Robotics (Västerås; Sweden). Samples were fixed at the periphery of a 300mm  
+cylindrical fixture with spray processing occurring with fixed rotati onal speed of the 
+turntable corresponding to the surface speed and step size per revolu tion for the plasma 
+torch discussed in Table I.  
+Based on the two parameters, three different ceramic architectures were deposited, as 
+shown in Fig. 1 with the designed maximum total coating thickness of 300µm. The first 
+coating system comprised of a conventional columnar single layer 8YS Z TBC. The second 
+system comprised of a double layer columnar coating (GZ/YSZ) with a 60µm YSZ 
+intermediate layer and 240µm GZ outer layer. The third system consisted of a triple layer 
+coating (GZdense/GZ/YSZ) comprising two columnar layers (60 µm YSZ plus 210 µm GZ). A 
+third 30 µm GZ outer layer was deposited with the experimental suspension and dense 
+coating parameters. Before deposition of the SPS coating layers, the fixture  and samples 
+were preheated by 5 strokes of the torch operating without suspensio n feeding. Deposition 
+of the initial 60µm YSZ layer was performed first; after which 2/3 of th e samples were 
+removed from the fixture to form the basis of the multi-layer samples. The re maining 1/3 of 
+the samples were coated with a further 240µm of YSZ to complete the single layer system. 
+The columnar and dense GZ layers were deposited during separate coating cycles.2.3 
+Coating Characterization 
+2.3.1 Metallography 
+For the metallographic preparations, in order to avoid pullouts, the sprayed c oatings were 
+firstly vacuum cold mounted in a low viscosity epoxy resin. These co ld mounted TBCs were 
+then sectioned using a slow speed diamond cutting blade (Struers secotom-10 machine) . The 
+sectioned samples were cold mounted again using epoxy resin and then subject ed to 
+polishing using a Buehler Power Pro 5000 equipment. Details of the polishing steps are 
+discussed elsewhere [28]. 
+The mirror polished TBC specimens were gold sputtered and then observed i n SEM (TM 
+3000, HITACHI, Japan) using back scattered electron mode. Twenty five different cross 
+sectional SEM images at 250X magnification were used to determine the thic kness, column 
+density and column width of each layer. For the top surface morphology anal ysis, carbon 
+tape was applied on the top surface in order to make the TBC cond ucting.  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT2.3.1.2 Column density measurement 
+Column gaps in the as sprayed TBCs were measured using cross sectional SEM micrographs 
+at a low magnification of 250 X. These micrographs were analyzed in Microsoft paint. A 
+horizontal line across the middle section of the micrograph was drawn and the total  number 
+of column gaps intercepting the line were estimated. Twenty five dif ferent micrographs at 
+the same magnification were evaluated and the mean value of the column d ensity and 
+standard deviation was calculated using Equ (1) .  
+                       
+                                                
+                                    (1) 
+ 
+2.3.1.3 Column width measurement 
+The distance between two columns which is hereafter referred to as ‘column  width’ was  
+calculated. The procedure for measurement of column width was similar t o the column 
+density measurement where a horizontal line at approximately half of th e coating thickness 
+was drawn in the SEM micrographs. Twenty five cross sectional SEM micrographs at 250X 
+were considered for the measurement. 
+ 
+2.3.2 Porosity Measurement 
+Porosity measurements of the as sprayed TBCs were made using two methods. 
+2.3.2.1 Water intrusion method 
+Free standing coatings of the as sprayed TBCs were obtained after dippin g the TBC 
+specimens for an hour in a n aqueous solution of HCl and HNO 3. The free standing coatings 
+were then dried in an oven at a temperature of 150 ºC for 1 hour in order to remove the 
+entrapped liquid. Dry weight of the coatings was measured and later t hey were immersed in 
+a beaker containing water. The set up was finally placed in a vacuum chamber and the 
+equipment cycled several times to remove air entrapped in the coating. Wet  weight of the 
+coatings was measured. Weight of water which infiltrated the accessible po res within the 
+coating was obtained and the volume of water was calculated (Vw). The volume of the 
+coating was also calculated (V c). Finally, the porosity volume fraction (P) in the coating was 
+calculated according to the Equ (2) .  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT                                                                               
+                                                                         (2)                            
+2.3.2.2 Image analysis method 
+Porosity content of the as sprayed TBCs was measured by image analysis method usi ng 
+Image J software [35]. Twenty five different SEM micrographs at 15 kV and 300 X 
+magnification in BSE mode were used to obtain the porosity values. A lower magnification of 
+300 X was chosen in order to capture the porosity contribution du e to column gaps in the 
+microstructure which are otherwise not seen at a higher magnification.  
+2.3.3 Apparent density determination 
+For the sake of simplicity, actual density (ρa) of as sprayed coatings was calculated after 
+taking into account the porosity values (P) obtained by water intrusi on method. Bulk 
+densities (ρb) of GZ & YSZ are 6.32 and 6.1 g/cc respectively . The bulk density of GZ/YSZ 
+multilayered coating (6.27g/cc) was calculated according to the thickn ess proportion of GZ & 
+YSZ. Apparent densities of the coating are obtained according to Equ (3 ). 
+                                                                             (3) 
+2.3.4 Thermal diffusivity & thermal conductivity 
+2.3.4.1 Sample preparation 
+TBCs deposited on thin plates (25 mm x 25mm x 1.54 mm) were waterjet cut t o a dimension 
+of 10 mm (diameter) discs. The ceramic surface of these discs were gold sputtered  
+(approximately 500 nm thickness) in order to improve energy transfer to the sample and 
+prevent direct transmission of infra-red light though the ceramic layer. La ter, gold sputtered 
+discs were coated (liquid spray) with a thin graphite layer to impart be tter absorption and 
+emission properties. 
+2.3.4.2 Thermal diffusivity  
+Thermal diffusivity of the as sprayed TBCs was measured using NETZSCH 427 Laser Flash 
+Analysis (LFA) equipment (Netzsch Thermophysics, Selb, Germany). For details of the 
+diffusivity model used for measurement see [28]. 
+Thermal diffusivity measurements of the as sprayed TBCs were performed in argon 
+environment (100 ml/min flow rate). After achieving the desired sample temperature, a 
+laser of known pulse width was fired at the rear end of sample and  the sensor placed above ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTthe sample recorded rise in sample temperature. The thermal diffusivity of the coatings was 
+calculated according to Equ (4 ). 
+                                                                              
+                                                                          (4) 
+Where ‘α’ is the thermal diffusivity (mm2/s), ‘d’ is the ceramic coating thickness (mm) which 
+is known and ‘t 0.5’ is the half time taken for rise in temperature measured by the LFA 
+equipment. 
+2.3.4.3 Specific heat capacity  
+Specific heat capacity measurements of the as sprayed TBCs were made using NET ZSCH 404 
+differential scanning calorimetry (Netzsch Thermophysics, Selb, Germany). The as sprayed 
+free standing coatings were powdered and used for DSC analysis. Sapphire was u sed as the 
+reference material and heat capacity of the as sprayed TBCs was measured in t he 
+temperature range of 25 ºC to 1200 ºC. 
+2.3.4.4 Thermal conductivity 
+Thermal conductivity of the as sprayed TBCs was calculated according to Equ (5) at various 
+temperature points (25, 200, 400, 600, 800, 1000 and 1190 ° C) using the corresponding 
+thermal diffusivity and specific heat capacity values obtained at those t emperatures.  
+                                                                         (5) 
+where ‘λ’ is the thermal conductivity, ‘α’ is the obtained thermal di ffusivity, Cp is the 
+obtained specific heat capacity and ‘ρ’ is the coating density.  
+2.3.5 XRD analysis 
+Phase analysis of the as sprayed TBCs was carried out by SEIFERT TT 3003 X-Ray 
+Diffractometer. The phases were analyzed using Cu K α of 1.54 Aº wavelength  in two theta 
+range of 20-70 degrees. A slow scan rate with a step size of 0.01 degree and 10 second s per 
+step was used. 
+2.3.6 Thermal cyclic test 
+Thermal cyclic test, also known as Burner rig test (BRT), was performed at 
+Forschungszentrum Jülich, Germany. For this test, specifically designed IN-738 allo y 
+substrates of 30 mm diameter x 3mm thickness comprising an aperture at ap proximately ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPThalf of its thickness in order to accommodate a thermocouple were used. Also, these disc 
+shaped substrates had beveled edges in order to minimize the edge effect. For det ails of the 
+thermal cyclic test set up see [36] . During the test, top surface of as sprayed TBCs were 
+subjected to a temperature of 1300 ºC whereas the bond coat/substrate temperature was 
+maintained at approximately 1050 ºC using compressed air. A pyrometer was used to 
+measure the top surface temperature whereas a k-type thermo couple was used to measure 
+the substrate temperature. Each thermal cycle comprised of 5 minutes of hea ting usi ng a 
+natural gas burner , followed by 2 minutes of cooling during which the burner was moved  
+away automatically from the sample. The thermal cyclic test continued  until a visible about 
+30%  spallation of the ceramic top coat was observed after which the sample s were assumed 
+to have failed and the test was stopped . After taking a photograph, the samples were 
+immediately cold mounted to analyze the failure by SEM .  
+ 
+3. Results & Discussion 
+3.1 Microstructural analysis 
+The cross section and top surface of as sprayed TBCs were analyzed by SEM. Fig. 2(a) sho ws 
+the cross sectional SEM micrograph of the single layer 8YSZ TBC showing a column ar 
+microstructure with an average column density of 13 ± 2 columns/mm and an average 
+column width of 56 ± 15 µm . The total thickness of the ceramic (8YSZ) coating was measured 
+to 300 ± 10 µm and a bond coat of 220 ± 10 µm was determined . A better interface between 
+the bond coat and ceramic top coat was observed than reporte d previously [28], as the 
+interface between the bond coat and top coat showed a visible gap in the previously 
+reported work which is absent in the micrographs presented in this wo rk. In the top view, 
+cauliflower resembling microstructure was observed, as shown in Fig. 2(b) .  
+Also, in the case of the double layer GZ/YSZ TBC, a columnar microstructure was  
+accomplished, as shown in Fig. 3(a), with columns originating from the und erlying YSZ layer 
+and extending into the GZ layer. The column formation, seems thus inde pendent of the 
+spray material.  Cross sectional SEM micrographs at higher magnifications showed that t he 
+GZ/YSZ interface looked continuous, indicating a minimal thermal contact  resistance. The 
+total thickness of ceramic layer was found to be 300 ± 15 µm comprising o f approximately ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT240 µm GZ layer on top of 60 µm YSZ layer. Column density was found to be ap proximately 
+10 ± 2 columns/mm and the average column width was 45 ± 15 µm. In the top view 
+micrograph, as seen in Fig. 3(b), a cauliflower microstructure similar to the single layer 
+system was observed. 
+Fig. 4(a) shows the cross section al SEM micrograph of GZ dense/GZ/YSZ triple layer TBC. A 
+columnar microstructure very similar to the double layer GZ/YSZ TBC was observed. The 30 ± 
+3 µm thick denser top GZ layer meant for erosion & CMAS resistance is clearly visible. The 
+relatively porous GZ layer was approximately 210 ± 6 µm and the underlying YSZ was 
+approximately 60 ±  6 µm thick.  The total thickness of the ceramic layer was thus 
+approximately 300 ± 15 µm with an average column density of 9 ± 2 colu mns/mm and 
+average column width of 52 ± 10 µm . As can be seen in the top view SEM micrograph, a 
+cauliflower microstructure was created, as seen in Fig 4(b). The microstructure is den ser 
+compared to the double layer system, as shown in Fig. 3(b).  
+ 
+3.2 Thermal diffusivity 
+Thermal diffusivity of the as sprayed TBCs was measured in the temperature ran ge of 25-
+1190 ºC. Five different measurements were made at the same temperature and their m ean 
+values along with standard deviation were obtained. Also, the error contribu tion due to 
+uncertainty in thermal diffusivity measurement by LFA (2%) was considered an d the overall 
+error in measurement was calculated using law of error propagation. During the thermal 
+diffusivity measurements, multi-layered TBCs were treated as a single coating sy stem and 
+their thermal diffusivity was measured. Thermal diffusivity of as sprayed TBCs decreased 
+with an increase in temperature upto 800°C. This could be attrib uted towards the increased 
+phonon scattering with an increase in temperature. The thermal diffusi vity of single layer 
+YSZ system was higher than both the double and triple layer systems at all  temperatures, as 
+seen in Fig. 5. Also, in YSZ single layer TBC, thermal diffusivity values increased  at above 800 
+ºC. A similar trend of increase in thermal diffusivity of YSZ above 800 ºC was also reported by 
+Moskal et al [37] and Curry et al [33]. This can be attributed towards two possible reasons. 
+First reason could be due to the fact that radiation becomes significant  at temperatures 
+above 800 ºC. The second reason could be due to sintering of the ceramic which causes 
+closure of small pores . The GZ/YSZ coating systems also showed an increase in thermal ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTdiffusivity above 800 ºC, as seen in Fig. 5. A similar observation of rise in diffusivity above 
+800 ºC has been reported in the case of suspension plasma sprayed GZ/YSZ TBCs [28]. Also, 
+at 1190°C, the thermal diffusivity values of GZ based TBCs were lower compared to  thermal 
+diffusivity values at 25°C. However, for YSZ single layer TBC, the thermal diffusivi ty value at 
+1190°C was higher compared to thermal diffusivity value at 25°C. The reason for suc h an 
+observation is not clearly understood. 
+3.3 Porosity measurement 
+3.3.1 Water intrusion method 
+The measured porosity values for the three coating systems are shown in Fig 6 . The single 
+layer system had a slightly higher porosity content of approximately 21% compared to the 
+double layer GZ/YSZ (approximately 1 8 %), though both were deposited using identical spray 
+conditions. The triple layer GZ dense/GZ/YSZ TBC, had a porosity conte nt of approximately 
+17%. The results obtained by this measurement method in terms of rankin g of the coatings 
+differ from the one previously reported [28]. It should be noted th at water intrusion method 
+gives a good estimation of open porosity content including the co lumn gaps. However, the 
+method does not take into account the closed porosity within th e coating as water cannot 
+infiltrate the closed pores. Image analysis was thus also utilized to estimate the total 
+porosity content [35]. 
+3.3.2 Image analysis method 
+Lower magnification (300 X) SEM micrographs were analyzed in order to ensure that the 
+porosity contribution due to column gaps also was taken into account . The single layer 
+system had the highest porosity content of approximately 18 % followed by the double layer 
+GZ/YSZ TBC of approximately 13% . The triple layer TBC had lowest porosity of approximately 
+12 %, as shown in Fig. 6.  The ranking of the coating porosities by th is method agrees with 
+the water intrusion method. However, absolute values differ, where image analysi s 
+estimates a lower porosity content. A possible explanation could be the low magnification 
+which makes it difficult to capture fine scale porosity. 
+3.4 Thermal conductivity 
+Thermal conductivity for each coating system was calculated according to  Equ. (4), using the 
+porosity values obtained by the water intrusion method. Error bars were calculated by law of ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTerror propagation after taking into account the experimental uncertai nty (accuracy and 
+precision) in measurement of thermal diffusivity, specific heat capacity and density. The 
+thermal conductivity of the single layer YSZ was shown to be higher than the double and 
+triple layer TBCs at all the test temperatures despite of a higher po rosity content , the values 
+of thermal conductivity are presented in Fig. 7 . One reason for this behavior could be 
+attributed to the difference in crystal structure of GZ & YSZ ceramics which results in 
+different ordering of cations and oxygen vacancies and hence the di fference in phonon 
+scattering. GZ has approximately 33 mol % of Gd 2O3 whereas YSZ has 4-5 mol % of Y 2O3 
+which results in higher concentration of oxygen vacancies in the G Z crystal structure 
+compared to YSZ. With higher number of oxygen ion vacancies in the crystal  structure, a 
+higher scattering strength and hence lower the thermal conductivity of the material is found 
+[19, 38] . Another explanation for this observation could be due to the diff erence in atomic 
+weight of the cations. Yttrium, zirconium & gadolinium have atomic weight of 89, 91 & 157 
+respectively . Larger the difference between atomic weight of cations, higher is the scat tering 
+strength and lower is its thermal conductivity [19, 38] . The results are in accordance with 
+previous findings [28]. The specific heat capacity of GZ/YSZ is low er than the YSZ, as seen in 
+Table II, which can be one of the reasons for the lower thermal condu ctivity in the double 
+and triple layer systems. 
+ It should be noted that the thermal conductivity temperature de pendence of the single 
+layer YSZ system follows similar trend as previously reported for APS depo sited 8YSZ single 
+layer TBCs [19].. In the case of SPS processed GZ/YSZ multi-layered TBCs, thermal 
+conductivity trend observed agrees with the GZ single layered TBCs deposi ted by APS in [37], 
+where the thermal conductivity also decreases with temperature up to 80 0 ºC. 
+3.5 Phase analysis 
+Phase analysis of the top surface of as sprayed TBCs was carried out by XRD . The JCPDS 
+standard was used to identify the peaks. Tetragonal prime phase (t’) (JCPDS 01- 70-4430) was 
+found in the case of single layer YSZ, as seen in Fig. 8. It should be noted that phase stability 
+of a TBC in its working temperature range is one of the most important  aspect for longer 
+durability . The t’ phase in YSZ remains stable upto 1200 ºC without undergoing any 
+undesirable phase transformation (cubic or monoclinic). In contrast, bo th the multi-layered 
+TBCs (double & triple layer) showed a cubic (defect fluorite) p hase of Gd 2Zr2O7 (JCPDS 01- 78-ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT4085) . This defect fluorite phase (Fm3m) transforms to pyrochlore phase (Fd3m) at higher 
+temperatures (>1400°C) and this transformation (order-disorder transit ion) is not associated 
+with significant volume change as the crystal structure (cubic) remains the same [39]. Defect 
+fluorite is a disordered structure with cations in random positio ns whereas pyrochlore is an 
+ordered variation in which the cations (Gd and Zr) and oxygen vacanci es occupy specific 
+positions in the cubic crystal structure. 
+3.6 Thermal cyclic fatigue test 
+The top coat of as sprayed TBCs were subjected to thermal cyclic test at 1300 ºC while 
+maintaining the bond coat/ceramic interface at 1050 ºC.  The single YSZ system was shown 
+to have the lowest thermal cyclic life (43 ± 7 cycles) compared to the other two GZ based 
+coating systems (395 & 521 cycles for double and triple layer TBCs respecti vely), as seen in 
+Fig. 9. New results using slightly modified radial surface temperature profil es indicated even 
+considerably higher lifetime data for the GZ based multi-layered coatin gs. The reasons for 
+this difference as well as the low thermal fatigue life for the single l ayer system needs 
+further studies. An improvement in thermal cyclic life were also rep orted in the case of APS 
+sprayed GZ/YSZ double layer TBCs compared to single layer YSZ TBC [21, 40]. 
+Cross sections of the failed coating systems are shown in Fig. 10(a and c ), 11(a and c) and 
+12(a and c ). SEM analysis after the thermal cyclic test of single layer YSZ revealed th at the 
+failure occurred within YSZ at about 60 µm away from the thermally grown oxide (TGO), as 
+seen in Fig. 10(a and c) . Mode of failure observed in this case differs from the published  
+literature on thermal cyclic test of single layer YSZ where the failure  occurred in the TBC 
+close to the TGO [41] . The reason for the observed failure could be the interrupted spraying  
+of YSZ where the spray process was halted after depositing 60 µm thick YSZ i n order to 
+maintain identical spray conditions for the single, double and trip le layer TBCs . Preheating of 
+the surface was done before deposition was continued in order to li mit the effects of the 
+interrupted spraying. In previous studies, preheating has been shown t he capability of 
+preventing issues due to start and stop during spraying. However, to valid ate these results, 
+future work would involve the testing of thermal shock performance o f YSZ single layer TBC 
+deposited in one step and compare the results with the discret ely sprayed YSZ . The 
+thermally grown oxide (TGO) in this case was found to be less than 1 µm. At higher 
+magnifications, as shown in the YSZ Fig. 10(c), the YSZ layer also showed the c losure of pores ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTclose to the horizontal crack propagation. Closure of pores due to sin tering leads to the 
+stiffening of ceramic and results in failure. In the case of the failed double and triple layer 
+TBCs, a horizontal crack within the GZ layer close to the GZ/YSZ interface was observed, as 
+seen in Fig. 11(a and c) & 12(a and c) . As the strain is dictated by the substrate with a high 
+thermal expansion coefficient (~ 14 x 10-6 (°C)-1) and GZ has a lower fracture toughness (1.02 
+± 0.11 MPa.m1/2) than 8YSZ (~ 2 MPa.m1/2) [23], crack propagation at the GZ/YSZ interface 
+becomes likely . The standard deviation in the case of BRT life of triple layer TBC was hi gh 
+(approximately 260 cycle). The reason for such a high standard deviation  could be due to the 
+slight variation (surface temperature profile of the TBC) in the burner ri g test conditions. The 
+high magnification failed SEM micrographs of double layer and triple layer TBCs sh owed 
+closure of porosity due to sintering in the GZ layer close to the fa ilure, as shown in Fig 11(c) 
+and Fig. 12(c). A higher TGO thickness of approximately 2 µm was observed in the double 
+and triple layer TBCs which is due to the longer lifetimes than the single layer YSZ. Similar 
+failure close to the interface but within the GZ layer has been reporte d in the case of double 
+layer GZ/YSZ TBCs [21, 28] .  
+Conclusion 
+In this work, a comparison of the functional performance (thermal conductivity and thermal 
+cyclic life) of 8YSZ single layer and multi-layered gadolinium zirconate/YSZ TBCs was 
+conducted . The results showed that; 
+ Feasible columnar microstructures could be generated for both single an d multi-
+layered coating systems. 
+ The multi-layered GZ/YSZ TBCs was shown to have a lower thermal conducti vity 
+compared to the single layer YSZ coating, despite the fact that the si ngle layer system 
+had a higher porosity content.  
+ The GZ/YSZ multi-layered TBCs also had a lower thermal diffusivity than the single 
+layer YSZ TBC .  
+ The GZ/YSZ multi-layered TBCs were shown to have a longer thermal cycling l ife at 
+1300 ºC compared to the YSZ single layer TBC which was deposited by interrupt ed 
+spray conditions .  
+ A denser top layer in the case of triple layer TBC could be created using a di fferent 
+suspension of same composition with higher median particle size and hi gher solid ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTload content. This denser layer is expected to improve both the CMAS and th e 
+erosion resistance of the TBC. This will be investigated in future w ork.  
+Acknowledgements 
+The authors would like to acknowledge the financial support from  KK foundation (Dnr 
+20140130), Sweden. Also, the authors thank Mr. Toni Bogdanoff from Jönk öping University 
+for his assistance in thermal diffusivity measurement by laser flash analysis.  The authors also 
+would like to thank Dr. Daniel Mack and Mr. Martin Tandler for perf orming the thermal 
+cyclic tests. 
+ 
+References 
+[1] D. Stöver and C. Funke, “Directions of the development of thermal barrier coat ings in energy 
+applications,” J. Mater. Process. Technol. , vol. 92 –93, pp. 195 –202, Aug. 1999. 
+[2] J. T. DeMasi- Marcin and D. K. Gupta, “Protective coatings in the gas turbine engine,” Surf. Coat. 
+Technol. , vol. 68 –69, pp. 1 –9, Dec. 1994. 
+[3] M. Belmonte, “Advanced Ceramic Materials for High Temperature Applications,” Adv. Eng. 
+Mater. , vol. 8, no. 8, pp. 693 –703, Aug. 2006. 
+[4] J. D. Ballard, J. Davenport, C. Lewis, R. H. Doremus, L. S. Schadler, and W. Nelson, “Phase stabi lity 
+of thermal barrier coatings m ade from 8 wt.% yttria stabilized zirconia: A technical note,” J. 
+Therm. Spray Technol. , vol. 12, no. 1, pp. 34 –37, Mar. 2003. 
+[5] J. A. Thompson and T. W. Clyne, “The effect of heat treatment on the stiffness of zirconia top 
+coats in plasma- sprayed TBCs,”  Acta Mater. , vol. 49, no. 9, pp. 1565 –1575, May 2001. 
+[6] T. W. Clyne and S. C. Gill, “Residual Stresses in Thermal Spray Coatings and Their Effect on  
+Interfacial Adhesion: A Review of Recent Work,” J. Therm. Spray Technol. , vol. 5, no. 4, pp. 401 –
+418, Dec. 1996. 
+[7] A. Aygun, A. L. Vasiliev, N. P. Padture, and X. Ma, “Novel thermal barrier coatings that are  
+resistant to high- temperature attack by glassy deposits,” Acta Mater. , vol. 55, no. 20, pp. 6734 –
+6745, Dec. 2007. 
+[8] W. Li, H. Zhao, X. Zhong, L. Wan g, and S. Tao, “Air Plasma -Sprayed Yttria and Yttria-Stabilized 
+Zirconia Thermal Barrier Coatings Subjected to Calcium-Magnesium-Alumino- Silicate (CMAS),” J. 
+Therm. Spray Technol. , vol. 23, no. 6, pp. 975 –983, Jun. 2014. 
+[9] D.-B. Zhang, B.-Y. Wang, J. Cao, G.-Y. Song, and J.- B. Liu, “Investigation on the thermo -chemical 
+reaction mechanism between yttria-stabilized zirconia (YSZ) and calcium-magnesium-al umino-
+silicate (CMAS),” Front. Mater. Sci. , vol. 9, no. 1, pp. 93 –100, Jan. 2015. 
+[10] L. Li, N. Hitchman, and J. Knapp, “Failure of Thermal Barrier Coatings Subjected to CMAS Attack,” 
+J. Therm. Spray Technol. , vol. 19, no. 1 –2, pp. 148 –155, Jul. 2009. 
+[11] J. Wu, H. Guo, M. Abbas, and S. Gong, “Evaluation of plasma sprayed YSZ thermal barrier 
+coatings with the CMAS deposits infiltration using impedance spectroscopy,” Prog. Nat. Sci. 
+Mater. Int. , vol. 22, no. 1, pp. 40 –47, Feb. 2012. 
+[12] C. G. Levi, J. W. Hutchinson, M.-H. Vidal- Sétif, and C. A. Johnson, “Environmental degradati on of 
+thermal- barrier coatings by molten deposits,” MRS Bull. , vol. 37, no. 10, pp. 932 –941, Oct. 2012. 
+[13] S. Krämer, J. Yang, and C. G. Levi, “Infiltration -Inhibiting Reaction of Gadolinium Zirconate 
+Thermal Barrier Coatings with CMAS Melts,” J. Am. Ceram. Soc. , vol. 91, no. 2, pp. 576 –583, Feb. 
+2008. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT[14] J. M. Drexler, K. Shinoda, A. L. Ortiz, D. Li, A. L. Vasiliev, A. D. Gledhill, S. Sampath, and N. P. 
+Padture, “Air -plasma-sprayed thermal barrier coatings that are resistant to high-temperature 
+attack by glassy deposits,” Acta Mater. , vol. 58, no. 20, pp. 6835 –6844, Dec. 2010. 
+[15] S. Krämer, J. Yang, C. G. Levi, and C. A. Johnson, “Thermochemical Interaction of Thermal Barri er 
+Coatings with Molten CaO –MgO –Al2O3–SiO 2 (CMAS) Deposits,” J. Am. Ceram. Soc. , vol. 89, no. 
+10, pp. 3167 –3175, Oct. 2006. 
+[16] A. D. Gledhill, K. M. Reddy, J. M. Drexler, K. Shinoda, S. Sampath, and N. P. Padture, “M itigation 
+of damage from molten fly ash to air-plasma- sprayed thermal barrier coatings,” Mater. Sci. Eng. 
+A, vol. 528, no. 24, pp. 7214 –7221, Sep. 2011. 
+[17] C. Mercer, S. Faulhaber, A. G. Evans, and R. Darolia, “A delamination mechanism for thermal 
+barrier coatings subject to calcium –magnesium –alumino- silicate (CMAS) infiltration,” Acta 
+Mater. , vol. 53, no. 4, pp. 1029 –1039, Feb. 2005. 
+[18] J. M. Drexler, A. L. Ortiz, and N. P. Padture, “Composition effects of thermal barrier coati ng 
+ceramics on their interaction with molten Ca –Mg–Al–silicate (CMAS) glass,” Acta Mater. , vol. 60, 
+no. 15, pp. 5437 –5447, Sep. 2012. 
+[19] J. Wu, X. Wei, N. P. Padture, P. G. Klemens, M. Gell, E. García, P. Miranzo, and M. I. Osendi, “Low -
+Thermal-Conductivity Rare-Earth Zirconates for Potential Thermal-Barrier- Coating Applications,” 
+J. Am. Ceram. Soc. , vol. 85, no. 12, pp. 3031 –3035, Dec. 2002. 
+[20] R. M. Leckie, S. Krämer, M. Rühle, and C. G. Levi, “Thermochemical compatibility betw een 
+alumina and ZrO 2–GdO 3/2 thermal barrier coatings,” Acta Mater. , vol. 53, no. 11, pp. 3281 –3292, 
+Jun. 2005. 
+[21] E. Bakan, D. E. Mack, G. Mauer, and R. Vaßen, “Gadolinium Zirconate/YSZ Thermal Barrier 
+Coatings: Plasma Spraying, Microstructure, and Thermal Cycling Behavior,” J. Am. Ceram. Soc. , 
+vol. 97, no. 12, pp. 4045 –4051, Dec. 2014. 
+[22] C. Jiang, E. H. Jordan, A. B. Harris, M. Gell, and J. Roth, “Double -Layer Gadolinium 
+Zirconate/Yttria-Stabilized Zirconia Thermal Barrier Coatings Deposited by the Solution Precursor 
+Plasma Spray Process,” J. Therm. Spray Technol. , vol. 24, no. 6, pp. 895 –906, Jul. 2015. 
+[23] X. Zh ong, H. Zhao, X. Zhou, C. Liu, L. Wang, F. Shao, K. Yang, S. Tao, and C. Ding , “Thermal shock 
+behavior of toughened gadolinium zirconate/YSZ double-ceramic-layered thermal barrier 
+coating,” J. Alloys Compd. , vol. 593, pp. 50 –55, Apr. 2014. 
+[24] S. R. Choi, N. P. Bansal, and D. Zhu, “Mechanical and thermal properties of advanced oxide 
+materials for higher- temperature coatings applications,” presented at the Ceramic Engineering 
+and Science Proceedings, 2005, vol. 26, pp. 11 –19. 
+[25] X. Zhong, H. Zhao, C. Liu, L. Wang, F. Shao, X. Zhou, S. Tao, and C. Ding, “Improvement in thermal 
+shock resistance of gadolinium zirconate coating by addition of nanostructured yttria  partially-
+stabilized zirconia,” Ceram. Int. , vol. 41, no. 6, pp. 7318 –7324, Jul. 2015. 
+[26] K. S. Lee, D. H. Lee, and T. W. Kim, “Microstructure controls in Gadolinium Zircon ate/YSZ double 
+layers and their properties,” J. Ceram. Soc. Jpn. , vol. 122, no. 1428, pp. 668 –673, 2014. 
+[27] E. Bakan, D. E. Mack, G. Mauer, R. Mücke, and R. Vaßen, “Porosit y–Property Relationships of 
+Plasma-Sprayed Gd 2Zr2O7/YSZ Thermal Barrier Coatings,” J. Am. Ceram. Soc. , Apr. 2015. 
+[28] S. Mahade, N. Curry, S. Björklund, N. Markocsan, and P. Nylén, “Thermal conductivity and 
+thermal cyclic fatigue of multilayered Gd 2Zr2O7/YSZ thermal barrier coatings processed by 
+suspension plasma spray,” Surf. Coat. Technol. , vol. 283, pp. 329 –336, Dec. 2015. 
+[29] L. Wang, Y. Wang, X. G. Sun, J. Q. He, Z. Y. Pan, and C. H. Wang, “Thermal shock behavior of 8YSZ 
+and double-ceramic-layer La 2Zr2O7/8YSZ thermal barrier coatings fabricated by atmospheric 
+plasma spraying,” Ceram. Int. , vol. 38, no. 5, pp. 3595 –3606, Jul. 2012. 
+[30] C. Wang, Y. Wang, L. Wang, G. Hao, X. Sun, F. Shan, and Z. Zou, “Nanocomposite Lanthanum 
+Zirconate Thermal Barrier Co ating Deposited by Suspension Plasma Spray Process,” J. Therm. 
+Spray Technol. , vol. 23, no. 7, pp. 1030 –1036, Feb. 2014. 
+[31] L. Wang, Y. Wang, X. G. Sun, J. Q. He, Z. Y. Pan, and C. H. Wang, “Finite element simulation o f 
+residual stress of double-ceramic-layer La 2Zr2O7/8YSZ thermal barrier coatings using birth and 
+death element technique,” Comput. Mater. Sci. , vol. 53, no. 1, pp. 117 –127, Feb. 2012. ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT[32] K. VanEvery, M. J. M. Krane, R. W. Trice, H. Wang, W. Porter, M. Besser, D. Sordelet, J. Ilavsky,  
+and J . Almer, “Column Formation in Suspension Plasma -Sprayed Coatings and Resultant Thermal 
+Properties,” J. Therm. Spray Technol. , vol. 20, no. 4, pp. 817 –828, Mar. 2011. 
+[33] N. Curry, K. VanEvery, T. Snyder, and N. Markocsan, “Thermal Conductivity Analysis an d Lifetime 
+Testing of Suspension Plasma- Sprayed Thermal Barrier,” Coatings , vol. 4, no. 3, pp. 630 –650, 
+Aug. 2014. 
+[34] N. Curry, K. VanEvery, T. Snyder, J. Susnjar, and S. Bjorklund, “Performance Testing of Suspension 
+Plasma Sprayed Thermal Barrier Coatin gs Produced with Varied Suspension Parameters,” 
+Coatings , vol. 5, no. 3, pp. 338 –356, Jul. 2015. 
+[35] “ImageJ,” Softonic . [Online]. Available: http://imagej.en.softonic.com/.  
+[36] F. Traeger, R. Vaßen, K.- H. Rauwald, and D. Stöver, “Thermal Cycling Setup for Testing Thermal 
+Barrier Coatings,” Adv. Eng. Mater. , vol. 5, no. 6, pp. 429 –432, Jun. 2003. 
+[37] G. Moskal, L. Swadźba, M. Hetmańczyk, B. Witala, B. Mendala, J. Mendala, and P. Sosnowy, 
+“Characterization of microstructure and thermal properties of Gd 2Zr2O7-type thermal barrier 
+coating,” J. Eur. Ceram. Soc. , vol. 32, no. 9, pp. 2025 –2034, Jul. 2012. 
+[38] D. R. Clarke, “Materials selection guidelines for low thermal conductivity thermal barr ier 
+coatings,” Surf. Coat. Technol. , vol. 163 –164, pp. 67 –74, Jan. 2003. 
+[39] M. Ciomaga Hatnean, M. R. Lees, and G. Balakrishnan, “Growth of single -crystals of rare-earth 
+zirconate pyrochlores, (with Ln=La, Nd, Sm, and Gd) by the floating zone techniq ue,” J. Cryst. 
+Growth , vol. 418, pp. 1 –6, May 2015. 
+[40] P. F. Men sah, R. Diwan, S. Nandikolla, O. Coker, and P. Sahoo, “Thermo -Mechanical Study of the 
+Role of Gd 2Zr2O7 (GZ) in Improving Life of YSZ and GZ Double Layered Thermal Barrier Coatings,” 
+pp. 3083 –3088, Nov. 2012. 
+[41] H. Dong, G.-J. Yang, C.-X. Li, X.-T. Luo, and C.- J. Li, “Effect of TGO Thickness on Thermal Cyclic 
+Lifetime and Failure Mode of Plasma- Sprayed TBCs,” J. Am. Ceram. Soc. , vol. 97, no. 4, pp. 1226 –
+1232, Apr. 2014. 
+[42] N. P. Padture, M. Gell, and E. H. Jordan, “Thermal Barrier Coatings for Gas -Turbine Engine 
+Applications,” Science , vol. 296, no. 5566, pp. 280 –284, Apr. 2002. 
+[43] X. Q. Cao, R. Vassen, and D. Stoever, “Ceramic materials for thermal barrier coatings,” J. Eur. 
+Ceram. Soc. , vol. 24, no. 1, pp. 1 –10, Jan. 2004. 
+ 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTList of Figures 
+Fig. 1 Coating architectures of the investigated samples.  
+Fig.2 SEM micrographs of single layer YSZ TBC (a) cross section (b) top surface morphology. 
+Fig.3 SEM micrographs of double layer GZ/YSZ TBC (a) cross section (b) top surface 
+morphology. 
+Fig.4 SEM micrographs of triple layer GZdense/GZ/YSZ TBC (a) cross section (b) top su rface 
+morphology.  
+Fig.5 Thermal diffusivity versus temperature plot of the as sprayed TBCs.  
+Fig.6  Porosity content of the as sprayed TBCs obtained by water intrusion method and image 
+analysis method. 
+Fig.7 Thermal conductivity versus temperature plot of the as sprayed TBCs. 
+Fig.8 X-ray diffraction patterns of the single, double and triple layer as spra yed TBCs. 
+Fig.9 Therm al cyclic lifetime (BRT) of different TBCs at 1300 °C. 
+Fig.10  BRT failed single layer YSZ (a) cross sectional SEM micrograph (b) photograph (c ) high 
+magnification cross sectional SEM micrograph. 
+Fig.11 BRT failed double layer GZ/YSZ (a) cross sectional SEM micrograph (b) photograph (c) 
+high magnification cross sectional SEM micrograph. 
+Fig.12 BRT failed triple layer GZdense/GZ/YSZ (a) cross sectional SEM micrograph (b) 
+photograph (c) high magnification cross sectional SEM micrograph.  
+ 
+List of tables 
+Table .I Spray parameters used for depositing the single and multi-layered TBCs. 
+Table .II Specific heat capacity values of YSZ and GZ/YSZ coating systems 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+ 
+ 
+Fig. 1 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+ 
+Fig. 2 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 3 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 4 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 5 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 6 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 7 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 8 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 9 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 10 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 11 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPT 
+ 
+Fig. 12 
+  
+ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTTable 1 Spray parameters used for depositing the single and multi-layered TBCs. 
+Parameters  Columnar Coating  Dense Coating  
+Stand-off distance (mm) 100 70 
+Total Gas Flow (l/min) 300 180 
+Enthalpy (kJ/l) 11.2  12.5  
+Power (kW) 122 89 
+Exit nozzle (inch) 3/8 3/8 
+Atomising Gas Flow (l/min) 20 5 
+Suspension Flow Rate (ml/min) 110 40 
+Surface Speed (cm/s) 103 103 
+Step Size (mm) 5 5 
+ 
+ 
+ 
+ 
+  ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTTable 2. Specific heat capacities of YSZ and GZ/YSZ based coatings 
+  Temperature (°C) Cp (YSZ) J.g-1.K-1 Cp (GZ/YSZ) J.g-1.K-1 
+25 0.5113 0.4414 
+200 0.5501 0.4555 
+400 0.5806 0.4639 
+600 0.61 0.4793 
+800 0.6211 0.4806 
+1000 0.6102 0.4779 
+1200 0.6051 0.4316 ACCEPTED MANUSCRIPT
+
+ACCEPTED MANUSCRIPTHighlights 
+ Feasible columnar microstructures could be generated for both single and mu lti-
+layered coating systems. 
+ The multi-layered GZ/YSZ TBCs was shown to have a lower thermal conductivi ty 
+compared to the single layer YSZ coating, despite the fact that the singl e layer 
+system had a higher porosity content.  
+ The GZ/YSZ multi-layered TBCs also had a lower thermal diffusivity than the singl e 
+layer YSZ TBC.  
+ The GZ/YSZ multi-layered TBCs were shown to have a longer thermal cycling li fe 
+compared to the single layer YSZ TBC at 1300 ºC.  ACCEPTED MANUSCRIPT

@@ -1,0 +1,1354 @@
+©Freun d Publishin g Hous e Ltd . Londo n  Internationa l Journa l of Turb o and Jet Engines , 17, 1­24(2000 ) 
+Failur e Mod e of Therma l Barrie r Coating s for Gas Turbin e Vane s unde r Bendin g 
+Asho k Κ. Ra y 
+Materials  Evaluation  Division,  National  Metallurgical  Laboratory,  Jamshedpur  -831007,  Bihar, 
+India. 
+Abstrac t 
+Crac k propagatio n studie s unde r bendin g are describe d whic h wer e performe d wit h plasm a spraye d zirconi a bonde d by a 
+MCrAl Y laye r to Ni ­bas e superalloy . Suc h therma l barrie r composite s are currentl y considere d as candidat e material s for 
+advance d stationar y gas turbin e components . Th e crac k propagatio n behaviou r of the cerami c therma l barrie r coating s 
+(TBCs ) at roo m temperature , in as receive d and oxidise d condition s reveal s tha t crack s gro w linearl y in the TB C wit h 
+increas e in bendin g loa d unti l abou t the yiel d poin t of the superallo y is reached . Approachin g the interfac e betwee n the 
+cerami c laye r and the bon d coat , a high threshol d loa d is require d to propagat e the crac k furthe r into the bon d coat . Onc e the 
+threshol d is surpassed , the crac k grow s rapidl y int o the brittl e bon d coa t withou t an appreciabl e increas e in the load . At a 
+temperatur e of 800°C , the crac k is foun d to propagat e onl y in the TB C (cerami c layer) , as the ductil e bon d coa t offer s an 
+attractiv e sin k for stres s relaxation . Effect s of bon d coa t oxidatio n on crac k propagatio n in the interfac e regim e hav e bee n 
+examine d and are discussed . 
+1. Introductio n 
+Researc h o n evaluatin g th e lifetim e an d 
+thermomechanica l behaviou r of candidat e material s 
+in turbin e blade s whic h are mad e of superalloy s wit h 
+cerami c therma l barrie r coating s ha s gaine d 
+increasin g interes t in recen t years . To cate r to the 
+need s o f th e industry , crac k initiatio n an d 
+propagatio n studie s in therma l barrie r coate d Ni­bas e 
+superalloy s havin g a γ' phase > 50% is an importan t 
+area of researc h to evaluat e the lifetim e of the TB C 
+superalloy s use d as gas turbin e component s in powe r 
+plan t applications . Thes e superalloy s ar e th e 
+standar d materia l fo r ho t stage s of ga s turbine s 
+wher e blade s an d vane s ar e subjecte d to hig h 
+mechanica l stresse s and aggressiv e environments . 
+The nickel ­ bas e alloy s whic h hav e bee n 
+develope d for this applicatio n are constitute d of a γ 
+matri x (soli d solutio n base d on nickel ) strengthene d 
+by bot h soli d solutio n and precipitatio n of the γ' ­
+Ni3 (Ti , Al ) phase . Th e deman d fo r highe r 
+efficiencie s an d durabilit y ha s resulte d i n 
+directionall y solidifie d alloys , singl e crystals , alloy s 
+strengthene d by oxid e dispersio n (ODS ) or by 
+carbid e fibre s /1 /. 
+TBC s represen t an attractiv e material s approac h 
+of enhancin g the hig h temperatur e limit s for system s such as gas turbines , air craf t engine s an d diese l 
+engines . However , th e significan t difference s in 
+propertie s betwee n cerami c and metal , as wel l as the 
+sever e temperatur e gradient s applie d in suc h 
+systems , caus e therma l stresse s tha t ca n lea d to 
+cracking , delaminatio n and ultimatel y spallin g of the 
+coating . It wa s establishe d unde r condition s tha t 
+simulat e jet engin e application s 12,31  tha t on e 
+significan t contributo r to suc h spallin g is oxidatio n 
+of the bon d coat . Man y studie s hav e concentrate d on 
+the tim e to spallin g as a functio n of hea t flu x /4­7 / 
+and as a functio n of surfac e stresse s and crac k tip 
+openin g ΠI 
+Plasma­spraye d yttri a stabilize d zirconi a (PSZ ) is 
+currentl y the mos t advance d syste m envisage d for 
+therma l barrie r coating s to be applie d on hot turb o 
+engin e components . Althoug h thi s syste m is know n 
+for its excellen t thermomechanica l resistanc e at 
+elevate d temperatures , th e relationshi p betwee n 
+performanc e an d microstructur e of suc h comple x 
+coating s is no t full y understoo d /8/ . Particula r 
+attentio n ha s bee n pai d to th e microstructur e 
+evaluatio n of the ceramic / bon d coa t interfac e and to 
+the A1 203 scal e develope d on the bon d coa t unde r 
+oxidisin g conditions . Th e morpholog y of the dens e 
+A1 203 scal e change s fro m the bon d coa t to the 
+ceramic . Thes e observation s /8/, als o giv e valuabl e 
+1 
+ Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+2 
+insight s into the temperatur e situatio n at the interfac e 
+and are expecte d to allo w in futur e a mor e accurat e 
+formulatio n of a relationshi p betwee n temperature , 
+phas e conten t and coatin g life time . 
+The insulatio n propertie s of the cerami c coating s 
+provide : 
+° a n increas e in the therma l inerti a of the part s and 
+therefor e a reductio n o f th e sever e therma l 
+temperatur e gradient s durin g heatin g and coolin g of 
+the gas turbin e component s (i.e . improvemen t of the 
+therma l fatigu e behaviour) . 
+° a reductio n of the substrat e temperatur e an d 
+therefor e the possibilit y of increasin g the turbin e 
+inlet temperatur e and / or decreasin g the coolin g air 
+mas s flo w (efficienc y gain in bot h cases) . 
+Zirconi a partiall y stabilize d by 6­8 wt % yttri a 
+seem s to be a reasonabl e materia l solutio n in thi s 
+respec t at th e presen t tim e /1 /. In addition , a 
+NiCrAl Y or NiCoCrAl Y typ e metalli c undercoa t 
+insure s the bondin g and the adherenc e of the therma l 
+barrie r on th e substrat e an d als o improve s th e 
+coatin g corrosio n resistance . In fact , therma l barrier s 
+are mainl y use d to solv e difficultie s relate d to hig h 
+temperature : it ha s bee n show n /1 / tha t thei r 
+behaviou r in a corrosiv e environmen t especiall y in 
+the presenc e of vanadiu m is not entirel y satisfactory . 
+But, takin g int o accoun t tha t the thicknes s of the 
+therma l barrie r is abou t 400­50 0 μ ιη , it is clea r tha t 
+give n th e incidenc e of suc h thicknes s on th e 
+geometr y of the engines , the coatin g studie s mus t be 
+carrie d out ver y early , in fac t simultaneousl y wit h the 
+conceptio n of the componen t life . Thes e overla y 
+coatings , as a newe r development , wer e specificall y 
+designe d to mee t minimu m mechanica l performanc e 
+as wel l as improve d environmenta l protection . Th e 
+majo r attractio n of the overla y coating s is som e 
+flexibilit y in composition , whic h in man y case s allo w 
+tailo r mad e solutions . However , som e restriction s 
+exis t fro m the depositio n techniqu e an d fro m the 
+depositio n substrate . A t hig h temperatures , th e 
+interdiffusio n processes/1 / betwee n the bon d coa t 
+and substrat e ma y be ver y importan t and , in extrem e 
+cases , lea d to a rapi d degradatio n of coatin g 
+propertie s (system s wit h lo w compatibility , fo r 
+exampl e Co­bas e coatin g on Ni­bas e superalloy : at 
+high temperatur e rapi d diffusio n of Al fro m Co­bas e coatin g on Ni­bas e superallo y wit h formatio n of an 
+intermediat e brittl e intermetalli c layer) . 
+The coatin g play s its protectiv e role if it is able to 
+resis t mechanica l stresse s tha t ma y induc e crackin g 
+and spalling . The source s of mechanica l degradatio n 
+to whic h the coatin g ma y be subjecte d ar e (a ) 
+stresse s applie d to th e componen t (thermo ­
+mechanica l cycles) , (b) stresse s resultin g fro m the 
+therma l expansio n mismatc h betwee n substrat e an d 
+coatin g and (c) adventitiou s cause s suc h as erosio n 
+or impact . It is the n importan t to conside r th e 
+intrinsi c mechanica l propertie s of coating s suc h as 
+ductilit y and therma l expansio n coefficient ; depen ­
+ding upo n th e thermomechanica l cycles , thes e 
+propertie s wil l defin e the coatin g behaviour . 
+In studyin g the life of the TBCs , consequentl y in 
+recen t year s mor e concentrate d effort s hav e bee n 
+mad e in studyin g the mechanism s of crac k initiatio n 
+and propagatio n i n TBC s unde r controlle d 
+experimenta l condition s Π-9/.  Keepin g thi s in view , 
+an attemp t wa s mad e to stud y the crac k propagatio n 
+behaviou r in TBC s at roo m temperatur e in the as 
+receive d an d oxidise d condition s as wel l as at a 
+highe r temperatur e (800°C) . 
+2. Experimenta l 
+The failur e behaviou r of the TB C system s wa s 
+studie d in bendin g test s wit h in situ observatio n of the 
+crackin g mechanisms . 
+2.1. Materia l Specificatio n 
+Ni­bas e superallo y (a) Inconel­61 7 fro m sourc e 
+A an d (b) CMSX­ 4 fro m sourc e Β containin g γ' 
+phas e ­67 % wer e the substrat e material s for the 
+TBCs . A NiCrAl Y typ e metalli c undercoa t or bon d 
+coat was first  generate d by plasm a spayin g to insur e 
+the bondin g and the adherenc e of the therma l barrie r 
+on th e substrat e an d to improv e th e corrosio n 
+resistanc e o f th e TBC . Thereafter , zirconi a 
+(stabilize d wit h 8 wt% yttria ) base d therma l barrie r 
+coatin g was plasm a spraye d on the bon d coat . Befor e 
+initiatio n of the plasm a spray , the substrat e wa s 
+treate d throug h revers e transferre d arc sputterin g to 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+3 
+remov e any trace s of oxid e tha t ma y hav e forme d 
+durin g preheat . Th e coatin g distributio n i s 
+determine d by computer­controlle d gu n an d par t 
+motion . Th e plasm a sprayin g parameter s are not to 
+be disclosed . Typica l parameter s for turbin e van e 
+coatin g /9a / woul d hav e a gun­substrat e distanc e 
+­40­7 0 mm at a chambe r of 30­6 0 torr (0.004­0.00 8 
+MPa) ; a gun operatin g at 80 kW wit h powde r fee d 
+rate of aroun d 4 kg/h . The TB C substrat e for the gas 
+turbin e van e produce d wa s use d as the materia l in 
+the presen t investigation . 
+2.2. Specime n Preparatio n 
+From the as receive d plate ­ shape d van e com ­
+ponent s fou r poin t ben d (FPB ) specimen s wer e 
+machine d usin g ultrasoni c cuttin g and spar k erosio n 
+technique . Th e heigh t (h) , widt h (b) of the variou s 
+FPB specimens , alon g wit h the thicknes s of the 
+cerami c laye r (d c) and the thicknes s of the bon d coa t 
+(db) are liste d in Table . 1. 
+2.3. Microstructur e 
+The as receive d TBC­substrat e materia l fro m 
+sourc e A an d sourc e Β wer e polishe d an d th e 
+thicknes s of the TB C (cerami c layer ) as wel l as tha t 
+of th e bon d coa t wer e measure d by optica l 
+microscopy . Fig . la show s a schemati c cros s 
+sectiona l vie w of the mult i layere d specimens . Anothe r set of sample s fro m sourc e A and sourc e Β 
+were oxidise d at 1000° C for 200 hour s in an Argon / 
+20 volume % oxyge n atmosphere . Prio r to the crac k 
+propagatio n test s unde r fou r poin t bendin g all the 
+sample s wer e polishe d usin g a fina l polishin g ste p 
+with 0.1 μ ηι diamon d paste . The surfac e was finall y 
+cleane d wit h aceton e and dried . Afte r the FPB tests , 
+the microstructur e of the substrat e was examine d by 
+electrochemicall y etchin g the specimens . To revea l 
+the tripl e poin t junctio n (i.e the grai n edge s at the 
+junctio n of adjacen t grai n boundarie s and the grai n 
+boundar y precipitates ) of the superallo y Inconel­61 7 
+in Type 3 specimen , 35 ml H 2S0 4, 40 ml H 3P0 4 and 
+25 ml H 20 was the electrolyt e (2V) . To examin e the 
+morpholog y of the γ' phas e in the Ni bas e superallo y 
+from sourc e B, th e oxidise d sampl e (Typ e 4 
+specimen ) was electrolyticall y etche d at 3­5 V in 85 
+ml H3PO4 , 5 ml H 2S0 4 an d 8 gm ­G r VI Cr0 3 
+solution . Typica l optica l micrograph s o f th e 
+specimen s in bot h unetche d and etche d condition s 
+are show n in Figs . lb­3e . 
+2.4. Crac k Propagatio n Studie s 
+Crac k propagatio n studie s wer e conducte d unde r 
+four poin t ben d (FPB ) loadin g usin g a miniatur e 
+testin g devic e monitore d on the stag e of an optica l 
+microscop e (RT tests ) and a servohydrauli c Instron ­
+1362 machin e (800° C test) . The TB C (cerami c layer ) 
+was on the tensil e surface . The ram p rate for loadin g 
+Table. l 
+Dimensio n and coatin g thicknes s of the TBC specimen s for FPB (Fou r poin t bend ) experiment s 
+Type  Sourc e  Test 
+temperature° C h 
+(mm ) b 
+(mm ) dc 
+(mm ) db 
+(mm ) 
+1. As receive d  A  RT­2 5  1.71  2.64  0.60  0.1 
+2. As receive d  Β  RT­2 5  1.83  2.61  0.50  0.1 
+3.­Oxidise d at 
+1000° C for 200 
+hour s A  RT­2 5  2.42  2.31  0.27  0.11 
+4. ­ Oxidise d at 
+1000° C for 200 
+hour s Β  RT­2 5  2.41  2.22  0.30  0.10 
+5. As receive d  Β  800  3.00  3.88  0.50  0.20 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+Fig. la:yxwvutsrqponmlihgfedcbaVTSRPNMLIFDCBA Schemati c of cros s sectiona l vie w of a 
+plasm a spraye d TBC on Ni base superalloy . 
+A­ TBC (cerami c layer ) 
+B­ Bon d coa t 
+C­ Substrat e (Ni base superalloy ) 
+Η­Distanc e of neutra l axis from the surfac e 
+of the TBC . 
+C 
+100 μ ιτι 
+Fig. lb: Micrograp h of a plasm a spraye d TB C in as 
+receive d conditio n (Typ e 1, sourc e A). The 
+sampl e is polishe d and unetched . 
+A­ TBC (cerami c layer ) 
+B­ Bon d coa t 
+Substrat e 
+was maintaine d as 2.5 Ns" ' and the deflectio n wa s 
+measure d wit h an LVDT . Th e loa d Vs deflectio n 
+curve s (Figs . 4a and 4b) wer e recorde d as the raw 
+data fro m eac h experiment . Mos t test s wer e iB 
+100 μ ιη 
+Fig. lc: Micrograp h of a plasm a spraye d TB C 
+(Type2 , sourc e B). The sampl e is polishe d 
+and unetched . The TBC (cerami c layer ) has 
+less % porosit y and defec t compare d to the 
+one reporte d in Fig. lb. 
+A­ TBC (cerami c layer ) 
+B­ Bon d coa t 
+C­ Substrat e 
+conducte d at roo m temperatur e (RT­25°C) , wher e 
+the bon d coa t is brittl e and a few at 800° C wher e the 
+bond coa t is ductile . Strai n value s correspondin g to 
+deflectio n wer e evaluate d on the basi s of geometri c 
+two laye r relation s usin g the followin g equation s 
+/10/: 
+ε = h0 /R (1 ) 
+R = δ / [ 1 ­ cos (θ/2) ] = δ / { 1 ­ cos[ sin (δ / L/2)] } 
+(2) 
+wher ehRL ε is the strai n correspondin g to deflectio n δ, L 
+= 15 mm . It is the differenc e betwee n the oute r and 
+inner spa n in fou r poin t ben d loading , h„ is the 
+distanc e of the neutra l axi s of the FPB specimen s 
+from the interfac e of the cerami c coatin g and the 
+bond coat . R is the radiu s of curvatur e of the neutra l 
+axis due to deflectio n at an angl e Θ. 
+h„ is calculate d fro m the followin g expressio n 
+/10/: 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+5 
+Fig. 2a: Micrograp h of the oxidise d specime n (Typ e 
+4, sourc e B) . Arro w indicate s the A1 203 
+laye r of ~ 2 μ ιυ thickmess . 
+A ­ TBC (Cerami c layer ) 
+Β ­ Bon d coa t 
+Bo ­ Al deplete d zon e 
+C ­ Substrat e 50 μ ιη 
+Fig. 2b: Micrograp h of oxidise d specime n (Typ e 3, 
+sourc e A). Arro w indicate s the A1 203 layer . 
+Al deplete d zon e is reveale d followin g the 
+A1 203 laye r and als o followin g the bon d 
+coat , B. 
+A ­ TBC (Cerami c layer ) 
+Β ­ Bon d coa t 
+C ­ substrat e 
+h0 = Es ds2 ­ Ec dc 2 /(2E S ds + 2E C dc) (3 ) 
+wher esdcaPGE Es = 210  GPa  and Ec = 110  GPa.  E s and E c 
+are the elasti c modul i of the substrat e and TB C (th e 
+cerami c layer ) respectively , d, an d d c ar e th e 
+thicknes s of the substrat e an d the cerami c laye r 
+respectively . It importan t to not e tha t in thi s firs t 
+orde r approximation , the subtl e difference s in the 
+elasti c propertie s betwee n the bon d coa t and the 
+substrat e wer e neglected . 
+The loa d Vs strai n and stres s Vs strai n curve s of 
+the composit e bea m specimen s are show n in Figs . 4 
+and 5. Variation s of crac k lengt h wit h loa d an d 
+deflectio n are show n in Figs . 6 and 7 respectively . 
+The TB C inherite d man y microcrack s due to the plasm a sprayin g process , but unde r bendin g stresse s 
+bigge r crack s becam e prominen t and gre w acros s the 
+heigh t (thickness ) of the specimen . The crac k lengt h 
+was monitore d microscopicall y on the side surfac e of 
+the specimen s and was measure d wit h specia l car e in 
+locatin g the crac k tip. The crack , path trajector y wa s 
+recorde d and printe d by a vide o scanne r for RT test s 
+and by a sophisticate d camer a syste m attache d to the 
+microscop e for the hig h temperatur e (HT = 800°C ) 
+test. Th e crac k extensio n wa s correlate d to the 
+applie d loa d an d correspondin g deflectio n of the 
+composite . Loa d Vs crac k lengt h plot s (Figs . 6a­e) , 
+and deflectio n Vs crac k lengt h plot s (Figs . 7a­e)wer e 
+generated . Subsequently , thes e deflectio n value s 
+were plotte d agains t thei r correspondin g loa d value s 
+by a bes t fit polynomia l of the for m Υ = A+ Bx + 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+6 
+125 μ πι 
+Fig. 3a: Micrograp h of oxidise d specime n (Typ e 3, 
+sourc e A) at a lo w magnification . A l 
+deplete d zon e is see n afte r the bon d coat . 
+Arro w indicate s carbid e precipitatio n whic h 
+is see n at the interfac e of bon d coa t and 
+substrate . Not e als o th e carbid e 
+precipitatio n withi n the coarsene d grain s in 
+the substrate . 
+Α­TB C (Cerami c layer ) 
+Β ­ Bon d coa t 
+B0­ Al deplete d zon e 
+C ­ Substrat e Fig. 3b: Micrograp h of the oxidise d specime n (Typ e 
+3, sourc e A) at a hig h magnification . A lot 
+of porosit y existe d in th e bon d coat . 
+Carbid e precipitatio n is see n in regio n D, 
+i.e. at the interfac e of bon d coat / substrate . 
+Β ­ Bon d coa t 
+C ­ Substrat e 
+Fig. 3c: Micrograp h o f th e substrat e materia l 
+oxidise d at 1000° C for 200 hour s (Typ e 3, 
+sourc e A) . Th e tripl e poin t junctio n is 
+clearl y marke d by the carbid e precipitatio n 
+of secondar y carbides . Primar y carbide s are 
+seem insid e the grains . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+7 
+ι 
+\ * 
+S. o f 
+* w­fji · ·' 
+­ '  ­  *  * ­  'ν ' ·" '•"ο·* · 
+•r ­O^V. : .1JM" » 
+Fig. 3d: Regio n B 0 is Al deplete d zon e afte r the 
+bond coa t (regio n B) in the micrograp h of 
+the oxidise d specime n (Typ e 4, sourc e B). 
+Probabl y a fractio n of Al in the bon d coa t 
+diffuse s into the substrat e and build s up a 
+massiv e γ' (β­ Ni 3 Al) phase . The γ' phas e 
+seem s to gro w laterall y in a directio n 
+paralle l to the bon d coa t afte r the Al 
+deplete d zon e B 0. Arro w indicate s the γ' 
+phase . Cx2 + Dx3 and by resortin g to the integra l method , 
+the value s of the energy , U = | Υ dx wer e evaluate d 
+correspondin g to eac h deflectio n values , enablin g 
+raw dat a plot s of U Vs a (crac k length) . The slop e at 
+the variou s point s correspondin g to the crac k length s 
+whe n normalize d wit h respec t to the heigh t of the 
+specime n gav e th e strai n energ y release d wit h 
+respec t to crac k extensio n durin g bending . The strai n 
+energ y value s release d at the interfac e of the cerami c 
+coatin g and the bon d coa t and withi n the bon d coa t 
+are show n in Tabl e 2. 
+3. Result s and Discussio n 
+3.1. Metallographi c Studie s 
+Micrograph s of plasm a spraye d TB C substrat e 
+(Typ e 1 and Typ e 2) are show n in Figs , lb and lc 
+respectively , whic h reveal s tha t the % porosit y in 
+Type 1 specimen s is mor e tha n tha t in Typ e 2 
+specimens . Further , it was eviden t tha t the bon d coa t 
+also possesse d a lo t of porositie s as defect s 
+incorporate d fro m plasm a spraying , althoug h in Typ e 
+2 specimen s the y wer e les s in number . An Al 
+deplete d zon e just belo w the TB C and the interfac e 
+of the coatin g and the bon d coa t as wel l as at the 
+interfac e of the bon d coa t and the substrat e wa s 
+observe d in Typ e 3 and Typ e 4 composit e bea m 
+specimen s (Fig . 2a and 2b) . Simila r observation s 
+were also mad e by previou s investigator s in studyin g 
+the oxidatio n behaviou r o f spraye d MCrAl Y 
+coating s in air as wel l as in heliu m wit h 1% 0 2 at 
+Fig. 3e: Micrograp h o f th e substrat e materia l 
+oxidise d at 1000° C for 200 hour s (Typ e 4, 
+sourc e B), take n in the regio n followin g the 
+latera l growt h of the γ' phas e in Fig.3d . It 
+show s simultaneou s growt h of γ (austenite ) 
+and γ phase . Th e etche d (dark ) portio n 
+correspond s to γ (austenite ) and the cubi c 
+precipitate s correspond s to the γ' phase . 
+Carbid e precipitatio n of differen t morpho ­
+logy is seen in the matri x of γ and γ' phase . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+8 
+200 
+180 
+160 
+140 
+^ 12 0 
+•α 100 ra 
+° 8 0 
+60 
+40 ypeTRC
+20 • •  • 
+• 
+• 
+• • 
+• * •  Type2­R T 
+•  Type1­R T 
+­Type5­80 0 C 
+0 20 0 40 0 60 0 80 0 100 0 
+Deflectio n (pm) 
+Fig. 4a: Loa d Vs deflectio n curve s for composit e 
+beam specimens ­ Typ e 1, Typ e 2, Typ e 5. 
+500 100 0 
+Deflectio n (μ πι) 1500 
+Fig. 4b: Loa d Vs deflectio n curve s for composit e 
+beam specimens ­ Typ e 3 and Typ e 4. 
+200 
+180 
+160 
+140 
+Ζ 12 0 
+T5 100 ra 
+ο 8 0 
+60 
+40 
+20 •.At • 
+«ϊ 
+ψ •  Type 2­RT 
+•  Type 1­RT 
+­Type 5­800 C 
+—ι— 
+0.2 0 0. 1 0. 2 0. 3 0. 4 
+Strain at the Interfac e of Bond Coat/ TBC (%) 
+Fig. 4c: Plot s of load Vs strai n at the interfac e of 
+bond coat / TB C fo r composit e bea m 
+specimens ­ Typ e 1, Typ e 2 and Typ e 5. 200 
+180 
+160 
+140 
+2 12 0 
+•a ioo flj 
+° 8 0 
+60 
+40 
+20 
+0 ­ • • 
+• • 
+•  Type 2­RT 
+•  Type 1 ­ RT 
+­Type 5 ­800 C 
+ML 
+1200 0 0. 1 0. 2 0. 3 0. 4 0. 5 
+Strain at Ceramic (TBC) Surface (%) 
+Fig. 4d: Plot s of load Vs strai n at cerami c (TBC ) 
+surfac e for composit e bea m specimen s ­
+Type 1, Type 2 and Typ e 5. 
+Strain at the Interfac e of Bond Coat/ TBC 
+(%) 
+Fig. 4e: Plot s of load Vs strai n at the interfac e of 
+bond coat / TB C fo r composit e bea m 
+specimen s ­ Typ e 4 and Typ e 3. 
+g 300 
+0 0. 1 0. 2 0. 3 0. 4 0. 5 
+Strain at Ceramic (TBC) Surface (%) 
+Fig. 4f: Plot s of load Vs strai n at cerami c (TBC ) 
+surfac e for composit e bea m specimens ­
+Type 3 and Typ e 4. 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+9 
+1200 
+0.00 0.10 0.20 0.30 0.40 0.50 0.60 
+Strain at the Ceramic (TBC) Surface (%) 
+Fig.yvutsrponmlkihgfedcbaVTSPA 5a: Stres s Vs strai n curve s for composit e bea m 
+specimens ­ Typ e 1 and Typ e 3. 
+0 0. 1 0. 2 0. 3 0. 4 0. 5 
+Strain at the Ceramic (TBC) Surface (%) 
+Fig. 5b: Stres s Vs strai n curve s for composit e bea m 
+specimen s ­ Typ e 2 and Typ e 4. 
+450 
+400 
+ra 350 a. 
+ΐί 300 
+ΙΑ 
+2 250 • • • • • 
+• • 
+to 
+σι 200 
+=5 150 
+c 
+ω ioo • Typ e 1­ RT 
+• Typ e 2 ­ RT 
+­Typ e 5­ 800 C 
+50 
+0 
+0.00 0.1 0 0.2 0 0.3 0 0.4 0 0.5 0 0.6 0 
+Strain at the Ceramic (TBC) Surface (%) 
+Fig. 5c: Stres s Vs strai n curve s for composit e bea m 
+specimens ­ Typ e 1, Typ e 2 and Typ e 5. 0.2 0. 3 0. 4 0. 5 0. 6 C 
+Crack Length (mm) 
+Fig. 6a: Plo t of loa d V s crac k lengt h fo r th e 
+composit e bea m specimen ­ Typ e 1. 
+200 
+180 
+160 
+140 
+120 
+ra ο 
+40 RT Bond Coat 
+•  •  
+•  
+TBC 
+•  
+•  •  
+•  
+•  
+•  •  Type2 
+0 0. 1 0. 2 0. 3 0. 4 0. 5 0. 6 0. 7 
+Crack Length (mm) 
+Fig. 6b: Plo t of loa d V s crac k lengt h fo r th e 
+composit e bea m specime n ­ Typ e 2. 
+700 
+600 
+500 
+Ζ 400 
+Ό 
+IB 
+o 300 
+200 
+100 
+0 0.0 RT Bond Coat 
+A A 
+TBC 
+AType3 
+0.1 0. 2 0. 3 
+Crack Length (mm) 
+Fig. 6c: Plo t of loa d V s crac k lengt h fo r th e 
+composit e bea m specime n ­ Typ e 3. 0.4 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+10 
+0.1 0. 2 0. 3 
+Crack Length (mm) 
+Fig. 6d: Plo t of loa d V s crac k lengt h fo r th e 
+composit e bea m specime n ­ Typ e 4. 
+200 
+180 
+160 
+140 
+ζ 12 0 
+­α 5 ioo ο 
+­J 
+80 
+60 
+40 
+20 
+0 800° C 
+TBC  Bond Coa t 
+"(no crac k growth ) 
+­Typ e 5 
+0.1 1050° C /ll/ . The y hav e observe d Al deplete d zon e 
+belo w the bon d coa t and also belo w the TB C afte r a 
+long tim e oxidatio n of 500 hours . 
+The bon d coat/substrat e interfac e reveale d th e 
+presenc e o f porosit y (Fig . 3a ) an d carbid e 
+precipitation s (Figs . 3b and 3c) in Typ e 3 material . 
+The meta l matri x show s grai n growt h wit h carbid e 
+precipitatio n withi n the grain s (Fig . 3b) . At a highe r 
+magnificatio n the tripl e poin t of thre e adjacen t grain s 
+is show n (Fig . 3c) . Possibl y secondar y carbide s 
+precipitat e ou t alon g th e grai n boundarie s an d 
+primar y carbide s in the cente r of the grain s as 
+reporte d in /12/ . 
+Due to the hig h oxyge n conductivit y of Zr0 2 at 
+high temperatur e and the presenc e of porosit y in the 
+TBC and in the bon d coat , the Al in the bon d coa t 
+0.2 0. 3 0. 4 0. 5 0. 6 0. 7 
+Crack Length (mm) 
+Fig. 6e: Plo t of loa d V s crac k lengt h fo r th e 
+composit e bea m specime n ­ Typ e 5. 0 0. 1 0. 2 0. 3 0. 4 0. 5 0. 6 0. 7 
+Crack Length (mm) 
+Fig. 7a: Plo t of deflectio n Vs crac k lengt h for the 
+composit e bea m specime n ­ Typel . 
+0 0. 1 0. 2 0. 3 0. 4 0. 5 
+Crack Length (mm) 
+Fig. 7b: Plo t of deflectio n Vs crac k lengt h for the composit e bea m specime n ­ Typ e 2. 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+11 
+Ο 0. 1 0. 2 0. 3 
+Crack Length (mm) 
+Fig. 7c:zyxwvutsrqponmlkjihgfedcbaYVTRPIHFECBA Plo t of deflectio n Vs crac k lengt h for the 
+composit e bea m specime n ­Typ e 3. oxidise s to Al 203 at the TBC/ bon d coa t interfac e to 
+abou t 2 μ ιη in thicknes s (Figs . 2a and 2b) . Therefor e 
+followin g thi s interface , ther e is an Al deplete d zon e 
+in the bon d coat . It appear s fro m Fig . 3d , tha t a 
+fractio n of Al in the bon d coa t als o diffuse s int o 
+substrat e an d build s up γ' phase . Th e γ'ywutrponlihgfedcbaNA (ί­Ni 3Al) 
+grow laterall y in a directio n paralle l to the bon d coa t 
+unti l a laye r of γ' ha s formed . Therefor e an AI 
+deplete d zon e als o occur s betwee n the interfac e of 
+the substrate /  bon d coa t and the bon d coat . Previou s 
+author s hav e als o reporte d simila r observation s in 
+such TB C substrate s / 11/ . Followin g thi s layer , ther e 
+appear s to be a simultaneou s growt h of γ (austenite ) 
+whic h correspond s to the etche d (dark ) portio n an d 
+the γ' (cubic ) preciptate s (Fig . 3e) . 
+1.2 
+1 RT Bond Coa t 
+? ε 0.8 
+c ο 0.6 
+υ <u 
+ω 0.4 
+Ο 
+0.2 ® Type 4 
+TBC 
+0.1 0. 2 0. 3 
+Crack Length (mm) 0.4 
+Fig. 7d: Plo t of deflectio n Vs crac k lengt h for the 
+composit e bea m specime n ­Typ e 4. 
+1.2 
+Ε 
+Ε 0. 8 
+c 2  0. 6 
+ο φ 
+%  0.4 α 
+0.2 800° C  ­
+Bond Coa t 
+" (no crac k growtti ;  
+TBC 
+­Typ e 5 |  
+0 0. 1 0. 2 0. 3 0. 4 0. 5 0. 6 0. 7 
+Crack Length (mm) 
+Fig. 7e: Plo t of deflectio n Vs crac k lengt h for the 
+composit e bea m specime n ­Typ e 5. 3.2. Mechanica l Propertie s and Crack Propa ­
+gation Behaviou r of the TBCs 
+For crac k propagatio n studies , fou r poin t bendin g 
+was chose n as in gas turbines , the blade s and vane s 
+are ofte n subjecte d to bending . 
+If a homogeneou s rectangula r bea m is subjecte d 
+to symmetrica l bendin g / 13/ , the neutra l axi s of the 
+beam coincide s wit h th e centroi d of th e cros s 
+section . However , if on e of the beam' s surface s is 
+coate d wit h a materia l of differen t elasti c modulus , 
+the bea m is no longe r homogeneou s and the neutra l 
+axis shift s fro m the centroi d of the cros s sectio n of 
+the composit e beam . Thu s an in­plan e modulu s of 
+the coatin g wa s propose d fro m th e shif t of th e 
+neutra l axi s / 13/ . In the ben t composit e beam , the 
+dependenc e of the norma l stresse s a c and a s (wher e 
+the subscript s c an d s denot e th e TB C an d th e 
+metalli c substrat e respectively ) upo n the transvers e 
+thicknes s coordinat e Υ (Fig . 8) can be expresse d as 
+follows/ 13/ : 
+ac = E c Y/  R 
+(4) 
+as = E s Y/  R 
+wher e R is the radiu s of curvatur e of the neutra l axis , 
+and Ec and Es are the elasti c modul i of the TB C and 
+the substrate . Fro m th e equilibriu m of the axia l 
+forces , the followin g equatio n ha s to be satisfie d 
+/ 13/ : 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+12 
+Tabl e 2 
+Strai n energ y value s at the interfac e of bon d coa t and TB C and in the bon d coa t of the FPB composit e specimen s 
+Typ e  Sourc e  Test 
+temperature,0 C Strai n energ y released , 
+J/ cm2 % Strai n at 
+the interfac e 
+of 
+bond coat / 
+TBC 
+At the 
+interfac e of 
+bond coat / 
+TBC Withi n the 
+bond coa t 
+l.As receive d  A  RT­2 5  111  17.8 0  ­0.1 
+2.As receive d  Β  RT­2 5  131  23.0 7  ­0.1 
+3. Oxidise d at 
+1000° C for 200 
+hour s A  RT­2 5  182  15.6 0  0.2 
+4. Oxidise d at 
+1000° C for 200 
+hour s Β  RT­2 5  170  17.6 0  0.2 
+5.As receive d  Β  800  5.40  ­ 0.34 
+geometri c cente r 
+neutra lxutsronigecba  axi s ­ 
+interfac e s ubs t rat e  
+coat i n g  y α ­ Ε r S s  s r 
+(a)  (c) 
+Fig. 8: Stress ­ strai n relationshi p in a composit e bea m subjecte d to a pur e bendin g moment : (a) cros s ­ sectio n 
+of the composit e beam ; (b) strai n developmen t in the axia l direction ; (c) stres s in the axia l directio n 
+/13/. 
+ds­h o ­h o 
+ί σ 5 dA +  J  ac dA = 0 (5 ) 
+­ho ­ho­d c 
+wher eA A is the cross­sectiona l area . Substitutin g eqn . 
+(4) int o eqn . (5) yield sh h„  as give n in eqn . (3) . 
+However , for calculatio n of strai n in the cerami c layer , Η wa s take n int o consideratio n instea d of h, „ 
+wher e 
+Η = h 0 + dc (6 ) 
+The strai n at the TB C (th e cerami c layer ) and at the 
+interfac e betwee n bon d coat/TB C are displaye d for 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+13 
+as receive d (RT test) , oxidise d conditio n (RT test ) 
+and at high temperature­800° C test (Figs . 4c­f) · The 
+result s are compatibl e to thos e reporte d for simila r 
+TBC s in bend test s /1,6/ . 
+Takin g int o accoun t the relativ e mechanica l 
+propertie s of the superallo y and the coating , the 
+latter has a low strengt h due to the numerou s defect s 
+and a lowe r elasti c modulu s and the syste m allo y + 
+coatin g can be considere d as a composit e in whic h 
+the loa d bearin g contributio n of the coatin g is 
+negligibl eMI IM . If the coatin g formatio n involve s 
+consumptio n of alloy s as in the cas e of aluminide s 
+and induce s a reductio n of allo y section , it is 
+necessar y to conside r th e residua l sectio n of 
+superallo y for the determinatio n of the effectiv e 
+mechanica l stres s l\l . Thi s is of particula r 
+importanc e in the cas e of coole d blade s wit h thin 
+wall sections . On the othe r hand , fo r overla y 
+coating s as in the presen t case , ther e is no reductio n 
+in the load bearin g sectio n (eventuall y a ver y smal l 
+reduction , due to interdiffusio n effect s durin g the 
+heat treatmen t applie d to improv e adherence) . Thes e 
+coating s introduc e just an additiona l mas s subjecte d 
+to centrifuga l stresse s for the blades . As a poin t of 
+interest , it was foun d IM , that for bot h the type s of 
+coatings , the ratio s of the tota l sectio n of the 
+componen t accountin g fo r th e stres s du e to 
+centrifuga l load s to the actua l loa d bearin g sectio n 
+(alloy ) wer e foun d to be quit e comparable . Therefor e 
+in the presen t investigation , it was assume d that the 
+load is born e by the superallo y substrat e and not by 
+the coating . Fro m the load­deflectio n curve s of the 
+bent composit e beam , the bendin g stresse s wer e 
+evaluate d withou t the TBC (cerami c layer ) usin g the 
+standar d formul a as per AST M ST P 410 , for fou r 
+poin t ben d loadin g of miniatur e specimens . Th e 
+bendin g stresse s at the yiel d poin t wer e 296 MPa , 
+300 MPa , 693 MP a and 700 MP a for Typ e 1, Typ e 
+2, Typ e 3 and Typ e 4 material s respectivel y (Fig . 5). 
+The stres s value s for the as receive d materia l teste d 
+at roo m temperatur e are quit e compatibl e to the 
+value s reporte d in literatur e for Incone l 61 7 and 
+CMSX­4 . It was foun d that the bendin g stres s at the 
+yield poin t of the oxidise d specimen s wer e abou t 2.3 
+time s highe r than thos e of the as receive d specimens . 
+This coul d be attribute d to microstructura l toughen ­ing due to soli d solutio n precipitatio n of massiv e γ' 
+and γ phase s afte r the Al deplete d zon e followin g the 
+bond coa t in the substrat e of Typ e 4 specimen s and 
+also owin g to carbid e precipitatio n at the bon d coat / 
+substrat e interface , grai n boundar y precipitatio n and 
+coarsenin g of grain s in the substrat e of Typ e 3 
+specimens/12/a s discusse d in sectio n 3.1. 
+The strai n energ y value s at the interfac e of the 
+cerami c laye r and the bon d coa t and withi n the bon d 
+coat as liste d in Tabl e 2 infe r that for the oxidise d 
+sample s a highe r strai n energ y is require d for the 
+crack to penetrat e the bon d coa t compare d to the as 
+receive d TBC s and thi s is also probabl y du e to 
+microstructura l toughenin g of the oxidise d sampl e as 
+has bee n discusse d above . Earlie r wor k /14 / had 
+reporte d roo m temperatur e impac t toughnes s of 200 
+J/cm2 for Incone l 617 . Due to the difference s in the 
+crack tip loadin g rate s i.e. due to dynami c effect s the 
+impac t toughnes s valu e of Incone l 617 reporte d /14 / 
+at room temperatur e is highe r than the strai n energ y 
+release d at th e bon d coat / TB C interfac e in 
+monotoni c loadin g for as receive d FPB composit e 
+specimen s in the presen t investigation . 
+It shoul d be note d tha t deformatio n in the TB C 
+and that in the bon d coa t pertaine d to the elasti c limi t 
+and plasti c limi t of the loa d Vs deflectio n curve s 
+respectivel y (Figs . 4a and 4b) . Althoug h in Typ e 5 
+composit e bea m specimen , ther e wa s substantia l 
+deflectio n (Fig . 4a, 4c and 4d), the crac k fron t neve r 
+penetrate s the bon d coa t (Fig . 6e, 7e and 14) , as the 
+bond coa t is ductil e at 800°C . Therefor e in the hig h 
+temperatur e (800°C ) test , sinc e the bon d coa t is 
+ductil e and crac k propagatio n is confine d only to the 
+TBC (cerami c layer) , the strai n energ y release d at 
+the interfac e of bon d coat / TBC was muc h less (5.3 5 
+J/ cm2) as show n in Tabl e 2. 
+The mechanica l integrit y of the bon d coa t is 
+relate d to its ductility . Ductilit y is generall y 
+quantifie d by the strai n necessar y for the initiatio n of 
+the firs t crac k in a coate d materia l usin g bendin g or 
+tensio n test s IM . Th e elevate d temperatur e test s 
+revea l that , abov e a certai n temperature , the strai n to 
+crackin g increase s rapidly , whic h mean s tha t the 
+materia l behave s in a ductil e wa y l\l. It is the n 
+possibl e to defin e a ductil e to brittl e transitio n 
+temperatur e (DBTT) . In the cas e of aluminid e 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+14 
+u> to
+ζ 
+2 
+ϊ υ I
+β 
+ζ 
+I fc 
+Η 
+Fig. 9:. Ductil e to brittl e transitio n temperatur e of variou s MCrA l Y Coating s III. 
+coatings , the DBT T range s from 600 to abou t 750°C . 
+The transitio n temperatur e depend s on the thicknes s 
+of the coatin g as wel l as the Al content . As far as the 
+MCrAl Y bon d coa t is concerned , a somewha t less 
+brittl e behaviou r is reporte d than that of aluminide s 
+l\l, but the ductilit y also depend s on the Al content . 
+The transitio n temperature , whic h is dependen t on 
+the Al conten t in the bon d coat , range s from 200° C 
+for low Al coating s (6­9 % Al­hig h volum e fractio n 
+of γ ­phase ) to 800° C for Al­ric h CoCrAl Y coating s 
+(12% Al, hig h volum e fractio nzyxwvutsrqponmlkjihgfedcbaYWVTROMIHFDCBA ί­CoA l phase ) as 
+show n in Fig. 9. Whe n the component s are subjecte d 
+to sever e thermomechanica l cycles , MCrAl Y coatin g 
+is chose n becaus e of its favourabl e ductilit y and 
+therma l expansio n coefficient . Ther e is no reall y 
+quantitativ e approac h availabl e to dateI III. However , 
+since the coatin g compositio n may noticeabl y chang e 
+as a functio n of time and servic e environment , in this 
+instance , informatio n draw n from servic e experienc e 
+is ultimatel y needed . 
+For growt h of stabl e crack s in brittl e material s 
+(e.g. ceramics , bon d coat) , notche d and precracke d 
+specimen s are usuall y desired . In the presen t 
+situation , the TBC (cerami c layer ) alread y has flaw s 
+like microcrack s and porosities . Applicatio n of load 
+generate s stabl e crac k extensio n becaus e severa l 
+source s of energ y dissipatio n becom e activated , e.g. 
+crack deflection , crac k arres t in pores , crac k bridgin g 
+and furthe r micr o cracking . 
+It is eviden t fro m Fig . 6 tha t in the presen t investigatio n for all composit e bea m specimens , the 
+crack propagate s linearl y in the TBC with increas e in 
+the bendin g load till abou t the yiel d poin t (see also 
+Figs. 4a and b) of the substrate . Thereafter , at the 
+TBC/  bon d coa t interface , a high threshol d load is 
+require d (Figs . 6a­d ) for the crac k to propagat e 
+further , in the bon d coat . Onc e the threshol d is 
+reached , the crac k propagate s faste r in the bon d coat 
+withou t an appreciabl e increas e in the load , wit h 
+almos t a zero slop e (Figs . 6a­d) . Deflectio n Vs crac k 
+lengt h curve s (Fig . 7) reveale d positiv e linea r 
+dependenc e of crac k lengt h wit h deflectio n in the 
+cerami c laye r as wel l as in the bon d coat . It clearl y 
+infer s tha t as the crac k fron t penetrate s the bon d 
+coat, ther e is a substantia l amoun t of deflectio n with 
+propagatio n of the crac k withi n the bon d coat , 
+indicativ e of enormou s plasti c deformatio n ahea d of 
+the crac k fron t at the bon d coat/ substrat e interfac e 
+(Figs . 10­12 ) and formatio n of deformatio n twin s in 
+the meta l substrat e (Figs . 10­12 ) in the RT tests . The 
+crack fron t also reveale d bluntin g of the crac k tip at 
+the bon d coat/ substrat e interfac e indicativ e of high 
+ductilit y of the material . It also implie s that the crac k 
+to propagat e furthe r in the substrat e require s a very 
+high bendin g load . The TBC was foun d to spal l at 
+deflection s of 1150μ ι η and 1050μ ιτ ι in the roo m 
+temperatur e ben d test s for Typ e 2 (as received ) and 
+Type 4 (oxidised ) specimen s respectivel y fro m 
+sourc e B. Ther e was no spellin g of the TBC for the 
+composit e bea m specime n from sourc e A, in any of CoCrAi Y 
+1809Δ Ι I I  1  1  1  ] 
+NCrAl Y CoCrAl Y CoCrA f 
+38011Δ ] 23Crt2A I 270) 2 
+Γ V 
+Ο «Ο too too  * » too  >0 0 βο< 3 βο σ ­too e 
+"TEMPERATUB E «C 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+15 
+lMju n 
+Fig. 10a : Crac k pat h trajector y in the TB C (cerami c 
+layer ) an d in the bon d coa t in crac k 
+propagatio n studie s unde r bendin g at RT 
+of Typ e 1 (sourc e A) composit e bea m 
+specimen . Crac k branchin g in the TBC , 
+crac k tip bluntin g at the interfac e of bon d 
+coat / substrat e and sever e crac k deflectio n 
+in the bon d coa t is seen . Fig. 10c : Crac k pat h trajector y in the TB C (cerami c 
+layer ) an d in the bon d coa t in crac k 
+propagatio n studie s unde r bendin g at RT 
+of Typ e 2 (sourc e B) composit e bea m 
+specimen . Crac k branchin g in the TBC , 
+crac k tip bluntin g at the interfac e of bon d 
+coat / substrat e and sever e crac k deflectio n 
+in the bon d coa t is seen . 
+Fig. 10b : Micrograp h showin g severa l crack s in the 
+TBC joinin g up (extrem e righ t on the top ) 
+in crac k propagatio n studie s of Typ e 1 
+(sourc e A) composit e bea m specimen , at 
+RT. Finall y the mai n crac k penetrate s the 
+bond coa t in Typ e 1 specimen . Crac k tip 
+bluntin g is see n at the interfac e of bon d 
+coat / substrat e followe d by a substantia l 
+amoun t of plasti c deformatio n indicativ e 
+of deformatio n twin s in the substrate . Fig. lOd : Crac k pat h trajector y in the TB C (cerami c 
+layer ) as wel l as in the bon d coa t in crac k 
+propagatio n studie s of Typ e 2 (sourc e B) 
+composit e bea m specimen . Ther e is a 
+clear evidenc e of deformatio n twin s in the 
+substrat e as wel l as bluntin g of crac k tip at 
+the interfac e of bon d coa t / substrate . Th e 
+crac k fron t penetrate s mor e or les s 
+verticall y into the bon d coat . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+16 
+Fig. 10e : Th e TBC (cerami c layer ) has spalle d at a 
+deflectio n 115 0 μ ιη in crac k propagatio n 
+studie s of Typ e 2 (sourc e B) composit e 
+beam specimen , at RT . The crac k fron t is 
+seen to penetrat e mor e or less vertica l into 
+the bon d coat . Crac k tip bluntin g at the 
+interfac e of bon d coat / substrat e and a hug e 
+plasti c deformatio n is seen in the substrate . 
+the ben d test s and also fro m sourc e Β at the hig h 
+temperatur e (800°C ) test . 
+It is noteworth y tha t the crac k path trajector y in 
+the TB C (cerami c layer ) ofte n showe d crac k 
+branchin g and crac k deflectio n (Figs . lOa­d , 11, 12 
+and 14) . Generall y for materia l wit h R­curv e typ e 
+behaviour , this is a wel l establishe d phenomeno n and 
+it coul d partl y accoun t for the risin g tren d in the K R 
+(fractur e resistance ) value s /15­19/ . Possibly , due to 
+the presenc e of porositie s on the scal e of grai n size s 
+and probabl y du e to the presenc e of comple x 
+residua l stres s field,  hig h resistanc e to crac k 
+propagatio n was create d and henc e the crac k tende d 
+to find a  new startin g poin t at the weakes t area awa y 
+from the mai n path . However , the crac k fron t 
+deflecte d and penetrate d straigh t into the bon d coa t 
+withou t any indicatio n of crac k branching . At a 
+temperatur e of 800°C , the crac k is foun d to 
+propagat e onl y in the TBC (Figs . 6e, 7e and 14) as 
+the cerami c therma l barrie r coating s (TBCs ) offe r an 
+attractiv e mean s o f protectin g th e metalli c 
+componen t from therma l load s and as the bon d coa t become s ductil e at hig h temperature . Thi s is 
+indicativ e of the high strai n (0.3 4 %) at the interfac e 
+of bon d coat / TB C at 800° C compare d to the RT 
+bend test s of the composit e bea m specimen s (Tabl e 2 
+and Fig . 4c). Durin g heatin g of the composit e bea m 
+specime n fro m RT to 800°C , oxid e scale s on the 
+substrat e was first  observe d at ~563°C . Subsequentl y 
+with gradua l chang e in contras t of the oxid e scale s 
+on the substrat e from 563° C ­ 627°C ­ 670° C ­ 700°C ­
+800° C (Fig . 13) , it coul d be inferre d qualitativel y 
+that the rate of oxidatio n of the substrat e increase d 
+with increas e in temperature . The substrat e tend s to 
+expan d du e to its hig h coefficien t of therma l 
+expansio n and due to the mismatc h in the therma l 
+expansio n betwee n the substrat e and the TBC , it was 
+foun d tha t abov e 627°C , spallatio n of the oxid e 
+scale s wer e pronounced . Possibly , the therma l 
+stresse s generate d in the specime n wer e high enoug h 
+to caus e spallatio n of the oxid e scales . Durin g 
+cooling , the crac k in the TB C was also monitore d 
+whic h showe d no incremen t in length . Thi s is 
+possibl y due to compressiv e stresse s on the cerami c 
+layer durin g cooling , as a resul t of therma l mismatc h 
+betwee n the substrat e and the TBC . 
+The significan t effec t of oxidatio n on th e 
+deformatio n behaviou r of the TBC s in the presen t 
+investigatio n has bee n outline d and discussed . In 
+Crac k propagatio n studie s it was clea r tha t for the 
+oxidise d sample s (Typ e 3 and Typ e 4) in the TB C 
+(cerami c layer) , crac k growt h was notice d eve n at a 
+constan t loa d as is eviden t fro m the chang e in the 
+slope of the load Vs crac k lengt h curve s (Figs . 6c 
+and d). Probabl y durin g hea t treatmen t of the TB C 
+(Type s 3 and 4) at 1000° C for 200 hours , the 
+TBC/cerami c coatin g wa s densified , resultin g in 
+decreas e of ove r all porosity . Therefore , it wa s 
+assume d that the pores , i.e. the sink s for the cracks , 
+were less in numbe r to offe r any hindranc e to crac k 
+propagation . As a result , crac k growt h was notice d 
+withi n the TB C at constan t loa d in the cas e of the 
+oxidise d specimens . Nevertheless , as the crac k fron t 
+approache s the interfac e of the bon d coa t and the 
+cerami c laye r a hig h threshol d (load ) is require d 
+(Figs . 6c and 6d) for the crac k to penetrat e and 
+propagat e in the bon d coa t for the oxidise d sample s 
+(Type s 3 and 4). Thi s is mainl y attribute d to the 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+17 
+Β «VW .... ­ iijiA ­
+(a) 
+Fig. 11: Typica l crac k pat h trajector y in crac k 
+propagatio n studie s unde r bendin g at RT 
+for Typ e 3 (sourc e A) composit e bea m 
+specime n in hea t treate d conditio n 
+(oxidise d at 100 0 °C for 200 hours) . 
+(a) Crac k propagatio n in the TBC . Th e 
+crack is foun d to initiat e fro m a surfac e 
+pore in the TBC . Th e crac k frequentl y 
+branche s in the TBC . 
+(b) The crac k fron t penetrate s the A1 203 
+layer at the interfac e of TBC / bon d coa t 
+and the n int o the bon d coat . Arro w 
+indicate s the A1 203 layer . 
+(c) Crac k path trajector y in the bon d coa t 
+(whit e portion) . Th e dar k regio n 
+correspond s to the TBC . 
+(d) Crac k path trajector y till the end of the 
+bond coat . Th e crac k fron t doe s no t 
+penetrat e the substrate . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+18 
+(e) Fig 11 e: Crac k pat h trajector y in the in the bon d 
+coat in crac k propagatio n studie s at RT of 
+Type 3 (sourc e A ) composit e bea m 
+specime n in hea t treate d conditio n 
+(oxidise d at 100 0 °C for 200 hours) . Th e 
+crac k fron t penetrate s verticall y int o the 
+bond coa t fro m the TB C (top mos t layer) . 
+The substrat e reveal s substantia l 
+deformatio n twins . 
+Fig. 12: Typica l crac k pat h trajector y in crac k 
+propagatio n studie s unde r bendin g at RT 
+for Typ e 4 (sourc e B) composit e bea m 
+specime n in hea t treate d conditio n 
+(oxidise d at 100 0 °C for 200 hours) . 
+(a) Crac k propagatio n in the TBC . Th e 
+crac k is foun d to initiat e fro m a surfac e 
+pore in the TBC . Th e crac k frequentl y 
+branche s in the TBC . 
+(b) The crac k fron t penetrate s the A1 203 
+laye r at the interfac e of TBC / bon d coa t 
+and the n int o the bon d coat . Arro w 
+indicate s the A1 203 layer . 
+(c) Crac k propagate s into the bon d coat . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+19 
+(e) 
+Fig. 12e : Crac k pat h trajector y in the in the bon d 
+coat in crac k propagatio n studie s at RT of 
+Type 4 (sourc e B ) composit e bea m 
+specime n in hea t treate d conditio n 
+(oxidise d at 100 0 °C for 200 hours) . Th e 
+TBC has spalle d at a deflectio n of 105 0 
+μ ιη. The specime n has bee n etche d afte r 
+the tes t to revea l the Al deplete d zon e 
+followin g the bon d coat . Deformatio n 
+twin s in the substrat e is als o seen . Th e 
+crac k fron t doe s no t penetrat e th e 
+substrate . microstructura l toughenin g of the composit e bea m 
+specimen s du e to oxidatio n (Fig . 3). It is als o 
+recommende d to carr y out crac k propagatio n test s at 
+1000° C and thes e test s are in progress . 
+Previou s author s hav e identifie d the mechanism s 
+by whic h the firs t surfac e crac k initiate s on the 
+surfac e of a multilayer , grade d cerami c TB C 191. 
+Thei r experimenta l condition s wer e designe d to 
+simulat e therma l loading s that are encountere d in the 
+combustio n chambe r of a diese l engine , b y 
+subjectin g the surfac e to the hea t flu x unti l stead y ­
+state wer e reached , keepin g it at stead y stat e for 2 h, 
+and the n allowin g it to coo l at roo m temperature . 
+Crack s wer e forme d at the surfac e in the regio n 
+wher e the hea t flu x wa s concentrated . Th e stres s 
+distribution s wer e calculate d usin g the finit e elemen t 
+metho d at the differen t stage s of the therma l loadin g 
+process . The y hav e observe d tha t surfac e crack s 
+initiate d in the cas e of zirconi a coatings , fro m stres s 
+relaxatio n at hig h temperature , whic h decrease d the 
+compressiv e stresse s due to heatin g ove r tim e and 
+resulte d in tensil e stres s upo n cooling . Th e use of 
+mullite , whic h doe s not rela x as muc h as zirconi a 
+was show n to resul t in at leas t on e orde r of 
+magnitud e increas e in life of the coatin g /20,21/ . In 
+the cas e of edg e crac k initiation , the result s showe d 
+191 that the singula r natur e of the stresse s doe s not 
+allow a stres s criterio n to be used . Th e edg e did 
+experienc e bot h openin g an d shearin g mode s of 
+stres s intensit y factors , whic h lik e surfac e stresse s 
+behav e in a considerabl y differen t manne r in diese l 
+engine s and gas turbin e environments . 
+Thus , the desig n of a TB C is a comple x proces s 
+that has to conside r the therma l loadin g and othe r 
+condition s tha t can be vastl y differen t fro m on e 
+applicatio n to another . The desig n proces s need s to 
+establis h criteri a for acceptabilit y fro m the poin t of 
+view of delayin g crac k initiatio n an d propagatio n 
+processes . On the othe r hand , sinc e the functio n of a 
+TBC is to protec t metalli c substrate s fro m hig h 
+temperatures , the therma l resistanc e of the coatin g is 
+also an importan t consideratio n 191. 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+20 
+(a) 
+Fig. 13: Insit u micrograph s showin g sequenc e of oxidatio n in the substrat e (Regio n C) and in the bon d coa t 
+(Regio n B) durin g heatin g up of the composit e bea m specime n (Typ e 5, sourc e B) from RT to 800° C 
+for the hig h temperatur e crac k propagatio n studie s unde r fou r poin t bending . Ther e wer e sever e 
+change s in the contras t of the substrat e from 563° C ­ 600° C ­ 627° C ­ 670° C ­700° C and 800°c.0xid e 
+scale s forme d on the substrat e wer e first observe d at 563°C . Regio n A represent s the TBC . 
+(a) Oxidatio n of the substrat e (Regio n C) at 563°C . 
+(b) Oxidatio n of the substrat e (Regio n C) at 600° C 
+(c) Oxidatio n of the substrat e (Regio n C) at 627° C 
+(d) Oxidatio n of the substrat e (Regio n C) at 670°C . It appear s that the interfac e betwee n the TB C 
+/bon d coa t become s almos t invisibl e at 670°C . 
+(e) Oxidatio n of the substrat e (Regio n C) at 700°C . The substrat e is heavil y oxidise d and it appear s 
+whit e in the micrograph . The bon d coa t appear s to be dark . The chang e in contras t of the bon d coa t as 
+observe d in Fig. 13 (a) and 13 (b) is to be noted . Spallatio n of the oxid e scale s in the substrat e (Regio n 
+C) also occurre d probabl y due to the therma l stresse s at 700°C . Thes e stresse s coul d be high enoug h to 
+caus e spallatio n of the oxid e scales . It is to be note d that the interfac e betwee n the TBC / bon d coa t is 
+almos t invisible . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+21 
+4. Conclusion s 
+The aforesai d stud y lead s to th e followin g 
+conclusions : 
+i) Apparentl y processin g defect s viz . % porosit y 
+and micr o crack s in the TB C as wel l as in the bon d 
+coat wer e lowe r in Typ e 2 specime n (fro m sourc e B) 
+compare d to thos e of Typ e 1 specime n (fro m sourc e 
+A). 
+ii) Unde r bendin g an d at roo m temperature , the 
+crac k fron t penetrate s mor e or les s vertically , i.e . 
+norma l to the lengt h of the specime n into the bon d 
+coat fro m the TB C in the composit e bea m specime n 
+­ Typ e 2 whic h is not tha t prominen t in the Typ e 1 
+composit e bea m specimen . iii) The TB C wa s foun d to spal l at deflection s of 
+1150 μ πι and 105 0 μ ηι in the roo m temperatur e ben d 
+tests for Typ e 2 (as received ) specimen s and Typ e 4 
+(oxidised ) specimen s respectively , fro m sourc e B. 
+Spallin g wa s no t eviden t in the composit e bea m 
+specime n fro m sourc e A, in any of the ben d tests . 
+iv) The crac k pat h trajector y in the TB C (cerami c 
+layer ) ofte n showe d crac k branchin g an d crac k 
+deflection . For all composit e bea m specimens , the 
+crac k propagate s linearl y in the TB C wit h increas e in 
+the bendin g loa d till abou t the yiel d poin t of the 
+material . Thereafter , at the interfac e of the TB C and 
+the bon d coat , a high threshol d loa d is require d for 
+the crac k to propagat e further , in the bon d coat . 
+Onc e the threshol d is surpassed , the crac k grow s 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+22 
+TBC ( Cerami c Fig. 14b : Th e insit u micrograp h demonstrate s tha t 
+crac k propagatio n at 800° C was restricte d 
+only to the TBC (Cerami c layer) . 
+Fig. 14a : Typica l crac k pat h trajector y in the TB C 
+at 800°C . Crac k growt h at 800° C wa s 
+confine d only to the TB C (cerami c layer) . Fig. 14c : Th e crac k show n in Fig . 14b is viewe d at 
+RT afte r coolin g dow n of the furnac e from 
+800° C to RT . Durin g cooling , the TB C is 
+unde r compressio n an d th e substrat e 
+unde r tensio n du e to thei r therma l 
+mismatch . No furthe r crac k growt h wa s 
+observed . Th e widt h of the crac k in the 
+TBC appear s to be narro w compare d to 
+that show n in Fig . 14b , possibl y becaus e 
+the TB C is unde r compressio n durin g 
+cooling . 
+rapidl y int o th e brittl e bon d coa t withou t an 
+appreciabl e increas e in the load , 
+v) Deflectio n V s crac k lengt h curve s reveale d 
+positiv e linea r dependenc e of crac k lengt h wit h 
+deflectio n in the cerami c laye r (TBC ) as wel l as in 
+the bon d coat . It clearl y infer s tha t afte r the crac k fron t penetrate s the bon d coat , ther e is a substantia l 
+amoun t of deflectio n wit h propagatio n of the crac k 
+withi n the bon d coat , indicativ e of enormou s plasti c 
+deformatio n ahea d of the crac k fron t at the interfac e 
+of the bon d coa t and the substrat e and formatio n of 
+deformatio n twin s in the meta l substrate . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+23 
+vi) The crac k fron t reveale d bluntin g of the crac k tip 
+at the interfac e of the bon d coa t and the substrat e 
+indicativ e of hig h ductilit y of the material . It also 
+implie s tha t the crac k to propagat e furthe r in the 
+substrat e require s a very high bendin g load . 
+vii)Th e strai n evaluate d at the interfac e of bon d coat / 
+TBC in th e hig h temperatur e (800°C ) crac k 
+propagatio n stud y was 0.34% , whic h is indicativ e of 
+the ductilit y of the bon d coa t at 800° C compare d to 
+the brittl e bon d coat in the RT tests . 
+viii) At 800°C , the crac k fron t unde r bendin g 
+propagate d only in the TBC and not in the bon d coa t 
+as the bon d coat become s ductil e at high temperatur e 
+and offer s an attractiv e sin k for stres s relaxation . 
+Ther e was also no spallatio n of the TBCs . 
+5. Acknowledgement s 
+The author s are gratefu l to Ms G. Blandin , S. 
+Brόnnings , J. Mφnc h and Dr, D. Bas u for thei r 
+assistanc e in the high temperatur e testin g and to Mr 
+Schiffers , Ms Marlis e Felden , Mr . Gutzit , and all 
+fello w colleague s for thei r constan t encouragement . 
+The author s are gratefu l to IWE­2 , Forschungs ­
+zentrum­Jόlich , for generatin g som e of the TBC s and 
+for heat treatmen t of all the TBCs . 
+The data presente d in this pape r is the outcom e 
+of a par t of the projec t on 'Thermomechanica l 
+characterizatio n and modellin g of cerami c coating s 
+in powe r plan t application ' at IWE­1 , Jόlich , 
+Germany . Thi s par t of the programm e wa s an 
+Indo­Germa n Collaboratio n unde r th e bilatera l 
+exchang e scheme . One of the authors , Dr. Asho k K. 
+Ray, is gratefu l to DL R Bon n for financia l suppor t 
+durin g the researc h stay at IWE­1 , Jόlich , Germany . 
+Dr. Ray is also gratefu l to Prof . Nickel , Prof . L. 
+Singhise r an d Dr . H . Schuste r of IWE­1 , 
+Jόlich,German y for thei r mora l support . 
+6. Reference s 
+1. Dure t ­Thual,C. , Morbioli,R. , Steinmetz , P.,yutsrponmlihgfedcbaUTSRPONMHGFECA A 
+Guide  to the  Control  of High  Temperature Corrosion  and  Protection  of  Gas  Turbine 
+Materials  CEC  (Commision  of the European 
+Communities)  COST  Energy,  EUR  10682  EN, 
+1986.  (Edite d by O. Morocutti : Commissio n of 
+the Europea n Communities , Brussels , 
+Belgium) . 
+2. Miller , R.A . and . Lowell , C.E. , Thin  Solid 
+Films , 95, 265 (1985) . 
+3. Brindley , W. J. and Miller,R .zyvutsrponmlkihgfedcbaYWVUTSRPONMLKJHGEDCBA Α.,yvutsrponmlkihgfedcbaTSRPNMLJIHFEDCBA Surf  Coat. 
+Technol,  43­44 , 446 (1990) . 
+4. Miller,R . A. and Berndt , C. C., Thin  Solid 
+Films , 119 , 202(1984) . 
+5. Liebert,C . H. and Miller , R. Α., Ind.  Eng. 
+Chem.Prod.  Res.  Dev,  12, 334 (1984) . 
+6. DeMasi , J. T., Sheffler , K. D. and Orti z M., 
+Thermal  Barrier  Coating,  Life  Prediction 
+Model  Development , NAS A C R 182230 , 
+Nationa l Aeronautic s an d Spac e Adminis ­
+tration , Dec 1989 . 
+7. Kokini , K. and Choules , C. D. and Takeuchi , 
+Y. R.., J. Therm.  Spray.  Tech.  (JTTEE)  ASM 
+International,  6(1) , 43 (1997) . 
+8. Lelait , L., Alperine , S., Diot , C. and Mevrel , 
+M., Mater.  Sei.  Eng  A, 120 ­121 , 475 (1989) . 
+9. Kokini , Κ. and Takeuchi , Y. R., Mater.  Sei. 
+Eng. A, 189 ,301 (1994) . 
+9a. Metallurgical  and  Ceramic  Protective 
+Coatings,  Edite d by Kur t H. Stern , Chapma n 
+and Hall , 1996 ; ρ 266 . 
+10 Chiu , C.C . and Case , E. D., Mater.  Sei.  Eng  A, 
+132, 39(1991) . 
+11 Brandle , W. , Grabke , H.J. , Torna , D. an d 
+Krueger , J., Surf.  Coat.  Technol,  86 ­ 87, 41 
+(1996) . 
+12 Metals  Handbook,  Metallography  and 
+Microstructures,  Ninth  Edition,  Vo l 9, ASM , 
+Metal s Park , Ohio , ρ 4407 3 
+13 Timoshenko , S. P. and Young , D. H., Strength 
+of Materials,  Va n Nostran d Reinhold , 
+Princeton , NJ, 4th edn. , 1962 , ρ 113 
+14 Bruch , U., Schuhmacher , D., Ennis , P. J. and 
+Heesen , Ε., Nuclea r Technol , 66, 357 (1984) . 
+15 Ramchandran , N. and Shetty , D. K., J. Am. 
+Ceram.  Soc,  74(10) , 263 4 (1991) . 
+16 Anderson , R. M. and Braun , L.M. , J. Am. 
+Ceram.  Soc,  73(10) , 305 9 (1990) . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM
+
+24 
+17 Swain , Μ. V.,vutsrponmlkihgfedcaWTSPMJHEDCBA J. Am.  Ceram.  Soc,  73(3) , 621 
+(1990) . 
+18 Pezzotti , G., Tanaka , I. and Okamoto , T., J. 
+Am. Ceram.  Soc,  73 (10) , 303 9 (1990) . 
+19 Ray , A. K., Fuller,E . R. and Banerjee , S., J. 
+European.  Ceram.  Soc,  16, 503 (1996) . 
+20 Takeuchi , Y.R . Kokini , K. and Yonushonis , 
+T.M.  Thermal  Barrier  Coating  Development 
+for Pistons,  Proc.1992  Coatings  for Advanced 
+Heat  Engines  Workshop,  U.S . Departmen t of 
+Energy , 1992 , ρ 11­3 1 to 11­4 0 
+21 Pierz , P. M. , Surf  Coat.  Technol.,  61, 60 
+(1993) . 
+Brought to you by | Kungliga Tekniska Högskolan
+Authenticated
+Download Date | 7/3/15 11:52 PM

@@ -1,0 +1,854 @@
+Available online at www.sciencedirect.com
+Journal of the European Ceramic Society 30 (2010) 61–72
+Effect of dopants on the phase stability of zirconia-based plasma
+sprayed thermal barrier coatings
+S.A. Tsipas∗
+Dpto. Ciencia e Ingeniería de Materiales e Ingeniería Química, IAAB, Universidad Carlos III de Madrid, Avda. de la Universidad,
+30, 28911 Leganés, Madrid, Spain
+Received 3 September 2008; received in revised form 23 July 2009; accepted 7 August 2009
+Available online 2 September 2009
+Abstract
+The inﬂuence of stabilizer type on the phase stability of thermal barrier coatings (TBCs) produced by air plasma spraying was explored. Together
+with the widely used zirconia-stabilized with yttria, other novel compositions, such as dysprosia-stabilized zirconia, yttria–lanthana-stabilized
+zirconia and ceria-stabilized zirconia were also investigated. The effect of isothermal heat treatment on the phase stability was explored. Results
+suggest that decomposition of the “non-transformable” tetragonal phase occurs to a greater or lesser extent for all dopants at these temperatures.
+The effect of Al 2O3and SiO 2content was also explored. The rate of decomposition depends on the dopant kind, amount and on the presence of
+Al2O3and SiO 2impurities.
+© 2009 Elsevier Ltd. All rights reserved.
+Keywords: Thermal barrier coatings; X-ray methods; ZrO 2; Impurities; Al 2O3
+1. Introduction
+The application of TBCs on metallic structures of the hot sec-
+tion of land-based/aero gas turbines offers many beneﬁts in terms
+of increases in operating temperatures, increased efﬁciency,
+enhanced component durability and reduced cooling require-
+ments to metallic components. TBCs comprise of a two layer
+structure: (i) a bond coat (BC), an oxidation-resistant metallic
+layer which is applied to the superalloy or other material sub-
+strate that carries the structural load and (ii) a top coat (TC),
+a porous ceramic layer that acts as the insulator and between
+the substrate and the environment. The conventional material
+used for the TC in TBCs is ZrO 2stabilized with 7–9 wt%
+Y2O3. Phase stability of the TC is of great importance for
+the durability and reliability of TBCs. Zirconia exists as three
+solid phases that are stable at different temperatures.1At tem-
+peratures up to 1200◦C, the monoclinic phase ( m) is stable.
+Zirconia transforms from the monoclinic to the tetragonal phase
+(t) above 1200◦C and above 2370◦C to the cubic phase ( c).
+Transformation from mto the t-phase has an associated volume
+∗Tel.: +34 91 6248374; fax: +34 91 6249430.
+E-mail address: stsipas@ing.uc3m.es .decrease of 4%. Zirconia-based TBCs are doped with trivalent
+or tetravalent cations, in order to stabilize the tetragonal zirco-
+nia polymorph and prevent catastrophic cracking as a result of
+the volume changes accompanying the t→mtransformation,
+which occurs at temperatures within the range of the working
+environment in gas turbines. The polymorphism of zirconia has
+led to the investigation of various stabilized zirconia alloys.2
+The phase constitution of zirconia-based TBCs is controlled by
+many factors such as stabilizer content, processing parameters
+and heat treatment. The phase stability of the top coat consti-
+tutes an important factor for determining the thermomechanical
+properties of TBCs.
+TBCs are commonly applied by plasma spraying. Plasma
+sprayed (PS) top coats of partially stabilized zirconia with
+8 wt% yttria consist of non-transformable metastable t′tetrag-
+onal phase. A metastable tetragonal phase ( t′) results from a
+diffusionless shear transformation directly from the cubic state.
+During plasma spraying, the rapid cooling of molten splats to
+the substrate temperature often results in the formation of t′
+phase. This phase is thought to be stable up to 1400◦C, i.e. it
+does not transform directly to monoclinic on cooling to room
+temperature.
+Stabilization of the tetragonal or cubic zirconia phase by
+the addition of trivalent dopants is believed to be associated
+0955-2219/$ – see front matter © 2009 Elsevier Ltd. All rights reserved.
+doi:10.1016/j.jeurceramsoc.2009.08.008
+
+62 S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72
+with the generation of oxygen vacancies.3The trivalent dopant
+cations substitute the Zr ion in the cation network and oxygen
+vacancies are created for charge compensation. The tetragonal
+and cubic polymorphs are stabilized when the doping level is
+sufﬁcient to create enough oxygen vacancies to reduce the co-
+ordination number of the Zr ion from 8 to around 7.5.4,5The
+Zr ion in fully stabilized and high temperature cubic phase
+has a co-ordination number of 7, due to the strong cova-
+lent nature of the Zr–O bond and the small size of the Zr
+ion.
+The phase stability of PS top coats after prolonged heat
+treatment is an important issue. Different stabilizers have been
+used to ensure that the tetragonal phase is retained. Early
+attempts used MgO to stabilize zirconia in its cubic state,
+by adding 25 wt% MgO.6However, during heat treatment
+the zirconia reverts to its monoclinic form and the stabiliz-
+ing oxide precipitates out from solid solution, affecting the
+thermal conductivity.7Zirconia can be fully stabilized to its
+cubic phase by adding 20 wt% yttria. However, such fully stabi-
+lized zirconia coatings perform very poorly in thermal cycling
+tests.8
+CeO 2-stabilized TBCs have been investigated by various
+researchers9–13and the existence of the non-transformable t′
+tetragonal phase similar to that in the YSZ has been agreed
+upon. At high CeO 2weight percentages a second metastable
+cubic phase c′also exists. In reducing atmospheres the Ce4+ion
+reduces to Ce3+, which tends to stabilize the cubic phase.14
+Gadolinia is in general a less effective stabilizer than yttria,
+although partial substitution of Gd for Y does enhance phase
+stability, if Y remains the dominant species.15,16ZrO 2–Er 2O3,
+ZrO 2–Sm 2O3and ZrO 2–Nd 2O3PS TBCs have been reported
+to consist of non-transformable t′tetragonal phase up to com-
+positions of 6 mol.% of stabilizer, and above that, coatings
+are entirely cubic.17–19Erbia-stabilized coatings showed better
+thermal phase stability than samaria-stabilized and neodymia-
+stabilized coatings, which decomposed after heat treatment to
+the monoclinic and tetragonal phases. Scandia–yttria-stabilized
+TBCs have been reported to show better phase stability than
+conventional YSZ TBCs up to temperatures of 1400◦C.20,21
+Dy2O3and Yb 2O3rare-earth dopants have also been reported
+to stabilize the tetragonal phase.22,23Zirconia doped with lan-
+thana has been reported to form the cubic pyrochlore-structured
+phase, especially at high mol % of stabilizer.24–26The cubic
+pyrochlore-structure is stable up to its melting point and hence
+it is believed that these materials might have potential as TBCs.27
+However coatings of this material yield shorter thermal fatigue
+cyclic life than YSZ due to their relatively low CTE.28
+The scope of this work is to determine the phase constitution
+of zirconia-based plasma sprayed top coats doped with yttria,
+dysprosia, yttria–lanthana and ceria, assess the ability of the
+different dopants to stabilize the tetragonal phase t′and quan-
+tify the rate of decomposition after heat treatment. In this paper
+not only the effect of stabilizer and heat treatment is explored
+but also in addition, the effect of common impurities present
+in YSZ, such as Al 2O3and SiO 2is described. The results are
+discussed with relevance to the use of these coatings in TBC
+applications.Table 1
+Compositions for the top coat powders.
+Product Composition Acronym
+204NS-1 Yttria-stabilized zirconia YSZ
+204NS Yttria-stabilized zirconia YSZ
+205NS Ceria-stabilized zirconia CSZ
+SPM6-2444 Dysprosia-stabilized zirconia DSZ
+AE8321 Yttria–lanthana-stabilized zirconia YLSZ
+AE8170 Al 2O3-doped yttria-stabilized zirconia Al 2O3-doped-YSZ
+AE9018 Al 2O3-doped yttria-stabilized zirconia Al 2O3-doped-YSZ
+2. Experimental procedure
+Specimens were produced by air plasma spraying (APS) onto
+mild steel substrates of 1.5 mm thickness. Details of the spraying
+conditions can be found elsewhere.29The powders utilised were
+supplied by Sultzer Metco Inc. (Westbury, NY). A summary of
+compositions and acronyms of the top coat powders is presented
+inTable 1 . Chemical compositions of powders, as given by the
+supplier, are summarized in Table 2 .
+X-ray diffraction (XRD) measurements were carried out
+using a computer-controlled Phillips PW1710 diffractometer,
+with Cu K /H9251radiation ( λ= 0.154 nm), 40 kV accelerating current
+and a 40 mA ﬁlament current. The incident beam optical con-
+ditions were set up with an anti-scatter slit of 1◦a n da1 5 m m
+horizontal mask. For the diffracted beam, a 0.2 mm receiving slit
+a n da1◦divergence slit were used. The apparatus was regularly
+calibrated using a silicon control sample.
+Scans over the range 2 θ= 25–80◦were carried out with a step
+size of 0.02◦and 4 s counting time at each step. Two regions were
+of particular interest for the identiﬁcation of the phases present.
+The ﬁrst of these was the region 2 θ= 27–32◦, where ( ¯111 ) mand
+( 111 ) mpeaks, and the (1 1 1) cub/tet peak are found. Slow scans
+were performed over this range, with a step size of 0.02◦and a
+dwell time of 10 s. The second region examined by a slow scan
+was 2θ= 72–75◦, in order to examine the (4 0 0) tet,( 004 ) tetand
+the (4 0 0) cubpeaks. Slow scans were performed over this range
+with a step size of 0.01◦and a dwell time of 35 s.
+The mole fractions of tetragonal, monoclinic and cubic
+phases were calculated from the peak intensities of the slow
+scans, using the following equation, from Miller et al.30and
+Toraya et al.31,32:
+Mm
+Mc+Mt=0.82/parenleftbiggI(¯111 ) m+I(1 1 1) m
+I( 111 ) c/t/parenrightbigg
+(1)
+Mc
+Mt=0.88/parenleftbiggI(400) c
+I(004) t+I(400) t/parenrightbigg
+(2)
+Mm+Mc+Mt=1 (3)
+where Mm,McandMtare the mole fractions of the monoclinic,
+cubic and tetragonal phases, respectively, and I is the integrated
+intensity corresponding to the peak concerned. The integrated
+intensity was calculated after peak deconvolution and proﬁle ﬁt-
+ting, performed using Phillips PROFIT software. The software
+can ﬁt Lorenzian, Gaussian, pseudo-V oigt and Pearson-Seven
+proﬁles, all of which can be symmetrical or asymmetric, and it
+
+S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72 63
+Table 2
+Chemical composition of ceramic powders supplied by Sulzer Metco Inc.
+Chemical composition (wt%) Powder product
+204NS-1 204NS 205NS SPM6–2444 AE8312 AE8170 AE9018
+Al2O3 0.01 <0.01 <0.01 0.02 0.88 0.8
+CaO 0.04 <0.01 0.02 0.01 <0.01 <0.02
+CeO 2 25.15 <0.02 <0.02
+HfO 2 1.7 1.51 1.2 1.5 1.54 1.59 1.59
+Dy2O3 10.1
+La2O3 6.58
+SiO 2 0.3 0.07 0.0 0.10 0.04 0.05 0.05
+TiO 2 0.04 0.09 0.01 0.10 0.10 0.10 0.10
+Y2O3 7.8 7.6 2.4 6.50 7.51 6.5
+ZrO 2 Balance Balance Balance Balance Balance Balance Balance
+will assign the K /H92512s. This procedure allows accurate determina-
+tion of peak positions, peak areas and widths. The deconvolution
+of the XRD spectra in the region 2 θ= 72–75◦to determine the
+presence of the cubic and tetragonal phases was performed tak-
+ing into consideration the ratio of relative intensities of the
+( 400 ) tetand (0 0 4) tetpeaks as given by the JCPDS ﬁles. Even
+though no constraint was applied during the deconvolution, the
+reported relative intensities for the 0 0 4 and 4 0 0 peaks were
+taken into consideration and it was cross-checked that for the
+deconvoluted proﬁles presented, the relative intensities between
+the two peaks are within the range reported in literature. The
+proﬁle ﬁtting that yielded the best ﬁt, with the lowest differen-
+tial plot and lowest Rminvalue (the integral value that shows the
+difference between the experimental and calculated proﬁles) is
+presented.
+Alternative, quantitative phase analysis was in some cases
+performed with the full X-ray diffraction pattern, using the
+Rietveld method based on the Phillips X’pert Plus software.
+The Rietveld code in the software is based on.33In order to per-
+form the analysis, all phases must be identiﬁed and the quality
+data for the structure of the phases present must be available.
+The Rietveld method permits simultaneous reﬁnement in each
+of the present phases of both structural (lattice parameters) and
+microstructural (phase percentage) parameters.
+The (4 0 0) tet,( 004 ) tetand (4 0 0) cubpeak positions were used
+for calculation of lattice parameters, afor the cubic phase and a
+andcfor the tetragonal phase. The Y 2O3content of the tetragonal
+and cubic phases were calculated from these measured lattice
+parameters, respectively using the following equations,34where
+aandcare expressed in nanometers
+mole.% YO 1.5in tetragonal phase =1.0223−(c/a)
+0.001309(4)
+mole.% YO 1.5in cubic phase =a−0.5104
+0.0204(5)
+Samples top coats were debonded from their substrates and
+isothermal heat treatments were performed on free-standing
+APS top coats at temperatures in the range 1200–1400◦C. Sam-
+ples were removed from the furnace once the heat treatment was
+completed and were air cooled at a rate of about 30◦C/min.3. Results and discussion
+3.1. As-sprayed
+3.1.1. Yttria-stabilized zirconia top coats
+The x-ray diffraction patterns of the as-sprayed top coats
+are presented in Fig. 1 . The YSZ as-sprayed top coats (204NS
+& 204NS-1) are composed of non-transformable t′tetrago-
+nal phase. The K /H92511and K /H92512components of the t′peaks can
+be distinguished. The t′non-transformable tetragonal is not
+an equilibrium phase and it differs from the regular tetrago-
+nal phase, notably for its smaller tetragonality, higher yttria
+content and stability against further transformation into the mon-
+oclinic phase.34–38However, for crystallographic purposes, the
+t′non-transformable tetragonal phase and ttetragonal phase are
+Fig. 1. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦for as-sprayed
+YSZ (204NS-1), YSZ (204NS), Al 2O3-doped-YSZ (AE8170) and Al 2O3-
+doped-YSZ (AE9018) top coats.
+
+64 S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72
+fundamentally the same tetragonal polymorph in the zirconia
+solid solution.39The resistance of the non-transformable tetrag-
+onal to transformation into the monoclinic phase is ascribed to
+its smaller tetragonality. The position of the tetragonal peaks is
+known to move as a function of the amount of yttria that the
+tetragonal phase contains, due to the changing lattice parameter.
+Due to the slightly different yttria content, the tetragonal peaks
+are not in exactly the same position in the two coatings. Trace
+amounts of the monoclinic phase exist in the 204NS-1 YSZ
+powder (1.5%), which may be due to the presence of unmelted
+particles that could contain some monoclinic phase. The dif-
+ferent amount of impurities in the starting powders 204NS and
+204NS-1 of these two coatings does not have a noticeable effect
+of their phase constitution.
+The two YSZ top coats doped with a small amount of
+Al2O3(AE8170 & AE9018) also contain the non-transformable
+tetragonal phase. The shoulder observed on both the tetrag-
+onal peaks are due to the K /H92511and K /H92512components of the
+t′peaks. The presence of a small amount of Al 2O3does not
+appear to alter the phase constitution of the top coat. The sol-
+ubility of Al 2O3in Zr 2O is very low40,41(<0.5 mol.%), so it
+is possible that the Al 2O3is not in solid solution. However
+the amount present is too small to form a distinct peak. It can
+be concluded that impurities such as SiO 2and Al 2O3do not
+have an effect on the phase constitution of as-sprayed YSZ
+coatings.
+3.1.2. Dysprosia-stabilized zirconia top coats
+The DSZ top coat (SPM6-2444) in the present study, which
+has about 3.5 mol.% Dy 2O3, comprises the non-transformable
+tetragonal t′with a trace of monoclinic phase (1.5%). No
+pyrochlore phase is observed. The K /H92511and K /H92512components
+of the t′peaks can be distinguished ( Fig. 2 ). Dysprosia is
+also believed to be an effective stabilizer in zirconia, up to
+concentrations of about 15 mol.% ( ≈35 wt%).42When the con-
+centration of Dy 2O3is above 15 mol.%, the pyrochlore-structure
+Dy2Zr2O7phase and zirconia solid solution are supposed to
+co-exist.
+The tetragonality c/ais an important factor in the stability
+of the tetragonal phase and it has been shown to be indepen-
+dent of the species of the dopant, but dependant on the content
+of the dopant for oversized trivalent rare earths.23,43Tetrago-
+nality decreases with increasing dopant content for oversized
+trivalent cations and vanishes at 11 mol.% M 2O3regardless
+of the ionic sizes, since tetragonality is aided by the creation
+of oxygen vacancies only.39The mol.% dysprosia in the DSZ
+(3.58 mol.%) in the present study is slightly lower than that of
+yttria in the YSZ top coats (about 4.3 mol.%). Therefore, we
+expect the DSZ top coat will have a higher tetragonality than
+that of YSZ coatings ( c/aDSZ= 1.012, c/aYSZ= 1.010). Differ-
+ences in the stability of the tetragonal phases in zirconia have
+been ascribed to differences in tetragonality and the resistance of
+the non-transformable tetragonal to transformation into the mon-
+oclinic phase is attributed to its smaller tetragonality.43Hence
+decrease in tetragonality is associated with increasing stability
+of the tetragonal phase.
+Fig. 2. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦for as-sprayed
+DSZ (SPM6-2444) top coat.
+3.1.3. Yttria–lanthana-stabilized zirconia top coats
+For the YLaSZ, the deconvoluted spectrum is presented in
+Fig. 3 b, which shows that the as-sprayed coating probably con-
+sists of two tetragonal phases with slightly different lattice
+parameters (deconvolution of the X-ray spectra considering a
+single tetragonal phase yielded a value of Rmin= 0.19% whereas
+considering the presence of two tetragonal phases a much better
+ﬁtting was achieved, Rmin= 0.04%). Possibly the presence of the
+two tetragonal phases is a result of two different dopants with dif-
+ferent ionic radii. Whereas tetragonality is independent of ionic
+radius of the dopant and depends only on dopant content, on the
+other hand lattice parameters of the tetragonal phase increase
+systematically with the ionic radii of the dopant atoms.23,43If
+the two tetragonal phases that appear to be present are a result
+of the simultaneous presence of yttria and lanthana, then the
+tetragonal phase with the greater lattice parameters is a result of
+the lanthana dopant, whereas the tetragonal phase with slightly
+smaller lattice parameters is a result of the yttria dopant, since
+the lanthanum cation has a bigger ionic radius (see Table 3 ).
+The stabilization effect of lanthana in zirconia is disputed in
+the literature. As the ionic size mismatch between the dopant
+Table 3
+Ionic radii for cations in PSZ top coats.56.
+Ion Zr4+Y3+Dy3+La3+Ce4+Ce3+
+Ionic radius (nm) 0.084 0.102 0.103 0.116 0.097 0.114
+
+S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72 65
+Fig. 3. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦(deconvoluted)
+for as-sprayed YLSZ (AE8321) top coat. The differential (residual) plot for the
+deconvoluted proﬁle is included ( Rmin= 0.04%).
+and the zirconium atom becomes greater, the solubility of the
+tetragonal and cubic phase decreases and the pyrochlore phase
+may be formed instead of the tetragonal or cubic phase. Accord-
+ing to the binary zirconia lanthana phase diagram28at above
+about 2 mol.% La the equilibrium phases are the monoclinic
+and the pyrochlore phase. No pyrochlore phase was detected in
+the present study in the as-sprayed coatings. Din and Kaleem42
+reported that the addition of lanthana to zirconia did not stabilize
+thet-phase. However, a pyrochlore-type cubic phase La 2Zr2O7
+is formed. Bastide et al.25also found that the solid solubility of
+La in monoclinic Zr is 1.5 mol.% and above that concentration
+pyrochlore-structured La 2Zr2O7phase is formed. However, Li
+et al.44reported that 8 mol.% La 2O3stabilized the tetragonal
+phase of La 2O3–ZrO 2powder compacts. In the present study
+the simultaneous presence of yttria and lanthana stabilizers inzirconia appears to result in two metastable tetragonal phases in
+the as-sprayed coatings.
+3.1.4. Ceria-stabilized zirconia top coats
+The CSZ powder also contains the non-transformable tetrag-
+onal phase (see Fig. 4 ). Tetravalent dopants such as ceria stabilize
+the tetragonal and cubic phases of zirconia.9,45However, the sta-
+bilization is not the result of the generation of oxygen vacancies,
+as is the case with trivalent dopants. The Ce4+ion substitutes
+the Zr4+ion in the cation network, without creating any oxygen
+vacancies, since both ions are tetravalent.46,47The stabilization
+effect is thought to be caused by the slight dilation of the cation
+network by the oversized Ce4+ion which decreases the tetrago-
+nality and stabilizes the tetragonal phase to room temperature.46
+InFig. 4 broad XRD peaks are observed for the CSZ top coat.
+This has commonly been observed previously with CSZ top
+coats. It is thought to relate to compositional variations, owing
+to the larger size of the Ce ion within the zirconia lattice.11Some
+research14,48suggests that the tetravalent Ce ion is reduced to is
+trivalent state because of the reducing atmosphere in the plasma
+plume and the rapid quenching thereafter of the molten droplets.
+In such situation, oxygen vacancies would be introduced to bal-
+ance the lower valance state of the cerium ion. This would result
+in stabilization of the cubic phase and possibly the presence of
+both non-transformable tetragonal t′and cubic cphases. The
+presence of some trivalent cerium could account for the large
+variation in the unit cell and thus the broad XRD peaks observed.
+The presence of some cubic phase is also a possibility. However,
+the presence of a cubic peak cannot be conﬁrmed in the data pre-
+Fig. 4. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦for as-sprayed
+CSZ (205NS) top coat and CSZ (205NS) top coat that has been annealed in
+vacuum at 500◦C.
+
+66 S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72
+Fig. 5. CSZ (205NS) top coat (a) as-sprayed and (b) after annealing at 500◦C
+in vacuum. The change in color is due to reduction of Ce4+to Ce3+. (For inter-
+pretation of the references to color in this ﬁgure legend, the reader is referred to
+the web version of the article.)
+sented here (see Fig. 4 ), since the height of any cubic peak is
+expected to be of the same order as the noise, even though the sig-
+nal to noise ratio is satisfactory. Annealing at relatively moderate
+temperature (700◦C) should result in re-oxidation of the cerium
+into its tetravalent state and stabilization of the tetragonal phase,
+with no cubic phase present. The color of CSZ plasma sprayed
+coatings in which the cerium ion has been reduced to its triva-
+lent state is brown–green,9,10whereas for CSZ coatings with the
+majority of the substitutional Ce ions in their tetravalent state
+the color is pale yellow.9The samples used in the present work
+were pale yellow in the as-sprayed state, further suggesting that
+they consist mainly of tetravalent cerium and non-transformable
+tetragonal phase t′(seeFig. 5 ). It is possible that trivalent cerium
+formed during spraying was re-oxidized during cool-down, since
+the plasma sprayed coatings were air cooled to below 120◦C
+inside the spraying chamber. Previous work47suggests that the
+ceria ions in CSZ plasma sprayed coatings are preferentially in
+their tetravalent state.
+The reduction of cerium atoms to their trivalent state is
+accompanied by a volume change. The Ce3+ion is larger than
+the Ce4+ion, resulting in a decrease in the solubility of CeO 2in
+the tetragonal solid solution and causing a decomposition in the
+t-phase. Fig. 4 shows X-ray spectra for CSZ after annealing at
+500◦C in vacuum. The tetragonal phase has decomposed into
+cubic. In addition, the color of the as-sprayed coating changed
+to dark-brown/green (see Fig. 5 ), which suggests that the cerium
+cation has been reduced to its trivalent state. Dalmaschio et
+al.14noticed a volume diminution at 340◦C during cool-down,
+believed to be due to the phase transformation from cubic to
+tetragonal due to re-oxidation. The valance state of cerium in
+CSZ top coats is believed to have a large inﬂuence on the stress
+state in the ceramic coating.14The simultaneous presence ofceria and yttria makes it difﬁcult to estimate the stabilizer content
+from the peak position, using known relations between lattice
+parameters and stabilizer percentage.
+3.2. Isothermal heat treatment
+3.2.1. Yttria-stabilized zirconia top coats
+After holding the YSZ 204NS-1 top coat at 1300◦C for 100 h,
+the tetragonal t′phase decomposed to a mixture of low-yttria
+tetragonal t′l, high-yttria cubic candt′2with an intermediate
+yttria composition as shown in Fig. 6 (proﬁle ﬁtting of the X-ray
+spectra considering the cubic phase and a single tetragonal phase
+yielded a value of Rmin= 0.26% whereas considering the pres-
+ence of two tetragonal phases a much better ﬁtting was achieved,
+R= 0.02%). According to the phase diagram49YSZ top coats
+Fig. 6. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦(deconvoluted)
+for heat treated YSZ (204NS-1) for 100 h at 1300◦C. The differential (residual)
+plot for the deconvoluted proﬁle is included ( Rmin= 0.02%).
+
+S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72 67
+Table 4
+Phase constitution of heat treated detached thermal barrier coatings.
+Top coat/heat treatment Phases (%)
+Monoclinic m Cubic c Tetragonal t Tetragonal t1(low-yttria) Tetragonal t2(high-yttria) Pyrochlore p
+204NS-1/100 h at 1300◦C 46 – 35 19 –
+Y2O3(wt%) 13 1.7 6.3
+204NS/50 h at 1300◦C 2.9 29.5 – 23.2 44.4 –
+Y2O3(wt%) 10 1.6 6.7
+SPM6-2444/50 h at 1300◦C1 1 89 –
+SPM6-2444/100 h at 1350◦C 2 30 68 –
+AE8321/50h at 1350◦C 39.2 37.3 12.5 11
+AE8170/50 h at 1350◦C3 2 5 5 1 3 –
+Y2O3(wt%) 14 1.8 6.6
+AE9018/50 h at 1300◦C 17 – 35 48 –
+Y2O3(wt%) 14.6 1.7 6.7
+composed of non-transformable t′should decompose at high
+temperature, to a mixture of high-yttria cubic and low-yttria
+tetragonal phases. On cooling to room temperature, the high-
+yttria high temperature cubic phase may be retained, or it may
+transform to a high-yttria tetragonal phase. On the other hand,
+the high temperature, low-yttria tetragonal phase, upon cool-
+ing might transform to a non-transformable tetragonal phase,
+t′, or to a transformable tetragonal phase that may transform
+to monoclinic depending on the cooling rate, yttria content and
+grain size.49,50Previous investigations49,50have shown that the
+non-transformable t′phase decomposes after annealing heat
+treatments to a mixture of a high-yttria cubic phase and a low-
+yttria t′1tetragonal phase via an intermediate high-yttria t′2
+phase. The estimated percentages of the phases present in the
+current samples (and the yttria content in each phase) are shown
+inTable 4 . The percentage of yttria in the tetragonal and cubic
+phases was deduced from the lattice parameters of each phase,
+according to empirical equations (see Eqs. (4) and (5) ). The
+t′1low-yttria tetragonal phase has a composition of 1.7 wt%
+Y2O3, the high-yttria cubic ( c) has 13 wt% Y 2O3and the t′2
+tetragonal phase has a composition of 6.3 wt% Y 2O3. The t′
+gradually decomposes at high temperature into the equilibrium
+high-yttria cubic and low-yttria tetragonal phases equilibrium,
+but total decomposition is not achieved after 100 h and some
+intermediate t′2is still present. Decomposition occurs by grad-
+ual segregation of the yttria into lower and higher yttria regions,
+with corresponding changes in the c/aratio. Of course, it must
+be recognized that some changes in phase constitution, and pos-
+sibly in the composition of the phases, might have occurred
+during cooling to room temperature. The cubic phase formed
+at high temperature is retained at room temperature and con-
+tains about 13 wt% yttria, which agrees more or less with the
+phase diagram, which suggests that at 1300◦C the equilibrium
+concentration of the cubic phase should be about 12 wt%. This
+concentration exceeds the compositional limit of the t′phase and
+hence the cubic phase cis retained to room temperature.12,49
+The 204NS YSZ top coat was heat treated for 50 h at 1300◦C.
+The evolution of the phase content can be seen in Fig. 7 . After
+1 h at 1300◦C, the coating is still predominantly t′, but the peaks
+appear to broaden. This is probably caused by compositional dif-
+ferences in the tetragonal phase due to gradual diffusion of yttria,and corresponding changes in the lattice parameters. After 10 h
+of heat treatment, further broadening of the tetragonal peaks
+is apparent and a small additional peak appears which can be
+identiﬁed as the cubic peak. The trend continues for 20 h of heat
+treatment and after 50 h it is possible to recognize two distinct
+tetragonal phases and the cubic phase. Fig. 8 b shows the decon-
+voluted proﬁle the of 204NS YSZ top coat after heat treatment
+for 50 h at 1300◦C. The t′phase has also decomposed into a mix-
+ture of low-yttria tetragonal t′lhigh-yttria cubic candt′2with an
+intermediate yttria composition. The percentages of each phase
+present are summarized in Table 4 . As heat treatment progresses,
+Fig. 7. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦showing phase
+evolution for heat treated YSZ (204NS) up to 50 h at 1300◦C.
+
+68 S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72
+Fig. 8. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦(deconvoluted)
+for heat treated YSZ (204NS) for 50 h at 1300◦C. The differential (residual)
+plot for the deconvoluted proﬁle is included ( Rmin= 0.13%).
+the amount of intermediate yttria t′2tetragonal phase appears
+to gradually decrease, while the low-yttria t′1and high-yttria
+cubic phases cappear to increase. Comparing the percentages
+of phases present in this top coat to those present in the YSZ
+204NS-1 top coat after heat treatment for 100 h at 1300◦C, the
+amount of cubic and low-yttria phases present is less in this top
+coat than in the YSZ 204NS-1, since the longer heat treatment
+has allowed more decomposition of the high-yttria t′2tetrago-
+nal phase. A trace of monoclinic phase is also evident ( Fig. 8 a),
+which has probably resulted from the transformation of some
+of the low-yttria t′1tetragonal phase during cooling to room
+temperature.
+It is not clear why there is some monoclinic phase present
+in the YSZ 204NS top coat, while none is present in the YSZ
+204NS-1 top coat, which has the higher impurity content. Thetetragonal-to-monoclinic transformation is associated with a
+volume increase which can be detrimental for the failure of
+TBCs, although the amount of monoclinic phase (2.9%) present
+in the YSZ 204NS top coat in the current study is probably not
+signiﬁcant enough to cause failure. It is worth noting, however,
+that the presence of SiO 2impurities probably aids the phase
+stability in the YSZ 204NS-1 powder.
+The Al 2O3-doped-YSZ top coat (AE9018) was heat treated
+for 50 h at 1300◦C. This top coat has a similar composition and
+impurity level to the YSZ 204NS top coat, with Al 2O3being the
+only signiﬁcant difference. The t′tetragonal phase decomposed
+to a mixture of low-yttria tetragonal t′lhigh-yttria cubic candt′2
+with an intermediate yttria composition ( Fig. 9 ). Even though
+the amount of cubic phase present was slightly less than the
+corresponding level in the YSZ 204NS top coat given the same
+Fig. 9. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦(deconvoluted)
+for heat treated Al 2O3-doped-YSZ (AE9018) for 50 h at 1300◦C. The differen-
+tial (residual) plot for the deconvoluted proﬁle is included ( Rmin= 0.26%).
+
+S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72 69
+heat treatment, it can not be said conclusively that the tetragonal
+phase appears to be more stable. In both top coats, the percent-
+age of intermediate yttria t′2tetragonal phase is comparable,
+indicating that approximately the same amount of decompo-
+sition into high and low-yttria containing regions took place.
+However, it should be pointed out that the gradual decomposi-
+tion of the t′2into higher and lower yttria regions often results
+in compositional variations, which make the observed peaks
+broader, but not necessarily identiﬁable as distinct phases of
+low and high-yttria content. Therefore deconvolution of the X-
+ray pattern presented in Fig. 9 b presented great difﬁculty and it
+is possible that alternative interpretations of the peaks observed
+might also be applicable. Nevertheless, it can be concluded that
+the addition of alumina does not appear to make a signiﬁcant
+difference to the stabilization of the tetragonal phases, although
+it appears that yttria diffusion appears to be slightly slower in
+Al2O3-doped-YSZ than in YSZ top coats with similar amounts
+of other impurities.
+The Al 2O3-doped-YSZ top coat (AE8170), which has a very
+similar composition to the Al 2O3-doped-YSZ AE9018 top coat,
+was heat treated for 50 h at 1350◦C(Fig. 10 ). The percent-
+age of cubic phase present in this case is slightly higher than
+that observed in the AE9018 top coat that was heat treated at a
+slightly lower temperature ( Table 4 ). This highlights the inﬂu-
+ence of the heat treatment temperature on the decomposition
+rate of the t′phase into its equilibrium phase. The temperature
+difference of 50◦C signiﬁcantly affects the percentage of cubic
+phase formed. As mentioned previously, compositional varia-
+tions resulting from the progressive diffusion of yttria into high-
+and low-yttria regions results in broadening of the observed
+peaks and sometimes it is difﬁcult to differentiate distinct phases
+and distinguish this from a single tetragonal phase exhibiting a
+broad peak. In the current case, is possible to deconvolute the
+observed pattern ( Fig. 10 b) into either a low-yttria t′1, high-yttria
+cubic cand intermediate t′2yttria phases or simply into a tetrag-
+onal and a cubic phase. Another possibility is the existence of
+a mixture of phases with small compositional variations. Thus
+X-ray analysis cannot in this case be reliably used to establish
+the phase constitution. Other techniques, such as TEM might be
+useful to provide further information.
+3.2.2. Dysprosia-stabilized zirconia top coats
+The DSZ top coat (SPM6-2444) decomposes slowly during
+heat treatment and gradually a cubic phase appears. The X-ray
+spectrum after 50 h at 1300◦C is difﬁcult to deconvolute and
+hence it can not be said with certainty whether there are one or
+more tetragonal phases present ( Fig. 11 a). It is almost certain
+that small compositional variations in the cubic and tetragonal
+intermediate phases result in the observed broadening of the
+base of the two tetragonal peaks. According to the phase dia-
+gram of this system,51both the pyrochlore ( p) phase Dy 2Zr2O7
+and the zirconia solid solution phases co-exist when the con-
+centration of Dy 2O3is above 15 mol.%. No pyrochlore phase
+was formed in the present work, due to the relatively low mol.%
+of Dy 2O3present. The X-ray spectrum of DSZ after heat treat-
+ment at 1350◦C for 100 h shows a considerably higher amount
+of the cubic phase c(Fig. 11 b). Since the temperature and
+Fig. 10. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦(deconvoluted)
+for heat treated Al 2O3-doped-YSZ (AE8170) for 50 h at 1350◦C. The differen-
+tial (residual) plot for the deconvoluted proﬁle is included ( Rmin= 0.05%).
+heat treatment time were higher, it comes as no surprise that
+there is more cubic phase present. A trace of monoclinic is also
+present ( Fig. 12 ). There are no well-established equations relat-
+ing the peak position to the phase composition for dysprosia
+(as there are for yttria) and hence is not possible to calculate
+the dysprosia content in these phases. From the present results
+it can be concluded that for the current amount of stabilizer
+(3.58 mol.%), dysprosia successfully stabilized the tetragonal
+phase in plasma sprayed coatings. After heat treatment a certain
+amount of decomposition occurred, similar to that in conven-
+tional YSZ top coats.
+3.2.3. Yttria–lanthana-stabilized zirconia top coats
+In the YLaSZ top coat after heat treatment, the tetragonal
+phases initially present in the as sprayed coating decompose into
+
+70 S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72
+Fig. 11. XRD spectra (deconvoluted) in 2 θranges of 72–75◦for heat treated
+DSZ (SMP6–2444) at (a) 1300◦C for 50 h and ( Rmin= 0.28%) (b) at 1350◦C
+for 100 h ( Rmin= 0.03%). The differential (residual) plots for the deconvoluted
+proﬁles are included.
+a mixture of tetragonal, cubic and the cubic pyrochlore ( p) phase
+La2Zr2O7as shown in Fig. 13 (for deconvolution considering
+one cubic and one tetragonal phase Rmin= 0.79% whereas con-
+sidering two tetragonal and one cubic phase is Rmin= 0.19%).
+The percentages of each phase were calculated using Rietveld
+analysis (see Table 4 ). The presence of the pyrochlore phase
+La2Zr2O7in LaSZ has been reported previously.25When both
+Fig. 12. XRD spectra in 2 θranges of 27–32◦for heat treated DSZ (SMP6–2444)
+at 1300◦C for 50 h and at 1350◦C for 100 h.
+Fig. 13. XRD spectra in 2 θranges of (a) 27–32◦, and (b) 72–75◦(deconvoluted)
+for heat treated YLaSZ (AE8321) for 50 h at 1350◦C. The differential (residual)
+plot for the deconvoluted proﬁle is included ( Rmin= 0.19%).
+
+S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72 71
+lanthana and yttria are present, it appears that decomposition
+of the lanthana-doped zirconia and yttria-doped zirconia occurs
+simultaneously and a mixture of tetragonal, cubic and pyrochlore
+phases is present. The formation of the pyrochlore phase p
+accompanies a volume increase, which is thought to enhance the
+tetragonal-to-monoclinic phase transformation.24,52The pres-
+ence of both lanthana and yttria makes it difﬁcult to estimate the
+stabilizer content from the peak position. La 2Zr2O7top coats
+consisting of the pyrochlore-structure have been proposed as a
+promising new TBC materials,27,28,53–55because of their stable
+structure up to the melting points and lower thermal conductiv-
+ity. Although, these top coats have lower cycling life that YSZ
+top coats due to their lower CTE. However, in the present study
+the YLaSZ top coat was not phase stable, probably due to the
+presence of both yttria and lanthana and it decomposed after heat
+treatment forming a mixture of pyrochlore, cubic and tetragonal
+phases.
+4. Conclusions
+Exposure to high temperature induced phase changes in all
+top coats studied, including top coats doped with yttria, and those
+doped with ceria, yttria–lanthana and dysprosia. These phase
+changes may affect the microstructure and perhaps the stress
+state in TBCs. Even though the conventional YSZ as-sprayed
+top coats consited entirely of the so-called “non-transformable
+tetragonal” t′phase, at temperatures above 1300◦C they decom-
+pose to their equilibrium tetragonal ( t) and cubic ( c) phases. On
+cooling to room temperature the coatings consisted of mixtures
+of cubic ( c) phases, and tetragonal phases ( t′1andt′2). The pres-
+ence of SiO 2and Al 2O3impurities appeared to decrease the
+rate of decomposition of the non-transformable tetragonal phase.
+Similar conclusions can be drawn for zirconia plasma sprayed
+coatings with dysprosia stabilizer. Speciﬁcally, dysprosia, in
+the amount present in the current study (3.58 mol.%), success-
+fully stabilized the tetragonal phase in plasma sprayed zirconia
+coatings. However, after heat treatment, a certain amount of
+decomposition occurred, similar to that in conventional YSZ
+top coats. In the case where two different stabilizing oxides
+were used, yttria and lanthana, the as-sprayed YLaSZ top coats
+consisted of two tetragonal phases, rather than a single non-
+trasformable tetragonal phase. After heat treatment, the YLaSZ
+top coat was not phase stable, probably due to the presence
+of both yttria and lanthana and it decomposed to a mixture
+of cubic ( c), high-yttria tetragonal phases ( t′1andt′2), and the
+pyrochlore ( p) phase. Finally, when the tetravalent Ce4+ion was
+employed in order to stabilize zirconia, a different behaviour
+was observed. The Ce4+ion in the CSZ top coat was reduced to
+Ce3+during annealing at 500◦C in vacuum. As a result, the non-
+transformable tetragonal t′phase decomposed into the cubic ( c)
+phase. It can be concluded that the cerium valence state has a
+great inﬂuence on the phase composition, and it is believed to
+affect the stress state in the coating. For zirconia-based plasma
+sprayed top coats, the stabilization mechanism seems to be
+dependent on the amount and nature of the stabilizing oxide
+used.Acknowledgements
+The author acknowledges the ﬁnancial support received from
+Sulzer Metco, the Cambridge European Trust and from EPSRC
+for the realization of this work. There have been many useful
+discussions with industrial partners, particularly Jason Does-
+burg, Andrew Nicoll, Mitch Dorfman and Keith Harrison (Sulzer
+Metco).
+References
+1. Herman, H. and Shankar, N. R., Survivability of thermal barrier coatings.
+Mater. Sci. Eng. , 1987, 88, 69–74.
+2. Langjahr, P. A., Oberacker, R. and Hoffmann, M. J., Long-term behavior
+and application limits of plasma-sprayed zirconia thermal barrier coatings.
+J. Am. Ceram. Soc. , 2001, 84, 1301–1308.
+3. Fabris, S., Paxton, A. T. and Finnis, M. W., A stabilization mechanism of
+zirconia based on oxygen vacancies only. Acta Mater. , 2002, 50, 5171–5178.
+4. Ho, S. M., On the structural chemistry of zirconium-oxide. Mater. Sci. Eng. ,
+1982, 54, 23–29.
+5. Li, P., Chen, I. W. and Pennerhahn, J. E., Effect of dopants on zirconia
+stabilization – an X-ray-absorption study. 1. Trivalent dopants. J. Am. Ceram.
+Soc., 1994, 77, 118–128.
+6. Porter, D. L. and Heuer, A. H., Microstructural development in Mgo-partially
+stabilized zirconia (Mg-PSZ). J. Am. Ceram. Soc. , 1979, 62, 298–305.
+7. Bennett, A., Properties of thermal barrier coatings. Mater. Sci. Technol. ,
+1986, 2, 257–261.
+8. Maier, R. D., Scheuermann, C. M. and Andrews, C. W., Degradation of a 2-
+layer thermal barrier coating under thermal cycling. Am. Ceram. Soc. Bull. ,
+1981, 60, 555–560.
+9. Brandon, J. R. and Taylor, R., Phase-stability of zirconia-based thermal
+barrier coatings. 2. Zirconia ceria alloys. Surf. Coat. Technol. , 1991, 46,
+91–101.
+10. Choi, H., Kim, H. and Lee, C., Phase evolutions of plasma sprayed ceria and
+yttria stabilized zirconia thermal barrier coating. J. Mater. Sci. Lett. , 2002,
+21, 1359–1361.
+11. Lee, E. Y ., Sohn, Y . H., Jha, S. K., Holmes, J. W. and Sisson, R. D., Phase
+transformations of plasma-sprayed zirconia–ceria thermal barrier coatings.
+J. Am. Ceram. Soc. , 2002, 85, 2065–2071.
+12. Moon, J., Choi, H., Kim, H. and Lee, C., The effects of heat treatment on the
+phase transformation behavior of plasma-sprayed stabilized ZrO 2coatings.
+Surf. Coat. Technol. , 2002, 155, 1–10.
+13. Wilden, J. and Wank, A., Application study on ceria based thermal barrier
+coatings. Materialwissenschaft Und Werkstofftechnik , 2001, 32, 654–659.
+14. Dalmaschio, R., Scardi, P., Lutterotti, L. and Ingo, G. M., Inﬂuence
+of Ce3+/Ce4+ratio on phase-stability and residual-stress ﬁeld in ceria
+yttria stabilized zirconia plasma-sprayed coatings. J. Mater. Sci. , 1992, 27,
+5591–5596.
+15. Portinha, A., Teixeira, V ., Carneiro, J., Costa, M. F., Barradas, N. P. and
+Sequeira, A. D., Stabilization of ZrO 2PVD coatings with Gd 2O3.Surf.
+Coat. Technol. , 2004, 188, 107–115.
+16. Rebollo, N. R., Fabrichnay, O. and Levi, C. G., Phase stability of Y + Gd
+co-doped zirconia. Zeitschrift Fur Metall. , 2003, 94, 163–170.
+17. Khor, K. A. and Yang, J., Lattice parameters, tetragonality ( c/a) and trans-
+formability of tetragonal zirconia phase in plasma-sprayed ZrO 2–Er 2O3
+coatings. Mater. Lett. , 1997, 31, 23–27.
+18. Khor, K. A. and Yang, J., Plasma sprayed ZrO 2–Sm 2O3coatings: lattice
+parameters, tetragonality ( c/a) and transformability of tetragonal zirconia
+phase. J. Mater. Sci. Lett. , 1997, 16, 1002–1004.
+19. Khor, K. A. and Yang, J., Transformability of t-ZrO 2and lattice parameters
+in plasma sprayed rare-earth oxides stabilized zirconia coatings. Scr. Mater. ,
+1997, 37, 1279–1286.
+20. Jones, R. L., Reidy, R. F. and Mess, D., Scandia, yttria-stabilized zirconia
+for thermal barrier coatings. Surf. Coat. Technol. , 1996, 82, 70–76.
+21. Leoni, M., Jones, R. L. and Scardi, P., Phase stability of scandia–yttria-
+stabilized zirconia TBCs. Surf. Coat. Technol. , 1998, 109, 107–113.
+
+72 S.A. Tsipas / Journal of the European Ceramic Society 30 (2010) 61–72
+22. Hamacha, R., Fauchais, P. and Nardou, F., Inﬂuence of dopant on the thermal
+properties of two plasma-sprayed zirconia coatings. 1. Relationship between
+powder characteristics and coating properties. J. Ther. Spray Technol. , 1996,
+5, 431–438.
+23. Yoshimura, M., Phase-stability of zirconia. Am. Ceram. Soc. Bull. , 1988,
+67, 1950–1955.
+24. Andrievskaya, E. R. and Lopato, L. M., Inﬂuence of composition on the
+T–M transformation in the systems ZrO 2–Ln 2O3(Ln = La, Nd, Sm, Eu). J.
+Mater. Sci. , 1995, 30, 2591–2596.
+25. Bastide, B., Odier, P. and Coutures, J. P., Phase-equilibrium and martensitic-
+transformation in lanthana-doped zirconia. J. Am. Ceram. Soc. , 1988, 71,
+449–453.
+26. Thangadurai, P., Sabarinathan, V ., Bose, A. C. and Ramasamy, S., Con-
+ductivity behaviour of a cubic/tetragonal phase stabilized nanocrystalline
+La2O3–ZrO 2.J. Phys. Chem. Solids , 2004, 65, 1905–1912.
+27. Vassen, R., Cao, X. Q., Tietz, F., Basu, D. and Stover, D., Zirconates as
+new materials for thermal barrier coatings. J. Am. Ceram. Soc. , 2000, 83,
+2023–2028.
+28. Cao, X. Q., Vassen, R. and Stoever, D., Ceramic materials for thermal barrier
+coatings. J. Eur. Ceram. Soc. , 2004, 24, 1–10.
+29. Tsipas, S. A., Golosnoy, I. O., Damani, R. and Clyne, T. W., The effect of a
+high thermal gradient on sintering and stiffening in the top coat of a thermal
+barrier coating system. J. Ther. Spray Technol. , 2004, 13, 370–376.
+30. Miller, R. A., Smialek, J. L. and Garlick, R. G., Phase stability in
+plasma-sprayed, partially stabilized zirconia–yttria. In First International
+Conference on the Science and Technology of Zirconia, Science and Tech-
+nology of Zirconia I , ed. A. H. Heuer and L. W. Hobbs. American Ceramic
+Society, Cleveland, OH, 1980, pp. 241–253.
+31. Toraya, H., Yoshimura, M. and Somiya, S., Calibration curve for
+quantitative-analysis of the monoclinic-tetragonal ZrO 2system by X-ray-
+diffraction. J. Am. Ceram. Soc. , 1984, 67, C119–C121.
+32. Toraya, H., Yoshimura, M. and Somiya, S., Quantitative-analysis of
+monoclinic-stabilized cubic ZrO 2systems by X-ray-diffraction. J. Am.
+Ceram. Soc. , 1984, 67, C183–C184.
+33. Wiles, D. B. and Young, R. A., A new computer-program for Rietveld
+analysis of X-ray-powder diffraction patterns. J. App. Cryst. , 1981, 14,
+149–151.
+34. Scott, H. G., Phase relationships in zirconia–yttria system. J. Mater. Sci. ,
+1975, 10, 1527–1535.
+35. Heuer, A. H., Chaim, R. and Lanteri, V ., The displacive cubic–tetragonal
+transformation in zro 2alloys. Acta Metall. , 1987, 35, 661–666.
+36. Lanteri, V ., Heuer, A. H. and Mitchell, T. E., Formation of tetragonal ZrO 2
+in Y-PSZ. Am. Ceram. Soc. Bull. , 1984, 63, 991.
+37. Lanteri, V ., Valentine, P., Heuer, A. H. and Mitchell, T. E., Precipitation of
+tetragonal ZrO 2in Y-PSZ. Am. Ceram. Soc. Bull. , 1982, 61, 808.
+38. Miller, R. A., Garlick, R. G. and Smialek, J. L., Phase distributions in plasma-
+sprayed zirconia–yttria. Am. Ceram. Soc. Bull. , 1983, 62, 1355–1358.
+39. Sheu, T. S., Tien, T. Y . and Chen, I. W., Cubic-to-tetragonal ( T′) trans-
+formation in zirconia-containing systems. J. Am. Ceram. Soc. , 1992, 75,
+1108–1116.40. Lakiza, S. M. and Lopato, L. M., Stable and metastable phase relations in
+the system alumina–zirconia–yttria. J. Am. Ceram. Soc. , 1997, 80, 893–902.
+41. Stough, M. A. and Hellmann, J. R., Solid solubility and precipitation in
+a single-crystal alumina–zirconia system. J. Am. Ceram. Soc. , 2002, 85,
+2895–2902.
+42. Din, S. U. and Kaleem, A., Vickers hardness study of zirconia partially
+stabilized with lanthanide group oxides. Mater. Chem. Phys. , 1998, 53,
+48–54.
+43. Yoshimura, M., Yashima, M., Noma, T. and Somiya, S., Formation of dif-
+fusionlessly transformed tetragonal phases by rapid quenching of melts in
+ZrO 2rare earths O 1.5systems. J. Mater. Sci. , 1990, 25, 2011–2016.
+44. Li, M. J., Feng, Z. C., Ying, P. L., Xin, Q. and Li, C., Phase transformation
+in the surface region of zirconia and doped zirconia detected by UV Raman
+spectroscopy. Phys. Chem. Chem. Phys. , 2003, 5, 5326–5332.
+45. Boutz, M. M. R., Winnubst, A. J. A. and Burggraaf, A. J., Yttria-ceria
+stabilized tetragonal zirconia polycrystals – sintering, grain-growth and
+grain-boundary segregation. J. Eur. Ceram. Soc. , 1994, 13, 89–102.
+46. Li, P. and Chen, I. W., Effect of dopants on zirconia stabilization – an X-
+ray-absorption study. 2. Tetravalent dopants. J. Am. Ceram. Soc. , 1994, 77,
+1281–1288.
+47. Mastelaro, V . R., Briois, V ., de Souza, D. P. F. and Silva, C. L., Struc-
+tural studies of a ZrO 2–CeO 2doped system. J. Eur. Ceram. Soc. , 2003, 23,
+PII:S0955-2219(0902)00188-00187.
+48. Langjahr, P. A., Oberacker, R. and Hoffmann, M. J., Long-term behaviour
+and application limits of plasma-sprayed CeO 2- and Y 2O3-stabilized ZrO 2
+thermal barrier coatings. Materialwissenschaft Und Werkstofftechnik , 2001,
+32, 665–668.
+49. Brandon, J. R. and Taylor, R., Phase-stability of zirconia-based thermal
+barrier coatings. 1. Zirconia–yttria alloys. Surf. Coat. Technol. , 1991, 46,
+75–90.
+50. Vanvalzah, J. R. and Eaton, H. E., Cooling rate effects on the tetragonal to
+monoclinic phase-transformation in aged plasma-sprayed yttria partially-
+stabilized zirconia. Surf. Coat. Technol. , 1991, 46, 289–300.
+51. Michel, D., Perezyjo, M. and Collongu, R., Study of order-disorder transfor-
+mation of ﬂuorite structure with pyrochlore type phases of formula (1 −X)
+ZrO 2–XLn2O3.Mater. Res. Bull. , 1974, 9, 1457–1468.
+52. Jang, J. W., Kim, D. J. and Lee, D. Y ., Size effect of trivalent oxides on low
+temperature phase stability of 2Y-TZP. J. Mater. Sci. , 2001, 36, 5391–5395.
+53. Cao, X. Q., Vassen, R., Jungen, W., Schwartz, S., Tietz, F. and Stover, D.,
+Thermal stability of lanthanum zirconate plasma-sprayed coating. J. Am.
+Ceram. Soc. , 2001, 84, 2086–2090.
+54. Cao, X. Q., Vassen, R., Tietz, F. and Stoever, D., New double-ceramic-layer
+thermal barrier coatings based on zirconia–rare earth composite oxides. J.
+Eur. Ceram. Soc. , 2006, 26, 247–251.
+55. Vassen, R., Dietrich, M., Lehmann, H., Cao, X., Pracht, G., Tietz, F. et al. ,
+Development of oxide ceramics for an application as TBC. Materialwis-
+senschaft Und Werkstofftechnik , 2001, 32, 673–677.
+56. Shannon, R. D., Revised effective ionic-radii and systematic studies of inter-
+atomic distances in halides and chalcogenides. Acta Crystallogr. A , 1976,
+32, 751–767.

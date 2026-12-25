@@ -1,0 +1,826 @@
+IDGH TEMPERATURE COATINGS FOR INDUSTRIAL GAS TURBINE USERS 
+by 
+Henry L. Bernstein 
+President 
+Gas urbine Materials Associates 
+San Antonio, Texas 
+presentations. Heny L. Benstein is the President of 
+Gas urbine Materials Associates, 
+providing technical services to the gas 
+turbine community in the materials area. 
+He is an expert on gas turbine materials, 
+and high-tempeature coatings and the 
+durability of the hot section components. 
+D. Benstein is a Fellow of ASME, and 
+Chaiman of the anuf acturing Materials 
+and Metallurgy Committee of IG. He is 
+the author of over 80 publications and 
+Previously, D. Benstein was with Southwest Research Institute, 
+as Assistant Diector of the PRI Materials Center for Combustion 
+Turbines. While there, he developed the EPRI Lfe anagement 
+System, the EPRI Coatings Guidebook, and the computer 
+pograms REfM and ABC. Prior to that, D. Benstein was on 
+the faculty at the University of Houston. 
+D. Benstein eaned his Ph.D. at the niversiy of Cincinnati, 
+an M.S. at the University of Illinois at Champaign-Urbana, and a 
+B. S.M. E. at the Ohio State Universiy. 
+ABS TRACT 
+High temperature coatings re used for protecting the high 
+temperature turbine components rom environmental attack due to 
+oxidation and hot corrosion. These coatings have developed rom 
+simple aluminide coatings to complex overlay and duplex coatings. 
+Over the past 15 yers thermal brr ier coatings, which lower the 
+temperature of the metal, have become increasingly used in 
+industial gas turbines. 
+This tutoial reviews all these coatings, how they provide 
+protection, how they re applied, and their degradation. Included is 
+a discussion of high temperature oxidation and hot corosion. Also 
+discussed is recoating and expected future developments of these 
+coatings. 
+INTRODUCTION 
+High temperature gas urbine coatings have developed rom 
+simple aluminide coatings designed to provide enhanced oxidation 
+protection for jet engine turbine blades in the 1960s, to complex, 
+multilayer coatings that reduce the temperature of the turbine 
+blades. High temperature coatings continue to advance as we len 
+more about them, nd as we develop new coatings and new 
+methods of applying them. 
+The two principal types of high temperature coatings are 
+oxidation and corrosion resistant coatings, and thermal bri er 
+coatings. Oxidation and corrosion resistant coatings are used to 
+provide protection from environmental attack due to high 
+temperature oxidation and hot corosion. They consist primarily of 
+aluminide and overlay coatings. Thermal barrier coatings (TBCs) 
+are used to reduce the temperature of the component, as well as to 
+provide some resistance to oxidation and corosion. 
+179 The ojective of this tutorial is to provide an overview of high 
+temperature coatings technology for the gas turbine user. Included 
+in this overview are the dierent types of coatings, what makes 
+them work, how they are made, how they degrade, recoating, and 
+environmental attack. Also presented is a brief look at future 
+development trends in coating technology. 
+HOW COTINGS WORK 
+Oxidation and Corrosion Resistant Coatings 
+Oxidation and corrosion resistant coatings work by forming a 
+thin oxide barier on the suace, as shown in Figure 1. This barier 
+separates the base metal and coating rom the reactive gases. This 
+barrier is extremely thin, on the order of 0.0001 inch (100 micro­
+inches, or 2 microns). Without this bri er, the reactive gases would 
+oxidize and corode both the base metal, as well as the coating 
+itself. This oxide barrier is typically alumina, Al203, although 
+chromia, Cr203, will also provide protection at lower temperatures. 
+Protective 
+Oxide 
+Scale Hot Gas (02, S, K, Na, ... ) 
+Coating --AI and Cr Rich 
+Base Metal 
+igure 1. High Tempeature Coatings Potect the Base Metal by 
+Forming a Protective Oxide. (hile aluminum and alumina are 
+more common, chomium and chomia are also used, oten in 
+combination with aluminum and alumina.) 
+The role of the coating is to form this oxide bri er. Ideally, this 
+bri er is perfectly adherent to the substrate, has no imperfections, 
+and grows very slowly ater irst forming. Since one cannot achieve 
+ideal oxide brr iers, the coating must be able to refom the oxide 
+brr ier should some of it become damaged due to cracing, 
+spallation, etc. The role of the coating is to act as a reservoir of the 
+oxide forming elements, which are primarily aluminum and 
+chromium. Thus, these coatings contain as much aluminum and 
+chromium as possible. (Chromium assists in the formation of the 
+alumina oxide barrier.) 
+hemal Barrier Coatings 
+TBCs work by adding a thin insulative ceramic layer to the 
+surface of the blade. This layer is from 0.003 inch to 0.020 inch 
+(0.762 mm to 5.08 mm) thick. With some of the more recently 
+developed TBCs, this layer is much thicker. The limit to the layer 
+thickness is the spallation of the ceramic with increasing thickness. 
+The thicker the ceramic layer, the greater the temperature reduction 
+of the blade that can be achieved. 
+
+180 PROCEEDINGS OF THE 28TH TBOMACHINERY SYMPOSIM 
+This ceramic insulative layer causes a temperature drop across 
+it, as shown in Figure 2. By inroducing a temperature drop at the 
+surface of the blade, the temperature of the blade itself can be 
+lowered. Lower blade temperatures result in longer life. Of note is 
+that the blade must be cooled. That is, there must be a heatsink in 
+order for the TBC to function. Without such a heatsink, both the 
+TBC and the blade will eventually reach the same, constant 
+temperature. 
+T 
+Hot 
+Gases temp. without TBC 
+temp. with TBC 
+Cooling 
+Air 
+igure 2. hemal Barrier Coatings Reduce the epeature in the 
+Base Metal by Adding a Layer of Insulation at the Suface of the 
+Base Metal. 
+CT ING TYPES FOR ENVIRONMENTAL TA CK 
+wo basic types of coatings are used on the hot section blading for 
+protection rom environmental attack-diusion coatings and 
+overlay coatings. These coatings re saciicial because hey are 
+attacked instead of the base metal. They are more resistant to high 
+temperature attack than the base metal because they contain large 
+amounts of aluminum and chromium, which orm aluminum-oxide 
+and chromium-oxide scales. These scales act as a physical barier 
+that reduce the rate of high temperature attack to vey low values. 
+When these scales re lost due to spallation, erosion, or other 
+damage, a new scale forms rom the aluminum and chromium in the 
+coating. When the aluminum and chromium in the coating have been 
+consumed below a minimum level for protection, then the coating 
+ceases to protect the base metal and the airfoil must be refurbished. 
+The protective elements in coatings are aluminum and 
+chromium because they form the protective oxide scale. Nickel 
+an/or cobalt form the matrix of the coatings. Other elements used 
+in coatings, but in smaller quantities, are silicon, platinum, 
+rhodium, palladium, yttrium, hafnium, and tantalum. Silicon 
+improves the hot corosion resistance. The other elements improve 
+both the oxidation and hot corosion resistance of the coating. 
+Yttrium and hanium improve the adherence of the oxide scale 
+to the substrate by reducing the amount of the oxide that spalls of 
+during a thermal cycle. (Platinum, rhodium, and palladium also 
+reduce oxide spalling, due to reasons that re not understood.) 
+These elements are sometimes called "active elements" because of 
+their ainity for oxygen. It has been shown that these elements 
+form sulides with sulfur in the coating. If unreacted, this sulfur 
+migrates to the oxide-coating interface, weakening this interface 
+and increasing the amount of oxide spalling. 
+Dfu sion Coatings 
+Diusion coatings are nickel-aluminide, NiAI, and cobalt­
+aluminide, CoAl. NiAl forms on nickel-base superalloys and CoAl 
+foms on cobalt-based superalloys. Diusion chrome coatings are 
+also used. A micrograph of a nickel-aluminide coating is shown in 
+Figure 3. Figure 3. Micogaph of ickel-Aluminide Coating, 800x. 
+Aluminide coatings for industrial gas turbines are usually 
+modiied by the addition of chromium, silicon, platinum, or other 
+noble metals. Chromium and silicon impart resistance to hot 
+corrosion and can improve resistance to high temperature 
+oxidation. Platinum signiicantly improves the resistance to high 
+temperature oxidation and high temperature hot corosion. 
+There are two types of platinum-aluminide coatings-two-phase 
+and one-phase. wo-phase coatings, which are widely used, consist 
+of a layer of platinum-aluminide partcles, PtA12 (and other 
+chemistries), on the suace and a nickel-aluminide plus platinum 
+layer, (Ni, Pt) AI, undeneath. One-phase coatings, which are a 
+recent development, have only the nickel-aluminide plus platinum 
+layer. These coatings have better resistance to cracking than the 
+two-phase coatings, and can have better resistance to 
+environmental attack. Micrographs of these coating types are 
+shown in Figure 4. 
+Figure 4. Microgaphs of Platinum-Aluminide Coatings. (A two­
+phase coating is on the let and a one-phase coating is on the 
+right.) (Courtesy of Howmet) 
+Chrome diusion coatings re applied by a pack cementation 
+process similr to aluminide coatings. The coating thickness is 
+limited to the 1 mil to 2 mil range, and the chromium concentration 
+is limited to about 35 percent. These coatings provide resistance to 
+hot corosion. 
+Overlay Coatings 
+Overlay coatings are a layer of a special alloy applied to the 
+metal surface, and are selected for maximum environmental 
+resistance. Overlay coatings can be made thicker than diusion 
+
+HIGH TEMPERTURE COATINGS FOR INDUSTRIAL GAS TUBINE USERS 181 
+coatings, which may provide more protection to the base metal. 
+The microsructure of an overlay coating is shown in Figure 5. 
+igue 5. Microstructure of an Overlay Coating ade by O. 
+(Courtesy of Howmet) 
+There is a wide vriety of overlay coating compositions. These 
+coatings are usually called MCrAlY (pronounced M crawl-ee) 
+coatings, since chromium, aluminum, and yttrium are almost 
+always present. "M" is either Ni, Co, or a mixture of these 
+elements. The concentrations of the coating elements depend on 
+the intended use of the coating. Other elements such as silicon, 
+hafnium, and tantalum are sometimes added to the coating to 
+improve the perormance. The aluminum forms an intermetallic 
+compound with the nickel or cobalt, NiAl, Ni3Al, or CoAL 
+Overlay coatings, such as NiCrSi, also can be made without 
+aluminum or yttrium and can protect airfoils up to about 156o·F 
+(Bauer, et al., 1985). 
+Chromium and aluminum provide the oxidation and hot 
+corrosion resistance of the coating. Their levels are adjusted to 
+provide maximum resistance to one or another form of attack, or 
+are balanced to provide protection rom several types of attack. 
+Higher aluminum is used for oxidation protection, and higher 
+chromium is used for protection from low temperature hot 
+corosion. In order to be fatigue resistant, the aluminum and 
+chromium levels should be kept low because higher levels reduce 
+the ductility of the coating. However, if these levels e too low, 
+there will be inadequate protection rom high temperature attack. 
+The majority of overlay coatings are composed of cobalt, nickel, 
+or a combination of the two. Cobalt is better for hot corrosion, and 
+nickel is better or high temperature oxidation. A mixture of both 
+cobalt and nickel is a compromise for protection from both types 
+of attack. NiCrAIY coatings are more ductile than CoCrAlY 
+coatings, but NiCoCrAlY coatings can be more ductile than either 
+(Hecht, et al., 1975). CoCrAlY coatings containing high levels of 
+aluminum are prone to cracking (Linask and Dierberger, 1975). 
+Overlay coatings are generally applied by plasma spray, 
+although other procedures such as electron beam physical vapor 
+deposition, chemical vapor deposition, and high velocity 
+oxygenlame are available. Frequently, a difusion anneal 
+treatment is cri ed out after coating to obtain diusion between 
+coating and substrate, which gives good bonding, and 
+homogenizes the as-sprayed microstructure. 
+Duplex Coatings 
+Duplex coatings are a combination of overlay and diusion 
+aluminide coatings. The overlay coating is applied irst. Then a 
+diusion aluminide coating is applied on top of the overlay coating to provide increased protection by substantially increasing the 
+aluminum content of the outer layer. However, this increased 
+aluminum level mkes these coatings more prone to cracing of 
+this outer layer. A micrograph of a duplex coating is shown in 
+Figure 6. 
+igue 6. Micrograph of an Overlay Coating, GT-29+. (Benstein 
+and Allen, 1992) 
+THERMAL BARRIER COATINGS 
+Thermal barier coatings (TBCs) are ceramic coatings applied 
+over metal substrates to insulate them rom high tempertures. 
+They consist of zirconium oxide, Zr02, stabilized by about 8 wt% 
+yttia, Y 203, or magnesia, MgO. They e applied over a bond coat 
+that is usually an MCrAlY overlay coating but cn be a diusion 
+coating. The ceramic layer is typically 5 mils to 15 mils thick, and 
+the overlay bond coat is usually 3 mils to 8 mils thick. 
+The bond coat improves the adhesion of the ceramic top coat by 
+reducing the oxide buildup undeneath the ceramic. (The ceramic 
+is porous to oxygen, and will spall of when the oxide formed on 
+the bond coat is suiciently thick.) The bond coat is applied in the 
+same manner as for overlay coatings. 
+The ceramic layer is normally plasma sprayed in an r 
+environment. This layer can also be made by electron beam 
+physical vapor deposition (EBPVD), which is used on aircrt 
+engines. The ceraic layer made by EBPVD is columnar grained 
+and is more resistant to spalling than the plasma sprayed TBC 
+(Sheler and Gupta, 1988). EBPVD TBCs are more expensive 
+than air plasma sprayed TBCs. A plasma sprayed TBC is shown in 
+Figure 7. An EBPVD TBC is shown in Figure 8. 
+Another type of ceramic layer has been recenly developed, 
+called a segmented TBC, and is shown in Figure 9. It has cracks 
+through the thickness of the ceramic, which are perpendiculr to 
+the substrate surface. These cracks provide increased resistnce to 
+spallation, similar to EBPVD ceramic layers. The segmened BC 
+is made by a proprietary, plasma spray process, and very thick 
+ceramic layers can be made. 
+The TBC protects the metal by acting as an insulator between the 
+metal and the hot gases. The themal conductivity of the cermic is 
+one to two orders of magnitude lower than the metal. Although 
+thin, the TBC can signiicantly reduce the metal temperature 
+
+182 PROCEEDINGS OF THE 28TH TURBOMAC ll NERY SYMPOSIUM 
+Figure 7. Plasma payed hemal Barrier Coating, 250x. 
+Thermal 
+Barrier 
+Coating 
+Platinum­
+Aiuminide 
+Bond Coat 
+Turbine 
+!! I de Alloy 
+Figure 8. EBPVD Thermal Barrier Coating on p of a Platinum­
+Aluminide Bond Coat. (Courtesy ofHowmet) 
+Figure 9. Segmented hemal Barrier Coating. (Courtesy of 
+Praxair) provided that the metal component is r cooled. (The r cooling 
+provides a heatsink.) Furthermore, the ceramic has a higher 
+relectivity than the metal. This means that more of the radiative 
+heat is relected away, which is important for combustion hardware. 
+Duing startup and shutdown, the TBC improves the themal 
+fatigue life by reducing the magnitude of the temperature transients 
+the metal is exposed to. A 10 mil thick TBC on airfoils in 
+experimental aircraft engines has achieved a 300"F reduction of 
+metal temperature (Brindley and Miller, 1989). During steady-state 
+operation, the TBC lowers the temperature of the underlying metal, 
+thereby improving its durability. It also reduces the severity of hot 
+spots. 
+The principal ailure mechanism of thermal barrier coatings is 
+the spallation of the ceramic layer. Spallation is caused by the 
+synergistic interaction of bond coat oxidation and thermal cycling. 
+The oxidation occurs at the interface between the bond coat and the 
+ceramic. As more oxide orms at this interface, the ceramic layer is 
+more likely to spall. 
+APPLICATION METHODS 
+Aluminide Coatings 
+Aluminide coatings are formed by depositing a layer of 
+aluminum on the metal surface and heating the component in a 
+furnace. During this heat treatment, the aluminum and metal atoms 
+migrate, or diuse, into each other, which is the reason these 
+coatings are sometimes called diusion aluminide coatings. This 
+processing can be perormed by pack cementation processes, 
+chemical vapor deposition (CVD) processes, slury processes, or 
+other processes-all of which involve diferent methods of 
+depositing the aluminum on the surace. Intenal passages can be 
+coated by illing them with an aluminum-rich powder, or by 
+lowing an aluminum-rich gas through the passages. 
+Pack cementation is the oldest, and still the most widely used, 
+process for making aluminide coatings. Components re packed in 
+metal powders in sealed retorts, as shown in Figure 10. These re 
+then heated inside a unace to speciic temperature-time proiles. 
+Pack cementation has been reviewed by Mevrel, et al. (1986). 
+Figure 10. Schematic of the Pack Aluminizing Process. (Smith and 
+Boone, 1990) 
+Pack cementation processes include aluminizing, chromizing, 
+and siliconizing. In the aluminizing process, a source of Al reacts 
+with a chemical activator on heating to fom a gaseous compound 
+(e.g., pure AI with NF to form AlF). This gas acts as the transfer 
+medium that caries aluminum to the component surface. The gas 
+decomposes at the substrate surface depositing AI and releasing the 
+halogen activator (F). The coating forms at temperatures ranging 
+rom 1600"F to 2100"F over a period of several hours. 
+his process can also be used to produce chromium-modiied 
+aluminide coatings. The addition of Cr is known to improve the hot 
+corrosion resistance of nickel-base alloys. Cr can be codeposited 
+
+IDGH TEMPERTURE COATINGS FOR INDUSTRIAL GAS TURBINE USERS 183 
+wih AI in a single-step process, or a duplex process can be used to 
+fom he Cr-modiied aluminide. The component is irst chromized 
+using either a packed cementation or a gas phase process, which is 
+then followed by a standard aluminizing treatment. The inal 
+distribution of the Cr in the coating will depend on whether a low­
+activity or high-activity aluminizing process is employed. 
+For a platinum-aluminide coating, a thin (typically 0.3 mil) layer 
+of platinum is irst deposited onto the substrate by a plating 
+process. The platinum is then diused into the substrate by a heat 
+treatment. Finally, the part is aluminized to form the Pt-aluminide 
+coating. 
+Conventional pack cementation processes are unable to 
+efectively coat intenal surfaces such as cooling holes. The coating 
+thickness on these intenal surfaces is usually less than on the 
+surface due to limited access by the carier gas. Access can be 
+improved by pulsing the caier gas (Restall and Hayman, 1984), 
+or by use of a vapor phase coating process. A process has been 
+developed in which the prt to be coated is seprated rom the 
+pack, and the gas difuses to the prt as shown in Figure 11. This 
+process can coat intenal suraces. Another method of coating both 
+the intenal and extenal surfaces involves generating the coating 
+gases in a reactor separate from the vessel the pts are in (Smith 
+and Boone, 1990). The coating gases are pumped around the 
+outside and through the inside of the parts by two diferent 
+distribution networks, as shown in Figure 12. Finally, intenal 
+passages can be coated by illing them with the powder used in the 
+pack (actu ally a variation of this powder) (Rose, 1989). This 
+powder process is widely used commercially. Care must be 
+exercised to ensure that all the powder is removed rom the 
+passages ater coating. 
+POWDER 
+MIXTURE 
+igure 11. Schematic of the por Phase Aluminizing Process. 
+(Smith and Boone, 1990) 
+OETA. Of GAS DISTJQIUnON NEWORK 
+(d CVD COATING 
+PA.TS ARE FIXTUIUD ON GAS OISTRitunON NETWORK WITHIN THE 
+IETORT. COAnNG GASH Al! METERED INTO THf REACTOR FROM 
+OUTSIDE REAOANT SOUIS. AA A : CIRCUITS PROlDl 
+INDEPINDENT CONTlOL OF INTERNAL AND EXT£RN4L COAnNG. 
+Figure 12. Schematic of a "CV D" Aluminizing Process. (Smith and 
+Boone, 1990) 
+Slurry processes can also be used to deposit the aluminum. he 
+slury can also contain other alloying elements for the coating. The 
+slury is usually sprayed on the component similar to spray paint. 
+The component is then given a low temperature heat treatment that 
+buns of the binder in the slurry, and uses the slury to the surface. 
+Then the part is given a high temperature heat treatment to form he 
+coating. Chemical Vapor Deposition 
+Chemic al vapor deposition, CVD, is an older process that can be 
+used to form both aluminide and ovelay coatings. During CVD, a 
+coating is formed by chemical reaction between a gaseous phase 
+and a heated substrate. Packed cementation involves CVD, but 
+CVD is a much more versatile process, and coatings range rom 
+diusion to overlay type, depending on the chemistry . The process 
+can be used to apply metallic, intermetallic, and refractory coatings 
+of almost any composition. The pinciples of CVD have been 
+descibed by Viguie (1974). 
+OVERLAY COAINGS 
+Overlay coatings can be applied by chemical vapor deposition 
+(CVD), physical vapor deposition (PVD), high velocity 
+oxygen/lame (HVOF), or plasma spray. Plasma spray is the most 
+widely used process today. 
+Physical Vapor Deposition 
+Physical vapor deposition (PVD) is a coating process in which 
+the atoms of the coating matei al are evaporated and hen deposited 
+onto the surface of the prt (Boone, 1986). The process must be 
+done in a vacuum chamber. Coating materials can be pure metals, 
+metallic alloys, or ceramics. Most materials can be coated by the 
+PVD process. 
+Electron beams are usually used to vapoize the coating material, 
+in which case the process is called "electron beam, physical vapor 
+deposition," or EBPVD. A schematic of the EBPVD process is 
+shown in Figure 13. The electron beams are focused by magnets on 
+the ingot of the coating mateial, causing it to melt. Due to the 
+vacuum environment, a vpor cloud of the coating mateial forms 
+over the molten ingot pool. This vapor rises and deposits on the part 
+to be coated. The evaporated atoms move in a straight line rom the 
+molten ingot to the part. Complete coating coverage is obtained by 
+rotating and tilting the part in he vapor cloud. 
+d 
+k 
+To 
+Vuum 
+Pumpl1 Prehet 
+Chmber 
+t Cot 
+Chamber 
++ 
+It Fd 
+To Vuum Pump #2 Peh et 
+Chamber d 
+k 
+Bls 
+Figure 13. Schematic of an Electron Beam, Physical Vapor 
+Deposition (EBP VD) Process. (Kalman and Lee, 1983) 
+Diusion normally occurs during the PVD process at the 
+substrate-coating interface. This diusion forms a metallurgical 
+bond of the coating with the substrate. However, post-deposition 
+diusion treatments are commonly perfomed to improve the bond 
+and the coating. Glass bead peening is also requently used to close 
+areas of unbonded columnar grain structure to produce a fully 
+dense structure. 
+
+184 PROCEEDINGS OF THE 28TH TURBOMACHINERY SYMPOSIUM 
+The PVD process is a line-of-sight process, so intenal and 
+recessed surfaces cannot be coated. A good vacuum is required to 
+prevent oxidation of the reactive vapor cloud and the subsrate 
+surface, since oxide layers can result in a nonadherent coating. 
+Because of the large part size of industrial gas turbine 
+components and limited chamber size of PVD coaters, the cost of 
+PVD coatings for industrial gas turbine parts can be quite high. 
+These costs may decrease as larger PVD coaters become 
+commercial. 
+Plasma Spaying 
+Plasma spraying is a process in which a powder of the coating 
+material is heated and accelerated toward he part being coated by 
+a plasma gas stream. Since it is a line-of-sight coating process, it is 
+necessry to rotate and tilt the prt and plasma gun during coating. 
+Intenal passages, such as cooling holes, cannot be coated by 
+plasma spray. There are several books and reviews on plasma 
+spraying (Gerdeman and Hecht, 1972; Gross, et al., 1968; Fisher, 
+1972; Gill nd Tucer, 1986; Herman, 1988). 
+The plasma is generated rom a high current rc with inert gases 
+and powder particles, which is then accelerated towrd the part, as 
+shown in Figure 14. The particles strike the substrate surace at a 
+high velocity. (Prior to spraying, the substrate surface is roughened 
+by an abrasive process, such as grit blasting.) The particles cool 
+very quickly on the roughened surace. The coating is attached to 
+the substrate by the mechanical interlocking of the coating and the 
+surace irregularities. In addition, chemical bonds can form, and 
+post spraying heat treatments can be used for urther interdiusion 
+of the coating and substrate. 
+hde Anode 
+Powder Plsma 
+Flame 
+Woiec e 
+Figure 4. Schematic of a Plasma Gun. (Gill and ucke; 1986) 
+Prticles continue to be deposited at a high rate, such as a 
+million particles per second. Each particle forms into the 
+iregulrities of the previous particles and he coating is built up. 
+These solidiied prticles are called splats and cool very quickly. 
+Voids form in the coating due to gas that is trapped by the plasma 
+spray, and oxides are deposited due to particles that re oxidized. 
+Sometimes paticles re not heated enough and become embedded 
+in the coating as spherical prticles. 
+A post-coating heat treatment is oten crried out to ensure 
+coating-substrate bonding through interdifusion and to 
+homogenize the structure of the coating. This is normally 
+performed at 1800"F to 2000"F in a vacuum or inert atmosphere for 
+periods of one to 10 hours. 
+Plasma spraying can be performed in r at atmospheric pressure 
+(air plasma spraying), in air with an inert shielding gas such as 
+argon (shielded plasma spraying), or in a vacuum chamber. The 
+vacuum processes are called vacuum plasma spraying (VPS) or low pressure plasma spraying (LPPS). A schematic of the air 
+plasma spray and LPPS processes is shown in Figure 15. The LPPS 
+process decreases contamination of the powder and base metal 
+rom oxidation, and, therefore, substntially improves coating 
+quality. The process also produces high density coatings with 
+virtually no unmelted patic1es, and it allows the substrate to be 
+heated without oxidizing. Shielded plasma spray can produce 
+excellent coatings, but requires special procedures and equipment 
+to be used (Taylor, et al., 1985). 
+Gun 
+Nozle Norml 
+tmosphere �-l-i, 
+Plsma ) Gs ._  -�--,-
+1 f Oygen 
+Pow der olon 
+llon . Port 
+Main 
++ Power 
+Gun 
+Nozle .. _ _  
+tmosphere 
+Presue 
+Braing 
+Force 
+dd 
+lnartGs 
+tmosphee 
+l � _.  
+t Powerfor Main 
++ Poer Tanfer c Tnsf er 
+c 
+High 
+Pae 
+Veloy 
+igure 15. Schematic of Air Plasma pay and LPPS Processes. 
+(icoll, 1984) 
+When the plasma spraying is done in air or in an inert gas, the 
+particles cool and slow down as they leave the plasma jet and 
+collide with the gas molecules. If air is used, oxidation of the 
+prticles occurs. Inert gas greatly reduces, but does not completely 
+eliminate, this oxidation. 
+HVOF 
+A new method of spraying coatings, clled high velocity 
+oxyge/fuel (HVOF), has been developed. In this method, the 
+powder is both heated and propelled by a high velocity lame onto 
+he substrate. The high velocity allows denser coatings to be made 
+than can be achieved by conventional plasma spray processes. 
+(Plasma spray produces a hotter lme than HVOF, but has a lower 
+prticle velocity. The higher particle velocity of HVOF produces a 
+denser coating, which improves the properties of the coating.) 
+HVOF is in commercial use for wear resistant coatings, which are 
+made rom ceramic powders. It is in developmental use for high 
+temperature coatings. 
+The HVOF coating also has much less oxidation of the particles 
+than air plasma spray. Thus, HVOF coatings can be produced that 
+are far superior to air plasma sprayed coatings, despite the HVOF 
+process being done in an air environment. 
+HVOF is being considered as n altenative to LPPS because of 
+its lower cost. While LPPS coatings are still of higher quality than 
+HVOF coatings, the quality of HVOF coatings may be suicient 
+for many applications. 
+
+IDGH TEMPERATURE COATINGS FOR INDUSTRIAL GAS TURBINE USERS 185 
+Electro-Deposition 
+Electro-deposition refers to processes in which the coating mate­
+rial is deposited on the surface by an electrical process. The coating 
+material is a positively chrged powder in the bath. After deposition, 
+the coating mateial is then heat treated to form the coating. 
+One of the earliest electro-deposition processes is the Allison 
+electrophoretic process (EP), which is still n use. In this process, 
+an aluminum rich material is deposited on he surface. This powder 
+is then heat treated at temperatures similar to those used in pack 
+aluminization. The aluminum rich powder reacts with the surace 
+to form the aluminide coating. 
+A later development is the deposition of overlay powders using 
+a nickel or cobalt matrix as a binde r. The binder is provided from 
+a consumable electrode, as in electroplating. Micrographs of the 
+coating both before and ater heat treatment are shown n Figure 
+16. Essentially, the same coating is produced as in a plasma spray 
+process. The advantages of the electro-deposition process are that 
+it is not a line-of-sight process and, as such, can coat blind areas. It 
+also avoids the imperfections that re present in plasma spray, and 
+does not require the coating to be applied in a vacuum chamber. 
+Figure 16. Micographs of an Electro-Deposited Overlay Coating 
+Both Before and fter Heat Treatment. (Courtesy of Paxair) 
+ENVIRONMENAL TTACK 
+I 
+AND COTING DEGRADTION 
+There are two basic forms of high temperature attack-high 
+temperature oxidation and hot corrosion. Hot corosion can be 
+subdivided into two types-high temperature hot corosion (Ype 
+I) and low temperature hot corosion (Ype II). The approximate 
+temperature regimes over which these forms of attack occur, and 
+their severity, re shown in Figure 17. 
+Low Teperature High Temperatue 
+Hot Corosion Hot Corrosion 
+(Type II) (Type I) 
+-1300 �1500 �1600 �1800 
+Temperature eF) Oxidation 
+Figure 17. Approximate Regimes of High Temperature 
+Environmental Attack. (Committee on Coatings for High­
+Tempeature Structual Materials, 1996) Oxidation 
+High temperature oxidation is the oxidation of the metal and its 
+alloying elements. It results in the formation of an external oxide 
+scale that may or may not be protective. A protective scale grows 
+slowly (due to a slow rate of difusion through the scale) and is 
+adherent to the metal substrate. For nonprotective scales, an 
+intenally oxidized region occurs beneath the metal surface. 
+Micrographs of extenal and intenal oxidation re shown in Figure 
+18. High temperature oxidation accelerates with higher 
+temperatures. 
+igure 18. Micrographs of xtenal and Intenal Oxiation. 
+(Courte sy of Solar) 
+Hot Corrosion 
+There are two types of hot corrosion, high temperature hot 
+corrosion and low temperature hot corosion. High temperature hot 
+corosion, also called Ype I hot corosion, occurs at metal 
+temperatures between 1500°F and 1750oF when sulur is present 
+along with potassium or sodium. It is most severe at temperatures 
+between 1600oF and 1700o. High temperature hot corosion is 
+caused by the ormation of alkali metal salts, such as sodium 
+sulfate (Na2S04) and potassium sulfate (K2S04), which melt and 
+form a liquid on the surace. This molten salt attacks the oxide 
+scale, destroying the protection nomally aforded by the scale . 
+Once the oxide scale is breached, sulidation and oxidation of the 
+metal occur. High temperature hot corosion results in the rapid 
+destruction of the metal surace. A micrograph of high temperature 
+hot corosion is shown in Figure 19. 
+Low temperature hot corrosion, also called Ype II hot 
+corosion, occurs at temperatures between llOOoF to 1500oF with 
+a maximum rate of attack between 1250oF to 1350oF. It is caused 
+by the mixture of alkali sulates with alloy metal sulfates, such as 
+CoS04 or NiS04, and requires a signiicant prtial pressure of 
+S03. This sulfate mixture destroys the oxide scale and its 
+protective ability. Low temperature hot corosion results in pitting 
+of the metal surace, a porous layered scale, little base metal 
+depletion, and few internal sulides. A micrograph of low 
+temperatue hot corosion is shown in Figure 20. The rate of pitting 
+can be as great as the rate of attack by high temperature hot 
+corrosion. 
+Coating Degadation 
+High temperature coatings are sacriicial in nature. They are 
+designed to be consumed during the operation of the engine and 
+then replaced during the refurbishment of the component. High 
+temperature coatings provide their protection by forming a thin 
+oxide layer, either aluminum oxide or cromium oxide, which acts 
+as a barier between the environment and the substrate. (The 
+
+186 PROCEEDINGS OF THE 28TH TUBOMACHINERY SYMPOSIUM 
+igue 19. icrograph of High empeature ot Corosion (Type 
+1) f X-414 Coated With RT-44. (Courte sy of Solar) 
+igure 20. Micrograph of Low Tempeature Hot Corrosion (Type 
+l) of MarM 421. (Courtesy f Solar) 
+substrate is the base metal and the coating.) This thin oxide is 
+removed during engine operation by spallation and/or erosion. The 
+coating then supplies suicient aluminum or chromium to reform 
+this protective oxide layer. The coating is simply a reservoir of the 
+elements that fom the protective oxide layer. When this reservoir 
+is depleted by the successive loss and reformation of the oxide 
+layer, then the coating can no longer protect the substrate 
+undeneath it. The coating is then attacked by oxidation and/or hot 
+corosion. Ater attacking the coating, this environmental attack 
+continues through the coating and into the base metal. 
+The important aspect to note about coating degradation is that it 
+is controlled by the chemistry of the coating, and not by the 
+thickness of the coating. While the thickness can be an important 
+variable, and cannot be overlooked, it is the aluminum and 
+chromium content of the coating that determines when the coating 
+can no longer provide adequate protection to the component. The prediction of coating degradation, as well as base metal 
+attack, is not well developed. Most original equipment 
+manufacturers (OEMs) rely upon empirical methods. These 
+methods are based upon laboratory testing that is heavily supported 
+by engine experience (Strangman, 1990). Methods are being 
+developed for predicting coating degradation by high temperature 
+oxidation (Chan, et al., 1998), which is more amenable to 
+prediction than is hot corosion. Prediction of coating degradation 
+by hot corrosion is complicated by the diiculty of determining 
+what the corodants are and their rate of deposition upon the 
+surace. 
+Coatings can also degrade by cracking if the imposed tensile 
+strains become too great. Most coatings undergo a ductile-to-brittle 
+ransition with temperature, as shown in Figure 21. Below a certain 
+temperature, the coatings show very little ductility, but above this 
+temperature, their ductility increases rapidly with increasing 
+temperature. Components must be designed and operated such that 
+the tensile strain in the coating does not exceed the strain to cause 
+cracking in the coating. As shown in Figure 22, this cracking is 
+most likely during the shutdoxn of the engine, when he surace of 
+the component goes into tension. The most severe situation occurs 
+during an emergency shutdown (or trip). 
+t 
+f u 
+l 
+1 CAIY 
+(18C·AI) 
+NiC.rAlY 
+(Cr,9·11AI) 
+00  100  100  100  100  100  00  
+Temeue (0) 
+CoAl 
+(OAI) 
+0����� 0 00  00  00  00  100  00  
+Ton:  (") 
+igure 21. Coating Tansition From Ductile to Brittle as a 
+Function of Temperatue. (Benstein and Allen, 1992) 
+ECOAT ING 
+Recoating restores the surace protection to the base metal when 
+the coating has either been breached or its protective ability 
+exhausted. Recoating is widely done. The process of recoating is 
+the same as that for a new coating, except that the old coating has 
+to be removed, and any surface damage, or attack, removed as well. 
+If a resh metal suface is not obtained, then the life of the coating 
+may be less than that of the original coating. 
+There is no limit to the number of times that a metal can be 
+recoated, alhough most manufacturers recommend only one 
+recoating cycle. This recommendation is based upon the removal 
+
+HIGH TEMPERATURE COATINGS FOR INDUSTIAL GAS TURBINE USERS 187 
+i g in·o·Flu re 
+vee Shutwn 
+Full od 
+ce lton 
+Figure 22. Schematic of the Strain and Tempeature at the Leading 
+Edge of a Blade Showing the Efect of Dfe rent Starts and Stops. 
+(Benstein and Allen, 1992) 
+of surface metal that occurs as part of removing the coating. When 
+the thickness of the metal becomes too thin, especially adjacent to 
+interior cooling surfaces, the component can no longer be repaired 
+or recoated. 
+E DEVELOPMEN TS IN COAT INGS 
+Diusion and Overlay Coatings 
+Future developments in coating technology for diusion and 
+overlay coatings will be diven by economics and reliability. 
+Existing coatings re lrgely adequate for today's operation, which 
+is mostly with natural gas fuels. Operation on distillates and other 
+liquid fuels remains important for reas not served by natural gas 
+pipelines, and hot corosion problems persist with these fuels. 
+However, many of these hot corosion issues are addressed by fuel 
+handling and quality issues, as opposed to the development of new 
+coatings. Coatings can be expected to provide only limited 
+protection in situations of aggressive hot corrosion. 
+Economic developments re directed to less expensive coatings. 
+Since the primary cost of coatings is the application of the coating 
+mateial, eforts will be focused upon application methods that are 
+less expensive. The most promising method is the use of HVOF for 
+overlay coatings. Other methods will continue to be reined so as 
+to reduce costs, which will be mainly directed to reducing he 
+number and cost of the processing steps, including secondry 
+operations. 
+Reliability developments re directed to the inspectability of 
+coatings, both when made and in the ield, and the life prediction 
+of coatings. There will also be an increased academic 
+understanding of coatings as gas turbines become more important 
+for baseload power generation. 
+Themal Barrier Coatings 
+Thermal barier coatings (TBCs) will continue to be a very 
+active area of development. Since these coatings ofer one of the 
+few opportunities to increase the perfomance of gas turbines by 
+permitting higher iring temperatures, signiicant eforts for both 
+aircrat and indusrial engines are occuring. The key to achieving 
+this higher performance is he reliability of the coating and the 
+ability to accurately determine the life of the coating. (If one is 
+going to rely upon the TBC to increase engine temperatures, then 
+one must have conidence in the durability of this coating.) 
+Other developmental thrusts for TBCs are better insulation by 
+using thicker coatings and developing materials having lower heat 
+transfer through the coating. Economics will continue to be 
+important, but more expensive coatings will be justiied by he 
+performance gains they will aford. There is also a large efort 
+directed to obtaining n improved acadeic understanding of these 
+coatings, which should result in better TBCs. REFERENCES 
+Bauer, R., Schneider, K., and Grunling, H. W., 1985, "Experience 
+with Platinum Aluminide Coatings in Land-Based Gas 
+Turbines," High Temperature Technology, 3, pp. 59-64. 
+Benstein, H. L. and Allen, J. M., 1992, "A Review of High 
+Temperature Coatings for Combustion Turbine Blades," 
+Proceedings of the Steam and Combustion Turbine-Blading 
+Conf erence and Workshop-1992, EPRI TR-102061, Research 
+Prject 1856-09, pp. 6-19- 6-47. 
+Boone, D. H., 1986, "Physical Vapor Deposition Processes," 
+Materials Science and Technology, 2, pp. 220-224. 
+Brindley, W. J. and Miller, R. A., 1989, "TBC's for Better Engine 
+Eiciency," Advanced Materials and Pocesses, 136, pp. 29-
+33. 
+Chan, K. S., Cheruvu, N. S., and Leverant, G. R., 1998, "Coating 
+Life Prediction for Combustion Turbine Blades," ASME Paper 
+No. 98-GT-478. 
+Committee on Coatings for High- Temperature Structural 
+Mateials, 1996, Coatings for High-Tempeature Structural 
+Materials: Trends and Opportunities, National Materials 
+Advisory Board Commission on Engineering and Technical 
+Systems, National Research Council, Washington, D.C.: 
+National Academy Press. 
+Fisher, I. A., 1972, "ariables Inluencing the Characteristics of 
+Plasma-Sprayed Coating," Int. Met. Rev. , 17, pp. 117-129. 
+Gerdeman, D. A. and Hecht, N. L., 1972, "Arc Plasma Technology 
+in Materials Science," Springer- Verlag, New York. 
+Gill, B. J. and Tucker, R. C., Jr., 1986, "Plasma Spray Coating 
+Processes," Materials Science and Technology, 2, pp. 207-213. 
+Gross, B., Grycz, B., and Miklossy, K., 1968, Plasma Technology, 
+London, England: Ilife Books. 
+Hecht, R. J., Goward, G. W., and Elam, R. C., 1975, "High 
+Temperature NiCoCrAIY Coatings;' United States Patent No. 
+3,928,026. 
+Herman, H., 1988, "Plasma-Sprayed Coatings," Scientiic 
+American, p. 112. 
+Kalman, W. K. and Lee, D., 1983, "Electron Beam Physical Vapor 
+Deposition Processes for Coating Gas urbine Airfoils," 
+Singhal, S.C., ed., TMS-AIME, pp. 3-12. 
+Linask, I. and Dierberger, J., 1975, "A Fracture Mechanics 
+Approach to Turbine Airoil Design," ASME Paper 7 5-GT-79. 
+Mevrel, R., Duret, C., and Pichoir, R., 1986, "Pack Cementation 
+Process," Materials Science and Technology, 2, pp. 201. 
+Nicoll, A. R., 1984, "Protective Coatings and Their Processing," 
+High Tempeature Materials and Coatings Course, Finland, 
+pp. 2-56. 
+Restall, J. E. and Hayman, C., 1984, "Coatings for Heat Engines," 
+Workshop Proceedings, U.S. Dept. of Energy, Washington, 
+D.C. 
+Rose, B. R., 1989, "Simultaneous Intenal and Extenal Coating of 
+a First Stage Turbine Bucket with a Chromium Reinforced 
+Aluminide," Eighth National Research Council of Canada 
+Symposium on Industrial Application of Gas Turbines, 
+Ottowa, Canada. 
+Sheler, K. D. and Gupta, D. K., 1988, "Curent Status and Future 
+Trends in Turbine Application of Thermal Barier Coatings;' 
+Jounal of Engineering for Gas Turbines and Power, 110, pp. 
+605-609. 
+Smith, J. S. and Boone, D. H., 1990, "Platinum Modiied 
+Aluminides-Present Status," ASME Paper No. 90-GT-319. 
+
+188 PROCEEDINGS OF THE 28TH TURBOMACHINERY SYMPOSIUM 
+Strangman, T. E., 1990, "Turbine Coating Life Prediction Model," 
+1990 Proceedings of the Workshop on Coatings for Advanced 
+Engines, U.S. Deprtment of Energy, Washington, D.C. 
+Taylor, T. A., Overs, M. P., Gill, B. J., and Tucker, R. C., Jr., 1985, 
+"Experience with MCrAl and Thermal Barrier Coatings 
+Produced Via Inert Gas Shrouded Plasma Deposition," J. Vac. 
+Sci. Tech. A, 3, pp. 2526-2531. Viguie, J. C., 1974, "The Basic Principles of Chemical Vapour 
+Deposition," Science and Technology of Suface Coating, B. N. 
+Chapman and J. C. Anderson, eds., pp. 149-158. 

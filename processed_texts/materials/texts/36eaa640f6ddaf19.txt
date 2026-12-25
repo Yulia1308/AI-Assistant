@@ -1,0 +1,704 @@
+materials
+Article
+Durability of Gadolinium Zirconate /YSZ
+Double-Layered Thermal Barrier Coatings under
+Diﬀerent Thermal Cyclic Test Conditions
+Satyapal Mahade1,*, Nicholas Curry2, Stefan Björklund1, Nicolaie Markocsan1and
+Shrikant Joshi1
+1Department of Engineering Science, University West, 46186 Trollhattan, Sweden
+2Treibacher Industrie AG, Auer von Welsbachstr, 1, A-9330 Althofen, Austria
+*Correspondence: satyapal.mahade@hv.se
+Received: 20 May 2019; Accepted: 8 July 2019; Published: 11 July 2019/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Abstract: Higher durability in thermal barrier coatings (TBCs) is constantly sought to enhance
+the service life of gas turbine engine components such as blades and vanes. In this study, three
+double layered gadolinium zirconate (GZ)-on-yttria stabilized zirconia (YSZ) TBC variants with
+varying individual layer thickness but identical total thickness produced by suspension plasma
+spray (SPS) process were evaluated. The objective was to investigate the role of YSZ layer thickness
+on the durability of GZ /YSZ double-layered TBCs under di ﬀerent thermal cyclic test conditions
+i.e., thermal cyclic fatigue (TCF) at 1100◦C and a burner rig test (BRT) at a surface temperature of
+1400◦C, respectively. Microstructural characterization was performed using SEM (Scanning Electron
+Microscopy) and porosity content was measured using image analysis technique. Results reveal
+that the durability of double-layered TBCs decreased with YSZ thickness under both TCF and BRT
+test conditions. The TBCs were analyzed by SEM to investigate microstructural evolution as well as
+failure modes during TCF and BRT test conditions. It was observed that the failure modes varied
+with test conditions, with all the three double-layered TBC variants showing failure in the TGO
+(thermally grown oxide) during the TCF test and in the ceramic GZ top coat close to the GZ /YSZ
+interface during BRT. Furthermore, porosity analysis of the as-sprayed and TCF failed TBCs revealed
+diﬀerences in sintering behavior for GZ and YSZ. The ﬁndings from this work provide new insights
+into the mechanisms responsible for failure of SPS processed double-layered TBCs under di ﬀerent
+thermal cyclic test conditions.
+Keywords: double-layered TBC; gadolinium zirconate; suspension plasma spray; thermal cyclic
+fatigue; burner rig test; yttria stabilized zirconia
+1. Introduction
+Thermal barrier coatings (TBCs) enhance the e ﬃciency of a gas turbine engine by allowing them
+to operate at higher temperatures, in order to lower engine emissions and improve fuel economy [ 1].
+At higher operating temperatures ( >1200◦C), the existing state-of-the-art top coat TBC candidate,
+7–8 wt. % yttria stabilized zirconia (YSZ), has several limitations such as phase instability, high sintering
+rates, etc. [ 2,3]. Another major drawback of YSZ as a top coat material is also its susceptibility to CMAS
+inﬁltration above 1200◦C, which limits TBC longevity [ 4–7].
+Alternative ceramic top coat materials for TBC application such as gadolinium zirconate (GZ),
+have been shown to possess lower thermal conductivity and excellent phase stability compared to
+YSZ at high temperatures [ 8]. The other advantage of GZ over YSZ is its excellent CMAS (Calcium-
+Magnesium-Alumino-Silicates) attack resistance [ 9]. However, GZ has drawbacks such as inferior
+Materials 2019 ,12, 2238; doi:10.3390 /ma12142238 www.mdpi.com/journal/materials
+
+Materials 2019 ,12, 2238 2 of 14
+fracture toughness and poor thermochemical compatibility with alumina (thermally grown oxide),
+which limits its durability [ 10,11]. To overcome these drawbacks, double-layered TBCs with GZ as the
+top layer and YSZ as the base layer have been used [ 12,13]. A double-layered, GZ /YSZ TBC design
+exploits the merits of YSZ (high fracture toughness close to the TGO /bond coat) and GZ (excellent
+CMAS resistance, low thermal conductivity etc.). Furthermore, the GZ /YSZ multi-layered TBCs were
+shown to be more durable compared to a YSZ single layer TBC [ 12]. Failure analysis of the GZ /YSZ
+multi-layered TBCs investigated so far with a layer thickness ratio of 4:1 for GZ and YSZ revealed
+spallation of the GZ layer close to its interface with YSZ and at a distance of less than 100 µm from
+the bond coat [ 12,14]. The reason for this was attributed to lower fracture toughness of GZ than
+YSZ [ 15]. Fracture toughness plays a crucial role in governing spallation in the ceramic as it resists
+crack propagation due to accumulation of stresses in the coating from various sources (coe ﬃcient of
+thermal expansion [CTE] mismatch between ceramic and metallic substrate, oxidation of bond coat,
+etc.) during thermal cycling [ 8]. The speciﬁc purpose of this study was to assess if the durability of
+GZ/YSZ double-layered TBC could be improved by moving the inferior fracture toughness material,
+i.e., GZ, further away from the bond coat by increasing the underlying YSZ layer thickness. By doing
+so, the relatively higher fracture toughness material (YSZ) is presented at the probable failure location,
+which could lead to improved durability by delaying the onset of failure. Durability of TBCs and their
+associated failure mechanisms vary with the test conditions employed (such as cycling conditions,
+exposure temperature and time etc.) [ 16]. Furthermore, the choice of substrate (composition) has an
+inﬂuence on the durability as it leads to di ﬀerential CTE mismatch with the top coat, resulting in
+diﬀering stress state in the TBC [ 17,18]. Previously, burner rig test comprising of short exposure time
+(75 s of heating cycle) and relatively lower exposure temperature (1350◦C), were employed to evaluate
+the performance of GZ /YSZ double-layered TBCs deposited on Hastelloy-X substrates [ 19].
+In this work, three double-layered GZ /YSZ TBCs with variable YSZ thickness i.e., 400GZ /100YSZ,
+250GZ/250YSZ and 100GZ /400YSZ, where the preﬁxed numbers represent layer thickness in µm, were
+deposited by SPS process. SPS process was opted over other TBC deposition techniques such as
+EB-PVD (Electron Beam- Physical Vapor Deposition) or APS (Atmospheric Plasma Spray) due to its
+capability to produce columnar microstructured TBCs via plasma route. Columnar microstructured
+TBCs are desirable for higher cyclic lifetime and higher erosion resistance [ 20,21]. The GZ/YSZ TBCs
+were subjected to two di ﬀerent thermal cyclic test conditions, one without a thermal gradient (thermal
+cyclic fatigue or TCF) and the other with a thermal gradient (burner rig test or BRT) across the TBC test
+specimen. For BRT, TBCs were deposited on Inconel-738 substrates and exposed to a relatively higher
+surface temperature and exposure time than the ones reported elsewhere [ 19]. The BRT and TCF failed
+TBC specimens were analyzed by SEM to gain insights into the mechanisms responsible for failure.
+2. Experimental Details
+Two diﬀerent substrates, namely Hastelloy-X and Inconel-738, with dimensions 50 mm ×30 mm
+×6 mm and 30 mm dia ×3 mm thickness were used for the TCF and BRT tests, respectively. The
+substrates were grit blasted to create a surface roughness of approximately 3 µm Ra. A NiCoCrAlY
+bond coat (AMDRY 386, Oerlikon Metco, Westbury, New York, NY, USA) was ﬁrst deposited on the
+surface using High Velocity Air Fuel (HVAF) process (M3 gun, UniqueCoat, Oilville, Virginia, VA,
+USA). The thickness of bond coat was kept at 190 µm±10µm in all the investigated specimens. HVAF
+sprayed bond coat may contain unmelted droplets and loosely bound particles on the surface which
+could hinder mechanical adhesion of the TBC. Therefore, grit blasting of the bond coated surface was
+carried out to get rid of the loosely bound particles and create a surface roughness of approximately
+5µm Ra. After grit blasting, the surface was cleaned with pressurized air to remove loosely bound
+grit particles.
+Ethanol based, commercial 8YSZ and GZ suspensions supplied by Treibacher Industrie AG,
+Althofen, Austria were used. Both the 8YSZ suspension (AuerCoat YSZ) and the GZ suspension
+
+Materials 2019 ,12, 2238 3 of 14
+(AuerCoat Gd-Zr) comprised of powders with a median size of 500 nm and a solid load content of
+25 wt. %.
+The bond coated substrates were preheated prior to top coat deposition in order to remove volatile
+impurities from the surface. An axial-feed capable plasma torch (Axial III, Mettech, Vancouver, BC,
+Canada) was used to deposit the ceramic layers. Identical spray parameters (Table 1) were used for
+deposition of YSZ and GZ layers. The ﬁrst double layered TBC variation had 400 µm thick GZ top
+layer and 100 µm thick YSZ base layer, which is denoted as 400GZ /100YSZ. Similarly, the second and
+third double-layered TBC variations are denoted as 250GZ /250YSZ and 100GZ /400YSZ.
+Table 1. Suspension plasma spray parameters for YSZ and GZ layers in the three double layered
+TBC variants.
+Parameters YSZ GZ
+Solid load content (wt. %) 25 25
+Median particle size (nm) 550 550
+Solvent Ethanol Ethanol
+Stand oﬀdistance (mm) 100 100
+Enthalpy (kJ/I) 12.5 12.5
+Atomizing gas ﬂow (L /min) 20 20
+Microstructure of the as-sprayed TBCs was characterized using a scanning electron microscope
+(HITACHI TM 3000, Hitachi High-Technologies Corporation, Tokyo, Japan). The porosity content
+in GZ and YSZ layers of as-sprayed and TCF failed TBCs were analyzed using an open software
+called ‘ImageJ’ (version 1.52p, University of Wisconsin, Wisconsin, US) [ 22] by considering twenty
+ﬁve diﬀerent cross-sectional SEM micrographs at high magniﬁcation (5000 ×). Furthermore, column
+gaps in the TBC were not considered during porosity measurement. For simplicity, one TBC variation
+(250GZ/250YSZ) was chosen for the porosity measurement of GZ and YSZ layers in the as-sprayed
+condition since all the investigated TBCs were deposited using identical spray parameters. After TCF
+test, porosity evolution in GZ and YSZ layers for all three TBC variations was measured and compared
+with as-sprayed condition.
+In the TCF test, the TBC specimens were exposed to 1100◦C for 1 hr and were later, cooled to
+100◦C in 10 min using compressed air. This cycle was repeated until specimen failure, which was
+deemed to be 20% visible TBC spallation. After the completion of each cycle (heating and cooling),
+photograph of the specimens were taken by integrating a high-resolution camera with LabVIEW
+software in order to monitor the progress of failure. The temperature during the heating cycle was
+monitored using two thermocouples, which were placed at di ﬀerent locations in the heating chamber.
+Further details regarding the TCF test setup are disclosed in our previous work [ 23]. It should be noted
+that the TCF test was conducted in the absence of a thermal gradient across the TBC specimen. Three
+specimens of each coating variation were subjected to a TCF test and the mean value and standard
+deviation are reported.
+In the burner rig tests (BRT), performed at Forschungszentrum Jülich, Germany, the TBC surface
+was exposed to a surface temperature of 1400◦C with the rear of the specimen maintained at a
+temperature of 1050◦C. The test specimen was heated periodically using natural gas /oxygen burners
+whereas the backside of the specimen was cooled using compressed air. The surface temperature
+was measured using a land infrared pyrometer whereas the backside (substrate) temperature was
+measured using a NiCr /Ni thermocouple. Each cycle involved 5 min. heating followed by 2 min of
+cooling. Failure criteria was 30% visual spallation. Further details regarding the test setup and TBC
+specimen geometry are disclosed elsewhere [ 24]. Two specimens were tested for each TBC variant and
+their mean values are reported.
+
+Materials 2019 ,12, 2238 4 of 14
+3. Results and Discussion
+3.1. Microstructure
+The cross sectional SEM micrograph of the 400GZ /100YSZ double-layered TBC showed columnar
+microstructure, according to Figure 1a. A similar columnar microstructure of the GZ /YSZ double
+layered TBC processed by SPS process was reported elsewhere [ 25]. The thickness of top GZ layer was
+measured to be approximately 410 µm and the base YSZ layer was approximately 95 µm. The GZ/YSZ
+interface in this case seems to be continuous and free from delamination cracks, according to Figure 1b.
+This is highly desirable since any cracking or discontinuity at the interface can promote delamination
+and adversely inﬂuence durability. Similarly, the cross sectional SEM micrographs of 250GZ /250YSZ
+and 100GZ/400YSZ TBCs showed a columnar microstructure along with a delamination free GZ /YSZ
+interface, according to Figure 1c–f, respectively.                   
+  
+                ‐        
+                         
+                       
+   
+                             
+    ‐                      
+                             
+                                    
+                               
+                            
+                                   
+                               
+       
+                                
+ 
+     
+             
+           
+     
+           
+       
+           
+Figure 1. SEM (scanning electron microscope) micrograph of as-sprayed TBCs: ( a) 400GZ/100YSZ cross
+section; ( b) GZ/YSZ interface of 400GZ /100YSZ; ( c) 250GZ/250YSZ cross section; ( d) GZ/YSZ interface
+of 250GZ/250YSZ; ( e) 100GZ/400YSZ cross section; ( f) GZ/YSZ interface of 100GZ /400YSZ.
+3.2. Porosity
+Porosity content in the individual layers comprising the TBC specimen, i.e., GZ and YSZ, were
+measured in as-sprayed condition for 250GZ /250YSZ. The YSZ layer showed a higher porosity content
+than the GZ layer, although the spray parameters and suspension properties were kept the same, see
+Table 1and Figure 2. It should be noted that GZ has a lower melting temperature (2570◦C) than YSZ
+(2700◦C). Therefore, the GZ splats undergo a greater degree of melting than YSZ. According to the
+understood theory of plasma spraying, this should result in a relatively denser coating for GZ than
+for YSZ. This explains the higher porosity content observed for YSZ than for GZ. Similar ﬁndings of
+
+Materials 2019 ,12, 2238 5 of 14
+YSZ showing higher porosity compared to GZ were reported in the past under similar processing
+conditions [ 25].                  
+  
+          ‐                
+                              
+                                   
+                                
+                                 
+                                    
+                               
+                               
+        ‐                  
+                              
+        ‐                        
+                                   
+                                 
+                             
+                                   
+      ‐                    
+                                 
+                             
+                                 
+             
+            
+                                     
+                                 
+                    ‐          
+                       
+                              
+                               
+                                   
+                             
+                          
+                                       
+                   
+Figure 2. Porosity content of as-sprayed GZ and YSZ layers and after failure.
+The porosity content in a TBC can be expected to progressively change with time when subjected
+to a burner rig test as a result of sintering. Moreover, the porosity can plausibly also vary along
+the TBC thickness due to the presence of a thermal gradient across the test specimen, leading to
+greater sintering in the ceramic layer closer to the burner. Therefore, it is a challenge to compare the
+porosity content in a TBC before and after exposure to BRT. However, in a TCF test, the lack of a
+thermal gradient across the test specimen ensures that the extent of sintering in the ceramic material is
+independent of thickness across the TBC. Therefore, in this work, porosity evolution in GZ and YSZ
+layers were compared in as-sprayed and TCF failed condition for 400GZ /100YSZ, 250GZ/250YSZ and
+100GZ/400YSZ TBCs. After the TCF test, the individual GZ and YSZ layers showed a reduction in
+porosity compared to the as-sprayed condition, according to Figure 2. Sintering is known to lead to an
+increase in stiﬀness of the TBC, which could result in loss of strain tolerance and eventually lead to
+TBC failure [ 26,27]. Therefore, it is desirable to have a ceramic top coat material which can provide
+better sintering resistance. Furthermore, according to the mean porosity values in Figure 2, the YSZ
+layer showed higher reduction in porosity than GZ in all the three variants of TCF tested TBCs when
+compared to the as-sprayed condition. However, the error bar consideration shows no signiﬁcant
+diﬀerence in the sintering resistance of GZ and YSZ. Cao et al. reported higher sintering resistance of
+rare earth based pyrochlores than YSZ [ 28]. The reason for higher sintering resistance of pyrochlores
+than YSZ was attributed to the fact that the oxygen anion vacancies in pyrochlores are arranged in an
+orderly fashion compared to YSZ [ 28].
+3.3. TBCs Subjected to TCF Test
+In TCF, the test conditions are relatively harsh due to the fact that the top coat, bond coat and the
+substrate are exposed to the same temperature, i.e., there is no thermal gradient across the TBC test
+specimen. The TCF test results indicate that the GZ /YSZ double-layered TBC with higher YSZ thickness
+(100GZ/400YSZ) showed lower durability whereas the TBC with lower YSZ thickness (400GZ /100YSZ)
+showed higher durability, as depicted in Figure 3. In a TBC, the bond coated surface could be accessed
+(oxidized) by oxygen via two possible routes i.e., from the open porosity through TBC and the oxygen
+ion vacancies in the crystal structure of the ceramic. It is speculated that the oxygen penetration
+resistance of rare earth zirconate based pyrochlores is higher than YSZ due to their cubic crystal
+structure having a systematic arrangement of the oxygen ion vacancies [ 28,29]. Moreover, the porosity
+content in the GZ layer has also been shown to be lower than that in the YSZ layer, thereby further
+contributing to the better oxygen penetration resistance.
+
+Materials 2019 ,12, 2238 6 of 14
+                  
+  
+                  ‐    
+                         
+  ‐                            
+                               
+                             
+                             
+                                 
+                               
+                           
+   μ                              
+                 μ              
+                             
+ 
+                             
+                 
+                       
+                                 
+Figure 3. Thermal cyclic fatigue (TCF) life of GZ /YSZ double-layered TBCs.
+The cross sectional SEM micrograph of failed 400GZ /100YSZ showed column gap widening in the
+double-layered TBC, according to Figure 4a. The reason for column gap widening could be attributed
+to the tensile stresses in the TBC during the heating cycle, where the metallic substrate expands more
+than the ceramic. The photograph of failed TBC specimen showed TBC spallation and the oxidized
+bond coat surface being exposed, according to Figure 4b. At high magniﬁcation, the failure in the TGO
+layer due to horizontal crack propagation could be seen, according to Figure 4c. Similar failure mode
+in the GZ/YSZ double layered TBCs when subjected to TCF test was reported elsewhere [ 12]. The
+thermally grown oxide (TGO) layer at failure showed a thickness of approximately 6–7 µm. Lu et al.
+and Smialek et al. previously reported the critical TGO thickness at failure in TCF tested specimens
+to be approximately 7–8 µm [30–32]. The failed specimen does not show blue failure, indicating the
+presence of alumina in the failed region of TGO [ 33].                  
+  
+                  ‐    
+                         
+  ‐                            
+                               
+                             
+                             
+                                 
+                               
+                           
+   μ                              
+                 μ              
+                             
+ 
+                             
+                 
+                       
+                                 
+Figure 4. SEM micrograph of TCF (thermal cyclic fatigue) failed (570 cycles) 400GZ /100YSZ ( a) Cross
+section and ( b) Photograph ( c) TGO (thermally grown oxide).
+
+Materials 2019 ,12, 2238 7 of 14
+The cross sectional SEM micrograph of the failed 250GZ /250YSZ and 100GZ /400YSZ double
+layered TBCs also showed failure in the TGO layer, according to Figures 5a and 6a. The TGO thickness
+at failure was also measured to be approximately 6–7 µm in these TBC variations. The photographs
+of the TBC after failure also showed spallation of the ceramic coating from the test specimen edges,
+according to Figures 5b and 6b. The high magniﬁcation cross sectional SEM micrograph of failed TGO
+layer in the case of 100GZ /400YSZ is shown in Figure 6c.                  
+                    μ            
+                               
+                           
+                             
+ 
+                             
+ 
+ 
+                             
+     
+      ‐            
+                                     
+                         
+                           
+                                
+                 
+Figure 5. SEM micrograph of TCF failed (552 cycles) 250GZ /250YSZ ( a) Cross section and ( b) Photograph.                  
+                    μ            
+                               
+                           
+                             
+ 
+                             
+ 
+ 
+                             
+     
+      ‐            
+                                     
+                         
+                           
+                                
+                 
+Figure 6. SEM micrograph of TCF failed (528 cycles) 100GZ /400YSZ ( a) Cross section; ( b) photograph
+and ( c) TGO.
+Failure in the double-layered TBC variations (400GZ /100YSZ, 250GZ/250YSZ, 100GZ/400YSZ)
+when subjected to TCF test appears to be similar, i.e., spallation of TBC due to failure in the TGO.
+However, their TCF durability di ﬀers, with the 400GZ /100YSZ showing the highest durability and
+
+Materials 2019 ,12, 2238 8 of 14
+100GZ/400YSZ showing the lowest. Oxidation of bond coat and attaining critical TGO thickness has
+been previously reported to be the limiting step governing the durability of TBCs under a TCF test,
+and this has been rea ﬃrmed by the present results.
+In the TCF test, the relatively longer exposure to high temperature allows su ﬃcient time for
+oxidation of the bond coat, while the ceramic coating simultaneously undergoes a degree of sintering.
+Furthermore, the CTE mismatch between the metallic substrate and ceramic coating during the heating
+and cooling cycle leads to accumulation of strain energy in the coating. These three mechanisms
+(oxidation of bond coat, sintering, CTE mismatch) compete for the TBC failure and reaching a
+critical TGO thickness via bond coat oxidation appears to be the dominant failure mode under TCF
+test conditions.
+3.4. TBCs Subjected to BRT
+The TBC surface temperature in BRT test was chosen as 1400◦C in order to replicate the desired
+service temperature of an aero engine. In BRT, the durability of double-layered TBCs showed a ranking
+similar to that during TCF testing, where the TBC with higher YSZ thickness (100GZ /400YSZ) in the
+GZ/YSZ double-layer coating showed lower durability and vice-versa, although the absolute values of
+the lifetime were di ﬀerent, see Figure 7. Previous ﬁndings demonstrated that the absolute values of
+durability results would improve (longer lifetime) when the TBC surface temperature is lowered [ 23].
+Furthermore, ranking of the coatings, in terms of durability, were shown to be the same with lower
+exposure temperature [ 23].                  
+                              
+                            
+                         
+                             
+                           
+                              
+       
+         
+                                   
+                      ‐       
+                             
+      ‐             ‐        
+                             
+                           
+                                 
+         
+ 
+                  ‐    
+                             
+                                 
+                                 
+                  −           
+−     −                 −                
+                               
+                               
+                               
+                              
+                           
+                           
+                         
+                            
+  ‐                            
+                                  
+                             
+                                
+                      ‐  
+                             
+Figure 7. Burner rig test (BRT) life of GZ /YSZ double-layered TBCs.
+Failure analysis of the BRT 400GZ /100YSZ TBC showed spallation of top GZ layer from region
+close to interface with YSZ, according to Figure 8a,c. Exposure of TBCs to thermal cyclic test results
+in accumulation of strain energy in the ceramic coating. This could be attributed to the coe ﬃcient of
+thermal expansion (CTE) mismatch between the ceramic coating (10.4 ×10−6/K for GZ and 11.5 ×10−6/K
+at 30−1000◦C [8]) and the metallic substrate (16–17 ×10−6/K at 1000◦C [34]) during the heating
+cycle (resulting in tensile stresses in the TBC) and cooling cycle (compressive stresses in the TBC).
+Viswanathan et al. used the concept of available elastic energy to explain the failure modes observed
+in their ﬁndings for APS processed GZ /YSZ TBCs subjected to thermal cyclic test [ 35]. In their ﬁndings,
+it was reported that TBC failure would occur when the available elastic energy exceeds the critical
+stress intensity factor (fracture toughness) of the ceramic [ 35]. YSZ has higher fracture toughness
+than GZ (approximately double) [ 15]. Recently, Zhou et al. reported the fracture toughness of SPS
+processed, porous, columnar microstructured YSZ TBC was approximately 1.0 Mpa.m1/2[36] whereas,
+for SPS processed porous GZ, fracture toughness was 0.48 Mpa.m1/2[10]. Therefore, in a GZ /YSZ
+double-layered TBC, it is expected that the GZ layer would allow crack propagation with relative ease
+
+Materials 2019 ,12, 2238 9 of 14
+compared to YSZ. After reaching a certain number of cycles in the burner rig, the stored elastic strain
+energy in the GZ/YSZ system presumably exceeds the fracture toughness of GZ and, hence, results in
+spallation of the GZ layer from a region close to GZ /YSZ interface. Similar horizontal cracks close to
+GZ/YSZ interface were reported previously elsewhere for GZ /YSZ double-layered TBCs processed by
+APS [ 12]. The photograph of failed 400GZ /100YSZ TBC showed failure in the ceramic layer, leaving
+behind some part of the intact ceramic layer, see Figure 8b. Furthermore, the blue failure appearance
+in the photograph suggests the presence of NiO and other spinels. The TGO layer thickness at failure,
+as shown in Figure 8d, was measured to be approximately 2 µm, which happens to be lower than the
+critical TGO thickness (as seen in TCF tested specimens).                  
+                                
+                               
+                            μ    
+                             
+ 
+                               
+                      
+                           
+                     μ    
+                                   
+                                   
+                         
+                     
+                             
+                             
+                                       
+ μ                                
+Figure 8. SEM micrograph of BRT (burner rig test) failed (814 cycles) 400GZ /100YSZ ( a) Cross section;
+(b) photograph; ( c) cross sectional view at a di ﬀerent location; ( d) TGO.
+In the case of failed 250GZ /250YSZ TBC, horizontal crack parallel to GZ /YSZ interface was
+observed. Furthermore, the location of horizontal crack shifted away (approximately 250 µm) from the
+bond coat compared to the 400GZ /100YSZ failed TBC, see Figures 8a and 9a. The reason for such a shift
+in failure location could be due to the presence of higher fracture toughness material, i.e., YSZ, at the
+previously reported failure location. However, the durability results did not show improvement over
+400GZ/100YSZ. The photograph of failed 250GZ /250YSZ also conﬁrmed the spallation in the ceramic
+layer, see Figure 9b. High magniﬁcation SEM micrograph of the GZ /YSZ interface showed interlinking
+of horizontal and vertical cracks in GZ layer, according to Figure 9c, which led to spallation of GZ
+layer. TGO thickness at failure in this case was measured to be less than 2 µm. Furthermore, the YSZ
+layer close to TGO was free from cracks, according to Figure 9d.
+In the case of failed 100GZ /400YSZ TBC, the cross sectional SEM micrograph shows delamination
+of the top GZ layer along with a thin remnant layer of GZ, according to Figure 10a. The failure location
+shifted further away from the bond coat (approximately 400 µm from the bond coat). The BRT lifetime
+was determined based on the photographs captured after each cycle. In this case, the test specimen
+was exposed to BRT conditions for longer cycles than its lifetime. Therefore, after the spallation of the
+GZ layer, horizontal cracks in YSZ appeared at two di ﬀerent locations; one close to the free surface
+and one close to the bond coat, see Figure 10c,d. The reason for horizontal crack propagation close to
+the bond coat could be attributed to the mismatch in coe ﬃcient of thermal expansion (CTE) between
+YSZ and metallic substrate. When the stored elastic energy in the TBC due to CTE mismatch exceeds
+
+Materials 2019 ,12, 2238 10 of 14
+the fracture toughness of the material, a crack propagates through the coating, leading to spallation.
+Previous ﬁndings on failure of the YSZ single layer TBC when subjected to a burner rig test reported
+similar horizontal crack propagation in the YSZ layer close to the bond coat [ 14]. The photograph also
+suggests that the failure occurred in the ceramic layer, as some part of the ceramic was still intact after
+the test, according to Figure 10b.                   
+  
+                             
+               
+                         
+                                    
+                     μ          
+                               
+                               
+                                 
+                                     
+                               
+                               
+                            
+                             
+                                
+                                 
+                             
+Figure 9. SEM micrograph of BRT failed (301 cycles) 250GZ /250YSZ ( a) Cross section; ( b) photograph;
+(c) high magniﬁcation cross sectional view; ( d) TGO.                   
+  
+                           
+                    
+                             
+                                   
+     μ                          
+                          
+                                   
+          ‐                        
+                                   
+                                  
+                                   
+           μ                        
+                               
+                               
+                               
+              ‐                
+                             
+                              
+                                 
+                             
+                    ‐            
+                             
+                      ‐      
+                               
+                             
+                             
+                         
+                         
+                           
+ 
+   
+Figure 10. SEM micrograph of BRT failed (101 cycles) 100GZ /400YSZ ( a) Cross section; ( b) photograph;
+(c) cross sectional view at a di ﬀerent location; ( d) TGO.
+In the BRT, the relatively shorter time of exposure to high temperature during each cycle prevents
+suﬃcient time for oxidation of the bond coat and hence TGO growth is restricted, as seen in this
+
+Materials 2019 ,12, 2238 11 of 14
+work (<2µm at failure in all the tested coatings). Simultaneously, the ceramic coating also undergoes
+sintering to some extent at a relatively higher exposure temperature, with the sintering rate being
+higher close to the surface than near the bond coat. The evidence of sintering was reported in our
+previous work for SPS-processed GZ and YSZ TBCs when subjected to BRT (same test rig) even at
+lower surface temperature (1300◦C) and time, see [ 14]. If the TBC failure occurs near the surface, it
+could be argued that the potential cause for failure was due to sintering. The failure analysis of BRT
+specimens in this study did not reveal failure at the TBC surface. Furthermore, the failure was not
+observed in the TGO ( <2µm thickness) layer under BRT conditions as the TGO thickness at failure was
+well below the critical TGO thickness On the other hand, the CTE mismatch between ceramic coating
+and the metallic substrate during BRT results in accumulation of strain energy in the TBC. When the
+strain energy in the coating exceeds the fracture toughness of the material, failure occurs. In the current
+work, all the three double-layered TBC variations failed in GZ (inferior fracture toughness material)
+layer close to interface with base YSZ layer, indicating CTE mismatch as the potential cause for failure.
+It seems that the three mechanisms (oxidation of bond coat, sintering and CTE mismatch) compete
+with each other for TBC failure during BRT and, in this case, the CTE mismatch between the ceramic
+and metallic substrate wins the race. Based on the author’s hypothesis, with an increase in YSZ layer
+thickness in the GZ /YSZ double-layered TBC, the BRT lifetime should have been higher. However, the
+BRT results obtained in this work contradict the author’s hypothesis, although the failure mechanisms
+were similar for all the three GZ /YSZ double-layered TBC variants. It is worthy to mention that GZ has
+lower thermal conductivity than YSZ (approximately 30% lower) [ 8,23]. Improved thermal insulation
+in 400GZ/100YSZ TBC due to lower YSZ thickness leads to lower bond coat temperature, which results
+in lower CTE mismatch and stress levels in 400GZ /100YSZ than 100GZ /400YSZ TBC. This could be one
+possible explanation for the improved durability of 400GZ /100YSZ than 100GZ /400YSZ. BRT results
+indicate that, in addition to the TBC fracture toughness, thermal insulation property of the TBC also
+plays an important role in governing durability.
+4. Conclusions
+In this work, gadolinium zirconate /YSZ double-layered TBCs with varying GZ /YSZ thickness
+combinations were investigated to evaluate the hypothesis that an increase in the YSZ layer thickness
+would enhance TBC durability. It was conjectured that this would provide a bigger region of higher
+toughness in the immediate vicinity of the bond coat to consequently delay cracking in the tougher YSZ
+layer or shift the probable failure-prone GZ region further away from the bond coat. The as-sprayed
+TBCs were subjected to di ﬀerent thermal cyclic test conditions, i.e., BRT (with temperature gradient)
+and TCF (without temperature gradient). Test results obtained in this work oppose the author’s
+hypothesis, as an increase in YSZ layer thickness in the GZ /YSZ double-layered TBC led to inferior
+durability under BRT and TCF test conditions. A possible explanation for inferior durability of
+100GZ/400YSZ under BRT could be due to its higher thermal conductivity than 400GZ /100GZ (GZ
+has 30% lower thermal conductivity than YSZ), resulting in severe stress state (due to higher CTE
+mismatch) in the 100GZ /400YSZ coating. On the other hand, in the case of TCF, inferior durability
+of TBC with higher YSZ thickness (100GZ /400YSZ) could be due to the higher oxygen penetration
+resistance of GZ than YSZ.
+Failure modes under TCF and BRT conditions were found to di ﬀer in the investigated TBCs.
+Among the three possible mechanisms for TBC failure i.e., sintering of the ceramic, oxidation of bond
+coat and CTE mismatch between the top coat and bond coat; oxidation of the bond coat and reaching
+a critical TGO thickness were found to be the reasons for TBC failure under TCF test conditions. In
+contrast, in the case of BRT, it was shown that CTE mismatch between the ceramic coating and metallic
+substrate dictates the TBC failure. Furthermore, with an increase in the YSZ layer thickness in the
+GZ/YSZ double-layered TBC, failure location shifted northwards from the bond coat, but remained in
+the GZ layer close to the interface with YSZ. In this work, it was also shown that an increase in fracture
+toughness at the probable failure location does not necessarily improve the durability. Other factors
+
+Materials 2019 ,12, 2238 12 of 14
+(such as thermal conductivity of the top coat) could play an important role in dictating the durability
+of the TBC.
+Although the failure modes under di ﬀerent thermal cyclic conditions di ﬀered for the investigated
+TBCs, durability was shown to be superior for 400GZ /100YSZ TBC. Further improvement in the
+durability of 400GZ /100YSZ TBC could be achieved by opting for a denser GZ microstructure (due to
+improved fracture toughness) as failure in BRT in this work was shown to be in the GZ layer close to
+the YSZ interface.
+Author Contributions: Conceptualization by S.M., N.C. and N.M.; Spraying was done by S.B.; Writing-ﬁrst draft
+by S.M.; Writing-review and editing by S.J., N.M. and N.C.
+Funding: This research was funded by the knowledge foundation (KK stiftelsen), Grant number:
+Dnr-20140130, Sweden.
+Acknowledgments: The authors would like to thank Robert Vassen for the fruitful discussions related to the burner
+rig test results. The authors are also grateful to Sigrid Schwartz and Martin Tandler from IEK-1, Forschungszentrum
+Jülich, Germany for performing the burner rig test. Financial support from SiCoMaP +research school and KK
+foundation (Dnr: 20140130) is deeply acknowledged.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+References
+1. Stöver, D.; Funke, C. Directions of the development of thermal barrier coatings in energy applications.
+J. Mater. Process. Techol. 1999 ,92–93 , 195–202.
+2. Ballard, J.D.; Davenport, J.; Lewis, C.; Doremus, R.H.; Schadler, L.S.; Nelson, W. Phase stability of thermal
+barrier coatings made from 8 wt. % yttria stabilized zirconia: A technical note. J. Therm. Spray Technol. 2003 ,
+12, 34–37. [ CrossRef ]
+3. Thompson, J.A.; Clyne, T.W. The e ﬀect of heat treatment on the sti ﬀness of zirconia top coats in plasma-sprayed
+TBCs. Acta Mater. 2001 ,49, 1565–1575. [ CrossRef ]
+4. Aygun, A.; Vasiliev, A.L.; Padture, N.P .; Ma, X. Novel thermal barrier coatings that are resistant to
+high-temperature attack by glassy deposits. Acta Mater. 2007 ,55, 6734–6745. [ CrossRef ]
+5. Drexler, J.M.; Shinoda, K.; Ortiz, A.L.; Li, D.S.; Vasiliev, A.L.; Gledhill, A.D.; Sampath, S.; Padture, N.P .
+Air-plasma-sprayed thermal barrier coatings that are resistant to high-temperature attack by glassy deposits.
+Acta Mater. 2010 ,58, 6835–6844. [ CrossRef ]
+6. Gledhill, A.D.; Reddy, K.M.; Drexler, J.M.; Shinoda, K.; Sampath, S.; Padture, N.P . Mitigation of damage
+from molten ﬂy ash to air-plasma-sprayed thermal barrier coatings. Mater. Sci. Eng. A 2011 ,528, 7214–7221.
+[CrossRef ]
+7. Witz, G.; Shklover, V .; Steurer, W.; Bachegowda, S.; Bossmann, H.-P . High-temperature interaction of yttria
+stabilized zirconia coatings with CaO-MgO-Al 2O3-SiO 2(CMAS) deposits. Surf. Coat. Technol. 2015 ,265,
+244–249. [ CrossRef ]
+8. Vaßen, R.; Jarligo, M.O.; Steinke, T.; Mack, D.E.; Stöver, D. Overview on advanced thermal barrier coatings.
+Surf. Coat. Technol. 2010 ,205, 938–942. [ CrossRef ]
+9. Krämer, S.; Yang, J.; Levi, C.G. Inﬁltration-inhibiting reaction of gadolinium zirconate thermal barrier coatings
+with CMAS melts. J. Am. Ceram. Soc. 2008 ,91, 576–583. [ CrossRef ]
+10. Mahade, S.; Zhou, D.; Curry, N.; Markocsan, N.; Nyl én, P .; Vaßen, R. Tailored microstructures of gadolinium
+zirconate/YSZ multi-layered thermal barrier coatings produced by suspension plasma spray: Durability and
+erosion testing. J. Mater. Process. Technol. 2019 ,264, 283–294. [ CrossRef ]
+11. Leckie, R.M.; Krämer, S.; Rühle, M.; Levi, C.G. Thermochemical compatibility between alumina and
+ZrO 2-GdO 3/2thermal barrier coatings. Acta Mater. 2005 ,53, 3281–3292. [ CrossRef ]
+12. Bakan, E.; Mack, D.E.; Mauer, G.; Vaßen, R. Gadolinium zirconate /YSZ thermal barrier coatings: Plasma
+spraying, microstructure, and thermal cycling behavior. J. Am. Ceram. Soc. 2014 ,97, 4045–4051. [ CrossRef ]
+13. Bakan, E.; Mack, D.E.; Mauer, G.; Mücke, R.; Vaßen, R. Porosity-Property Relationships of Plasma-Sprayed
+Gd2Zr2O7/YSZ Thermal Barrier Coatings. J. Am. Ceram. Soc. 2015 ,98, 2647–2654. [ CrossRef ]
+
+Materials 2019 ,12, 2238 13 of 14
+14. Mahade, S.; Curry, N.; Björklund, S.; Markocsan, N.; Nyl én, P .; Vaßen, R. Functional performance of
+Gd2Zr2O7/YSZ multi-layered thermal barrier coatings deposited by suspension plasma spray. Surf. Coat.
+Technol. 2017 ,318, 208–216. [ CrossRef ]
+15. Zhong, X.; Zhao, H.; Zhou, X.; Liu, C.; Wang, L.; Shao, F.; Yang, K.; Tao, S.; Ding, C. Thermal shock behavior
+of toughened gadolinium zirconate /YSZ double-ceramic-layered thermal barrier coating. J. Alloy. Compd.
+2014 ,593, 50–55. [ CrossRef ]
+16. Curry, N.; VanEvery, K.; Snyder, T.; Markocsan, N. Thermal conductivity analysis and lifetime testing of
+suspension plasma-sprayed thermal barrier coatings. Coatings 2014 ,4, 630–650. [ CrossRef ]
+17. Schulz, U.; Menzebach, M.; Leyens, C.; Yang, Y.Q. Inﬂuence of substrate material on oxidation behavior and
+cyclic lifetime of EB-PVD TBC systems. Surf. Coat. Technol. 2001 ,146–147 , 117–123. [ CrossRef ]
+18. Zhang, P .; Yuan, K.; Peng, R.L.; Li, X.-H.; Johansson, S. Long-term oxidation of MCrAlY coatings at 1000◦C
+and an Al-activity based coating life criterion. Surf. Coat. Technol. 2017 ,332, 12–21. [ CrossRef ]
+19. Mahade, S.; Curry, N.; Jonnalagadda, K.P .; Peng, R.L.; Markocsan, N.; Nyl én, P . Inﬂuence of YSZ layer
+thickness on the durability of gadolinium zirconate /YSZ double-layered thermal barrier coatings produced
+by suspension plasma spray. Surf. Coat. Technol. 2019 ,357, 456–465. [ CrossRef ]
+20. Wellman, R.G.; Nicholls, J.R. A review of the erosion of thermal barrier coatings. J. Phys. D Appl. Phys. 2007 ,
+40, R293–R305. [ CrossRef ]
+21. Mahade, S.; Ruelle, C.; Curry, N.; Holmberg, J.; Björklund, S.; Markocsan, N.; Nyl én, P . Understanding the
+eﬀect of material composition and microstructural design on the erosion behavior of plasma sprayed thermal
+barrier coatings. Appl. Surf. Sci. 2019 ,488, 170–184. [ CrossRef ]
+22. ImageJ. Available online: https://imagej.en.softonic.com (accessed on 8 April 2019).
+23. Mahade, S.; Curry, N.; Björklund, S.; Markocsan, N.; Nyl én, P . Thermal conductivity and thermal cyclic
+fatigue of multilayered Gd 2Zr2O7/YSZ thermal barrier coatings processed by suspension plasma spray. Surf.
+Coat. Technol. 2015 ,283, 329–336. [ CrossRef ]
+24. Traeger, F.; Vaßen, R.; Rauwald, K.-H.; Stöver, D. Thermal cycling setup for testing thermal barrier coatings.
+Adv. Eng. Mater. 2003 ,5, 429–432. [ CrossRef ]
+25. Mahade, S.; Curry, N.; Björklund, S.; Markocsan, N.; Nyl én, P . Failure analysis of Gd 2Zr2O7/YSZ multi-layered
+thermal barrier coatings subjected to thermal cyclic fatigue. J. Alloy. Compd. 2016 ,689, 1011–1019. [ CrossRef ]
+26. Cheng, B.; Yang, N.; Zhang, Q.; Zhang, M.; Zhang, Y.-M.; Chen, L.; Yang, G.J.; Li, C.X.; Li, C.J. Sintering
+induced the failure behavior of dense vertically crack and lamellar structured TBCs with equivalent thermal
+insulation performance. Ceram. Int. 2017 ,43, 15459–15465. [ CrossRef ]
+27. Cheng, B.; Zhang, Y.M.; Yang, N.; Zhang, M.; Chen, L.; Yang, G.j.; Li, C.X.; Li, G. Sintering-induced
+delamination of thermal barrier coatings by gradient thermal cyclic test. J. Am. Ceram. Soc. 2017 ,100,
+1820–1830. [ CrossRef ]
+28. Cao, X.Q.; Vassen, R.; Stoever, D. Ceramic materials for thermal barrier coatings. J. Eur. Ceram. Soc. 2004 ,24,
+1–10. [ CrossRef ]
+29. Mahade, S.; Li, R.; Curry, N.; Björklund, S.; Markocsan, N.; Nyl én, P . Isothermal oxidation behavior of
+Gd2Zr2O7/YSZ multilayered thermal barrier coatings. Int. J. Appl. Ceram. Technol. 2016 ,13, 443–450.
+[CrossRef ]
+30. Dong, H.; Yang, G.-J.; Li, C.-X.; Luo, X.-T.; Li, C.-J. E ﬀect of TGO thickness on thermal cyclic lifetime and
+failure mode of plasma-sprayed TBCs. J. Am. Ceram. Soc. 2014 ,97, 1226–1232. [ CrossRef ]
+31. Lu, Z.; Myoung, S.-W.; Jung, Y.-G.; Balakrishnan, G.; Lee, J.; Paik, U. Thermal fatigue behavior of air-plasma
+sprayed thermal barrier coating with bond coat species in cyclic thermal exposure. Mater. Basel Switz. 2013 ,
+6, 3387–3403. [ CrossRef ]
+32. Smialek, J.L. Compiled furnace cyclic lives of EB-PVD thermal barrier coatings. Surf. Coat. Technol. 2015 ,276,
+31–38. [ CrossRef ]
+33. Gupta, M.; Markocsan, N.; Rocchio-Heller, R.; Liu, J.; Li, X.-H.; Östergren, L. Failure analysis of multilayered
+suspension plasma-sprayed thermal barrier coatings for gas turbine applications. J. Therm. Spray Technol.
+2018 ,27, 402–411. [ CrossRef ]
+34. Karunaratne, M.S.A.; Kyaw, S.; Jones, A.; Morrell, R.; Thomson, R.C. Modelling the coe ﬃcient of thermal
+expansion in Ni-based superalloys and bond coatings. J. Mater. Sci. 2016 ,51, 4213–4226. [ CrossRef ]
+
+Materials 2019 ,12, 2238 14 of 14
+35. Viswanathan, V .; Dwivedi, G.; Sampath, S. Multilayer, multimaterial thermal barrier coating systems: Design,
+synthesis, and performance assessment. J. Am. Ceram. Soc. 2015 ,98, 1769–1777. [ CrossRef ]
+36. Zhou, D.; Guillon, O.; Vaßen, R. Development of YSZ thermal barrier coatings using axial suspension plasma
+spraying. Coatings 2017 ,7, 120. [ CrossRef ]
+©2019 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+article distributed under the terms and conditions of the Creative Commons Attribution
+(CC BY) license (http: //creativecommons.org /licenses/by/4.0/).

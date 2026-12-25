@@ -1,0 +1,530 @@
+Technical Report
+Experimental study of insulating properties and behaviour of thermal
+barrier coating systems in thermo cyclic conditions
+Mihailo Mrdaka, Marko Rakinb, Bojan Medjob,⇑, Nikola Bajic ´c
+aResearch and Development Center, IMTEL Communications a.d., Belgrade, Serbia
+bFaculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia
+cIHIS Techno Experts Research and Development Center, IHIS Science & Technology Park, Belgrade, Serbia
+article info
+Article history:
+Received 11 September 2014
+Accepted 21 November 2014
+Available online 27 November 2014abstract
+The aim of this study was to improve the resistance of turbo jet engine parts exposed to high tempera-
+tures and overheating and sudden changes in temperature. For this purpose, three thermal barrier coat-
+ing (TBC) systems NiCrAlCoY 2O3/ZrO 2MgO, NiCrAlCoY 2O3/ZrO 2Y2O3and NiCrAlCoY 2O3/ZrO 2CeO 2Y2O3
+were tested. They were deposited using the atmospheric plasma spray process (APS). In order to develop
+a TBC with the best thermal insulating properties and the highest reliability in relation to aging of mate-
+rials under the inﬂuence of sudden changes in temperature, TBC systems that were deposited on cold and
+preheated substrates were tested. The network of microcracks on the surfaces of the ceramic layers in
+deposited condition was analyzed using scanning electron microscopy (SEM). Insulating characteristics
+of TBC systems were examined by measuring the temperature difference DTbetween the top and bottom
+surfaces of the samples at a temperature of 1200 /C176C. Testing of TBC for resistance to thermal cyclic behav-
+iour was performed by exposing samples to alternate heating at 1200 /C176C and rapid cooling of the samples
+to 180 /C176C. Microhardnesses of the TBC system, after completion of thermal cycles, were compared with
+the values in deposited state. Analyses of thermal insulation properties and thermal cyclic behaviour
+have shown a correlation between the substrate temperature and quality of the TBC system in thermal
+cyclic conditions.
+/C2112014 Elsevier Ltd. All rights reserved.
+1. Introduction
+The increasing demand for improving the efﬁciency of gas tur-
+bine parts of turbo-jet engines, both in the civilian and military
+sector, led to the development of new materials for thermal barrier
+coatings (TBC). The need to develop TBC systems resulted from the
+more stringent conditions of the new generation of gas turbines
+and higher temperatures of gases [1](of course, they are also used
+in other industries, e.g. in automotive industry for spark ignition
+engine production [2]). Parts of the gas turbines are exposed to
+high-temperature oxidation, hot corrosion, gas erosion and foreign
+particle emissions, as well as rapid changes in temperature. The
+TBC should not only limit heat transfer through the coating, but
+also protect engine components from oxidation and hot corrosion.
+No single coating is able to fulﬁl these multifunctional require-
+ments. As a result, a coating system was developed consisting of
+two or three coatings in order to achieve long-term efﬁciency at
+high temperatures, oxidation and corrosion protection of the base
+material. TBC systems are the only class of materials that can beapplied to such working conditions [3]. Typical thermal barrier
+coatings for gas turbines and diesel engines consist of a top layer
+of ZrO 2stabilized by other oxides and bond coating of NiCrAlY
+[4]. The basic material for making the ceramic thermal barrier
+coating layer is ZrO 2oxide.
+Selection of ZrO 2compared to other oxides was done because of
+good mechanical properties (high strength and fracture toughness)
+and physical properties, such as thermal conductivity ( k/C251.7 W/
+m/C176C), thermal expansion coefﬁcient ( a/C259/C210/C061//C176C) and melt-
+ing temperature of 2710 /C176C[5,6] . An important feature of pure
+ZrO 2is polymorphism [7]. At atmospheric pressure, there are three
+crystallographic phases: monoclinic, tetragonal and cubic. When
+alternating heating and cooling, thermal fatigue of ZrO 2material
+occurs due to volume changes caused by phase transformation.
+As a result of the reversible transformation of the monoclinic to
+the tetragonal phase in the temperature range of 950–1170 /C176C,
+occurrence of microcracks that spread and turned into macro
+cracks was observed [8,9] . For this reason, pure ZrO 2is not suitable
+for the production of thermal barrier coatings. In order to reduce
+the effect of tetragonal to monoclinic transformation, other oxides
+are added to pure ZrO 2, such as CaO, MgO, Y 2O3and recently CeO 2,
+HfO 2, and In 2O3. These additions stabilize the ceramic layer
+http://dx.doi.org/10.1016/j.matdes.2014.11.029
+0261-3069/ /C2112014 Elsevier Ltd. All rights reserved.⇑Corresponding author. Tel.: +381 11 3303 876; fax: +381 11 3370 387.
+E-mail address: bmedjo@tmf.bg.ac.rs (B. Medjo).Materials and Design 67 (2015) 337–343
+Contents lists available at ScienceDirect
+Materials and Design
+journal homepage: www.elsevier.com/locate/matdes
+
+
+partially or completely by forming a cubic structure which is stable
+from room temperature up to over 2000 /C176C. Stabilization, full or
+partial, in which the tetragonal or monoclinic phases also occur
+with a cubic phase, depends on the type and amount of added
+oxides. TBC systems have a dual role. The ﬁrst role of TBC is to pro-
+vide working ability of the base material at temperatures above the
+limits of its endurance, by lowering the actual temperature on the
+bottom surface of the bond layer of the TBC system for DT= 200–
+400/C176C[10]. In addition, it has to keep low thermal conductivity
+during prolonged exposure in working conditions. This coating is,
+when comparing thermal coefﬁcients, different from the compo-
+nent to which it is applied. This layer should be coordinated with
+the base material through the bond layer. Secondly, the coating
+should protect the base material from oxidation and gas corrosion,
+which is emphasized at high temperatures in a gas turbine.
+This layer needs to keep its properties and remain stable over
+long exposure to heat stress and avoid premature destruction of
+the TBC system. The lower bond layer, which is thinner than the
+ceramic layer, provides protection of the substrate against oxida-
+tion and hot corrosion. For the preparation of the bond layer, an
+alloy type MeCrAlY is used, where Me can be Co, Ni or Fe. The
+metal layer must be well connected to the substrate, preventing
+diffusion on the interface, increase corrosion resistance and reduce
+the inﬂuence of residual stresses in the ceramics [11–14] . The main
+problem of deposited TBC systems on metal substrates is the pos-
+sibility of failure when it comes to thermal load. Sudden tempera-
+ture changes can cause cracking and separation of the entire TBC
+system from the substrate due to signiﬁcant differences of linear
+expansion coefﬁcients of ceramics and metals.
+TheseparationofTBClayersalongtheedgescanoccurasaresultof
+the temperature gradient in the marginal zone. On the surface of the
+ceramic coatings, the networks of microcracks are formed due to
+compressive stress induced by phase transformations accompanied
+by volume changes [15]. Networks of microcracks tend to connect
+with the number of thermal cycles, and cause segment separation
+of ceramic particles from the surface [16].
+In this paper, three types of TBC systems (NiCrAlCoY 2O3/ZrO 2
+MgO, NiCrAlCoY 2O3/ZrO 2Y2O3and NiCrAlCoY 2O3/ZrO 2CeO 2Y2O3)
+were tested in thermal cyclic conditions to determine which coating
+system provides the greatest temperature drop through the layer. In
+order to develop a TBC with the best thermal insulating properties
+and the highest reliability in relation to aging of materials under
+the inﬂuence of sudden changes in temperature, TBC systems depos-
+ited on cold and preheated substrates were tested. Analyses of the
+results of the examinations allowed choosing TBC systems with
+the best thermal insulating properties and highest reliability.
+2. Materials and experimental details
+Materials for testing are TBC systems that are deposited on steel
+substrates of stainless steel X15Cr13 (EN 1.4024). Coatings systems
+were deposited with atmospheric plasma spraying using powders:
+Metco 461NS (NiCr–Al–Co–Y 2O3), Metco 210 (ZrO 2MgO), Metco202NS (ZrO 2Y2O3) and Metco 205NS (ZrO 2CeO 2Y2O3)[17–20] .
+Three ceramic powders with different thermal conductivity coefﬁ-
+cients were used, as follows: ZrO 2MgO with thermal conductivity
+coefﬁcient 1.5 W/m /C176C, ZrO 2Y2O3with thermal conductivity coefﬁ-
+cient 1.3 W/m /C176C and ZrO 2CeO 2Y2O3with thermal conductivity
+coefﬁcient 0.9 W/m /C176C. In the experiment, these systems were
+tested: TBC system 1 (NiCrAlCoY 2O3/ZrO 2MgO), TBC system 2
+(NiCrAlCoY 2O3/ZrO 2Y2O3) and TBC system 3 (NiCrAlCoY 2O3/ZrO 2
+CeO 2Y2O3). The same bonding layer (NiCrAlCoY 2O3) was used for
+all the TBC systems. It was selected because it belongs to the
+new generation of bonds, and it has been widely used due to the
+good thermo-mechanical properties. Its important advantage is
+pronounced toughness.
+Labels of tested samples, total thickness of the coatings and
+amount of pores in the ceramic layers were: for TBC system 1 sam-
+ples (2–1)/(2–2), thickness (504 lm/490 lm), amount of pores
+(24%/14%), for TBC system 2 samples (3–1)/(3–2), thickness
+(420lm/406 lm), amount of pores (29% /23%), for TBC system 3
+samples (4–1)/(4–2) thickness (490 lm /476 lm) and amount of
+pores (29% /23%). For TBC deposited on substrates with tempera-
+tures of 21–23 /C176C, the labels are (2–1), (3–1) and (4–1), and on sub-
+strates with temperatures of 160–180 /C176C the labels are (2–2), (3–2)
+and (4–2).
+Testing for presence of microcracks on the surfaces of ceramic
+layers was carried out on samples with dimensions 70 /C22
+0/C21.5 mm. The presence of microcracks on the surfaces of the cera-
+mic coatings after depositing powders was examined by scanning
+electron microscopy (SEM), in order to determine their effect on
+the behaviour and durability of the TBC in thermal cyclic conditions.
+Thermal insulation properties of TBC systems were investigated by
+measuring the temperature difference DTuthrough the sample in
+the direction perpendicular to the substrate surface. DTuvalues for
+the sample are obtained by measuring the surface temperature of
+the TBC and the bottom surface of the substrate. This method is usu-
+ally applied for stationary conditions and, above all, it provides
+information on the temperature drop through the thickness of the
+TBC. Samples for testing of thermal barrier coatings are made by
+pairing two samples of the same type of TBC-s which were deposited
+on substrates with different temperatures. Between the samples, a
+metal plate was positioned. The inner thermocouple passed through
+this plate, measuring the temperature of the bottom surface of the
+substrate.
+The external thermocouple was placed on the upper surface and
+at the same distance as the internal thermocouple which measured
+the temperature on the upper surface. Connecting of the samples
+was done with stainless steel bolts that were protected by thermal
+barrier. Internal and external thermocouples were separated by
+alumina ceramic tubes that went through a larger ceramic tube.
+That tube was used as a sample holder. For sealing the furnace, a
+cap of special insulating mass was made through which the larger
+ceramic tube passed. Fig. 1 shows one of the prepared samples for
+testing. In this ﬁgure, one can see: a sample (1), an external ther-
+mocouple (2), an alumina ceramic tube (3) and the special insulat-
+ing mass cap for sealing the furnace (4).Nomenclature
+a thermal expansion coefﬁcient (1/ /C176C)
+DTu temperature difference through the sample in the direc-
+tion perpendicular to the substrate surface ( /C176C)
+DTs temperature difference in the top and bottom surfaces
+of the substrate ( /C176C)DTTBC temperature difference through the layers of TBC sys-
+tem ( /C176C)
+k thermal conductivity (W/m /C176C)
+HV0.1 Vickers microhardness of layers of the TBC system, ob-
+tained using 100 gram load (–)338 M. Mrdak et al. / Materials and Design 67 (2015) 337–343
+
+A steel sample was also made, with the same size as the sam-
+ples on which TBC systems were deposited to establish a temper-
+ature difference in the top and bottom surfaces of the substrate
+DTs. Temperature difference through the layers, DTTBC, perpendicu-
+lar to the surface of the substrate, is obtained as the difference
+DTTBC=DTu/C0DTs. Investigation of thermal insulating properties
+of TBC (temperature drop in the layer depths) and the behaviour
+of layers in thermal cyclic conditions is done at 1200 /C176C. In order
+to perform sample testing, a differential thermocouple Pt/Rh–Pt
+was made from wire 0.3 mm thick; a dedicated software and hard-
+ware (AD converter) was used to convert the heat ﬂux into electri-
+cal values. The equipment used for testing of samples is shown in
+Fig. 2 .
+The equipment consists of: a screen for tracking test results (1),
+a computer (2), an AD converter (3), a heating furnace (4), a tunnel
+for rapid cooling of the sample (5) and a sample for testing (6). The
+furnace in which the sample testing was done was calibrated at
+1200 /C176C. The measuring was carried out with an error of ±20 /C176C,
+due to temperature rise and fall while turning the furnace on and
+off. Before inserting the sample into the furnace, the temperature
+difference between the surface of the ceramic coating and the sub-
+strate bottom surface was DTu= 0. After inserting the sample into
+the furnace, DTuslowly begins to rise due to the heating of surface
+of the ceramic coating. The surface temperature of the coating
+increases more rapidly than the temperature of the base, due toceramic coating insulation. DTuvalue reaches a maximum when
+the temperature of the surface of the ceramic coating reaches
+1200 /C176C, and then decreases because the temperature of substrate
+rises until it reaches the furnace temperature.
+After equalizing the temperature, the samples are extracted
+from the furnace and rapidly cooled in the tunnel with a fan to a
+temperature of 160–180 /C176C. The time for heating of the samples
+was two minutes, while cooling lasted three minutes. The number
+of completed cycles depended on the occurrence of macro cracks.
+Microstructures of the TBC systems were analyzed after thermal
+cyclic tests with an optical microscope (OM). Samples were pre-
+pared using the standard method of grinding and polishing, with-
+out etching.
+Measuring of microhardness of layers of the TBC system after
+thermal cyclic tests was performed using a Vickers diamond pyra-
+mid indenter and 100 gram load (HV 0.1). The measuring was car-
+ried out in the direction along the lamellae in the middle and at
+the ends of the sample. At all three sites, ﬁve value readings were
+conducted and averaged subsequently. The values of microhard-
+ness after thermal cyclic tests were compared with the values of
+hardness before the tests.
+3. Results and discussion
+On the surfaces of all the ceramic coatings in deposited condi-
+tion, identiﬁed networks of microcracks were examined using
+scanning electron microscopy (SEM). Presence of networks of
+microcracks on the surfaces of the ceramic coatings is the result
+of stress occurring during deposition of molten powder particles.
+Stresses on the surface of the deposited ceramic particles depend
+on the temperature at which the molten particle droplets are
+extinguished, particle hardening speed, substrate temperature
+and the ratio of thermal expansion coefﬁcients of substrate and
+coating. The presence of microcracks on the surface of the depos-
+ited ceramic particles was described by Vardelle et al. [21] and
+the cause of their occurrence explained. This type of error is some-
+thing that can not be avoided. The causes of the microcracks are
+stresses resulting from thermal gradients in the particles during
+cooling and differences of the expansion coefﬁcients of layers.
+The substrate and the previously deposited layer restrict shrinking
+of the deposited particle after extinguishing. Another reason is the
+difference in thermal expansion of deposits and substrate during
+cooling of deposits to the substrate temperature. Figs. 3–5 show
+microcracks on the surfaces of ceramic particles ZrO 2MgO, ZrO 2Y2-
+O3and ZrO 2CeO 2Y2O3deposited on preheated samples.
+The most prominent networks of microcracks were present on
+the surface of the completely molten ceramic ZrO 2MgO particles
+Fig. 1. The sample for testing.
+Fig. 2. Equipment for sample testing.
+ Fig. 3. SEM photomicrographs ZrO 2MgO surface.M. Mrdak et al. / Materials and Design 67 (2015) 337–343 339
+
+(Fig. 3 ). For completely molten particles there is a greater temper-
+ature difference between the particles that are cooled on the sur-
+face of the coating and the previously deposited layers. Also,
+there is a greater difference in the expansion coefﬁcients between
+the substrate and the surface layer of the coating. Therefore, the
+ceramic ZrO 2MgO particles on the surface of the coating are
+exposed to greater tensile stresses which are opposing the particle
+contracting during cooling [21]. On the micrograph, it is clearly
+shown that the molten particle in collision with the base is prop-
+erly deformed, it is almost smooth, and that compared to the other
+two ceramic particles has the highest degree of plastic
+deformation.
+Investigating differences between the temperature at the top
+and bottom surface of the substrate thickness 1.5 mm, a drop in
+temperature DTs= 150 /C176C was measured. The values of tempera-
+ture difference DTuthrough the tested samples for TBC system 1
+(NiCrAlCoY 2O3/ZrO 2MgO) are shown in Fig. 6 , for TBC system 2
+(NiCrAlCoY 2O3/ZrO 2Y2O3)i n Fig. 7 and for TBC system 3 (NiCrAl-
+CoY 2O3/ZrO 2CeO 2Y2O3)i nFig. 8 . The average value of the temper-
+ature drop through samples (2–1)/(2–2) for TBC system 1
+(NiCrAlCoY 2O3/ZrO 2MgO) is DT= 460 /C176C, through samples (3–1)/
+(3–2) for TBC system 2 (NiCrAlCoY 2O3/ZrO 2Y2O3)i sDT= 390 /C176C
+and through samples (4–1)/(4–2) for TBC system 3 (NiCrAlCoY 2O3/
+ZrO 2CeO 2Y2O3)i sDT= 560 /C176C.
+The real value of temperature drop through TBC system 1 is
+DTTBC1= 460 /C176C/C0150/C176C = 310 /C176C, through TBC system 2 it is
+DTTBC/C02= 390 /C176C/C0150/C176C = 240 /C176C and through TBC system 3 itisDTTBC/C03= 560 /C176C/C0150/C176C = 410 /C176C. All types of TBC systems have
+lowered the actual temperature of the top surface of the substrate
+forDT= 240–410 /C176C. The best insulation properties and the most
+prominent drop in temperature are obtained for ceramic layers
+ZrO 2CeO 2Y2O3, although these layers had the lowest proportion
+of pores and were the most dense.
+Fig. 4. SEM photomicrographs ZrO 2Y2O3surface.
+Fig. 5. SEM photomicrographs ZrO 2CeO 2Y2O3surface.
+Fig. 6. DTfor TBC system 1 and samples (2–1)/(2–2).
+Fig. 7. DTfor TBC system 2 and samples (3–1)/(3–2).
+Fig. 8. DTfor TBC system 3 and samples (4–1)/(4–2).340 M. Mrdak et al. / Materials and Design 67 (2015) 337–343
+
+It is well known that thicker layers have a lower thermal con-
+ductivity and a lower temperature drop through the layer. The
+cause of such low thermal conductivity and increased temperature
+drop through ZrO 2CeO 2Y2O3layers is an extremely low thermal
+conductivity coefﬁcient of ceramics: 0.9 W/m /C176C. Ceramic layers
+ZrO 2MgO, although more dense than ZrO 2Y2O3, showed better
+insulating properties due to thicker 84 lm layers. The measured
+values indicate that thermal conductivity coefﬁcient and the cera-
+mic layer thickness have more signiﬁcant impact on the insulating
+properties of ceramic layers than the amount of pores.
+The microhardness values of bond coating NiCrAlCoY 2O3layers
+before and after thermal cyclic tests are shown in Fig. 9 . Lower val-
+ues of microhardness are related to bond coatings in the deposited
+state, and higher values after completion of thermal cycles.
+The measured values of microhardness are directly related to
+the number of thermal cycles performed. The largest increase in
+microhardness is observed for the layers with the highest number
+of cycles performed (34). The cause of a larger increase in the
+microhardness of samples was prolonged exposure to high tem-
+perature. At 1200 /C176C inter-diffusion of chemical elements occurs
+due to different content of chemical elements in the coating and
+the substrate and the diffusion of oxygen from the atmosphere
+through the porous ceramic layers.
+Occurrence of oxygen diffusion into the bond coating and diffu-
+sion of iron from the substrate into the bond coating was described
+by Zhu et al. [22]. In the coating, there is probably present a Fe 2O3
+type oxide due to Fe diffusion from the substrate into the coating
+and Fe reaction with oxygen that diffuses into the coating [22].
+The microhardness of ceramic layers ZrO 2MgO, ZrO 2Y2O3, ZrO 2
+CeO 2Y2O3before and after thermal cyclic tests is shown in Fig. 10 .
+Lower values of microhardness are related to ceramic coatings
+in the deposited state. For all types of ceramic coatings, microhard-
+ness values were increased. The highest values and increase of
+microhardness are obtained for ZrO 2MgO layers. For a smallnumber of completed cycles (7), ceramic layer ZrO 2MgO showed
+microhardness values from 916 to 1027 HV 0.1. This indicates that
+the oxide MgO at 1200 /C176C is a bad stabilizer for ZrO 2ceramics
+and that there is a ceramic ZrO 2MgO layer fatigue due to rapid
+transformation of the tetragonal phase into a monoclinic phase
+(t?m). The increase in microhardness of the ceramic layer
+ZrO 2MgO deposited on a cold substrate was 422 HV 0.1, and on
+the preheated substrate 379 HV 0.1. Higher growth of microhard-
+ness is also affected by higher pore content (24%). Larger contents
+of porosity signiﬁcantly affect the level of developed thermal stres-
+ses in ceramic coatings and accelerated fatigue of coatings sub-
+jected to thermal stresses. Ceramics Y 2O3and CeO 2have proven
+to be more reliable stabilizers for ceramics ZrO 2.
+Microhardness increase is not as high as in TBC system 1, which
+indicates that in these coatings there was no fatigue or complete
+transformation of the tetragonal phase into the monoclinic phase
+(t?m). The increase in microhardness of ceramics ZrO 2Y2O3for
+34 completed cycles was 62 HV 0.1and 43 HV 0.1. A larger increase
+was obtained for the layers deposited on a cold substrate with a
+higher content of pores /C029%. For layers ZrO 2CeO 2Y2O3, increase
+in microhardness for 10 completed cycles was low, 46 HV 0.1and
+43 HV 0.1. A slightly greater increase in microhardness was
+observed in layers with higher pore content (18%). Otherwise,
+ZrO 2CeO 2Y2O3layers were deposited with the smallest pore con-
+tent. Generally, for all TBC systems, greater increase in microhard-
+ness was observed for layers deposited on cold substrates with
+higher pore content.
+Metallographic examination of samples with deposited TBC sys-
+tems have shown that the high thermal load at 1200 /C176C caused the
+deformation of the substrate, growth and expansion of existing
+microcracks into macrocracks, and the emergence of new micro-
+cracks in the ceramic layers. Figs. 11–13 show the microstructure
+of TBC systems deposited on preheated samples after thermal cyc-
+lic tests. Generally, for all TBC systems there was no ﬂaking of lay-
+Fig. 9. Microhardness of NiCrAlCoY 2O3layers depending on the number of cycles.
+Fig. 10. Microhardness of ceramic layers depending on the number of cycles.
+Fig. 11. Microstructure of the TBC system 1 after 7 cycles.M. Mrdak et al. / Materials and Design 67 (2015) 337–343 341
+
+ers off the substrate, no separation of layers at the edges of samples
+and no separation of ceramic layers in depth of coatings.
+In all of the ceramic layers, long cracks that run parallel through
+the ceramic layers near the interface with the bond layers are
+observed, as well as vertical macrocracks which extend from the
+surface of the coating to the bond layers. The cracks are formed
+due to thermal stresses caused by phase transformation followed
+by volume change and deformation of the substrate. Inter-lamellar
+pores that enhance the effect of thermal insulation are also a
+source of breaking through the layers, due to the release of residual
+stresses. Fracture initiation and development in homogeneous and
+heterogeneous materials is analyzed in the literature using differ-
+ent experimental and numerical techniques, some of which are
+shown in [23–25] . The inﬂuence of cracks in coatings on the struc-
+tural behaviour is considered in [26–28] .
+The worst microstructure is exhibited by the ceramic layer
+ZrO 2MgO. On the cross section, it is clear that in the ceramic layer
+at depth, between two macrocracks, destruction of ceramics
+occurred due to the thermal cyclic fatigue ( Fig. 11 ). In the ceramic
+layer ZrO 2Y2O3the largest number of macrocracks and microcracks
+were observed due to the largest number of completed cycles (34).
+The ZrO 2CeO 2Y2O3layers in the microstructure had the widest ver-
+tical macrocracks, since this type of ceramics (compared to the other
+two) has the lowest linear expansion coefﬁcient (8.5 /C210/C061//C176C)
+with respect to the substrate [20]. The linear expansion coefﬁcient
+of ZrO 2MgO is 11 /C210/C061//C176C, and of ceramics ZrO 2Y2O3is
+10/C210/C061//C176C[18,19] .
+4. Conclusions
+Results of experimental examination of the TBC system 1
+(NiCrAlCoY 2O3/ZrO 2MgO), TBC system 2 (NiCrAlCoY 2O3/ZrO 2Y2O3) and TBC system 3 (NiCrAlCoY 2O3/ZrO 2CeO 2Y2O3) enable
+evaluation of insulating properties and behaviour of coatings in
+thermal cyclic conditions. It is shown that stabilizers MgO, Y 2O3
+and CeO 2have great inﬂuence on the stability of ZrO 2, insulating
+properties and behaviour of the TBC systems in cyclic conditions.
+On the surfaces of all ceramic coatings in deposited state, there
+was a network of microcracks as a result of stress that occurs dur-
+ing deposition. The causes of formed microcracks are stresses aris-
+ing from the difference of thermal gradients in the particles during
+cooling and expansion coefﬁcients of the previously deposited lay-
+ers. Substrate with a pre-deposited layer limits the contraction of
+deposited particles after extinguishing.
+The best insulation properties and the largest drop in tempera-
+tureDT= 410 /C176C were obtained for ceramic layers ZrO 2CeO 2Y2O3,
+although they had the smallest proportion of pores and were the
+most dense. The worst insulation properties, DT= 240 /C176C, are
+obtained for ceramic layers ZrO 2Y2O3, because they were thinner
+than the previous two layers. The thermal conductivity and thick-
+ness of the ceramic layers had the most signiﬁcant effect on the
+insulating properties of ceramic layers.
+The microhardness values of bond layers NiCrAlCoY 2O3after
+thermal cyclic tests were directly related to the number of thermal
+cycles performed. The largest increase in microhardness was
+obtained for layers with the highest number of cycles performed.
+The cause of the increase in microhardness is exposing samples
+to high temperatures, which leads to oxygen diffusion and inter-
+diffusion of the chemical elements on the interface between the
+coating and substrate.
+Of the ceramic coatings, the largest increase of microhardness
+was observed for ZrO 2MgO layers with the lowest number of com-
+pleted cycles. Oxide MgO proved to be a bad stabilizer for ZrO 2
+ceramics at 1200 /C176C. Ceramics ZrO 2Y2O3and ZrO 2CeO 2Y2O3with
+a larger number of completed cycles showed signiﬁcantly lower
+microhardness increase, indicating that Y 2O3and CeO 2and Y 2O3
+together are good stabilizers for ZrO 2ceramics. The increase in
+microhardness is also inﬂuenced by the higher content of pores
+in the coating. Higher porosity signiﬁcantly affects the level of
+stress in the ceramic coatings that accelerate fatigue of coating
+subjected to thermal stresses.
+Metallographic studies showed that the high thermal load at
+1200 /C176C caused the deformation of the substrate, the growth and
+expansion of existing microcracks into macrocracks and the emer-
+gence of new microcracks in the ceramic layers. Ceramic layer
+ZrO 2MgO showed the worst microstructure. Microstructure indi-
+cates that in some places there was destruction and fatigue of
+the ceramic due to tetragonal phase transformation to monoclinic
+phase (t?m). The largest number of macrocracks and microcracks
+were present in the ceramic layer ZrO 2Y2O3with the maximum
+number of completed cycles. The most pronounced vertical macro-
+cracks were present in ZrO 2CeO 2Y2O3layers because this type of
+ceramics has the lowest thermal expansion coefﬁcient compared
+to the substrate.
+Acknowledgements
+The authors are thankful for the ﬁnancial support from the Min-
+istry of Education and Science of the Republic of Serbia (National
+projects ON 174004, TR 34016).
+References
+[1]Huda Z, Edi P. Materials selection in design of structures and engines of
+supersonic aircrafts: a review. Mater Des 2013;46:552–60 .
+[2]Durat M, Kapsiz M, Nart E, Ficici F, Parlak A. The effects of coating materials in
+spark ignition engine design. Mater Des 2012;36:540–5 .
+Fig. 12. Microstructure of the TBC system 2 after 34 cycles.
+Fig. 13. Microstructure of the TBC system 3 after 10 cycles.342 M. Mrdak et al. / Materials and Design 67 (2015) 337–343
+
+[3]Lee CH, Kim HK, Choi HS, Ahn HS. Phase transformation and bond coat
+oxidation behavior of plasma-sprayed zirconia thermal barrier coating. Surf
+Coat Technol 2000;124:1–12 .
+[4]Lee DB, Lee C. High-temperature oxidation of NiCrAlY/(ZrO 2–Y2O3and ZrO 2–
+CeO 2–Y2O3) composite coatings. Surf Coat Technol 2005;193:239–42 .
+[5]Boutz MMR, Winnubst AJA, Burggraaf AJ. Yttria–ceria stabilized tetragonal
+zirconia polycrystals: sintering, grain growth and grain boundary segregation.
+J Eur Ceram Soc 1994;13:89–102 .
+[6]Chevalier J, Gremillard L, Virkar AV, Clarke DR. The tetragonal–monoclinic
+transformation in zirconia: lessons learned and future trends. J Am Ceram Soc
+2009;92:1901–20 .
+[7]Johner G, Schweitzer KK. Thermal barrier coatings for jet engine improvement.
+Thin Solid Films 1984;119:301–15 .
+[8]Garvie RC, Hannink RHJ, Pascoe RT. Ceramic steel? Nature 1975;258:703–4 .
+[9]Garvie RC. Zirconium dioxide and some of its binary systems. In: Alper AM,
+editor. High-temperature oxides, vol. 5-II. New York: Academic Press; 1970. p.
+117–66 .
+[10] Basler B, Buergel R, Hoffelner W. On the behaviour of overlay coatings in
+stationary gas turbines. In: Proc of 1st int conf on plasma surface engineering,
+vol. 1. Germisch – Partenkirchen; 1988. p. 347.
+[11] Celik E, Mutlu HI, Avci E, Hascicek YS. Y 2O3–ZrO 2insulation coatings on AgMg
+sheathed Bi – 2212 superconducting tapes by sol–gel technique. IEEE Trans
+Appl Superconduct 2000;10:1329–32 .
+[12] Celik E, Mutlu HI, Hascicek YS. Electrical properties of high temperature
+insulation coatings by sol–gel method for magnet technology. IEEE Trans Appl
+Superconduct 2000;10:1341–4 .
+[13] Celik E, Avci E, Hascicek YS. High temperature sol–gel insulation coatings for
+HTS magnets and their adhesion properties. Physica C 2000;340:193–202 .
+[14] Demirkiran AS, Celik E, Yargan M, Avci E. Oxidation behaviour of functionally
+gradient coatings including different composition of cermets. Surf Coat
+Technol 2001;142–144:551–6 .
+[15] Moon J, Choi H, Kim H, Lee C. The effects of heat treatment on the phase
+transformation behavior of plasma-sprayed stabilized ZrO 2coatings. Surf Coat
+Technol 2002;155:1–10 .[16] Guo H, Yao R, Zhou L. Plasma-sprayed thermal barrier coatings with
+segmentation cracks. In: Xu H, Guo H, editors. Thermal barrier
+coatings. Cambridge: Woodhead Publishing; 2011. p. 161–74 .
+[17] Metco 461 nickel chromium–aluminum–cobalt–yttria composite powder.
+Technical Bulletin 10-315. Sulzer Metco; 2000.
+[18] Metco 210 magnesium zirconate powder. Technical Bulletin 10-108. Sulzer
+Metco; 2000.
+[19] Metco 202NS zirconium oxide composite powder. Technical Bulletin 10-107.
+Sulzer Metco; 2000.
+[20] Metco 205NS pre-alloyed ceria–yttria stabilized zirconia powder. Technical
+Bulletin 10-338. Sulzer Metco; 2000.
+[21] Verdelle M, Besson JL. Calumina obtained by arc plasma spraying: a study of
+the optimization of spraying conditions. Ceram Int 1981;7:48–54 .
+[22] Zhu C, Wu X, Wu Y, Liang G. The effect of initial oxidation on long-term
+oxidation of NiCoCrAlY alloy. Engineering 2010;2:602–7 .
+[23] Zerbst U, Heinimann M, Dalle Donne C, Steglich D. Fracture and damage
+mechanics modelling of thin-walled structures – an overview. Eng Fract Mech
+2009;76:5–43 .
+[24] Rakin M, Medjo B, Gubeljak N, Sedmak A. Micromechanical assessment of
+mismatch effects on fracture of high-strength low alloyed steel welded joints.
+Eng Fract Mech 2013;109:221–35 .
+[25] Likeb A, Gubeljak N, Matvienko Y. Finite element estimation of the plastic gpl
+factors for pipe-ring notched bend specimen using the load separation
+method. Fatigue Fract Eng Mater Struct 2014;37:1319–29 .
+[26] Matoy K, Detzel T, Müller M, Motz C, Dehm G. Interface fracture properties of
+thin ﬁlms studied by using the micro-cantilever deﬂection technique. Surf
+Coat Technol 2009;204:878–88 .
+[27] Xu R, Fan XL, Zhang WX, Song Y, Wang TJ. Effects of geometrical and material
+parameters of top and bond coats on the interfacial fracture in thermal barrier
+coating system. Mater Des 2013;47:566–74 .
+[28] Zhang XC, Xu BS, Wang HD, Jiang Y, Wu YX. Residual stress redistribution
+within high-temperature coatings due to surface cracks. Mater Des
+2007;28:2336–43 .M. Mrdak et al. / Materials and Design 67 (2015) 337–343 343

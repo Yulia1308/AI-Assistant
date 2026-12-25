@@ -1,0 +1,519 @@
+HVOF Thermal Spray Deposited Y2O3-Stabilized
+ZrO2Coatings for Thermal Barrier Applications
+Tabbetha A. Dobbins, Richard Knight, and Merrilea J. Mayo
+(Submitted 6 August 2001; in revised form 3 March 2002)
+High velocity oxy-fuel (HVOF) thermal spray has been successfully used to deposit yttria-stabilized zirconia
+(YSZ) for thermal barrier coating (TBC) applications. Adherent coatings were obtained within a limited
+range of spray conditions using hydrogen as fuel gas. Spray parameters suc h as hydrogen-to-oxygen ratio,
+spray distance, and substrate cooling were investigated. Spray distance was found to have a pronounced
+effect on coating quality; adherent coatings were obtained for spray dist ances between 75 and 125 mm from
+the gun exit for the hydrogen-to-oxygen ratios explored. Compared to air p lasma spray (APS) deposited YSZ
+coatings, the HVOF deposited coatings were more fully stabilized in the te tragonal phase, and of similar
+density, surface roughness, and cross-sectional microhardness. Notabl y, fracture surfaces of the HVOF coat-
+ings revealed a more homogeneous structure. Many theoretical models pred ict that it should not be possible
+to melt YSZ in an HVOF flame, and therefore it should not be possible to depos it viable YSZ coatings by this
+process. The experimental results in the present work clearly contradict those expectations. The present
+results can be explained by taking into account the effect of partial melti ng and sintering on particle cohesion,
+as follows. Combustion chamber pressures ( Po)o f∼3.9 bar (58.8 psi) realized during HVOF gun operation
+allows adiabatic flame temperature values that are above the zirconia mel ting temperature. Under these
+conditions, the Ranz-Marshall heat transfer model predicts HVOF sprayed particle surface temperatures Tp
+that are high enough for partial melting of small ( ∼10 µm) zirconia particles, Tp= (1.10-0.95) Tm. Further
+analysis shows that for larger particles (38 µm), adherent coatings are pr oduced when the particle tempera-
+ture, Tp= 0.59-0.60 Tm, suggesting that sintering may have a role in zirconia particle depositio n during
+HVOF spray. These results suggest two different bonding mechanisms for po wders having a broad particle
+size distribution.
+Keywords HVOF, TBC, zirconia
+1. Introduction
+Thermal barrier coatings (TBCs) are used to reduce the sur-
+face temperature of turbine components by as much as 140 °C.[1]
+In service environments where temperatures are in excess of
+1300 °C, thermal barrier coatings potentially allow higher oper-ating temperatures or longer component life. TBC lifetime andreliability, however, remain issues because thermal shock (dueto thermal cycling) and oxidation of the underlying bond coatcan lead to TBC spallation. Refurbishing these coatings usingthe current technology for TBC deposition, such as electronbeam physical vapor deposition (EB-PVD) or air plasma spray(APS), is both costly and time-consuming. Coating restorationmay be more convenient using high velocity oxy-fuel (HVOF)thermal spray because of its simpler operational design, requir-ing neither a high vacuum, as in EB-PVD, nor a high voltage
+(40-80 kW direct current) power supply as in APS deposition.
+HVOF thermal spray technology has attracted increased at-
+tention recently because of its ability to deposit highly densecoatings of low melting temperature composite and alloy pow-ders such as WC-Co,
+[2]Cr3C2-NiCr,[2]TiC-Ni,[3]Inconel
+718,[2,4]Inconel 625,[2,4]and copper-nickel-indium alloys.[2]
+The potential for using HVOF combustion spray to deposit yt-
+tria-stabilized zirconia (YSZ) coatings for thermal barrier (TBC)applications has largely been ignored because HVOF has a muchlower deposition temperature that may preclude complete melt-ing of the YSZ particles in the flame. Traditionally, APS hadbeen used for depositing YSZ for TBC applications because theplasma source yields jet temperatures as high as ∼14 000 K, gen-
+erally ensuring complete particle melting during deposition. Aconventional requirement for the deposition of viable coatingsby thermal spray techniques is complete particle melting duringdeposition.
+In practice, the adiabatic flame temperature in the HVOF
+combustion chamber depends on the fuel gas used, fuel-to-oxygen ratio, gas flow rates, and combustion chamber pressure.The highest flame temperatures reportedly attained in the HVOFsystem are 3,160 °C using acetylene fuel gas
+[5]and 2896 and
+2856 °C using propylene and hydrogen, respectively.[5]How-
+ever, the cooling necessary to maintain the structural integrity ofthe copper gun nozzle removes an estimated 5-25 kW h of heatfrom the flame, leaving even less energy for heating the YSZparticles. YSZ is a high melting temperature refractory ceramichaving a melting temperature of 2,677 °C. Moreover, the lowTabbetha A. Dobbins, Department of Materials Science and Engineer-
+ing, The Pennsylvania State University, University Park, PA 16802
+(presently at 100 Bureau Drive, Stop 8520, Gaithersburg, MD 20899-8520); Richard Knight, Center for the Plasma Processing of Materials,
+Department of Materials Engineering, Drexel University, 32nd andChestnut Sts., Philadelphia, PA 19104; and Merrilea J. Mayo, Depart-
+ment of Materials Science and Engineering, The Pennsylvania StateUniversity, University Park, PA 16802 (presently at GUIRR, Room510, The National Academies, 500 5th St. NW, Washington, DC20001). Contact e-mail: tabbetha.dobbins@nist.gov.JTTEE5 12:214-225
+© ASM International
+214—Volume 12(2) June 2003 Journal of Thermal Spray TechnologyPeer Reviewed
+
+thermal conductivity ( ∼1.1W/m/K) of zirconia could introduce
+problems with intra-particle heat conduction and melting at the
+core of the 40 µm diameter particles typically used for thermalspray deposition processes.
+[6]
+Several authors have modeled the in-flight melting and im-
+pact behavior of ceramic particles in an HVOF jet.[3,6,7]Joshi
+constructed a finite difference model of particle heat-up and ac-celeration, which includes Knudsen non-continuum effects.
+[3,6]
+According to the Joshi model, the Knudsen non-continuum ef-fect will have a large impact on the jet to particle heat transfer forparticle sizes below 50 µm in an HVOF flame.
+[3,6]Joshi calcu-
+lated the core temperature of alumina and zirconia particles in anHVOF flame. The model predicted that unmolten zirconia re-mains at the particle core for zirconia particles as small as 10µm.
+[3,6]This modeling work makes the HVOF deposition of
+molten zirconia seemingly impossible.[3,6]
+A few models suggest that complete particle melting is not
+absolutely required in order for successful zirconia coating de-position by HVOF to occur. Kadyrov et al. included the effect ofheat generated by particle collision with the substrate into cal-culations to determine zirconia particle melting behavior duringHVOF deposition.
+[7]It was shown that a 10 µm diameter zirco-
+nia particle accelerated in a supersonic jet reached a 94% moltenstate if all of the particle ’s kinetic energy is transformed into
+heat, which then is re-absorbed by the particle upon impact.
+[7]
+Kadyrov et al. arrived at this solution employing a stoichiomet-ric, hydrogen fueled flame having a reported temperature of2727 °C (at 9.7 bar or 145 psi). This modeling work demon-
+strated the possibility that the HVOF flame could melt YSZ andother high melting temperature powders.
+It has been experimentally shown that the high velocity of the
+flame generates large-scale eddies and vortices,
+[8]which small
+(∼5 µm) particles would follow, leading to segregation to the jet
+periphery where they would not experience the maximum flametemperatures.
+[8]However, recent work on the HVOF deposition
+of nanocrystalline Inconel 718 having a slightly larger mean par-ticle size of 10 µm
+[9]and alumina having an average particle size
+of 15 µm[10,11]suggested that particles as small as 10 µm par-
+ticles will travel along the center-line of the HVOF jet. Ramm etal. and Sturgeon et al. deposited alumina coatings by HVOF us-ing starting powders having a mean particle size of 15 µm.
+[10,11]
+These coatings compared well with alumina coatings depositedby air plasma spray.
+[11]The results also expose a discrepancy
+between earlier predictions and actual particle deposition behav-ior during HVOF spraying
+[10,11]in that small particle sizes may
+be required for complete melting of high temperature refractorymaterials during HVOF spray, but they may not be required to beas small as 5 or 10 µm in order for deposition to occur. As addi-tional evidence that HVOF is capable of depositing high meltingtemperature particles, TWI in the UK issued a very brief reportin 1995 that the researchers were able to use HVOF spray todeposit YSZ; however, no further discussion of adhesion, mi-crostructure or overall coating quality was given for these coat-ings.
+[12]The work of Cole et al. is the earliest work clearly dem-
+onstrating the ability of HVOF to deposit YSZ coatings.[13]
+However, the highly ignitable acetylene fuel gas, used in thisstudy because of its high combustion temperature, permittedonly low gas pressures (1.47 bar or 22 psi) to be used. Modifi-cations to the gas supply in the HVOF gun designed were re-quired to deliver the acetylene gas without further pressure dropand allow the gun to operate at conditions approaching super-sonic.
+[13]In summary, there is no consensus that high melting
+temperature refractories can be deposited by conventional, su-personic HVOF guns, and no clear evidence that YSZ can bedeposited, in particular. The present work, therefore, attempts toanswer some open questions surrounding YSZ deposition byHVOF.
+2. Experimental Procedure
+2.1 Materials
+Tosoh Corporation (Belle Meade, NJ) manufactured the 5.4
+wt.% YSZ starting powder used for HVOF deposition. The com-position of the YSZ starting powder is listed in Table 1. Theyttria content of the starting powder used for these experimentswas slightly lower than the 6-8 wt.% considered optimum forthermal barrier coating applications.
+[14]However, the slightly
+lower yttria content powder used for these experiments has nosignificant effect on the melting temperature of the particles.
+[15]
+The mean particle size ( d50) by volume, determined using a Mal-
+vern Mastersizer S (Southborough, MA) particle size analyzer,was 38 µm. The 38 µm particles were spray-dried granules com-prised of smaller, ∼200 nm agglomerates, comprised in turn of
+27 nm crystallites (crystallite sizes reported by the Tosoh Corp.).The crystallite size in the starting powders was also determinedList of Symbols
+Po combustion chamber stagnation pressure, bar
+d50 mean particle diameter, µm
+Ra surface roughness average, µm
+/H9021 flame equivalence ratio
+Mj Mach number
+U jet velocity, m/s
+Uj maximum jet velocity, m/s
+/H9251 exponential decay constant for jet velocity
+X axial distance, m
+Xc potential core length, m
+D nozzle diameter, mm
+T jet temperature, °C
+Tj maximum jet temperature, °C
+Ta ambient temperature, °C
+Tp particle surface temperature, °C
+Tpoinitial particle surface temperature, °C
+Tm zirconia melting temperature, °C
+Vp particle velocity, m/s
+Vpoinitial particle velocity, m/s
+/H9267s zirconia particle density, g/cm3
+dp particle diameter, µm
+/H9257g integral mean gas viscosity, N s/m2
+/H9267g integral mean gas density, g/cm3
+/H9260g integral mean gas thermal conductivity, W/m K
+Cd coefficient of Drag
+Re Reynolds number
+Cp specific heat of zirconia, J/g K
+h Ranz-Marshall heat transfer coefficient, W/m2K
+Nu Nusselt number
+Journal of Thermal Spray Technology Volume 12(2) June 2003 —215Peer Reviewed
+
+in the present work by x-ray diffraction (XRD) line broadening.
+The results yielded slightly larger crystallite size (40.6 nm) thanwas reported by the manufacturer. A micrograph of the startingpowder is shown in Fig. 1. For HVOF studies, 25 ×25×7.5mm
+nickel-based superalloy substrate test pieces were first coated onone side with a 150 µm thick Ni-22Cr-10Al-1Y bond coat byAPS at the Engelhard Corporation (East Windsor, CT).
+2.2 Thermal Spray Deposition
+The YSZ powder was deposited using a Stellite Coatings Inc.
+Jet-Kote II-A system (Goshen, IN) with a 153.8 mm long and6.35 mm inner diameter nozzle at Drexel University ’s Center for
+Plasma Processing of Materials (DU-CPPM, Philadelphia, PA).The total combustion chamber pressure ( P
+o) used during these
+experiments was 3.9 bar (58.8 psi). Hydrogen-rich flames hav-ing oxygen-to-fuel ratios of 0.385, 0.420, and 0.463 were usedduring these experiments. The powders were hopper fed using aPlasmadyne (Santa Anna, CA) volumetric powder feeder withan argon carrier gas. The substrates were fixed on a stationarysupport and the HVOF gun was mounted onto a Sulzer Metco(Westbury, NY) X-Y traverse fixed at standoff distances of 75,100, and 125 mm. The gun moved horizontally across the sub-strate right-to-left or left-to-right. Multiple ( ∼4) traverses, each
+offset from the next, were required to cover the entire substratearea. A single pass was achieved only when the entire substratehad been traversed in this manner. The 150-300 µm thick coat-ings were typically deposited in 4 or 5 passes. In some cases,chilled water (25 °C) provided substrate cooling via a copper
+chill-block located behind the substrate. In all cases, substratepre-heats were performed in an initial gun pass without YSZpowder. Spray parameters for the HVOF coatings are given inTable 2.
+Air plasma sprayed YSZ coatings were deposited by the En-
+gelhard Corporation and used for comparison with the HVOFcoatings.
+2.3 Characterization Techniques
+The HVOF and APS deposited YSZ coatings were vacuum
+infiltration epoxy mounted and the mounts were cut in cross-section. The metallographic cross sections were polished to a1-µm diamond finish and examined by scanning electron mi-croscopy. The fracture surfaces of both coating types were pre-pared and examined by scanning electron microscopy. Pore vol-ume was determined by the point count method
+[16]using 500 ×
+micrographs. The porosity mean and deviation reported are theresult of measurements taken from six different HVOF coatings.
+The surface roughness of the YSZ coatings was measured
+using a Tencor Instruments Alpha-Step 200 stylus tracing pro-filometer (Milpitas, CA). The stylus tip scanned a distance of2000 µm on the sample surface at a scan rate of 250 µm/s. Theroughness ( R
+a) reported was the mean of four values scanned
+from different areas on a YSZ coating surface. The roughness ofthe Ni-22Cr-10Al-1Y bond coat layer was measured as well.The same bond coats were used for both the APS and HVOFdeposited YSZ samples. The bond coats were deposited at theEngelhard Corporation.
+Vickers microhardness values were measured on polished
+crosssections using a Leco V-100-C1 hardness tester (St. Jo-seph, MI). Indentations were made in the coatings using a 0.3 kgload for 5 s. The reported microhardness values are the averageof six samples in which ten indentations were made at randomlocations along the sample cross-section. The microhardness ofsintered compacts of known density were measured for compari-son. The sintered compacts were prepared using the commercialTosoh Corp. YSZ powder. The density of the sintered compactswas determined by the Archimedes ’immersion technique using
+water as the medium. Microhardness values reported for the sin-tered compacts are an average of six indentations made at ran-dom locations on the compact surface.
+XRD was performed on the both APS and HVOF deposited
+YSZ coatings to determine the crystalline phases present. ARigaku Geigerflex x-ray diffractometer (Wakefield, MA) wasused. XRD line broadening (XRDLB) of the (111) tetragonalpeak located at 30.168 °was used to determine the crystallite size
+in the coatings in the manner of the Scherrer technique.
+[17]
+3. Results and Discussion
+3.1 Particle and Gas Dynamics
+3.1.1 Effect of Hydrogen-to-Oxygen Ratio. The adiabatic
+flame temperature was calculated for a range of flame stoichi-Table 1 Chemical Composition of the Yttria-Stabilized
+Zirconia Powders Used for HVOF Thermal SprayManufactured by Tosoh Corporation (a)
+Chemical Compound Composition of Powder, wt.%
+ZrO2 balance
+Y2O3 5.15
+Al2O3 <0.005
+SiO2 0.006
+Fe2O3 0.003
+Na2O 0.021
+(a) Chemical analysis provided by Tosoh Corporation
+Fig. 1 The Y2O3-stabilized ZrO2starting powder used for HVOF de-
+position is a commercial powder manufactured by the Tosoh Corp. The
+composition of the starting powder is listed in Table 1.
+216—Volume 12(2) June 2003 Journal of Thermal Spray TechnologyPeer Reviewed
+
+ometries using the Chem-Sage thermochemical equilibrium
+modeling software developed by GTT Technologies (Aachen,Germany). The Chem-Sage thermochemical equilibrium calcu-lations were performed considering the equilibrium reaction
+H
+2+0.5
+/H9021/H90152→aH2O+bOH+cH+dO+eO3+fH2O2
++gHO2+hH2+iO2 (Eq 1)
+where /H9021is an expression of the hydrogen-to-oxygen ratio called
+the equivalence ratio, defined as
+/H9021=H2
+O2/H20882/H20873H2
+O2/H20874stoichiometric (Eq 2)
+and a-i are the equilibrium amounts of the gaseous species. Most
+computational models for HVOF gas dynamics assume an equi-librium reaction in the combustion chamber although the reac-tion does not proceed to yield equilibrium products during actualHVOF gun operation.
+[18]The equivalence ratios ( /H9021) used in this
+work were 1.29, 1.18, and 1.07, corresponding to adiabaticflame temperatures of 2965, 2983, and 2989 °C, respectively.
+3.1.2 Effect of Combustion Chamber Pressure. Adia-
+batic combustion flame temperatures are typically reported for0.98 bar of total pressure. Chem-Sage thermochemical calcula-tion software allows the adiabatic flame temperature to be cal-culated for various pressures. Figure 2 shows the isobaric varia-tion in adiabatic flame temperature with equivalence ratio ( /H9021).
+The combustion chamber pressures used in Figure 2 are 0.98,3.9, 7.8, and 9.8 bar. In the present study, combustion chamberpressures were calculated using the Jet-Kote II gun geometryand gas flow rates assuming adiabatic, isentropic fluid flowwithin the gun nozzle. These assumptions are valid provided thatthe gun nozzle walls are smooth, so that frictional effects can beneglected, and the gas has zero viscosity, eliminating irrevers-ible effects on fluid flow.
+[19]Results show the HVOF deposition
+experiments were performed using a combustion pressure ( Po)
+of∼3.9 bar (Table 2). As can be seen in Fig. 2, the adiabatic
+flame temperature varies by as much as 300 °C with variations in
+total gas pressure in the combustion chamber. Using 3.9 bar totalpressure, flame stoichiometries having equivalence ratios be-tween ∼0.35 and ∼2.2 have adiabatic temperatures higher than
+the melting temperature of YSZ.
+3.1.3 HVOF Flame Temperature and Velocity Profiles.
+Tawfik et al. developed a set of empirical generalized equationsfor the gas velocity and temperature in an HVOF flame.
+[20]The equations are valid for Mach numbers ( Mj) between 1.5 and
+2.5. The generalized equations were tested experimentally forconsistency with gas dynamics using a Hobart Tafa JP-5000HVOF gun fueled with kerosene gas.
+[20]The generalized equa-
+tion for flame velocity is
+U
+Uj=1−exp/H20873/H9251
+1−X/H11408Xc/H20874 (Eq 3)
+where Uis the gas velocity, Ujis the maximum gas velocity, /H9251is
+the exponential decay constant taken as 0.85 (20), Xis the axial
+distance along the gun barrel, and Xcis the potential core length.
+The potential core is the supersonic region containing the shock-diamond structure,
+[8,20]and its length ( Xc) is a function of nozzle
+diameter ( D) and jet Mach number ( Mj):
+Xc
+D=3.5+1.0Mj2(Eq 4)
+Physically, both the potential core length ( Xc) and the exponen-
+tial decay constant are also related to the flame density ratio be-
+tween jet and ambient conditions.[22]The exponential decay
+constant, /H9251, has a dependence on jet Mach number, as well.[22]
+The nozzle diameter ( D) of the Stellite Coatings (Goshen, IN)
+Jet Kote II gun is 6.35 mm. The jet Mach number is Mj= 1.97 as
+mentioned above. The maximum gas velocity ( Uj) was taken as
+2690 m/s due to the jet Mach number ( Mj) of 1.97, calculated at
+the exit plane for the conditions of gas flow used in this study.
+The generalized flame equations from this prior work were
+applied in the present work to yield flame velocity and tempera-ture profiles for an HVOF H
+2-O2combustion flame without fur-
+ther modification. However, comparison between the general-ized flame equation values and available hydrogen flamevelocity data show that the standard deviation in potential corelength and exponential decay constant are 0.6 mm and 0.8 a.u.,respectively.
+[21]Figure 3(a) shows graphically the flame veloc-
+ity along the gun axis using the generalized flame velocity equa-tion. In this case, the potential core length X
+cis 50.8 mm. The
+calculated potential core length shows good agreement with the40-50 mm potential core lengths measured on subsonic hydro-gen flames by laser Doppler velocimetry.
+[21]This agreement in-
+dicates that potential core length does not vary substantially withMach number. Prior velocity measurements for hydrogenflames have shown larger values of the exponential decay con-stant ( /H9251≅2). However, the velocity measurements were per-
+formed on flames traveling at subsonic velocities
+[21]and so di-
+rect correlation with /H9251is not expected. The exponential decay
+constant /H9251determined for use in the generalized flame equa-Table 2 Spray Parameters Used to Investigate HVOF Thermal Spray Depositio no fY S Z
+Sample
+No.Equivalence
+Ratio/H9021Combustion
+Pressure, BarTotal Gas
+Flow Rate, kg/sSpray
+Distance, mmChilled Water
+Temperature
+1 1.29 4.1 0.005944 100 none2 1.29 4.1 0.005944 100 25 °C
+3 1.29 4.1 0.005944 75 none4 1.29 4.1 0.005944 125 none5 1.18 3.97 0.005874 100 none6 1.18 3.97 0.005874 100 25 °C
+7 1.18 3.97 0.005874 75 none8 1.07 3.81 0.005804 100 none
+Journal of Thermal Spray Technology Volume 12(2) June 2003 —217Peer Reviewed
+
+tion[20]was developed for a HVOF gun system and is, therefore,
+more closely related to this study.
+Figure 3(b) shows the generalized equation for flame tem-
+perature profile from the equation:
+T−Ta
+Tj−Ta=1−exp/H208731.25
+1−X/H11408Xc/H20874 (Eq 5)
+where Tais ambient temperature (25 °C) and Tjthe maximum jet
+temperature. The maximum jet temperatures ( Tj) used in the
+equation was 2965 °C, the adiabatic flame temperature for /H9021=
+1.29 and Po= 3.9 bar, without consideration for the cooling im-
+parted by the copper gun nozzle.
+3.1.4 HVOF Particle Temperature and Velocity Profiles.
+Certain combinations of experimental parameters enabled ad-
+herent YSZ coatings to be produced by HVOF. Spray conditionssuccessful in yielding adherent coatings were hydrogen-to-oxygen equivalence ratios ( /H9021) of 1.29, 1.18, and 1.07, and spray
+distances of less than 12 5 ± 5 mm. Analytical solutions to the
+momentum and heat transfer equations were implemented to de-termine the particle velocity and temperature during deposi-tion.
+[23]The analytical solution to the momentum transfer equa-
+tion ignores gravitational, Basset history, or centrifugal forcesacting on the particle. The momentum transfer equation is nu-merically solved
+V
+p=U−/H20849U−Vpo/H20850exp/H20873−/H11128t
+/H9270/H20874 (Eq 6)where Vp,U, and Vpoare particle velocity, jet velocity, and initial
+particle velocity, respectively. The variable /H9270is expressed by the
+following
+/H9270=24/H9267sdp2
+18/H9257gCdRe(Eq 7)
+where /H9267sis the zirconia particle density (6.08 g/cc), dpis particle
+diameter, /H9257gis the integral mean gas viscosity, Cdis the coeffi-
+cient of drag, and Re is the Reynolds number. The coefficient of
+drag for spherical particles as a function of the Reynolds num-ber
+[23]is described as follows:
+Cd=24
+Re/H208491+1.015 Re0.687/H20850Re/H113491000
+Cd=0.44 Re/H110221000(Eq 8)
+The particle Reynolds number is calculated by the following:
+Re=/H9257g/H20849|Vg−Vp|/H20850
+/H9267gdp (Eq 9)
+where /H9267gis the integral mean gas density.
+Fig. 2 Adiabatic flame temperature of H2-O2flames under various pressures. The combustion chamber pressure used for this work was 3.9 bar ( /H17005).
+Other combustion chamber pressures considered in these calculations wer e 9.8 bar ( /H17034), 7.8 bar ( /H17004), and 0.98 bar ( /H17040). The data were generated using
+Chem-Sage thermochemical calculation software.
+218—Volume 12(2) June 2003 Journal of Thermal Spray TechnologyPeer Reviewed
+
+The Ranz-Marshall heat transfer equation was used to deter-
+mine particle temperature,
+/H9019p=Tg−/H20849Tg−Tpo/H20850exp/H20873−6h/H11128t
+/H9267scpdp/H20874 (Eq 10 )
+where Tp,Tg, and Tpoare particle temperature, gas temperature,
+and initial particle temperature, respectively, cpis specific heat
+of the zirconia particle (604J/kg K), and h is the heat transfer
+coefficent. The expression for the heat transfer coefficient his
+h=Nu/H11080kg
+dp(Eq 11 )where Nu is the Nusselt number and kgis the integral mean gas
+thermal conductivity. The details of the numerical formulationto solve the momentum and heat transfer are described else-where.
+[23]
+Figure 3(a) shows the gas and particle velocity trajectories
+after exit from a 150 mm nozzle. The particle injection velocityused in the model is 20 m/s. Figure 3(b) shows that 10 µm zir-conia particles will realize temperatures above the melting tem-perature from the exit to a spray distance of 90 mm. Experimen-tally, coatings were obtained for spray distances between 75 and125 mm. A 10 µm particle thus experiences temperatures rang-ing from 1.10-0.95 T
+m, suggesting that partial melting of these
+particles occurs during successful deposition. Figures 3(c) and3(d) show the particle temperature and velocity profile outsideof the gun nozzle for 38 µm particles, the mean particle size in
+Fig. 3 Tawfik et al.[15]generalized equations for HVOF jet velocityand temperature. The potenti al core length ( Xc) is the supersonic region containing
+the shock-diamond structure.[8]This constant velocity region is followed by an exponential decay velocit y function. The exit flame velocity at the
+nozzle exit is 2686 m/s and the particle injection velocity is 20 m/s. (a)The flame and particle velocity profiles for a 10 µm YSZ particle. (b)The flame
+and particle temperature profiles for a 10 µm YSZ particle. The maximum fla me temperatures correspond to the adiabatic flame temperatures for one
+of the three flames used in this work, namely /H9021= 1.29. Coatings were deposited for 75-125 mm spray distances. The tempera ture of a 10 µm particle
+at these distances is near the melting point of YSZ: Tp= (1.10-0.95) Tm.(c)The flame and particle velocity profiles for a 38 µm YSZ particle. (d)The
+flame and particle temperature profiles for a 38 µm YSZ particle. The maxim um flame temperature is 2965 °C. Since coatings were deposited for
+75-125 mm spray distances, the temperature of a 38 µm particle during depos ition is Tp= (0.59-0.60) Tm.
+Journal of Thermal Spray Technology Volume 12(2) June 2003 —219Peer Reviewed
+
+the present powder. For 38 µm, the particle temperature during
+successful deposition is 0.59-0.60 of Tm, suggesting that the in-
+ter-particle cohesion mechanism for larger particles is more re-lated to sintering than melting.
+3.2 Properties of HVOF and APS Thermal Spray
+YSZ Coatings
+3.2.1 HVOF vs Air Plasma Spray Deposited YSZ Coat-
+ing Microstructures. Figure 4 shows photographs of severalHVOF deposited samples (no. 1-8) corresponding to the depo-
+sition conditions given in Table 2. Test pieces that experiencedpeeling (e.g., sample no. 4) were also subjected to metallo-graphic examination. The microstructures of YSZ coatings de-posited by high velocity oxy-fuel (HVOF) and air plasma spray(APS) are shown in Fig. 5. The thickness of the HVOF depositedYSZ coatings were on average 250 µm, obtained in 5-10 gunpasses. The HVOF spray deposited YSZ coatings are character-
+ized by vertical cracks and fine scale interlamellar porosity. The
+Fig. 4 HVOF coated test pieces 1-8. Corresponding spray parameters are listed in Table 2. Spray parameters that yielded adherent coatings[1-3,5-8]
+were flame compositions having equivalence ratios ( /H9021) of 1.29, 1.18, and 1.07 and spray distances of 75 and 100 mm. Sample 4 was dep osited using
+a spray distance of 125 mm using an equivalence ratio of 1.29.
+220—Volume 12(2) June 2003 Journal of Thermal Spray TechnologyPeer Reviewed
+
+vertical cracks may be attributed, in part, to highly dense regions
+within the coatings, which yield a higher modulus and hencehigh internal stresses for a fixed strain. Both the HVOF and theAPS deposited YSZ coatings have morphologies containing in-terlamellar pores, which are consistent with the splat microstruc-tures of thermal spray coating. However, the interlamellar po-rosity in the HVOF coatings appears much finer, and singlecrystallites bridging across splat boundary regions are seen inFig. 6, whereas the APS deposited coatings contain large, roundpores not seen in the HVOF coatings. Single crystallites bridg-ing across porosity are not observed in APS deposited coatings;rather the large pores in the APS coatings are bordered on allsides by non-bridging crystallites. The single crystallite bridgesobserved in HVOF coatings may indicate the occurrence ofsolid-state sintering during deposition. The volume of porosityin the HVOF and APS deposited coatings were 21 ± 6.3 and26 ± 4.3 vol%, respectively, as determined by point count. Thetotal pore volume of both YSZ coatings were within the range ofstandard deviation, and the difference was not considered sig-nificant.
+The HVOF coatings have a more homogeneous grain size
+distribution than the APS coatings as shown qualitatively in Fig.7. The nonuniform grain sizes in the APS coatings were attrib-uted to grain coarsening due to heating by the plasma jet, whichinputs significantly more heat during the multiple pass deposi-tion process than the HVOF jet. The mean crystallite sizes in theHVOF and APS deposited coatings were 141 and 172 nm, re-spectively, as determined by XRDLB.
+Cross-sectional views of the fracture surfaces of the two coat-
+ings are shown in Fig. 8. The APS fracture surface contained anintersplat, columnar structure indicating that directional solidi-fication of impacted particles had occurred. The absence of thissort of directional solidification from the HVOF fracture surfaceindicates a lesser degree of melting. The finer, more homoge-neous microstructure of the HVOF coatings may have some per-formance benefits, such as a more isotropic modulus, retentionof the desirable tetragonal phase for longer times at high tem-perature, and fewer flaws to act as crack initiation sites leadingto coating failure.
+3.2.2. Surface Roughness of HVOF vs APS Deposited
+YSZ Coatings. The roughness average ( R
+a) of the bond coat
+was determined by stylus tracing profilometry to be 8.95 (±0.52)µm. The roughness averages ( R
+a) for the overlaying YSZ coat-
+ings are reported in Table 3. The values for the APS and HVOFdeposited coatings are 10.13 (±1.40) µm and 13.10 (±1.61) µm,respectively. The surface roughness of the HVOF depositedYSZ coating falls within experimental error to that of the APSdeposited YSZ coating. The similar surface roughness valuesfound for the YSZ coatings are unexpected because typical APSdeposited alumina coatings are reported to have a roughness av-erage approximately three times that of HVOF deposited alu-
+Fig. 5 Polished cross sections of Y2O3-stabilized ZrO2(YSZ) coat-
+ings deposited by (a)high velocity oxy-fuel (HVOF) and (b)air plasma
+spray (APS). (a) HVOF deposited Y2O3-stabilized ZrO2coating (Con-
+ditions: /H9021= 1.07, spray distance = 100mm without chilled water cool-
+ing). The HVOF deposited coatings contained 21 ± 6.3 vol% porosity by
+the point count method. Micrograph is taken at 150 ×. (b) APS deposited
+Y2O3-stabilized ZrO2coating contains 26 ± 4.3 vol% porosity by the
+point count method. Micrograph is taken at 210 ×.
+Fig. 6 Micrograph shows single crystallites bridging across an inter-
+lamellar pore in the HVOF coating. These bridging crystallites are notobserved in APS deposited coatings and could represent regions ofsolid-state sintering during HVOF deposition.
+Journal of Thermal Spray Technology Volume 12(2) June 2003 —221Peer Reviewed
+
+mina coatings.[11]The lower surface roughness in the HVOF
+deposited alumina coatings, relative to APS deposited alumina,
+can be attributed to the higher impact velocity imparted duringdeposition and the ability of the HVOF gun to melt alumina. TheHVOF deposited /H9251-Al
+2O3starting powders experienced 88%
+melting as indicated by the relative amounts of /H9253-Al2O3and
+/H9251-Al2O3in the coatings.[11]
+3.2.3 Microhardness of HVOF vs APS Deposited YSZ-
+Coatings. The Vickers microhardness values for the HVOF
+and APS YSZ coatings were 5.46 ± 0.56 GPa and 5.20 ± 0.69Gpa, respectively. The differences in microhardness values forthe HVOF and APS deposited YSZ coatings are not significantand are within the range of experimental error. The Vickers mi-crohardness of plasma sprayed YSZ has previously been re-ported as 4.5 GPa for a coating containing 17.5 vol% poros-ity.
+[24]Figure 9 shows the relationship between Vickers
+microhardness and density for both the HVOF and APS depos-ited YSZ coating as well as sintered zirconia compacts of knowndensity from this and previous work.
+[25]The plot clearly shows
+that the microhardness values of the sintered compacts and ther-mal spray deposited coatings follow an exponential trend incoating porosity as predicted by others.
+[25,26]
+3.2.4 Phase Composition of HVOF vs APS Deposited
+YSZ Coatings. The XRD patterns of HVOF and APS coatings
+are shown in Fig. 10 along with the pattern for the feedstockpowder. The monoclinic phase, although present in the feed-stock powders used for HVOF deposition, was absent from theresulting coatings, suggesting that, in the present work, particletemperatures attained during thermal spraying were high enoughto induce the monoclinic to tetragonal phase transition, which
+Fig. 7 Cross-sectional view of grain structures of YSZ coatings de-
+posited by (a)HVOF and (b)APS at 40 000 ×magnifications. The
+HVOF deposited coating has a more uniform grain structure. (a) HVOF
+deposited YSZ coating has an average grain size of 141 nm as deter-mined by XRDLB. (b) APS deposited YSZ coating has an average grainsize of 172 nm as determined by XRDLB.
+Fig. 8 Cross-sectional view of fracture surfaces of YSZ coatings de-
+posited by (a)HVOF and (b)APS at 4000 ×.(c)The intrasplat columnar
+structure is absent from the HVOF deposited YSZ coating, which ex-hibits fine, equiaxed crystallites. (d)APS deposited YSZ coating frac-
+ture surface shows a columnar intrasplat structure indicative of direc-tional solidification during splat quenching typical of air plasma spraydeposited coatings.
+222—Volume 12(2) June 2003 Journal of Thermal Spray TechnologyPeer Reviewed
+
+begins at ∼590°C and is complete at ∼800°C. Clearly, the te-
+tragonal phase is dominant in the HVOF coatings. In compari-
+son, a small amount of monoclinic phase was found in the APScoating, as shown in Fig. 10. A slow scan rate of 0.1 °/min from
+72-76 °was used to confirm the absence of the cubic phase from
+the starting powder and both coatings types. For both the HVOFand APS coatings, the diffraction patterns showed a small peakat 44 °, which corresponds to the {111} peak of the underlying
+NiCrAlY bond coat.
+The quenched-in tetragonal phase is common in air plasma
+spray thermal barrier coatings.
+[27-29]The monoclinic phase,
+however, is detrimental. More than 5 vol.% of the monoclinicphase means coating de-stabilization on cooling is possible,which would resulting in cracking and premature coating spall-ation. In general, air plasma spray coatings containing 0-1 vol.%of the monoclinic phase have higher resistance to thermalshock.
+[27]In the present study, a slow scan from 27-29 °con-
+firmed the presence of a small (<1 vol.%) amount of the mono-clinic phase in the APS coatings deposited at Engelhard Corpo-ration and did not reveal the presence of any monoclinic phase inthe HVOF coating.4. Conclusions
+Yttria-stabilized zirconia coatings were deposited by HVOF
+within a narrow range of spray distances (75-125 mm) and sev-eral hydrogen-to-oxygen ratios having adiabatic flame tempera-tures above the YSZ melting temperature. The microstructure ofthe HVOF deposited YSZ coatings compared well with thosedeposited by APS. Porosity, microhardness, grain size, andphase constituents were very similar between the HVOF andAPS YSZ coatings. Additionally, there may be some benefitsoffered by HVOF deposition of YSZ, including deposition of afiner and more homogeneous grain microstructure and creationof highly stabilized coatings.
+The powders used for this study had a mean particle size of 38
+µm and contained 2 vol.% 10-20 µm particles. Calculations ofthe adiabatic flame temperatures both within the HVOF spraynozzle and along the flame path indicate that the temperature ofthe HVOF jet using hydrogen fuel gas is high enough to at leastpartially melt small ( ∼10 µm) zirconia particles. Using experi-
+mentally determined spray conditions deemed necessary to pro-duce adherent coatings (i.e., spray distances of 75-125 mm), theTable 3 APS and HVOF Spray YSZ Coating Properties
+Deposition
+ProcessPorosity,
+vol.%Gain Size,
+nmSurface
+Roughness, µmMicrohardness,
+GPaPhase
+Constituents
+HVOF 21 ± 6.3 141 13.1 ± 1.6 5.5 ± 0.56 t
+APS 26 ± 4.3 172 10.1 ± 1.4 5.2 ± 0.69 t, minor mAPS NiCrAIY …… 8.95 ± 0.5 ……
+Fig. 9 Vickers microhardness as a function of density for sintered YSZ compacts ( /H12135) prepared using the Tosoh Corp. TZ-3Y powders used later for
+HVOF deposition. The HVOF (5.46 ± 0.56 GPa) and APS (5.20 ± 0.69 GPa) deposit ed YSZ coatings ( /H12331) used in this work are also represented.
+The data represented for lower than 10% porosity were taken from Ref. 24 ( /H17009). The empirical curve-fit through the data, H= 16.807 e−0.06PR2= 0.95,
+is representative of the microhardness dependence on porosity.
+Journal of Thermal Spray Technology Volume 12(2) June 2003—223Peer Reviewed
+
+Fig. 10 XRD patterns for (a)starting powder, (b)HVOF coatings, and (c)APS coating.
+(†) Commercial YSZ feedstock powder manufactured by the Tosoh Corp. was used this study. ( ††) Air plasma spray coating was deposited using a
+different YSZ feedstock powder.
+224—Volume 12(2) June 2003 Journal of Thermal Spray TechnologyPeer Reviewed
+
+particle temperatures required for the deposition of small (10
+µm) and mean diameter (38 µm) particles were modeled. Meandiameter particles ( ∼38 µm) experience temperatures only on the
+order of 0.59-0.60 T
+msuggesting that, for these particles, sinter-
+ing rather than melting may assist in particle cohesion duringHVOF thermal spray deposition.
+Acknowledgments
+The authors wish to thank the Office of Naval Research
+(ONR) for funding this work through grant #N00014-97-1-0560. The authors also wish to thank the Particulate MaterialsCharacterization (PMC) Laboratory at The Pennsylvania StateUniversity where particle size measurements were performed.
+References
+1. W.J. Brindley: “Thermal Barrier Coatings of the Future, ”J. Therm.
+Spray Technol. , 1997, 6(1), pp. 3-4.
+2. D.W. Parker and G. Kutner: “HVOF-Spray Technology —Poised for
+Growth, ”Adv. Mater. Proc., 1991, 4,pp. 68-74.
+3. S. Joshi and R. Sivakumar: “Particle Behavior During High Velocity
+Oxy-Fuel Spraying, ”Surf. Coat. Technol. , 1991, 50,pp. 67-74.
+4. P.E. Arvidsson: “Comparison of Superalloy Coatings Sprayed With
+Plasma and HVOF, ”Powder Metall. Int., 1992, 24,pp.176-79.
+5. H. Kreye, S. Zimmermann, and P. Heinrich: “The Role of the Fuel Gas
+in the HVOF Process ”inThermal Spraying: Current Status and Future
+Trends , C.C. Berndt, ed., High Temperature Society of Japan, Osaka,
+1995, pp. 393-98.
+6. S.V. Joshi: “Comparison of Particle Heat-up and Acceleration During
+Plasma and High Velocity Oxy-Fuel Spraying, ”Powder Metall. Int. ,
+1992, 24,pp. 373-77.
+7. B. Kadyrov, Y. Evdokimenko, V. Kisel, and E. Kadyrov: “Calculation
+of the Limiting Parameters for Oxide Ceramic Particles During HVOF
+Spraying ”in1994 Thermal Spray Industrial Applications , C.C. Berndt
+and S. Sampath, ed., ASM International, Materials Park, OH, 1994, pp.245-50.
+8. C.M. Hackett and G.S. Settles: “Turbulent Mixing of the HVOF Ther-
+mal Spray and Coating Oxidation ”in1994 Thermal Spray Industrial
+Applications , C.C. Berndt and S. Sampath, ed., ASM International, Ma-
+terials Park, OH, 1994, pp. 307-12.
+9. V.L. Tellkamp, M.L. Lau, A. Fabel, and E.J. Lavernia: “Thermal Spray-
+ing of Nanocrystalline Inconel 718, ”NanoStruct. Mater., 1997, 9,pp.
+489-92.
+10. D.A.J. Ramm, T.W. Clyne, A.J. Sturgeon, and S. Dunkerton: “Correla-
+tions Between Spraying Conditions and Microstructure for AluminaCoatings Produced by HVOF and VPS ”in1994 Thermal Spray Indus-
+trial Applications , C.C. Berndt and S. Sampath, ed., ASM International,
+Materials Park, OH, 1994, pp. 239-44.
+11. A.J. Sturgeon, M.F.D. Harvey, and F.J. Blunt: “The Influence of Fuel
+Gas on the Microstructure and Wear Performance of Alumina CoatingsProduced by the High Velocity Oxyfuel (HVOF) Thermal Spray Pro-cess, ”Brit. Ceram. Proc. , 1995, 54,pp. 57-64.
+12. Anon: “HVOF Spraying of Thermal Coatings —TWI, Abington, Cam-
+bridge, UK, ”Metallurgia , 1995, 62(3), p. 136.
+13. M.S. Cole and R. Walker: “High Temperature Erosion Properties of
+Thermal Barrier Coatings Produced by Acetylene Sprayed High Veloc-ity Oxygen Fuel Process ”inThermal Spray, Surface Engineering via
+Applied Research , C.C. Berndt, ed., ASM International, Materials Park,
+OH, 2000, pp. 1191-99.
+14. S. Stecura: “Optimization of the NiCrAlY/ZrO
+2-Y2O3Thermal Barrier
+System, ”Adv. Ceram. Mater. , 1986, 1(1), p. 68.
+15. V.S. Stubican, J.R. Hellmann, and S.P. Ray: “Defects and Ordering in
+Zirconia Crystalline Solution, ”Mater. Sci. Monographs , 1982, 1,pp.
+257-61.
+16. E. Underwood: “Quantitative Metallography ”inASM Metals Hand-
+book Metallography and Microstructures , Vol. 9, J.R. Davis, ed., ASM
+International, Metals Park, OH, 1985, p. 123.
+17. D.B.Cullity: Elements of X-Ray Diffraction , 2nd ed., Addison-Wesley,
+Reading, MA, 1978.
+18. D. Cheng, Q. Xu, G.Trapaga, and E.J. Lavernia: “A Numerical Study of
+High-Velocity Oxygen Fuel Thermal Spraying Process. Part I: GasPhase Dynamics, ”Metall. Mater. Trans. A, 2001, 32(7), pp. 1609-20.
+19. M.A. Saad: Compressible Fluid Flow , 2nd ed., Prentice Hall, Engle-
+wood Cliffs, NJ, 1985, p. 83.
+20. H.H. Tawfik and F. Zimmerman: “Mathematical Modeling of the Gas
+Powder Flow in HVOF Systems, ”J. Therm. Spray Technol. , 1997, 6(3),
+pp. 345-52.
+21. F. Takahashi, M.D. Vangsness, M.D. Durbin, and W.J. Schmoll:
+“Structure of Turbulent Hydrogen Jet Diffusion Flames With or With-
+out Swirl ”inProceedings of the ASME Heat Transfer Division , Vol.
+317-2, R.J. Cochran, ed., American Society of Mechanical Engineers,New York, NY, 1995, pp. 183-93.
+22. J.C. Lau, P.J. Morris, and M.J. Fisher: “Measurements in Subsonic and
+Supersonic Free Jets Using a Laser Velocimeter, ”J. Fluid Mech. , 1979,
+93(1), pp. 1-27.
+23. X. Yang and S. Eidelman: “Numerical Analysis of a High-Velocity
+Oxygen-Fuel Thermal Spray System, ”J. Thermal Spray Technol. ,
+1996, 5(2), pp. 175-84.
+24. W. Kollenberg and J. Decker: “Influence of Powder-Characteristics on
+the Microstructure of Ceramic Plasma Spray Coatings, ”Fresenius J.
+Anal. Chem. , 1993, 346, pp. 327-33.
+25. B.A. Cottom and M.J. Mayo: “Fracture Toughness of Nanocrystalline
+ZrO
+2-3mol%Y2O3Determined by Vickers Indentation, ”Scripta
+Mater., 1996, 34(5), pp. 809-14.
+26. R.W. Rice: Porosity of Ceramics , M. Dekker, New York, NY, 1998.
+27. R.A. Miller, R.G. Garlick, and J.L. Smialek: “Phase Distributions in
+Plasma-Sprayed Zirconia-Yttria, ”Ceram. Bull. 1983, 62(12), pp. 1355-
+58.
+28. P.D. Harmswarth and R. Stevens: “The Microstructure of Zirconia
+Thermal Barrier Coatings, ”Brit. Ceram. Proc. 1989, 42,p. 123.
+29. R. Taylor, J.R. Brandon, and P. Morrell: “Microstructure, Composition
+and Property Relationships of Plasma-Sprayed Thermal Barrier Coat-ings, ”Surf. Coat. Technol. , 1992, 50,pp. 141-49.
+Journal of Thermal Spray Technology Volume 12(2) June 2003 —225Peer Reviewed
+View publication statsView publication stats

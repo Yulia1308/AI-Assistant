@@ -1,0 +1,2346 @@
+materials
+Review
+Critical Raw Materials Saving by Protective Coatings under
+Extreme Conditions: A Review of Last Trends in Alloys and
+Coatings for Aerospace Engine Applications
+Maria Luisa Grilli1,*, Daniele Valerini2, Anca Elena Slobozeanu3,*, Bogdan O. Postolnyi4,5,
+Sebastian Balos6, Antonella Rizzo2and Radu Robert Piticescu3
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Citation: Grilli, M.L.; Valerini, D.;
+Slobozeanu, A.E.; Postolnyi, B.O.;
+Balos, S.; Rizzo, A.; Piticescu, R.R.
+Critical Raw Materials Saving by
+Protective Coatings under Extreme
+Conditions: A Review of Last Trends
+in Alloys and Coatings for Aerospace
+Engine Applications. Materials 2021 ,
+14, 1656. https://doi.org/10.3390/
+ma14071656
+Academic Editor: Daniel de la Fuente
+Received: 3 February 2021
+Accepted: 22 March 2021
+Published: 28 March 2021
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2021 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).1ENEA—Italian National Agency for New Technologies, Energy and Sustainable Economic Development,
+Casaccia Research Centre, Via Anguillarese 301, 00123 Rome, Italy
+2ENEA—Italian National Agency for New Technologies, Energy and Sustainable Economic Development,
+Brindisi Research Centre, S.S. 7 Appia—km 706, 72100 Brindisi, Italy; daniele.valerini@enea.it (D.V .);
+antonella.rizzo@enea.it (A.R.)
+3National R&D Institute for Nonferrous and Rare Metals—IMNR, 102 Biruintei Blvd, Pantelimon,
+077145 Ilfov, Romania; rpiticescu@imnr.ro
+4IFIMUP—Institute of Physics for Advanced Materials, Nanotechnology and Photonics, Department of
+Physics and Astronomy, Faculty of Sciences, The University of Porto, 687 Rua do Campo Alegre,
+4169-007 Porto, Portugal; b.postolnyi@gmail.com
+5Department of Nanoelectronics and Surface Modiﬁcation, Sumy State University, 2 Rymskogo-Korsakova St.,
+40007 Sumy, Ukraine
+6Department of Production Engineering, Faculty of Technical Science, University of Novi Sad, Novi Sad,
+Trg Dositeja Obradovica 6, 21000 Novi Sad, Serbia; sebab@uns.ac.rs
+*Correspondence: marialuisa.grilli@enea.it (M.L.G.); a.slobozeanu@imnr.ro (A.E.S.);
+Tel.: +39-063-048-6234 (M.L.G.); +40-213-522-046 (A.E.S.)
+Abstract: Several applications, where extreme conditions occur, require the use of alloys often con-
+taining many critical elements. Due to the ever increasing prices of critical raw materials (CRMs)
+linked to their high supply risk, and because of their fundamental and large utilization in high tech
+products and applications, it is extremely important to ﬁnd viable solutions to save CRMs usage.
+Apart from increasing processes’ efﬁciency, substitution, and recycling, one of the alternatives to
+preserve an alloy and increase its operating lifetime, thus saving the CRMs needed for its manufactur-
+ing, is to protect it by a suitable coating or a surface treatment. This review presents the most recent
+trends in coatings for application in high temperature alloys for aerospace engines. CRMs’ current
+and future saving scenarios in the alloys and coatings for the aerospace engine are also discussed.
+The overarching aim of this paper is to raise awareness on the CRMs issue related to the alloys and
+coating for aerospace, suggesting some mitigation measures without having the ambition nor to give
+a complete overview of the topic nor a turnkey solution.
+Keywords: critical raw materials; protective coatings; thermal barrier coatings; aerospace engine
+blades; Ni-superalloys; Ti-based alloys
+1. Introduction
+The ﬁrst debates about the supply risk of strategic materials date back to the late 1930s,
+but in the last ten years, a great concern has arisen about the supply security of metals and
+other strategic elements, especially from import-dependent industrialized countries such
+as the EU, Japan, and USA, whose high-tech products are strongly dependent on them.
+Since 2011, the EU released a list of strategic elements and materials, the so called “Critical
+Raw Materials (CRMs) list” [ 1], which is updated every three years to take into account
+the evolving scenarios of demand from industry (economic importance) and supply risk
+of the critical elements. “ Economic importance looks in detail at the allocation of raw materials
+to end-uses based on industrial applications. Supply risk looks at the country-level concentration
+Materials 2021 ,14, 1656. https://doi.org/10.3390/ma14071656 https://www.mdpi.com/journal/materials
+
+Materials 2021 ,14, 1656 2 of 47
+of global production of primary raw materials and sourcing to the EU, the governance of supplier
+countries, including environmental aspects, the contribution of recycling (i.e., secondary raw
+materials), substitution, EU import reliance and trade restrictions in third countries ” [2].
+Figure 1reports the chart with all the materials considered in the last CRMs list
+released in 2020 [ 3], where the critical raw materials are marked in red (square) and pink
+(circle) colours.
+” 
+ 
+solutions has translated into raw materials demands, leading to “new entries” such as 
+Figure 1. CRMs in 2020 for the EU (adapted from Ref. [ 3]). LREEs and HREEs stand for light and heavy rare earth elements
+(REEs), respectively.
+It is noticeable how the deployment of renewable energy generation and e-mobility
+solutions has translated into raw materials demands, leading to “new entries” such as
+lithium, which was never included in the previous CRM lists. Moreover, many of the
+raw materials assessed in the 2020 list are also essential for the development of other
+strategic sectors such as defence and aerospace, robotics and digital technologies, and
+3D manufacturing.
+Jin et al. carried out a study on existing works about critical materials, analyzing
+methodologies for determining the critical raw materials and aiming to illustrate a criticality
+research area map as well as research gaps [ 4].
+Ku and Hung recently introduced methods to identify at-risk, critical materials, and
+outlined general strategies to address challenges related to CRMs issues, analyzing some
+
+Materials 2021 ,14, 1656 3 of 47
+of the technical aspects associated with the production, processing, and recycling of such
+materials [ 5].
+A systematic approach for materials selection in a critical raw material perspective,
+was recently proposed by Ferro and Bonollo, who developed a method allowing the
+selection of the alloy for the current application that minimizes its criticality associated
+with CRMs [ 6].
+Saving CRMs can be achieved by their substitution, i.e., the reduction or the complete
+elimination of a particular CRM in the considered application. This can be obtained by
+replacing/reducing the critical element content in the alloy material by the use of non-
+critical alternative elements, or totally replacing the alloy itself and/or the whole fabrication
+process. Another way to save CRMs’ content avoiding their replacement, especially if
+the alloy is submitted to severe operating conditions, is by the application of surface
+coatings or surface treatments, therefore increasing the lifetime of the coated component
+and indirectly saving the CRMs consumption for the alloy’s manufacturing [ 7–9]. Additive
+manufacturing (AM) of metal alloys and the use of secondary raw materials (recovered
+through recycling technologies) are two other important approaches contributing to face
+CRMs shortage. However, recycling is out of the scope of the present manuscript, and
+additive manufacturing will be only brieﬂy mentioned, being more extensively discussed
+in [10] by some of the authors of this manuscript. Our review will be manly focused on Ni-
+and Ti-based alloys used in aerospace turbines and, especially, on the use of coatings on
+these alloys.
+Coatings are extremely useful to protect substrates materials when severe operating
+conditions occur, because they are able to enhance the performance of the coated materials
+to withstand high temperatures, corrosive environments, high wear rates, etc. Among
+the various extreme conditions, this paper is focused on high temperatures to which alloy
+materials for aerospace engine parts are submitted. Such alloys contain several critical
+and near critical elements such as Ni, Cr, Co, Mo, W, Ti, Ta, Nb, Hf, Si, C, Re, Ru, etc.,
+and many coatings normally employed in aircraft engines for protection purposes contain
+CRMs as well. The end uses in EU for some of these elements as resulting from the 2020
+EU reports [ 11,12] are shown in Figure 2.
+Although nickel (Ni) is not included in the 2020 EU CRMs list, it is closely monitored by
+the EU Commission because its demand is expected to increase in the next years, mainly due
+to the growing market of batteries for electric vehicles. Fo r this reason, it cannot be excluded
+that nickel will enter the CRMs list in the next years. In the E U market, nickel is mainly used
+for alloys, including alloyed steel and non-ferrous alloys for aerospace applications.
+Titanium, cobalt, and tantalum are already included in the 2020 EU CRMs list. Tita-
+nium (Ti) entered the list only in 2020, and its economic importance is also justiﬁed by
+its import reliance close to 100% for the EU member states and by the increased range of
+applications as a result of its use in the transport sector (i.e., in titanium alloys used in
+turbine engines) during the 20th century. One of the most signiﬁcant applications of Ti is in
+lightweight high-strength alloys for aeronautics, space, and defence, where its light weight
+results in better performance with lower fuel consumption. The use of cobalt (Co) in alloys,
+such as superalloys for gas turbine engines, is the major application for cobalt in the EU.
+Similarly, a great share of tantalum (Ta) consumption in the EU is dedicated to superalloys
+for the aerospace sector.
+At the same time, other CRMs have signiﬁcant importance for the use in alloys and
+superalloys for aeroengines. For example, even though the largest end use of tungsten
+(W) is in cemented carbides, it is often used in superalloys for engines and turbines.
+Around 18% of niobium (Nb) consumption in the EU is for the production of alloys and
+superalloys, especially high strength low alloy (HSLA) steels for vehicles bodies and gas
+and oil pipelines, but also for turbines. Beryllium (Be) is used for several applications, like
+in defence, transportation, and energy. Thanks to its chemical, mechanical, and thermal
+properties, Be can be employed in low weight and high rigidity components like in the
+aerospace sector.
+
+Materials 2021 ,14, 1656 4 of 47
+ 
+’
+Figure 2. End uses of some materials contained in superalloys. Graphs taken from the EU reports [ 11,12].
+Another class of CRMs that ﬁnds usage in the aerospace sector is the one of REEs.
+Most of their use in the EU is aimed at applications in catalysts, glass, batteries, lighting
+devices, and magnets, but a signiﬁcant amount is also used in metallurgy and ceramics.
+For example, gadolinium (Gd) is used in metallurgical applications for improving the
+mechanical characteristics of alloys, like workability and resistance to high temperature
+oxidation. Additionally, Yttrium (Y) is used as an additive in alloys to increase their
+strength, while its main use in the EU is in the production of refractory ceramics like
+yttria-stabilized zirconia (YSZ). Indeed, several REEs are even used in thermal barrier
+coatings, as shown in next paragraphs.
+Chromium (Cr) and molybdenum (Mo) are quasi-critical materials, with a high eco-
+nomic importance for the EU and at the edge of criticality (see Figure 1), and they are
+both largely used in alloys and superalloys for the aerospace sector since they confer
+high-temperature and corrosion-resistance properties to the alloys.
+Other elements, such as rhenium and ruthenium, are also worth mentioning in this
+framework, as they are expensive and rare materials that are used to improve the properties
+of alloys used in aerospace technologies. Rhenium (Re) is not included in the 2020 EU
+CRMs list, however it is one of the rarest elements in the Earth’s crust and more than 80%
+of Re consumption is dedicated to the aerospace sector, especially as dopant in superalloys
+to increase their resistance to creep and fatigue. Moreover, even if recycling can provide
+for a signiﬁcant part of its demand, Re request is expected to increase in next years as
+a consequence of the increasing air trafﬁc. Ruthenium (Ru) is a CRM belonging to the
+class of platinum group metals (PGMs). It is a rare element as well, and it is included
+in last generations of aerospace Ni superalloys to improve their thermal resistance, thus
+contributing to the high cost of these alloys.
+It is then clear that, due to the high number of critical or quasi-critical materials
+contained in turbine engines and their economic importance for the EU markets, different
+solutions should be adopted to achieve effective CRMs saving. Apart from their com-
+plete substitution, which is often almost impossible or would require a drastic revolution
+
+Materials 2021 ,14, 1656 5 of 47
+in present industrial technologies and processes, the use of surface coatings or surface
+treatments represents a valuable strategy to this goal.
+This paper deals with the analysis of the alloys and coatings for the aerospace engine,
+aiming at providing future perspectives about CRMs saving and CO 2reduction. Some
+results are also reported about an innovative thermal barrier coating (TBC) system obtained
+by doping zirconium oxide with mixed rare earth oxides (as yttrium oxide substitutes)
+occurring in the natural composition as extracted directly from monazite concentrate
+minerals through an efﬁcient and green route [ 13]. This study, carried out by some of the
+authors of this manuscript in the frame of the EU ERA-MIN 2 project MONAMIX, New
+concepts for efﬁcient extraction of mixed rare earths oxides from monazite concentrates
+and their potential use as dopant in high temperature coatings and sintered materials, is
+still in progress.
+Due to vastness of the topics, this manuscript aims to provide an analysis of Ti-
+and Ni-based alloys and coatings for the aerospace engine from the CRM perspective, to
+raise awareness over CRMs issues, more than having the ambition to give an exhaustive
+overview on the topics and a turnkey solution. With respect to previously published
+works, mainly focused on a speciﬁc issue, a comprehensive study is reported here, encom-
+passing several topics: CRMs, Ni-, and Ti-based alloys, coatings, surface treatments, and
+manufacturing processes.
+2. Aircraft Engines and CRMs
+2.1. Materials for Aircraft Engines
+The basic conﬁguration of a turbojet engine is: (i) an air intake, (ii) a compressor
+or a fan, (iii) a combustor or a combustion chamber, (iv) a turbine, and (v) an exhaust
+nozzle (Figure 3). The engine operates by taking up air, compressing it into the smallest
+volume possible, mixing it with fuel, and burning it inside the combustion chamber. The
+ejected hot gases from the hot air–fuel mixture generate the force necessary to propel the
+aircraft. To increase the engine efﬁciency, attention to aerodynamic designs for compressor
+and turbines, search for improved cooling technology for turbine blades, and advances
+in alloys and coatings materials and manufacturing technologies are necessary to obtain
+engines with increased power, improved fuel efﬁciency, reduced CO 2and NO xemission,
+and reduced noise generation [ 14].
+According to thermodynamics, the higher the combustion chamber temperature,
+the higher the performances, therefore as engines have become hotter, the materials for
+the combustion chamber have changed from heat-resistant steels to heat-resistant alloys
+containing nickel or cobalt [ 15].
+–
+chamber, and turbine’s blade extracts energy from the high
+– –
+–
+hottest parts of future engines. In the “beyond the Ni superalloys era”, transition metal 
+–
+Figure 3. Schematic of a turbo jet engine [ 16].
+In the compressor section, axial or radial according to the ﬂow vein shape, where air
+taken into the engine by the fan is compressed, the materials generally used are Fe-, Ni- and
+Ti-based heat resistant alloys. The compressor can reach temperatures up to 1000◦C and
+the air pressure is raised up to 30 times. In the combustor section, where the compressed air
+
+Materials 2021 ,14, 1656 6 of 47
+is mixed with fuel and a high energy airﬂow is generated to propel the aircraft, extremely
+hot volumes of gases are produced, which are routed into the turbine engine and through
+the exhaust creating thrust. The temperature inside the combustor can reach 1500–1600◦C.
+The combusted gases from the combustion chamber go to the turbine section consisting
+of a high-pressure (HP) and a low-pressure (LP) turbine. The turbine is connected to the
+compressor through a shaft or spool which passes along the combustion chamber, and
+turbine’s blade extracts energy from the high-pressure gases. Therefore, blades and vanes
+of the high-pressure turbine section of aircraft jet engines are the most stressed components,
+submitted to harsh environments, high temperature and high load, i.e., high temperature
+gradients (700–1200◦C) and severe stresses (100–800 MPa). The high operation temperature
+can limit the performance of the turbine blades and therefore of the turbine engine itself,
+thereby making them more vulnerable to creep and corrosion failure, while vibrations in the
+turbine engine can result in fatigue failure [ 17]. For those high-temperature engine parts,
+Ni-based superalloys are nowadays the most widely used materials. However, advanced
+modern aeroengines can reach temperatures as high as 1600◦C in the hottest sections,
+thus exceeding the melting temperature of Ni-based superalloys (~1200–1300◦C). To
+overcome this limitation, many research studies are conducted to ﬁnd possible alternative
+materials, such as silicide alloys, Co-based superalloys, Mo and Nb-based alloys, and
+refractory high entropy alloys (RHEAs) [ 18,19]. A very recent paper from Tsakiropoulos
+reviewed some of the last trends in the search for metallic materials alternative to Ni-based
+superalloys able to withstand the temperature of the hottest parts of future engines. In the
+“beyond the Ni-superalloys era”, transition metal TM and refractory metal RM aluminides
+and silicides with higher melting points (1800–1900◦C) were proposed [ 20]. Suitable
+alternative materials should fulﬁl several simultaneous requirements, such as the capability
+to withstand higher temperatures together with oxidation and corrosion resistance, fracture
+resistance, and light weight.
+In order to withstand the high heat loads experienced in the combustor region of the
+engine during ﬂight, actively cooled panels are employed. Herein, a fuel before being
+injected into the combustor serves as a coolant and is made to ﬂow through the combustor
+heat exchanger panels such that the material and coolant temperatures are maintained
+below their critical limits. A few of the candidate materials considered for the active panels
+of the engine are Nb alloy Cb 752 and Ni alloy Inconel X-750. It was shown that Inconel
+X-750 is capable of sustaining high heat transfer coefﬁcients with fuel/coolant heat gain
+well below fuel coking temperature with moderate weight to area ratio [ 21]. Vermaak and
+co-workers analyzed (in respect with Inconel X-750) the potential use of some other metallic
+materials for active cooled applications and reached the following conclusions: Cu-based
+alloy GRCop-84 requires a much bulkier structure to withstand the same thermomechanical
+environment, although its conductivity exceeds that for INCONEL X-750 by over an order
+of magnitude; the use of Ti- β21S alloy is limited due to its low softening temperature as
+well as the pressure induced stresses; Nb-based refractory alloy C-103 exhibits unexpected
+similarities with INCONEL X-750 [ 22].
+Apart from cooling, whatever the base material for the hottest parts of the engine,
+an additional crucial step to keep the temperature of the components below the critical
+point is the realization of proper thermal barrier coatings. As a consequence, continu-
+ous improvements are sought through extensive research on the whole system made of
+superalloy/bond coat/thermal barrier [ 23].
+Advanced aeroengine designs are recently oriented towards the reduction of speciﬁc
+fuel consumption (SFC) and increase of thrust-to-weight ratio, heat-resistance as well as
+light weight. Therefore, the nickel alloys used in the low-pressure part of the turbines are
+being substituted by titanium aluminide, which boasts superior properties [ 15]. TiAl-based
+alloys have several advantages such as low density, high stiffness, high yield strength, and
+good creep resistance under service temperatures up to 900◦C, however they suffer from
+oxidation corrosion at operating temperature exceeding 750◦C [24,25]. Additionally, in
+
+Materials 2021 ,14, 1656 7 of 47
+this case, the whole system Ti-based alloy/bond coat/thermal barrier must be optimized
+to guarantee Ti alloys to operate under harsh service conditions.
+It is worth noting that the global market for the aircraft industry has a strong increasing
+trend. In 2019, Airbus forecasted an annual growth of 4.3%, requiring about 39,200 new
+passengers and dedicated freighter aircrafts over the next 20 years. Despite passenger
+travel activity decreasing sharply in 2020 due to the COVID-19 pandemic, a long-term
+recovery and a return to rapid growth in the aviation industry are expected [ 26]. Therefore,
+there is a growing need for new commercial airplanes with improved fuel efﬁciency and
+reduced pollution emissions [ 27]. Optimizing aircraft loads and thus decreasing fuel
+consumption and emissions per passenger, and improving aircrafts reliability will have
+therefore a very high impact on costs, environment, and safety. Because engines are the
+key components of aircrafts, improving the safety, reliability, and economy of engines
+is crucial. To this aim, machine learning is emerging as a promising tool for predicting
+the remaining useful life (RUL) of the aircraft engine, allowing previsions on operation
+and maintenance [ 28–30]. The role of machine learning in revolutionizing, redeﬁning the
+modern scientiﬁc, technological, and industrial landscapes for aerospace engineering is
+reviewed in ref. [ 31].
+Actually, the global AM market is worth 12 billion US dollars and is expected to reach
+about 30 billion US dollars in 2028. Machine learning technology is foreseen to make
+AM processes of metallic alloys for aerospace cheaper and faster [ 32]. AM techniques
+allow for reduced material waste and energy usage, easy prototyping, and optimization
+of components. The substrate metallic materials can be a wrought product, a forging, a
+casting, or a defective/damaged part [ 33]. For the aircraft industry, AM may be applied for
+the manufacture of components, the repair of components, and the manufacture and repair
+of tooling. Regarding blades and vanes, the potentialities of AM seems higher in repairing
+than on manufacturing of components, due to the little reduction in buy-to-ﬂy ratio it may
+provide [ 33]. In October 2020, Satair, an Airbus subsidiary, delivered the A320ceo wingtip
+fences manufactured with the use of additive manufacturing, which was claimed as “ the
+ﬁrst certiﬁed metal printed ﬂying spare part ” [34].
+However, several drawbacks should be solved before commercialization and further
+work is still required for AM process optimization. In fact, because AM can be described as
+a multilayer/repeated welding process, the manufactured component is susceptible to the
+formation of weld-cracking defects [ 35]. Moreover, the problems of high residual stresses
+due to rapid cooling rates associated with AM processes still must be solved.
+The next section will brieﬂy describe the Ni-based superalloys and Ti-based alloys
+mostly used in compression and combustion chambers of jet engines (Figure 4), while
+Section 3will review the coatings used for protection of these alloys.
+ 
+–
+Figure 4. Distribution of Ni and Ti-based alloys in the aircraft engine. Reprinted from [ 36] with
+permission from Elsevier.
+
+Materials 2021 ,14, 1656 8 of 47
+2.2. Ni-Based Superalloys
+Ni superalloys constitute about 50% of the total mass of advanced aircraft engine [ 37]
+and they represent the most used materials in turbine engines, thanks to their peculiar
+characteristics, such as great resistance against oxidation, corrosion, creep, and stress
+rupture at high temperature, providing them high strength and strong fatigue resistance
+under operating conditions. Compared to other alloys like aluminum and titanium al-
+loys, used in lower-temperature zones and creeping at relatively low temperatures (e.g.,
+above 150–350◦C),nickel superalloys can resist creep at several hundred degrees higher
+temperature [ 36]. Due to the complex composition and microstructure of Ni-based super-
+alloys, the resulting properties of the ﬁnal component (turbine blade or other elements
+in the aeroengine) are strongly dependent on the fabrication process employed. Based
+on the fabrication method, Ni superalloys are generally classiﬁed into wrought and cast
+superalloys, but the casting techniques strongly evolved from the early sixties onwards
+(Figure 5), allowing the achievement of better performing alloys. Brieﬂy summarizing a
+typical process for the fabrication of a superalloy piece, the initial step is melting the base
+raw materials, like in the vacuum induction melting (VIM) stage. Then, the resulting alloy
+can be directly passed to the casting and wrought stage, or subjected to some additional
+remelting steps, for example, by means of arc remelting, in order to improve the grain
+size and reduce particle segregation before the successive casting stages. Through the
+use of conventional casting processes, the resulting components present a polycrystalline
+structure that, however, is limited to low temperature resistance (Figure 5). The subsequent
+introduction of advanced casting methods, like the directional solidiﬁcation (DS) and
+single crystal (SX) production techniques, has played a fundamental role in increasing the
+strength of HP turbine blade alloys against creep and fatigue during service.
+ 
+like structure (seen also in cast alloys) which affects the isotropy of the alloy’s properties, 
+–
+phase microstructure formed by a γ matrix phase 
+centred cubic (FCC) structure and a cuboidal γ′ precipitate that exhi
+Co, Re, Cr, Mo, Fe, Y, etc., can act as alloying elements that stabilize the γ phase and pro-
+14 9.5 4    -  -  0.17 0.02 4 
+Figure 5. Temperature limit of superalloys for the aircraft turbine. Reprinted from [ 36] with permis-
+sion from Elsevier.
+As an alternative to the casting process of the melted alloy, powder metallurgy is also
+employed for the fabrication of single crystal turbine blades. In this technique, superalloy
+powders obtained from the initial melting stage are then further processed and consolidated
+by hot isostatic pressing (HIP) [ 38,39]. This method is reported to allow alloying more
+elements with uniform composition, grain size, and phase composition, and with reduced
+segregation and porosity. However other side effects can be obtained, like contamination
+or prior particle boundaries (PPB). As further steps before the completion of the ﬁnal
+component, the casted or HIP alloy must be subjected to heat and aging treatments to
+improve its mechanical properties.
+The trend toward production of metallic materials in powder form has also fostered
+the development of AM approaches for the synthesis of engine components, enabling
+the fabrication of geometrically complex parts in near net shape form with rapid transfer
+
+Materials 2021 ,14, 1656 9 of 47
+of 3D designs to ﬁnal components. Despite the microstructure of Ni-superalloys parts
+manufactured by AM being different from conventional cast and wrought ones, due to a
+dendrite-like structure (seen also in cast alloys) which affects the isotropy of the alloy’s
+properties, post-processing treatments, for example HIP and aging heat treatments, may be
+applied to heal the defects caused by the AM process.
+Table 1reports the most used Ni-based superalloys for engine applications [ 40–42].
+The excellent mechanical properties of Ni-based superalloys are related to their microstruc-
+ture. They have a characteristic two-phase microstructure formed by a γmatrix phase
+with a face-centred cubic (FCC) structure and a cuboidal γ′precipitate that exhibits an
+FCC-based L12-ordered structure (Figure 6) [43]. Ni-based superalloys may contain up
+to 15 elements and most of them are CRMs. As shown in Figure 7, several elements like
+W, Co, Re, Cr, Mo, Fe, Y, etc., “many of which CRMs”, can act as alloying elements that
+stabilize the γphase and promote the solution strengthening [ 44,45].
+Table 1. Nominal chemical compositions, wt.%, of Ni-based alloys. Adapted from [ 42].
+Alloy Cr Co Mo Fe Al Ti Ru Mn Ta Re Hf C B W Nb Y Zr Other
+Conventionally cast alloys
+Rene 80 14 9.5 4 - 3 5 - - - - - 0.17 0.02 4 - - 0.03 -
+MAR-M200 9 10 - 5 2 - - - - - 0.15 0.015 12 1 - 0.05 -
+MAR-M246 8.3 10 0.7 - 5.5 1 - - 3 - 1.5 0.14 0.02 10 - - 0.05 -
+Inconel 713LC 12 - 4.5 - 5.9 0.6 - - - - - 0.05 0.01 - 2 - 0.1 -
+Directionally cast alloys
+Rene 80DS 12.9 9.6 4 - 3.02 4.48 - - - - 0.074 0.07 0.015 6 - - 0.02 -
+CM247 LC DS 0.07 9.2 0.5 - 5.6 1 - - 3 - 1.5 0.07 0.015 9.2 - - 0.015 -
+First generation single-crystal alloys
+Rene N4 9.8 7.5 2 - 4.2 3.5 - - 4.8 - 0.15 0.05 - 6 0.5 - - -
+PWA 1480 10 5 - - 5 1.5 - - 12 - - - - 4 - - - -
+CMSX-2 8 5 0.6 - 5.6 1 - - 6 - - - - 8 - - - -
+CMSX-3 8 5 0.6 - 5.6 1 - - 6 - 0.1 - - 8 - - - -
+RR2000 10 15 3 - 5.5 4 - - - - - - - - - - - 1 V
+SRR99 8 5 - - 5.5 2.2 - - 3 - - - - 10 - - - -
+Second generation single-crystal alloys
+Rene N5 7 7.5 1.5 - 6.2 - - - 6.5 3 0.15 0.05 - 5 - 0.01 - -
+PWA 1484 5 10 2 - 5.6 - - - 9 3 0.1 - - 6 - - - -
+CMSX-4 6.5 9 0.6 - 5.6 1 - - 6.5 3 0.1 - - 6 - - - -
+CMSX-6 9.8 5 3 - 4.8 4.7 - - 2.1 - - - - - - - - -
+SC180 5 10 2 - 5.2 1 - - 9 3 0.1 - - 5 - - - -
+Third generation single-crystal alloys
+Rene N6 4.2 12.5 1.4 - 5.8 - - - 7.2 5.4 0.15 0.5 - 6 - 0.01 - -
+CMSX-10 2 3 0.4 - 5.7 0.2 - - 8 6 0.2 - - 5 0.1 - - -
+TMS-75 3 12 2 - 6 - - - 6 5 0.1 - - 6 - - - -
+TMS-113 2.9 11.9 2 - 6.6 - - - 6 6 0.1 - - 6 - - - -
+TMS-121 3 6 3 - 6 - - - 6 5 0.1 - - 6 - - - -
+Fourth generation single-crystal alloys
+MC-NG 4 - 1 - 6 0.5 4 - 5 4 0.1 - - 5 - - - -
+PWA 1497 2 16.5 2 - 5.6 - 3 - 8.3 6 0.15 - - 6 - - - -
+TMS 138 3.2 5.8 2.8 - 5.9 - 2 - 5.6 5 0.1 - - 5.9 - - - -
+TMS 138A 3.2 5.8 2.8 - 5.7 - 3.6 - 5.6 5.8 0.1 - - 5.6 - - - -
+Fifth generation single-crystal alloys
+TMS-162 3 5.8 3.9 - 5.8 - 6 - 5.6 4.9 0.1 - - 5.8 - - - -
+TMS-173 3 5.6 2.8 - 5.6 - 5 - 5.6 6.9 0.1 - - 5.6 - - - -
+TMS-196 4.6 5.6 2.4 - 5.6 - 5 - 5.6 6.4 0.1 - - 5.6 - - - -
+Sixth generation single-crystal alloys
+TMS-238 4.6 6.5 1.1 - 5.9 - 5 - 7.6 6.4 0.1 - - 4 - - - -
+
+Materials 2021 ,14, 1656 10 of 47
+Table 1. Cont .
+Alloy Cr Co Mo Fe Al Ti Ru Mn Ta Re Hf C B W Nb Y Zr Other
+Wrought superalloys
+Inconel 600 15.8 - - 7.2 - - - 0.2 - - - 0.04 - - - - - 0.2 Si
+Inconel 718 19 - 3 18.5 0.5 0.9 - - - - - - 0.2 - 5.1 - - -
+ATI-718 Plus 19 9 2.8 9 1.45 0.75 - - - - - 0.025 0.0055 1.1 5.6 - - -
+Rene 41 19 11 10 - 1.5 3.1 - - - - - 0.09 0.005 - - - - -
+Nimonic 80A 19.5 - - - 1.4 2.4 - - - - - 0.06 0.003 - - - 0.06 -
+Nimonic 105 14.5 20 5 4.5 - 1.2 - - - - - - 0.2 - - - - -
+Waspaloy 19.5 13.5 - - 1.3 3 - - - - - 0.08 0.006 4 - - 0.03 -
+Hastelloy X 22 1.5 9 6 18.5 - - 0.5 - - - 0.1 - 6 - - - 0.5 Si
+Hastelloy S 15.5 - 14.5 - 1 0.2 - - - - - 0.02 0.009 - - - - 0.02 La
+Udimet 500 18 18.5 4 - 2.9 3.9 - - - - - 0.08 0.006 - - - 0.05 -
+Udimet 700 15 18.5 5.2 - 4.3 3.5 - - - - - 0.08 0.03 - - - - -
+Powder-processed superalloys
+Rene 95 13 8 - - 3.5 2.5 - - - - - 0.065 0.013 3.5 3.5 - 0.05 -
+Rene 88DT 16 13 - - 2.1 3.7 - - - - - 0.03 0.015 4 0.7 - - -
+Inconel 100 12.4 18.4 - - 4.9 4.3 - - - - - 0.07 0.02 - - - 0.07 -
+N18 11.2 15.6 - - 4.4 4.4 - - - - 0.5 0.02 0.015 - - - 0.03 -
+Astroloy 14.9 17.2 5.1 - 4 3.5 - - - 0.04 - 0.025 - - - - 0.04 -
+ 
+, with the γ phase constituting the matrix channels and the γ’
+EDX maps showing the elemental distribution in the γ phase channels and in the γ’
+On the contrary, other elements can promote the formation of the γ’
+form the characteristic γ’ phase, an intermetallic compound according to the formula 
+. The γ’
+ening at low temperatures can be achieved by the γ”
+V in case of additions of Nb (Inconel) or V, by solid solution strengthening of γ 
+(ODS). Molybdenum is added to the γ’
+Figure 6. TEM images showing the typical structure of a Ni-based superalloy at low ( a) and high ( b)
+magniﬁcation, with the γphase constituting the matrix channels and the γ’ phase constituting the
+cuboids. Reprinted from [ 43] with permission from Elsevier. Copyright 2012 ©Elsevier.
+, with the γ phase constituting the matrix channels and the γ’
+ 
+EDX maps showing the elemental distribution in the γ phase channels and in the γ’
+On the contrary, other elements can promote the formation of the γ’
+form the characteristic γ’ phase, an intermetallic compound according to the formula 
+. The γ’
+ening at low temperatures can be achieved by the γ”
+V in case of additions of Nb (Inconel) or V, by solid solution strengthening of γ 
+(ODS). Molybdenum is added to the γ’
+Figure 7. STEM-EDX (scanning transmission electron microscopy-Energy Dispersive X-Ray Anal-
+ysis) maps showing the elemental distribution in the γphase channels and in the γ’ phase cubes
+of a Ni-based superalloy. Reprinted from [ 44]. Copyright ©Institute of Materials, Minerals and
+Mining. Reprinted by permission of Informa UK Limited, trading as Taylor & Francis Group,
+www.tandfonline.com on behalf of Institute of Materials, Minerals and Mining.
+
+Materials 2021 ,14, 1656 11 of 47
+On the contrary, other elements can promote the formation of the γ’ phase, which
+is responsible for precipitation strengthening. The main solutes in Ni-based superalloys
+are Al, Ti, Ta, etc., with a total concentration that is generally less than 10 at %, required
+to form the characteristic γ’ phase, an intermetallic compound according to the formula
+Ni3(Al,Ti,Ta) [ 7,40]. Theγ’ phase is largely responsible for the elevated-temperature
+strength of the material and its high resistance to creep deformation. Additional strength-
+ening at low temperatures can be achieved by the γ” phase with the composition Ni 3Nb
+or Ni 3V in case of additions of Nb (Inconel) or V , by solid solution strengthening of γ
+phase, and by oxide dispersion strengthening (ODS). Molybdenum is added to the γ’
+phase of Ni-based alloys as a strengthener at both room and elevated temperatures [ 46],
+while addition of niobium, titanium, and carbide formers is used to stabilize the alloys
+against the effect of chromium-carbide sensitization. The addition of a small quantity of
+chromium improves the oxidation and corrosion resistance at high temperature thanks to
+the formation of a Cr 2O3scale [ 17]. Indeed, the formation of chemically stable oxides, like
+Cr2O3and Al 2O3scales, on the Ni-based alloy surface is known as a factor protecting the
+underlying alloy component from further high-temperature oxidation, thus aiding its high
+temperature resistance [ 44,47].
+The single-crystal blades have superior creep resistance due to the fact that they are
+free from γ/γ′grain boundaries. These boundaries are, in fact, an easy diffusion path
+which reduces the resistance of the material to creep deformation. Despite the directionally
+solidiﬁed columnar grain structure possessing many parallel γgrains, the boundaries are
+mostly parallel to the major stress axis and therefore the performance of such blades is not
+as good as the single-crystal blades [ 48].
+The single-crystal superalloys are often classiﬁed into ﬁrst, second, and third genera-
+tion alloys according to the percentage of Re contained. The second and third generations
+contain about 3 and 6 wt.% of rhenium, respectively. Rhenium is a very expensive ad-
+dition but leads to an improvement in the creep strength and fatigue resistance. Creep
+strength of the second and third generation alloys can be improved, respectively, by ap-
+proximately 30 and 60◦Ccompared to the ﬁrst generation alloys [ 49,50]. However, after a
+long exposure at high temperatures, creep performances are degraded by the formation
+of topologically closed-packed (TCP) phases. In the fourth generation Ni superalloys,
+a mass fraction of 2–3% Ru (a platinum group metal element, critical as well) is added
+to hinder the precipitation of TCP phases [ 51,52] and improve the high-temperature mi-
+crostructure stability. In fourth generation superalloys, the creep strength increases, so that
+these alloys have capabilities to stand higher temperatures with respect to the previous
+generation superalloys. In ﬁfth generation superalloys, the increase of Ru content (up to
+5–6%) together with the accurate control of γandγ’ phases, allows further increase of creep
+strength [ 50]. These beneﬁts are unfortunately accompanied by an increase of density and
+cost of the alloys, as Re and Ru are expensive rare elements present in trace quantities in
+the Earth’s crust. Efforts are devoted to ﬁnd viable substitutes for rare elements in the alloy
+composition without compromising the alloy’s original properties [ 53,54]. For instance,
+General Electric (GE) developed a low-Re superalloy Ren éN515 with considerably reduced
+rhenium content (1.2 wt.% Re) and with comparable mechanical properties to the second
+generation Ren éN5 (3 wt.% Re). In fact, GE recently assessed the critical materials used in
+its manufacturing and commercial operations, and responded to shortages of rhenium by
+minimizing the amount of critical metals in superalloys, giving an example of successful
+strategies for combating raw material criticality [ 5,26,55].
+Commercialization of fourth and ﬁfth generation Ni-based superalloys is prevented
+by their reduced resistance against oxidation due to the increased content of refractory
+metals, such as Ru, Mo, and Re. These refractory-based oxide species have relatively higher
+vapor pressures that can disrupt the continuity of protective Al 2O3formed on the surface
+during thermal exposure [ 51]. Quite recently, a sixth generation single crystal Ni-based
+superalloy, the TMS-238, has been developed for applications in gas turbine blades [ 51].
+This alloy has both high-temperature creep strength and improved oxidation resistance
+
+Materials 2021 ,14, 1656 12 of 47
+and is able to achieve 1000 h of creep life at 137 MPa and 1120◦C [56]. TMS-238 alloy has
+60% of its raw material costs determined by rhenium and 30% by ruthenium, for a total
+cost of about 2400 USD per liter [ 26]. Up to now, sixth generation superalloys of the TMS
+series have been developed by ﬁnely tuning the alloying elements in order to enhance
+the oxidation-resistance at high temperature and improve the creep strength. To this aim,
+computation-aided design methods have been developed [ 57,58]. The addition of a small
+amount of Si element (<0.5 wt.%) could help the formation of compact oxide scales, while
+excessive Si amount is detrimental to the mechanical property since it could accelerate the
+precipitation of TCP phases. The addition of Mo element (~0.6 wt.%) could improve the
+thermomechanical fatigue property of alloys. Unfortunately, all these improvements are at
+the expense of the creep rupture lifetime of the superalloy [ 57].
+Recently, Helbig et al. evaluated the supply risks associated with elements contained
+in average Ni-based superalloys (Figure 8). On the basis of twelve indicators in four supply
+risk categories, rhenium, molybdenum, and cobalt were found to have the highest supply
+risk scores, while titanium and aluminum the lowest [ 26].
+ 
+up to two percent, difficult to reach in few other technologies in today’s pipeline. Moreo-
+third that of today’s Ni
+Figure 8. Supply risk score of elements in Ni-based alloys and the raw material price in a semi-
+logarithmic plot. Reprinted from [ 26] under an open access CC BY 4.0 license.
+With the increasing temperature reached in modern advanced aeroengines, materials
+with still higher temperature resistance are requested. As a consequence, apart from
+the continuous search in the improvement of Ni-based superalloys to increase their high
+temperature performance while preserving their lifetime and mitigate the risk of CRMs
+shortage, intensive research is devoted also to the search of alternative materials. For
+example, ceramic matrix composites (CMCs) are studied thanks to their high-strength,
+low-weight, and high-temperature capability. In 2010, GE reported for the ﬁrst time the
+development of CMCs-based turbine blades. The introduction of CMCs enables a fuel
+burn reduction up to two percent, difﬁcult to reach in few other technologies in today’s
+pipeline. Moreover, the material density of CMCs is one-third that of today’s Ni-based
+alloys, enabling over 50 percent reduction in the turbine component weight [ 59]. CMCs
+were introduced commercially in high-pressure turbine shrouds, used in Airbus and Boeing
+and aircrafts.
+Another promising research ﬁeld is high entropy alloys (HEAs), which may provide a
+higher strength and fracture toughness and a higher heat resistance.
+HEAs represent the class of alloys with the highest fracture toughness among the
+alloys developed so far, still keeping an acceptable yield strength, similar to that of Ni-
+based superalloys. When looking to the temperature dependence of the HEAs mechanical
+properties as classiﬁed in [ 60], only some HEAs can be suitable for the highest temperatures
+reached in turbine blades. For example, HEA-1 alloys, based on 3d-transition metals, do not
+provide any signiﬁcant advance in terms of high temperature yield strength with respect
+
+Materials 2021 ,14, 1656 13 of 47
+to Ni-based superalloys. HEA-2 type alloys, based on transition metals with larger atomic-
+radius elements, present an increased yield strength only in a moderate temperature range
+(up to about 1000◦C), thus being unsuitable for the hottest regions of aircraft engines. On
+the contrary, the highest heat resistance is found in the case of HEA-3 type, characterized
+by addition of hafnium and highly refractory metals (Ta, W, Nb, Mo, etc.), allowing an
+increased yield strength at the highest temperatures. As a consequence, high entropy alloys
+are excellent materials candidates for compressors, combustion chambers, exhaust nozzle
+and gas turbine case applications within the gas turbine engine [ 61].
+It is very likely, however, that HEAs may contain many critical raw elements. Ap-
+propriate screening methods could allow the selection of HEAs with a reduced CRM
+content [ 8,62,63] and AM optimized processes may provide further CRMs saving.
+2.3. Ti-Based Alloys
+Today, the aerospace industry is one of the world’s largest purchasers of titanium
+and titanium alloys. In particular, alloys based on TiAl have been investigated since the
+1950s as advanced high temperature structural materials in the aerospace and marine
+industries, because of their light weight (~3.9–4.2 g/cm3, approximately half of that of
+nickel alloys), high speciﬁc yield strength and stiffness, and good creep resistance at
+elevated temperatures. It is worth reminding that, despite titanium being a vital ingredient
+in a plethora of other applications apart from aeronautics, space, and defence, it entered
+the CRM list only in 2020. The efforts in deploying Ti-based alloys for commercial aviation
+is motivated by the growing demand for new commercial aircrafts capable of satisfying the
+requirement of Aviation programs ACARE 2020 (Advisory Council for Aviation Research
+and Innovation in the EU) and Flightpath 2050 requiring for aircrafts a reduction of fuel
+consumption as well as CO 2and NO xemissions in the next 30 years. It is worth noting that
+air transport currently accounts for around 2% of the 36 billion tonnes of CO 2generated
+annually by human activities and, starting from 2020, the Flightpath 2050 targets to a 75%
+cut in CO 2, a 90% reduction in NO x, and a 65% reduction in noise [ 64].
+Among the various Ti-containing alloys, those based on titanium aluminide (TiAl-
+based alloys) exhibit better oxidation resistance than other Ti alloys, providing comparable
+strength as Ni-based alloys in the range of temperatures of 600–800◦C. Despite the enor-
+mous potential for structural application, a major drawback of many TiAl alloys is the low
+room temperature ductility and the poor castability, which make fabrication costs high and
+mass production difﬁcult [ 65]. The poor room temperature ductility of the TiAl compound
+is due to its phase composition: α2-Ti3Al andγ-TiAl, not containing a sufﬁcient number of
+primary dislocation slip systems for large-scale plastic deformation. Moreover, during high
+temperature exposure, the oxygen uptake from the α2phase makes this alloy even more
+brittle due to further blocking of dislocation movement by oxygen interstitials, causing
+strain at fracture to drop from around 1.5% to less than 0.5% [ 66]. There are three generic
+types of microstructures: a fully or near α2/γlamellar microstructure, an equiaxed γgrain
+microstructure, and a duplex microstructure that consists of α2/γlamellar colonies and
+single-phase γgrains [ 65].
+Ti alloys can be divided into three main classes on the basis of the phases that are
+present at room temperature (Figure 9), namely the hexagonal close-packed (hcp) α-phase,
+the body-centered cubic (bcc) β-phase, and the ( α+β) dual-phase, together with other
+intermediate and metastable phases. The type of phase depends on the content of the
+various alloy elements and, ultimately, on the molybdenum equivalent (Mo eq) value.
+Inα-type alloys, the alloying elements guarantee an effective increase in the me-
+chanical characteristics of the compact hexagonal crystal structure with a strengthening
+mechanism for a solid solution. Among the α-stabilizers elements, apart from aluminum
+and oxygen, there are nitrogen and carbon and neutral elements such as tin and zirconium.
+The allotropic transformation temperature in pure Ti, known as β-transus temperature, is
+at about 882◦C. In Ti alloys, the β-transus temperature changes depending on the alloy-
+ing elements. The β-phase is stable above the β-transus temperature, while metastable
+
+Materials 2021 ,14, 1656 14 of 47
+and mixed phases are formed below the β-transus temperature, between the stable α
+andβphases. Alloying elements, that are considered α-stabilizers, tend to increase the
+β-transus temperature, stabilizing the αphase at higher temperatures, while the addition
+ofβ-stabilizers, such as Nb, Ta, Mo, V , Cu, Co, Cr, Ni tends to favor the β-phase formation
+at temperatures lower than 882◦C [67]. In Ti alloys, the β/αinterfaces block the dislocation
+motion, therefore, the mechanical strength of any ( α+β) microstructure depends on size,
+morphology, and distribution of αphase. The alloy elements in the β-phase are in the
+range 4–6%. Because the α-phase has a hexagonal crystal structure, it is stiffer and has
+less slip systems than the high-symmetry cubic crystal structure possessing multiple slip
+permitted by β-phase (bcc), thus, it has a limited conformability. However, the α-and
+nearαphases possess higher creep and oxidation resistance with respect to the β-phase,
+therefore, α-phase alloys, such as Ti-3Al-2.5V , cp-Ti, Ti-5-2.5, Ti-8-1-1, Ti-6-2-4-2S, IMI829
+are commonly used to make compressor disks and blades of aeronautic engines.
+mitted by β phase (bcc), thus, it has a limited conformability. However, the α and near α 
+higher creep and oxidation resistance with respect to the β
+fore, α
+ed microstructures of TiAl alloys that arise due to forging in the β phase field and 
+α + β
+titanium alloys industrially produced. In these alloys, aluminum is added as α
+the ductile β
+α + β α alloys, which contain a low 
+amount of β stabilizer. Near α (or super α) Ti alloys are high
+i alloying system whose β stabilizers (Mo, Nb and Si) are not more 
+. These stabilizers introduce a small β 
+Figure 9. Idealized microstructures of TiAl alloys that arise due to forging in the βphase ﬁeld and
+during subsequent cooling. Reprinted with permission from M. J. Whiting [ 68].
+In the aerospace sector, however, Ti-6Al-4V (Ti-64), the ﬁrst successfully developed
+Ti (α+β) alloy for aerospace purposes, dominates the scene. This alloy is about half of
+all titanium alloys industrially produced. In these alloys, aluminum is added as α-phase
+stabilizer and hardener due to its solution strengthening effect, while vanadium stabilizes
+the ductile β-phase, providing hot workability of the alloy [ 69]. Ti-6Al-4V alloy was
+developed for aircraft structural applications in 1950 and is one of the most extensively
+employed Ti-based alloys, especially in aerospace due to its superplasticity, allowing its
+production as sheets and, to a lesser extent, plates using standard production methods [ 70].
+Beta titanium alloys have been available since the 1950s as well, but their signiﬁcant usage
+did not occur until the mid-1980s on the B-1B bomber (in which Ti-15V-3Cr-3Al-3Sn was
+used) and in Boeing series undercarriages aircrafts, where Ti-10V-2Fe-3Al (Ti-1023) was
+extensively used, leading to a signiﬁcant reduction in aircraft weight. Beta alloys with their
+unique characteristics such as excellent hardenability, heat treatability to high strength
+levels, and a high degree of sheet formability, are becoming increasingly important for the
+aerospace sector, for high-stressed aircraft components, e.g., landing gear and springs [ 71].
+Over the years, an evolutionary trend in alloy design is also observed from the ( α+β)
+alloys to the elevated temperature near- αalloys, which contain a low amount of βstabilizer.
+Near-α(or super α) Ti alloys are high-temperature Ti alloys with Ti-Al-Zr-Sn-Mo-Nb-Si
+
+Materials 2021 ,14, 1656 15 of 47
+alloying system whose βstabilizers (Mo, Nb and Si) are not more than 2%, being the
+Si element up to 0.5% [ 72,73]. These stabilizers introduce a small βphase and silicide
+precipitates in the microstructure, allowing good thermo-mechanical properties and creep
+resistances suitable for application in aircraft engine [ 74].
+The different compositions and microstructures obtained then affect the resulting
+characteristics of the alloys. For example, increased yield strength without a corresponding
+strong decrease of ductility has been obtained in Ti-10V-2Fe-3Al alloy by Ellyson et al.
+through a phase strengthening deriving from nanoscale precipitates produced by aging
+and transformation induced plasticity (TRIP) [ 75]. A recent paper describes some rela-
+tively recent developments on the production and use of Ti and its alloys in aerospace
+components [ 76].
+Since 1950, efforts have been devoted towards continuous increase of high temperature
+performances, leading to the application of several Ti-based alloys such as: Ti-6Al-2Sn-
+4Zr-2Mo-0.1Si (Ti-6242S) in 1960s and Ti-5.8Al-4Sn-3.5Zr-0.7Nb-0.5Mo-0.35Si (IMI834) in
+1984. Afterward, Ti-6.2Al-2Sn-3.6Zr-0.7Mo-0.1Y-5.0W-0.5Si (BT36) and Ti–5.8Al-4.8Sn-2.0Zr-
+1.0Mo-0.35Si-0.85Nd (Ti60) with service temperature of about 600◦C were developed.
+In 2006, General Electric announced the use of Ti-48Al-2Nb-2Cr (Ti-48-2-2), for making
+low pressure turbine (LPT) blades for their GEnx ™engine, being the ﬁrst time that a TiAl
+alloy was employed for rotating parts of a commercial aircraft engine. This alloy, was
+successful used in high-thrust GEnx jet engines for LPT blade materials in Boeing 747-8
+and 787 Dreamliner, entered into commercial service in 2012 in substitution of Ni-based
+superalloys in the temperature range of 650–750◦C with the beneﬁt of a weight reduction
+of about 50% [ 77]. GEnx engine allows up to 15% improved fuel efﬁciency, 15% less CO 2
+compared to GE’s CF6 engine, and about 30% of noise reduction [ 78].
+Casting offers the most cost-effective and well-known route for production of complex
+TiAl shapes, including turbine blades, being casting an already well-established route
+for Ti alloys. However, for casting TiAl alloys, low temperature is used because of the
+high reactivity of molten TiAl with usually employed ceramic crucibles. Additionally, the
+great afﬁnity to oxygen of TiAl-based alloys prepared by conventional casting and forging
+methods makes difﬁcult and expensive their recycling process. Novel manufacturing
+pathways via isothermal or nonconventional forging and powder metallurgical routes are
+currently under intensive research [ 79–81].
+Recent advances on titanium aluminide have been done by Chen et al. who used a
+seedless growth approach to manufacture single crystals of a TiAl alloy with exceptional
+combination of ductility and strength, as well as resistance to creep up to 900◦C [82].
+Addition of high amounts of silicon to TiAl alloy leads to a strong improvement of the
+oxidation behavior [ 83,84].
+A review of opportunities and issues in the application of titanium alloys for aerospace
+components is found in ref. [ 85].
+Improvements in the properties of Ti- and TiAl-based alloys can be obtained by subse-
+quent post-processing methods. For example, in a recent paper by A.S. Chauhan et al. [ 86],
+laser surface heat treatment was tuned on a VT3-1 ( α+β) titanium alloy to favor the for-
+mation of a microstructure surface gradient with a β-reach phase with high hardness.
+In another recent work by A. Bhardwaj et al. [ 87], high-temperature constrained groove
+pressing (CGP) was applied on Ti-6Al-4V alloy, providing an increase in a yield strength,
+tensile strength and microhardness.
+Additive manufacturing of Ti-alloys is also a very active research ﬁeld with high
+potential for application in aerospace engines. In 2015, GE Aviation used laser-printed fuel
+nozzles for LEAP (Leading Edge Aviation Propulsion) engines with a 25% reduction of
+weight and reduced the number of components from 20 to 1. GE Aviation also developed Ti-
+based blades, heat exchangers, and other parts for GE9X engine developed for Boeing’s new
+777X. The most widely investigated AM TiAl-based alloy is Ti-6Al-4V . However, additive
+manufactured components often do not exhibit the same quality of components made by
+conventional methods, due to occurrence of internal defects (e.g., porosity) and formation
+
+Materials 2021 ,14, 1656 16 of 47
+of a complex microstructure, thus affecting the resulting fatigue and other mechanical
+properties. For example, Zhang et al. [ 88] recently observed the presence of αlamellae
+with six variants, together with multiple sub-variants, whose relative content inﬂuenced
+the mechanical anisotropy in a Ti-6Al-4V alloy manufactured via selective electron beam
+melting (SEBM). Post-processing applied on additive manufactured Ti-6Al-4V components
+show enormous potential in improvement of the alloy’s quality, e.g., by HIP process
+which leads to a homogenous microstructure and can reduce the porosity of titanium alloy
+parts produced by selective laser melting (SLM) [ 89]. In addition to internal defects and
+inhomogeneous microstructure, alloys fabricated by AM processes like laser powder bed
+fusion (L-PBF) and electron beam powder bed fusion (EB-PBF) can present a rough surface,
+where surface features can act as stress concentration factors that are responsible for strong
+reduction of fatigue strength with respect to conventionally manufactured materials [ 90].
+Then, this aspect often requires additional surface post-processing stages on additive
+manufactured components, like surface machining, electropolishing, chemical polishing,
+and shot peening. Different surface post-processing methods on L-PBF and EB-PBF Ti-
+6Al-4V alloys have been analyzed in a recent work by Kahlin et al. [ 90] in order to reduce
+surface roughness and control the residual stresses in the material, so to increase the fatigue
+life of the alloy. A speciﬁc paragraph dedicated to laser shot peening (LSP) on Ti-based
+alloys is reported later.
+3. Coatings for Ni- and Ti-Based Alloys for Aerospace Engine
+3.1. Thermal Barrier Coatings for Ni-Based Superalloys
+As previously mentioned, aerospace components of the hot sections of the engine must
+be protected by a reliable thermal barrier coating which allows them to withstand their
+severe working conditions. Thanks to the use of cooling systems (mentioned above) and of
+TBCs, increase of the engine operating temperature and thus of fuel efﬁciency conversion,
+has been possible at temperature higher than the alloys’ melting point (Figure 10).It is
+worth noting, that a service temperature increase of 200◦C may enhance the turbine
+efﬁciency of 5–6%, leading to an important reduction of CO 2and NO xemission in the
+atmosphere [ 91].
+components show enormous potential in improvement of the alloy’s quality, e.g.
+version, has been possible at temperature higher than the alloys’ melting po
+–
+Figure 10. Thermal barrier coating progress for engine turbine. Acron yms stand for: PS-PVD = plasma
+spray-physical vapor deposition; EB-PVD = electron beam-physical vapor deposition; APS = atomic
+plasma spray. Reprinted from [ 92] under an open access CC BY 4.0 license.
+
+Materials 2021 ,14, 1656 17 of 47
+Thermal barrier coatings may be effective in prolonging the alloys’ lifetime, enabling
+their safe operation in harsh conditions such as extreme high/low temperatures, high
+thermal shocks, high pressures and mechanical stresses, radiation or corrosion, therefore
+helping to save CRMs consumption. The coatings act as diffusion barriers to slow down
+the reaction between the substrate material and the aggressive environment [ 93]. However,
+during service operation, together with hot corrosion and oxidation, problems related to
+coating inter-diffusion on the substrate alloy and Al empowerment of the substrate alloy
+may from one side modify the mechanical properties of substrate alloy and from the other
+side reduce the oxidation resistance of the coating [ 94].
+In gas turbines, actual components are not submitted to pure creep loading. In fact,
+due to the start-up and shut-down operations, transient temperature gradients occur, giving
+rise to combined thermal and mechanical loading [ 95], and therefore to thermal mechanical
+fatigue (TMF) and low cycle fatigue (LCF) [ 95,96]. High-temperature LCF in nickel-based
+alloys under air results in the formation of a complex oxide layer and a reaction zone
+depleted of strengthening precipitates in the adjacent substrate as in creep [ 97]. Under
+thermal transients, oxidation embrittlement can occur, therefore high-temperature LCF
+tests and TMF life prediction of alloys (coated and uncoated) for high-pressure turbine
+blades are mandatory [ 98].
+The number of materials that can be used as TBCs for extreme environments is re-
+stricted due to some critical requirements: (i) good thermal insulation, i.e., low thermal
+conductivity and low transparency to thermal radiation, (ii) high melting point, (iii) chem-
+ical inertness, (iv) no phase transformation between room temperature and operation
+temperature, (v) high thermal expansion to reduce thermal stress, (vi) good match with
+underlying metallic substrate and thermally grown oxide, (vii) hot corrosion resistance
+and (viii) erosion resistance. Ultra-high temperature ceramics (UHTC) displaying a unique
+set of properties, including extremely high melting temperatures (close to 3000◦C), such
+as carbides, nitrides, borides, and special oxides of the transition metals are promising
+candidates for thermal protection systems (TPS) [ 99,100]. For all the mentioned materials
+for application as TBCs, the thermal conductivity is a critical parameter that serves the main
+purpose, namely to reduce the surface temperature of the coated element [ 101]. Figure 12
+shows some of the main properties of UHTC with potential applications in TBCs.
+The simplest thermal barrier coating system used to protect Ni-superalloys is shown
+in Figure 11. It consists of two key layers: an oxidation resistant bond coat such as diffusion
+aluminide (based on intermetallic compound β-NiAl grown by vapor phase aluminizing
+(VPA) or chemical vapor deposition (CVD)) or overlay MCrAlY bond coating (grown by
+EB-PVD, air, vacuum, and low-pressure plasma spraying or high velocity oxy-fuel) and a
+ceramic top coat, being actually YSZ the preferred material [ 102]. The bond coat (BC) is
+deposited between the metallic substrate and the top coat (TC) to protect the underlying
+superalloys from oxidation and high temperature corrosion and to assist the coupling of the
+ceramic top coat and the metallic substrate, balancing the thermal mismatch between the
+top coat and the substrate. A thermally grown oxide (TGO) scale, predominantly alumina,
+is formed during service at elevated temperature as the reaction product between the top
+coat and bond coat (oxidation of BC at high temperatures) [ 103].
+
+Materials 2021 ,14, 1656 18 of 47
+— —
+Čelko et al. 
+Figure 11. Scheme of a typical thermal barrier coating.
+ 
+— —
+α— —
+andidates, motivated by the industry’s demand for 
+Figure 12. Properties of oxides, carbides, nitrides and borides required for TBC (Tm—melting
+temperature; d—density, α—thermal expansion coefﬁcient, k—thermal conductivity). Figure is based
+on data taken from [ 104].
+
+Materials 2021 ,14, 1656 19 of 47
+The state of the art for the top coat is yttria stabilized zirconia, however, there is a
+continuous search for alternative candidates, motivated by the industry’s demand for more
+and more performing (and therefore hotter) engines. The main drawback of YSZ is, in fact,
+its stability at temperature higher than 1200◦C, due to phase transformation with volume
+increase upon long term exposure (generally greater than 100 h) at high temperatures.
+Moreover, after long exposure at high temperatures, YSZ tends to sinter and/or to increase
+its thermal conductivity and is also susceptible to CMAS (calcium magnesium alumino
+silicates) inﬁltration [ 105]. As the service temperature of engines has increased due to
+the use of novel high-performance materials for TBCs, new mechanisms for failure have
+evolved. Especially during take-off and landing, gas turbine engines ingest large quantities
+of air that may contain signiﬁcant quantities of sand, dust, or ash particles. Due to the high
+temperatures in the turbine area, the CMAS may reach melting temperature and inﬁltrate
+the porosity of the TBC, leading to nearly complete spallation of the top coat. The ratios
+of the main CMAS constituents, as well as content of impurities (iron oxide, alkaline, and
+alkaline earth oxides, etc.), modify the melt viscosity and tendency towards crystallization
+on cooling. CMAS can attack the TBC also by solid state reactions and sintering on the
+TBC surface. The general mechanism involves melting of the lowest temperature eutectic
+in the CaO—SiO 2—Al 2O3ternary system around 1170◦C, formation of a silicate melt pool,
+penetration of the porous TBC, and dissolution of the top coat material into the melt. In the
+case of YSZ coatings, the melt reaches local saturation of zirconia, but not yttria followed by
+reprecipitation of destabilized zirconia, typically forming small globular grains of zirconia
+near the TBC surface [ 106].
+The failure mechanism of YSZ APS thermal barrier coatings subjected to CMAS attack
+was investigated by ˇCelko et al. [ 107]. For real applications at the industrial level, the ther-
+mal barrier coating candidate should possess, besides the above mentioned prerequisites,
+also a low residual stress deriving from the fabrication process, to avoid its premature
+failure by spallation and cracking during service. It is known that when searching for a
+substitute, one of the main challenges is to overcome the barriers due to restraining forces,
+such as the speed of the material substitution process, the risks of performance losses, the
+technological locks due to investments and material qualiﬁcation costs [ 7]. In addition, an-
+other challenge, before the industrialization step, is the testing of the coating performances
+in simulated real engine environment, due to the high temperatures employed, the high
+impact velocity (about 490 m/s), and the size and composition of CMAS.
+The difﬁculty in reproducing the real engine environment, due to the lack of powerful
+heating and cooling technique associated with the poor heat absorption and conductivity
+of the ZrO 2top coat in the TBC system, and the difﬁculties in establishing a service-like
+temperature gradient across the thickness of the TBC system, explain also why only a
+limited number of studies have been performed on TMF tests of TBC coated alloys [ 108].
+In ref. [ 109] a laser-rig was shown useful to provide data regarding the ranges of
+thermal gradients in which TBC/component architectures can operate safely. The experi-
+ment was carried out on a benchmark porous APS YSZ TBC, working within the known
+acceptable maximum temperature envelop conditions of a TBC/substrate system, i.e., T ysz
+~1300◦C and T sub~1000◦C.
+In the following, a brief review of some of the most employed materials used for
+thermal barrier coatings (both single layers and multilayer systems) and of their main
+fabrication process is reported.
+Despite the ﬁrst TBCs being ﬁrstly successfully tested in the mid 1970s at the laboratory
+scale on a gas turbine engine and entering the revenue service on the vane of a gas turbine
+engine at the beginning of 1980s, the earliest ceramic coatings investigated for aerospace
+applications were frit enamels [ 110]. The ﬁrst of these frit coatings were developed by
+the National Advisory Committee for Aeronautics (NACA) and the National Bureau of
+Standards (NBS). Frit enamels were used in aircraft engines throughout the 1950s. The
+transition layer between superalloy and enamel coatings ensured the adherence of the
+coating to substrate and, implicitly, it determined the working life of the parts. One of the
+
+Materials 2021 ,14, 1656 20 of 47
+most important issues was to create the condition of formation of a continuous chain of -Me-
+O-Me-O- bonds from bulk substrate till the bulk enamel coating. The phase nature of the
+transition layer was a mixture of oxides, mainly of Cr 2O3, BaO, and SiO 2and of BaCr 2O4
+spinel. Despite the good adhesion of the enamel TBC, the working temperature was highly
+limited by the formation of vitreous phases with lower melting temperature [ 110].
+Later, ﬂame-sprayed Al 2O3/CaO-doped ZrO 2ceramic coatings were developed. How-
+ever, they did not prove to be viable materials for the more advanced thermal barrier
+applications due to relatively high thermal conductivity of Al 2O3and its phase transitions,
+leading to shrinkage and the associated cracking reducing the coating life [ 110]. In these
+early ceramic coatings, the bond coat (if present) was nichrome (NiCr) or molybdenum.
+In the mid-1970s, NASA introduced a two-layer TBC consistin g of a porous atmospheric-
+pressure plasma-sprayed ZrO 2-Y2O3ceramic over a plasma-sprayed NiCrAlY bond coat,
+successfully tested on the turbine blades. Y 2O3-stabilized ZrO 2was found to be the most
+suitable material for TBC applications, with an optimum amount of Y 2O3around 7–8 wt.%
+(4–4.5 mol.%). This composition offers a high degree of resistance to spallation and excellent
+thermal stability [ 111]. The literature is full of reports about YSZ coatings developed as
+TBCs and fabricated by different processes, mainly EB-PVD and plasma spray, and YSZ is
+actually still the material of choice for this application [ 112–115].
+Recent studies reveal a high interest in TBCs based on rare earth oxides (REOs).
+Rare earth zirconates (RE 2Zr2O7) with pyrochlore structure have been frequently used as
+an alternative to YSZ, due to their thermal conductivity and higher resistance to CMAS
+attack with respect to YSZ. Dissolution of REOs into the CMAS melt results in the rapid
+precipitation of apatite (Ca 2RE8(SiO 4)6O2) grains. This reaction phase has proven effective
+in arresting CMAS inﬁltration in both EB-PVD and APS coating [ 116–118]. In general, they
+have an ordered ﬂuorite structure with defective anion sites speciﬁed as A 2B2O6O’, where
+A comprises rare earth elements, while B consists of a transition metal, most commonly,
+Zr4+[119].
+Rare-earth zirconates, of type Ln 2Zr2O7(where Ln = La, Nd, Sm, Gd, Pr, Ce), have
+been recently introduced as alternative materials for a new generation ceramic coating
+for TBCs [ 120,121]. The melting point of rare earth zirconates is over 2000◦C. They have
+higher transformation temperatures than those of YSZ and their coefﬁcient of thermal
+expansion is close to that of YSZ. However, the hardness values of RE 2Zr2O7are lower
+than YSZ [ 122–124].
+In ref. [ 125], Sm 2Zr2O7coatings obtained by atmospheric plasma spraying presented
+the same phase as the raw material powder made from coprecipitation. After thermal
+cycle test for 30 times no change of phase structure was observed in Sm 2Zr2O7coating, but
+oxidation (led by TGO) was determined which induced to failure of the coating system at
+the top coat - bond coat interface.
+Gd2Zr2O7(GZO) has attracted particular attention due to the desirab le thermo-physical
+properties, its excellent phase stability and good CMAS resistance [ 126–130].
+An analysis of the current status of thermal barrier coatings is reported in ref. [ 131].
+The increasing demand for new functional coatings has been a strong incentive for
+research, not only towards understanding the fundamentals and technical aspects of ﬁlm
+nucleation and growth, but also towards developing new deposition techniques allowing
+for a better control of the deposition process [ 132]. EB-PVD, powder ﬂame spraying,
+plasma thermal spray, cold gas dynamic spray coating, sputtering and CVD (Chemical
+Vapor Deposition) are techniques suited for creating different types of TBCs [ 133–140].
+Actually, EB-PVD and APS are the most widely used techniques for obtaining TBCs and
+different multilayer coatings from a large class of different materials. These techniques are
+able to provide low density coatings with a low thermal conductivity, being generally the
+thermal conductivity of APS coatings lower.
+In the last decade, advanced vacuum plasma spraying processes, including LPPS (low
+pressure plasma spraying), PS-PVD (plasma spraying physical vapor deposition) and PS-
+CVD (plasma spraying chemical vapor deposition) have been proposed for the deposition
+
+Materials 2021 ,14, 1656 21 of 47
+of TBCs. These processes are characterized by a low pressure in the deposition chamber
+and gas-phase, rather than liquid-phase deposition [ 141–143]. The basis of PS-PVD is the
+LPPS technology that has been well established in industry since several years [ 135].
+Table 2gives the main characteristics of the different coating technologies used for
+TBCs fabrication.
+The EB-PVD process takes place in a high vacuum chamber, ensuring a relatively
+high deposition rate up to 150 nm/min. The adhesion of the coating may be improved by
+heating the substrate during the growth process. The EB-PVD process may be successfully
+used for selective deposition of multi-layered ﬁlms based on refractory metal, oxides,
+carbides, nitrides, etc. for the components to be used in extreme conditions. A speciﬁc
+aspect of EB-PVD coatings is related to their columnar microstructure determining the
+behavior of the coating during its service life [ 132,144,145].
+This structure results in very high yielding strain tolerance, which occurs during ther-
+mal cycle changes, but it also reduces the mismatch of thermal expansion between BC and
+TC, promoting longer lifetime of the TBC system [ 146]. The control of substrate temperature
+on coatings adhesion remains a major issue for optimizing the ﬁnal properties [ 147,148].
+The EB-PVD method is the most expensive industrial coating method manufactured
+and one of the most complicated [ 146].
+Atmospheric plasma spray APS, sometimes called powdered plasma spray (PPS), is
+used generally for less fragile elements due to the much lower cost of production. During
+the APS process, the pulverized raw materials are transported by noble gases, such as
+Ar, to the APS torch. The heat source is generated using electric arcs. The plasma jet
+provides thermal and kinetic energy to the material to be deposited, directing it to the
+desired substrate where it forms the coating. The main APS parameters include current,
+primary air ﬂow, carrier air ﬂow, powder feed rate, spray distance, and substrate tangential
+speed [ 118,146].
+Differently, the suspension plasma spray (SPS) process uses very ﬁne suspended liquid
+particles in the liquid phase to inject the coating material into the plasma torch. Compared
+to the APS method, SPS is a more complex technique, which requires more training, but
+which offers improved properties of the obtained coatings [ 146,149,150].
+Table 2. Coating technologies for TBCs and main characteristics. Based on data in [ 151].
+ProcessSubstrate
+HeatingDeposition RateUniformity for
+Complex ShapesFilm
+DensityMorphology
+E-beam
+Evaporation (EB-PVD)Yes normally Very high Poor Poor Columnar
+APS/SPPS Not normally Very high Poor Poor Splat
+Sputtering Yes or No Low Poor Good Columnar
+PS-PVD
+(atmospheric, plasma
+spray, jet+ EB-PVD)Yes normally Very high Good Poor Columnar
+CVD Yes Moderate Good Good Columnar
+PS-CVD Yes Higher than CVD Good Poor Columnar
+The deposition process has a strong inﬂuence on the micro-structure and morphology
+of a coated layer. The microstructure of the EB-PVD coatings has a mechanical resistance
+and a thermal shock resistance, which considerably improves their service life.
+Coatings applied by plasma spraying show a very distinct defective and porous struc-
+ture consisting of a typical splat-like microstructure, generally composed of overlapped
+lamellae separated by splat boundaries and embedded in a network of microcracks and
+voids [ 152–155].
+The characteristic morphology of EB-PVD and PS coatings is shown in Figure 13.
+
+Materials 2021 ,14, 1656 22 of 47
+–
+ 
+(a) (b) 
+In addition, apart from film’s microstructure, the thermal radiation transport through 
+Figure 13. SEM micrographs showing the typical morphology of YSZ coatings deposited on Nimonic 80A substrate: ( a)
+columnar structure of EB-PVD coating and ( b) splat morphology of APS coating.
+The negative aspect of EB-PVD coatings is the columnar microstructure that causes
+a higher thermal conductivity compared to that of APS coatings containing micropores
+reducing the thermal conductivity. Therefore, the microstructure of the coating is an
+important factor that determines the behavior of the coating over its lifetime.
+In addition, apart from ﬁlm’s microstructure, the thermal radiation transport through
+the TBC can be regulated also by proper design of the coating, i.e., by using multilayer
+structures allowing a reduced photon and phonon transport inside the material. Advanced
+multilayer structures top coats may provide also further reduction of the thermal con-
+ductivity and/or an enhancement of the mechanical properties and resistance to erosion,
+wear, cracking, delamination etc. Multilayer TBC systems consist of an alternate sequence
+of a low (L) and a high (H) refractive index material (general with quarter wave optical
+thickness). High reﬂectance multiple layered ceramic stacks are designed to reﬂect thermal
+radiation in the wavelength range of ~0.45–5 µm (the central wavelength range of the
+reﬂector depends on the layers’ thickness) and are coupled with a single ceramic layer
+with low thermal conductivity, a bond coat and the metal substrate. The above mentioned
+wavelength range is based on the typical operating temperature of ~1700–2000 K in a gas
+turbine combustion environment [ 156].
+Figure 14compares schematically a single layer and a multilayer TBC architecture.
+In contrast to metal alloys (heat transfer occurs mostly by electrons’ movement)
+usually used in engines manufacturing, main components of TBCs are non-metal and the
+thermal transport mostly depends on phonon and photon phenomena. Phonon-lattice
+and phonon-phonon scattering occur on cracks, pores, and point defects (can be driven by
+dopants) in TBCs, which shorten the mean free path of phonons and decrease the thermal
+conductivity [ 49,157]. In addition to the described interactions, phonon-phonon scattering
+may occur also on the interlayer interfaces in thin multilayer coatings, which was the
+subject of many studies in the last decades. However, there is still a lack of knowledge in
+the application (and efﬁciency) of this phenomenon to the real TBCs [ 158–160].
+Photon contribution to the total heat transfer calculation is often underestimated, but
+can cause a signiﬁcant effect, especially at elevated temperatures and in near-transparent
+TBCs, such as partially stabilized zirconia [ 157]. That is why multilayer coatings with
+different refractive indexes and densities of individual layers may be considered for further
+improvement of TBCs, as shown in Figure 14b.
+
+Materials 2021 ,14, 1656 23 of 47
+ 
+∼
+∼∆180
+–
+t′ low k/GZO coatings (where t′ low
+Figure 14. Two approaches of multilayer structures applied in thermal barrier coatings. Low thermal conductivity by
+reducing the photon transport: single layer structure ( a) vs. multi-layer, multi-material TBCs structure ( b). Toughening and
+strengthening mechanisms in multilayer coatings ( c). Adapted from ﬁgures reprinted from [ 157,161] with permission from
+John Wiley & Sons (Copyright © John Wiley & Sons) and from Elsevier (Copyright ©Elsevier), respectively.
+J.M. Kelly et al. [ 157] predicted by calculations that the thermal radiative properties
+of the ceramic single-layer 7YSZ can be increased from ∼35% to nearly 100% by using a
+7YSZ/Al 2O3multilayer coating system with layer thickness of 700 nm (YSZ) and 90 nm
+(Al 2O3). They expected that with such coating, the turbine blade surface temperature
+would be decreased up to ∼∆180◦C, resulting in 10 times longer lifetime of the component.
+Additionally, it may be possible to beneﬁt from nanolayered structure in regard to superior
+creep properties and impact resistance. In their experimental work, they showed it was
+possible to achieve 73% IR reﬂectance at 1.85 µm wavelength for multilayer 7YSZ/Al 2O3
+coatings (individual layer thickness for 7YSZ was 400 nm and 75–100 nm for Al 2O3layer).
+In another study reported by M.P . Schmitt, it was shown that multi-layered t′low-k/GZO
+coatings (where t′low-k is Yb and Gd doped yttria stabilized zirconia ZrO 2: 2Y 2O3+
+1Yb 2O3+ 1Gd 2O3(mol.%) and GZO is a rare earth pyrochlore Gd 2Zr2O7) can provide
+lower thermal conductivity than one of these two single-layer coatings, low sintering,
+and half of the GZO erosion rate [ 162]. Later, an out-diffusion of Gd from GZO layer
+under higher temperature and longer term annealing conditions was reported by A.K. Rai
+et al. [ 163].
+Another research on 7YSZ/Al 2O3multilayer TBCs was performed by D. Josell et al. [ 164].
+They studied heat transfer through nanoscale multi-layered TBCs at elevated temperatures
+and tried to evaluate the contribution of interlayer interfaces to the total thermal resistance
+of the coatings. For 7YSZ/Al 2O3coating with 6 nm thick individual layers, the two
+
+Materials 2021 ,14, 1656 24 of 47
+interfaces in each bilayer increase the thermal resistance by 44–100% and, thus, result
+in a lower thermal conductivity. The latter (effective thermal resistivity 1/K eff) strongly
+depends on the individual layer thickness (d 1and d 2), their thermal conductivity (K 1and
+K2), number of interfaces and interface thermal resistance (ITR) as shown by Equation
+(1) [164]:
+1/K eff= (d 1/K1+ d 2/K2+ 2ρ)/(d 1+ d 2). (1)
+The authors suggested that careful selection of materials for multi-layered TBCs is
+necessary to have both layers with not only low thermal conductivity but also with their
+values closer to each other than those of Al 2O3and 7YSZ, so that ITR can add to the
+performance of the superior material rather than compensate for the deﬁcit caused by
+incorporation of the inferior. It should be noted that signiﬁcant values of ITR contribution
+were observed not for all multilayer specimens examined in this study. Also, the used
+method had some limitations for ITR calculation for the samples with thick (57 and 370 nm)
+individual layers. Thus, further research is required to study more precisely the ITR role
+and the inﬂuencing factors. Earlier, K. An et al. [ 165] also studied Al 2O3/8YSZ TBCs
+with individual layers from 120 nm to 49 µm and concluded no contribution of interlayer
+interfaces to thermal resistance (it was on the level of average resulted values from Al 2O3
+and 8YSZ). However, it should be noted, that for such thick layers, it may be hard to
+distinguish ITR contribution (Equation (1)).
+M.G. Gok et al. [ 166] studied multi-layered and functionally graded Gd 2Zr2O7/CYSZ
+TBCs produced in 2, 4, 8, and 12 layers using High Velocity Oxygen Fuel (HVOF) and
+APS processes to improve the thermal cycling performance of single-layered Gd 2Zr2O7. It
+was possible to achieve relatively lower thermal conductivity for multilayer coatings. The
+authors assumed that it also could be related to the higher level of porosity and, thus, to
+increased phonon scattering rates. At the same time, multilayer and functionally graded
+coatings with thin individual layers demonstrate better thermal cycling and low level or
+no spallation or microstructural cracks.
+In the recent paper by P .G. Lashmi et al. [ 167], three groups of plasma sprayed multi-
+layered TBCs were reviewed: Gd 2Zr2O7/YSZ, La 2Zr2O7/YSZ, and La 2Ce2O7/YSZ. The
+authors identiﬁed these systems as the most promising TBCs among the other emerg-
+ing alternatives to overcome the issues related to single-layer YSZ TBCs such as phase
+transformation, thermal stability, and thermal cycling life.
+Apart from multilayer systems, several multiple layers or composites have been
+investigated. Ozgurluk and collaborators developed by APS technique a layered TBC
+system based on YSZ/Ga 2Zr2O7powders obtained by the co-precipitation method. This
+system has been shown to be effective in preventing the penetration of corrosive salts
+into the YSZ layer, as demonstrated by the analysis of the FE-SEM cross section of the
+YSZ/GZO TGO after the corrosion test. Compared to single-layer 8YSZ coatings that
+showed a thermal cyclic life of 175 cycles at 1100◦C, YSZ/GZO systems have a higher
+thermal cyclic life of 300 cycles [ 120].
+Using the same APS deposition technique, M. Bahamirian et al. obtained single-layer
+coatings of nanostructured GZO and double-layer coatings YSZ/nanostructured GZO on
+Ni-based superalloy (IN738LC) substrates as a topcoat with a CoNiCrAlY bond coat. A
+better resistance to oxidation was of course noticed in the case of YSZ/Ga 2Zr2O7coatings
+which could be attributed to prevention from the formation of GdAlO 3compounds between
+the bond and top coat, as well as to the restriction of oxygen penetration. By applying
+the YSZ layer, which has high fracture toughness, between the Ga 2Zr2O7layer and the
+CoNiCrAlY layer, it was possible to improve the mechanical properties and prevent the
+propagation of cracks in the TBC during thermal cycles [ 168].
+The fact that YSZ/Ga 2Zr2O7coatings have a higher heat corrosion resistance than
+simple coatings has been proven in another study. These superior ceramic coatings were
+obtained by the EB-PVD method on the CoNiCrAlY bonding layer and were subjected to
+hot corrosion tests by spreading mixtures of 45% Na 2SO salt and 55% V 2O5at intervals of
+5 h at 1000◦C [169].
+
+Materials 2021 ,14, 1656 25 of 47
+Mahade et al. investigated a multi-layered Gd 2Zr2O7/YSZ TBCs fabricated by SPS,
+which was shown to have a lower thermal conductivity if compared to the single layer YSZ
+coating, despite the fact that the single layer system had a higher porosity content. The
+GZ/YSZ TBCs also had a lower thermal diffusivity than the single layer YSZ TBC and a
+longer thermal cycling life than the single layer YSZ TBC at 1300◦C [116].
+The pyrochloride compound, lanthanum zirconate (La 2Zr2O7) has speciﬁc properties
+for TBC, and a lower thermal conductivity (1.6 W/(m ·K), at 1000◦C) than that of YSZ
+(2.12 W/(m ·K),at 1000◦C), higher hardness, phase stability, high melting point, sintering
+resistance, thermal stability in a high temperature environment, and a lower oxygen ion dif-
+fusivity which protects the bond coat and the substrate from oxidation [118,122,124,170,171].
+Compared to single-layer TBC, it has been found that double-layer TBC has a longer lifes-
+pan and better performance. Two systems, YSZ and YSZ/La 2Zr2O7obtained by the
+EB-PVD technique, were exposed to isothermal and thermal cyclic oxidation tests. For the
+YSZ/ La 2Zr2O7coating, both a longer service life than YSZ TB and better performance
+than a single YSZ layer were registered [ 172].
+The same ﬁnding was made for ﬁve other systems YSZ, La 2Zr2O7, Gd 2Zr2O7,
+YSZ/La 2Zr2O7, and YSZ/Gd 2Zr2O7, deposited by EB-PVD technique and exposed to
+furnace thermal cyclic oxidation tests. As a result of the cycling tests performed, the
+best performance was presented by the coating system YSZ/Gd 2Zr2O7[173]. By using
+Al2O3/La 2Zr2O7/YSZ in the design of TBC, two graded coating systems were obtained: a
+ﬁve-layer system (100% Al 2O3)/(75% Al 2O3+ 25% La 2Zr2O7)/(25% Al 2O3+ 25% YSZ +
+50% La 2Zr2O7)/(50% YSZ + 50% La 2Zr2O7)/(75% YSZ + 25% La 2Zr2O7) and a six-layer sys-
+tem Al 2O3/(75% Al 2O3+ 25% La 2Zr2O7)/(25% Al 2O3+ 25% YSZ + 50% La 2Zr2O7)/(50%
+YSZ + 50% La 2Zr2O7)/(75% YSZ + 25% La 2Zr2O7)/(100% YSZ), using the APS technique.
+The protection of the metal layer against oxidation is provided by the alumina used directly
+as a starting layer, because it acts as a barrier to the diffusion of oxygen. A higher resistance
+to attack of a molten mixture of Na 2SO4+ V 2O5up to 50 h of treatment was noted for
+samples coated with YSZ over 75%YSZ + 25%La 2Zr2O7, than those coated with 75%YSZ +
+25%La 2Zr2O7top coats [ 174].
+Pyrochlorous structure Sm 2Zr2O7has signiﬁcantly better insulating properties than
+8YSZ [ 175]. Monolayer (Sm 2Zr2O7, 8YSZ) and composite (Sm 2Zr2O7+ 8YSZ with weight
+ratios of 75/25, 50/50, and 25/75) TBCs were obtained by atmospheric plasma spraying
+by Grzegorz Moskal et al. [ 101]. The authors used as 2-layer TBC reference materials
+Sm2Zr2O7and 8YSZ, they studied the inﬂuence of interphase limits and determined their
+role, ensuring the most effective thermal insulation effect for 8YSZ + Sm 2Zr2O7composite
+coatings. They noted that the volume fraction of the individual phase components and
+the presence of interfaces between the compounds determine the isolating effect of TBC
+composites of type Sm 2Zr2O7+ 8YSZ. The thermal conductivity decreases thanks to the
+introduction of a component with a lower thermal conductivity value.
+In ref. [ 176], Celko et al. investigated the durability and damage mechanisms of
+amorphous and crystalline CMAS-resistant barium-magnesium-aluminum-silicate (BMAS)
+thermal barrier coatings with high silica content produced by atmospheric plasma spray-
+ing on a MAR-M247 alloy. Strain-controlled low-cycle fatigue of another BMAS system
+consisting of a mullite (Al 6Si2O13) + hexacelsian (BaAl 2Si2O8) upper layer at a ratio of
+70/30 vol.%, a YSZ interlayer, and a CoNiCrAlY BC, sprayed on MAR-M247 alloy was
+investigated by Šul ák et al. [ 177].
+A review of the existing techniques for removing and repairing damaged thermal
+barrier coatings is presented in ref. [ 178].
+Recently, some of the authors of this manuscript fabricated TBCs based on zirconia
+doped with 8 wt.% multicomponent REOs with the natural composition existing in mon-
+azite concentrates [ 13]. The powders prepared by a hydrothermal method were used
+to obtain by EB-PVD process multi-layered coatings consisting of YSZ, La 2Zr2O7, and
+Gd2Zr2O7on Nimonic superalloy, using NiCrAlY bonding layer, as shown in Figure 15.
+
+Materials 2021 ,14, 1656 26 of 47
+imum 150 cycles in the temperature ranges 1200−1300
+rier coating have been rarely investigated. As reported by Šulák et al. 
+their work, Šulák et al. have investigated the effect o
+–
+Figure 15. SEM micrograph of a TBC containing REOs-doped Zirconia on NIMONIC 80 superalloy.
+The results of thermal shock tests show a satisfactory behavior for a number of
+minimum 150 cycles in the temperature ranges 1200 −1300◦C, promising to be a new
+process that enables the reduction of the extraction and separation costs of these CRMs
+used as doping elements. Starting from a 6-inch target obtained with the same REOs-doped
+ZrO 2powders composition, 1 µm thick coatings were deposited on NIMONIC 80A by
+radio frequency sputtering in Ar + O 2atmosphere. Preliminary characterizations of these
+innovative sputtered coatings are still in progress.
+LCF performance of Ni-based superalloy coated with YSZ conventional thermal
+barrier coating have been rarely investigated. As reported by Šul ák et al. [ 96], results on
+studies on LCF of YSZ coated Ni superalloys are a bit controversial, showing in some
+case a beneﬁcial [ 179], an insigniﬁcant [ 180], or a detrimental effect [ 181] on the fatigue
+life. In their work, Šul ák et al. have investigated the effect of high-temperature (900◦C)
+LCF performance of a complex TBC-coated and uncoated Inconel 713LC sample. The TC
+was a mixture of a near eutectic nanocrystalline ceramic made of ZrO 2, Al 2O3, SiO 2, and
+conventional YSZ ceramic in the ratio of 50/50 in wt.%. They found that the TBC enhances
+the fatigue life in the Cofﬁn–Manson representation and does not decrease the fatigue life
+in the diagram of the total strain amplitude versus the number of cycles to fracture.
+A small survey of the LCF of coated and uncoated Ni alloys is reported in ref. [ 94].
+3.2. Surface Treatments and Coatings for Ti-Based Alloys
+The major disadvantages of all titanium alloys, especially in aerospace applications,
+are their poor resistance to abrasive wear, high tendency to seize, high coefﬁcient of friction
+(COF), and relatively low hardness. In addition, when the working temperature is higher
+than 600◦C, Ti alloys show a drastic decrease in strength so that they cannot withstand
+high loads in high temperature environments. Cracking is a notorious issue with Ti.
+Titanium plates commonly used in the aerospace applications are, in fact, sensitive to
+fatigue, in particular notch sensitivity, which reduces their strength and consequently leads
+the material to crack throughout the component. Advanced surface treatments can prevent
+this issue [ 182]. Moreover, in view of a wider application of titanium alloys in aerospace
+engines at elevated temperatures, the threat of oxidation should be prevented. Unlike Ni-
+based superalloys, Ti-based superalloys lack, in fact, the formation of an Al 2O3scale and
+the degradation of Ti-based alloys is characterized by the formation of a rapidly growing
+
+Materials 2021 ,14, 1656 27 of 47
+scale of rutile TiO 2or TiO 2+ Al 2O3mixtures and a brittle oxygen-rich sublayer underneath
+the oxide scale with enhanced attitude to cracking [ 77,183].
+Raluca Pﬂumm et al. [ 184] reviewed different coating methods to protect TiAl-based
+alloy from oxidation. The poor tribological properties of titanium alloys can be improved by
+speciﬁc surface treatments, such as thermal oxidation, plasma nitriding, ion implantation,
+spraying, laser modiﬁcation, and plasma electrolytic oxidation (PEO) [ 185]. In addition,
+titanium alloys elements are more and more widely joined by adhesive bonding, a tech-
+nique that constitutes an alternative to traditional joining methods and surface preparation
+is one of the ﬁrst stages of the adhesive bonding process, guaranteeing optimal bonding.
+We will discuss brieﬂy two of the above-mentioned surface treatments, i.e., laser
+shock peening, because of its importance in preventing metal alloys fatigue, and plasma
+electrolytic oxidation for its potential future application in alloys for aerospace. Also,
+heat resistance coatings grown by conventional PVD, CVD, and spray techniques will be
+described. Many of the literature data concern Ti-6Al-4V alloy and other ( α+β) alloys, the
+ﬁrst one as already said, being greatly employed in the aerospace industry.
+3.2.1. Surface Treatments of Ti Alloys
+Plasma Electrolytic Oxidation
+PEO, also known as micro-arc oxidation (MAO), is a treatment applied to lightweight
+metals such as Al, Mg, and Ti to enhance their corrosion and wear resistance properties, or
+to confer various other functional properties including anti-friction and thermal protection.
+It combines the control and uniformity of an electrolytic process with an intense local
+injection of energy (through micro-arcs). PEO is also considered an environmentally
+friendly and cost-effective coating process with real industrial applications. It is, in fact,
+generally conducted at room temperature and in a dilute and ecologically safe electrolyte,
+it requires a short time process, and therefore is less energy consuming in comparison with
+thermal oxidation or thermochemical processes (nitriding or carburizing) [ 186,187]. The
+PEO ceramic coatings growth process depends on several parameters such as duty cycle,
+process time, current density, frequency, electrolyte, etc. PEO enables the production of
+high coating thicknesses (over 100 µm), which are less prone to cracking and spallation
+under high wear stress with respect to conventional PVD and CVD coatings. The plasma
+enhancement helps to synthesize materials far harder than the amorphous oxides formed by
+conventional anodizing process [ 188]. On Ti alloys, a mixture of rutile and anatase titania,
+silicates, and aluminum titanate coatings may be obtained. These hard surface layers
+can signiﬁcantly enhance the wear resistance of the bare substrate. Moreover, to improve
+speciﬁc coating performances, nanocomposite coatings may be obtained by adding various
+insoluble nanoparticles into the electrolyte. In this process, the type and concentration of
+nanoparticles directly affect the properties of the coatings. The most commonly added
+particles are various oxides including TiO 2, Al 2O3, SiO 2, CeO 2, ZrO 2, etc. [ 189]. The
+particles can achieve either reactive or inert incorporation into the coating while imparting
+excellent properties to the coating. PEO coatings are capable of withstanding higher wear
+and of providing more resistance to cracking. Speciﬁc beneﬁts include a reduction of the
+coefﬁcient of friction from ∼0.8 to∼0.4 against steel, which would lessen the damage
+from galling [ 182]. Li et al. reported a slight increase in wear resistance of the MAO
+coating fabricated in Al 2O3added silicate-based electrolyte on Ti-6Al-4V alloy [ 190]. In
+another paper by Ding et al., different contents of Al 2O3additive were introduced into a
+NaAlO 2basic electrolyte with the aim of improving the high-temperature properties of
+PEO ceramic coatings on Ti 2AlNb alloy [ 191]. Excellent oxidation resistance of ceramic
+coatings on Ti 2AlNb substrate was mainly attributed to the formation of the Al-containing
+oxide layer. Moreover, an enhancement in wear resistance at room temperature was also
+observed. Li et al. [ 192] reported that the concentration of ZrO 2in a phosphate-based
+electrolyte plays a crucial role in the wear resistance of the MAO coatings fabricated on
+Ti-6Al-4V alloy.
+
+Materials 2021 ,14, 1656 28 of 47
+However, process repeatability is an issue that needs to be looked at before it can
+be introduced on an industrial scale, requiring further efforts for optimization of the
+parameters and conditions concerning proper electrolyte candidates, time of the treatment,
+and ﬁnal results with mechanical and surface properties on request [ 76]. In most of
+the sectors, PEO processes are actually in a transition phase from research to industrial
+application, mainly focused on the corrosion and wear protection of light alloys. The
+behavior of PEO coatings for aerospace application is still at the laboratory scale study
+and some of the research performed up to now demonstrates that PEO coatings on Ti-
+6Al-4V may not perform well under intense wear, but have great potential for aerospace
+components such as fasteners and disks that sustain low but prolonged wear [ 193].
+Laser Shock Peening
+Laser shock peening is a post-processing technology that utilizes a high-power laser
+working in pulse mode. The aim of LSP applied to SLM fabricated parts is to produce
+compressive residual stresses (CRS), which inﬂuences with a signiﬁcant increase in fatigue
+resistance, through the cancellation of natural tensile residual stresses (TRS) resulting from
+the solidiﬁcation processes. As the last deposited layer cools, it shrinks, but this shrinking
+is limited by the already solidiﬁed underlying material [ 194]. The increased in-depth
+compressive residual stresses, apart from improving fatigue performance of materials, can
+also control the development and growth of surface cracks [ 195–197].
+In the aerospace industry, LSP can be used to treat many products, such as turbine
+blades and rotor components as demonstrated by several patents since 1996 [ 198,199], LSF
+was also used to treat the leading edges of turbine fan blades in an F101-GE-102 turbine us-
+ing LSP for the Rockwell B-1B bomber, which enhanced fan blade durability and resistance
+against foreign objects damage (FOD). During LSP , surface texture of the part is not affected
+as it is if the conventional shock peening (SP) would have been used. Moreover, CRS
+occur at higher depths [ 200]. The basic principle of LSP is similar to SP by the application
+of shock wave. In LSP , the shock wave is induced by plasma pressure, deforming the
+surface layer, inﬂuencing signiﬁcant grain reﬁnement [ 201]. The plasma pressure is focused
+and concentrated into the material by the application of transparent external conﬁnement,
+placed on top of the workpiece. There are several types of conﬁnement, the most signiﬁcant
+being liquid and solid, water and glass or polymer, respectively [ 202–204]. Besides fatigue,
+which is improved mostly, other base material inherent properties can be enhanced by
+applying LSP , such as wear and corrosion resistance, also not less important from the
+engineering and application point of view [ 205].
+LSP parameters used in Ti-alloy treatment published in some recent works are given in
+Table 3. It can be seen that as in LSP of other materials, NdYAG laser operating at 1064 nm
+wavelength and Al tape or foil, as well as water conﬁnement, are standard. Pulse durations
+are between 10 and 20 ns and laser spots between 2.4 and 4 mm are utilized. Pulse energies
+varying generally between 0.1 and 100 J are sufﬁcient to produce beneﬁcial effects in the
+material surface. Zhou et al. [ 202] found that LSP inﬂuences the CRS induction, which
+is the highest in the surface layer. CRS and microhardness values gradually drop as the
+depth is higher. At 0.8 mm, the residual stresses become tensile in nature, as in the base
+Ti-64 (Ti-6Al-4V) alloy, as well as microhardness values. Multiple LSP impacts resulted in a
+more pronounced CRS and higher microhardness values. These results were correlated
+to microstructures, where no distinguishable phase transition was established, rather,
+dislocation multiplication and grain reﬁnement were induced. Moreover, nano-grains were
+formed in the shocked surface, with more homogenous nanograins obtained after multiple
+LSP impacts. A similar trend in microhardness was found in the work by Lan et al. [ 206].
+Furthermore, although the LSP depth achieved was 0.5 mm, tensile strength and yield
+strength were increased, at the loss of elongation.
+The work of Yang et al. [ 207] investigated the effect of LSP on Ti-64 subjected to foreign
+object damage of the jet engine compressor blades, using a 3 mm diameter 62–64 HRC
+(Hardness Rockwell C) steel ball ﬁred from a gas gun, as an initiation for the crack in the
+
+Materials 2021 ,14, 1656 29 of 47
+specimen. These cracks were propagated by a subsequent dynamic loading. It was found
+that LSP treatment increases the fatigue resistance between 94 and 169% in relation to the
+untreated specimen.
+In Cao et al. [ 208], Ti-64-based alloys were coated with TiN and LSP treated and subse-
+quently coated with TiN. It was shown that the specimens pre-treated with LSP exhibited
+higher CRS and signiﬁcantly increased fatigue strength. Equally signiﬁcant, there was a
+notable increase in TiN coating adhesion, arguably the most important coating property.
+Square laser spots, otherwise more suitable for a more effective covering of the com-
+pressor blade surface, were applied in the study by Zou et al. [ 209]. The results suggest
+that surface roughness, important for the suitability of the compressor blade is not sig-
+niﬁcantly affected by LSP . In addition, fatigue life of the specimens was improved, due
+to the existence of CRS and reﬁned grains: high density dislocations in βphase, and
+deformed twinning and nano-grains in αphase of the Ti-17-based alloy. Similar ﬁndings
+were reported by Huang et al. [ 210] and Luo et al. [ 211].
+Table 3. Alloys and LSP parameters applied in various published works.
+AlloyLaser
+TypeWavelength,
+nmPulse
+Duration, nsPulse
+Energy, JLaser
+Spot, mmAbsorption
+LayerConﬁnement Source
+Ti-64 NdYAG 1064 10 7.9 Ø 3 Al tape 0.12 mm Water 3 mm [ 202]
+Ti-64 NdYAG 1064 12 11.89 GW/cm2Ø 2.5 [206]
+Ti-64 - 1064 20 4 Ø 2.4 Al foil 0.1 mm Water 1 mm [ 208]
+Ti-64 NdYAG 1064 10 7.6 Ø 3 Al foil 0.1 mm Water [ 207]
+Ti-17 NdYAG 1064 15 - 3.97 ×3.93 Al foil Water [ 209]
+Ti-17 NdYAG 1064 10 7 Ø 3 Water 2 mm [ 210]
+Ti-17 - - 20 3.4 GW/cm2Ø 2.5 Al foil Water [ 212]
+Ti-11 - 1064 20 6 Ø 3Metallic foil 0.1
+mmWater 1 mm [ 211]
+3.2.2. Coatings for Ti-Based Alloys
+The most important challenge in the development of a coating for titanium alloys
+is the preservation of their properties over time in corrosive environments and relatively
+high temperatures. Without any surface protection, Ti alloys can undergo the formation
+of a rapidly growing scale of non-protective TiO 2on their surface. The major strategy
+against this behavior is favoring the development of protective oxide layers, like α-Al2O3,
+presenting long-term stability on the alloys surface during service, so to prevent further
+deleterious oxidation of the alloy. Besides oxidation problems, the interaction of the alloy
+with nitrogen in the atmosphere can also lead to the formation of nitride sublayers, like
+TiN and Ti 2AlN, at the interface between the alloy and the top oxide scale, interrupting
+the formation of a protective alumina scale and thus affecting the oxidation resistance
+of the alloy [ 213]. For these reasons, proper surface coatings are essential to avoid or
+retard the occurrence of these phenomena on Ti-based alloys. To this purpose, several
+coating materials can be considered for Ti alloys protection, like oxides, different kinds
+of metallic systems, and multi-layered coatings. The different types are described in the
+sections below.
+Oxide Coatings
+One of the simplest way to provide some protection on Ti alloys is the direct deposition
+of anα-Al2O3protective layer on their surface, guaranteeing the reduction of the alloy’s
+oxidation rate [ 214]. In addition, an Al interlayer between the alloy surface and the alumina
+layer can act as a source for the formation of the oxide layer during the high temperature
+oxidation and as a barrier layer for Ti outward diffusion, thus favoring the formation of a
+Ti-Al intermetallic layer that improves the coating adhesion [ 215].
+A similar approach was used in a recent work by H. Lin et al. [ 216], where a metallic Al-
+Y interlayer was placed between the TiAl alloy and the Al 2O3-Y2O3coating to compensate
+
+Materials 2021 ,14, 1656 30 of 47
+for the element consumption in the oxide layer. In such coating, different oxides layers
+were formed during oxidation operation (Al 2O3, Y2O3, and mixed YAG), with the Y 2O3
+being more stable than the Al 2O3, and with the formation of a titanium aluminide TiAl 3
+layer helping to suppress the outward diffusion of Ti from the alloys.
+A glass-ceramic coating was applied on Ti-6Al-4V alloy for protection against oxida-
+tion at 800◦C. The titanium alloy is effectively protected by the glass-ceramic coating, of
+which the oxidation develops at constant rate. After oxidation, both the weight gain and
+oxygen ingress into the Ti–6Al–4V alloy substrate are negligible [ 217].
+Improvement of oxidation and hot corrosion resistance of TiAl alloys can be achieved
+by the use of more complex glass-ceramic coatings constituted by a mixture of several
+different oxides (e.g., Al 2O3, SiO 2, MgO, BaO, ZnO, ZrO 2, CaO, etc.), like in enamel coat-
+ings [ 218,219]. In the work by Tang et al. [ 218], an enamel coating on TiAl was shown to
+be more effective than a simple Al 2O3coating during cyclic thermal oxidation, thanks to
+adhesion and absence of cracks or spallation effects in the enamel coating with respect
+to the less resistant simple alumina coating. Besides the increased protection of the TiAl
+alloys against high temperature oxidation, enamel coatings can also provide hot corrosion
+resistance in molten salts by blocking the migration of corrosive ions to the alloy sur-
+face [ 220], even if at longer exposures the oxides components undergo dissolution, causing
+the coating degradation.
+Due to the low cost, easy operation, and excellent thermal stability, sol–gel-based oxide
+coatings have been also employed to improve the oxidation resistance for TiAl alloys [ 221].
+Aluminide and Chromizing Metallic Coatings
+Instead of the direct deposition of an alumina coating on the alloy surface, another
+simple method to obtain a protective coating consists in aluminizing the surface, forming a
+titanium aluminide layer, so to get its oxidization under the high temperature operations.
+However, after oxidation, cracks in the TiAl 3layer and consequentially pitting corrosion
+can happen [ 222,223].
+Another intuitive way is the chrome plating of the alloy surface. During oxidation,
+the chromium plating coating provides Cr atoms which together with Ti and Al diffuse
+outwards to form multilayer oxide ﬁlms, which prevent the diffusion of oxygen [ 224].
+Double-glow plasma surface chromising was performed on Ti–6Al–4V alloys by Wei
+et al. [ 222,224], and the isothermal oxidation behavior of Ti–6Al–4V alloy was investigated
+at 650, 750, and 850◦C. During oxidation, Cr, Ti, and Al diffused outward to form multi-
+layer oxide ﬁlms, which prevented the diffusion of oxygen.
+The ﬁrst studies aiming at increasing the operation temperature of alloys for the
+Ti-Al system up to 800–900◦C concerned conventional diffusion aluminides coatings.
+Aluminide coatings have been widely studied as protective materials on titanium alloys.
+Several elements, like Si, Y, Cr, Pt, Ce, etc., have been tested in intermetallic aluminide
+coatings to improve the high temperature resistance of the alloys by promoting the for-
+mation of protective oxide scales (Al 2O3, SiO 2, Cr 2O3, YAlO 3, etc.) and blocking the
+interdiffusion phenomena.
+Cr-Al and Ni-Al coatings have been applied on TiAl alloys to increase the oxidation
+resistance [ 225,226]. In a very recent work by Guo et al. [ 226], Ni-Cr-Al monolayer and Ni-
+Al/Cr-Al bilayer coatings were synthesized on the Ti–6Al–4V alloy, showing the occurrence
+of some cracking effect at the interface between the monolayer coating and the alloy surface,
+while no signiﬁcant defects were observed in the bilayer structure, which resulted in a
+better oxidation resistance.
+Fabrication of Si-Al, Al-Y, and Si-Al-Y layers on TiAl alloys have been shown to
+produce a series of different intermetallic layers (e.g., aluminide and silicide) and oxide
+layers, increasing the oxidation resistance of the coated alloys [ 227–232]. In particular, J.
+Xiang et al. [ 232] coated a Ti alloy by means of Si-Y co-deposition and aluminization, which,
+due to inward diffusion of Al atoms and outward diffusion of Ti and Nb atoms, gave
+rise to the formation of different mixed intermetallic layers and promoted the preferential
+
+Materials 2021 ,14, 1656 31 of 47
+development of Al 2O3on the surface in spite of the less resistant TiO 2oxide. In a work by
+K. Bobzin et al. [ 230], different coatings based on Si-Al and Si-Al-Y were deposited and
+tested on TiAl, showing an enhanced oxidation resistance thanks to Si and Y addition,
+promoting the formation of α-Al2O3, YAlO 3, and a continuous intermetallic scale of TiSi,
+with consequent suppression of inward oxidation and outward Ti diffusion.
+Platinum aluminide coatings seem to protect the titanium alloys from oxidation
+as well as from hot corrosion, preventing the formation of the alpha phase. In ref. [ 233],
+Gurrappa et al. deposited an intermetallic platinum aluminide on IMI 834 alloy by combing
+electrodeposition and pack aluminizing techniques (Figure 16). They observed an excellent
+oxidation resistance of the Ti alloys up to 800◦C, thanks to Pt, which effectively promotes
+continuous alumina scale formation during high temperature exposure.
+–
+addition, promoting the formation of α
+ 
+Figure 16. SEM micrograph of IMI 834 alloy showing the presence of an alumina scale on platinum
+aluminide coating after oxidation for 400 h in air at 800◦C. Reprinted from [ 233] with permission
+from Elsevier.
+A PtAl-based coating on TiAl alloy has been applied also in conjunction with a 7YSZ
+top coat, as reported in [ 234].
+Ti-Al-X Metallic Coating Systems
+The inclusion of Ti in thermal resistant intermetallic coatings can help increase the
+compatibility with the underlying Ti-based alloy interface and approaching the thermal
+expansion coefﬁcients of the different materials, so to prevent possible coating failure due
+to poor adhesion between the coating and the alloy. Among these, Ti-Al-Si and Ti-Al-Cr
+systems have been applied to improve the high temperature oxidation resistance of Ti-Al
+alloys [ 235–237]. In particular, Ti-Al-Cr coatings provide excellent oxidation resistance
+at 750◦C [238] for up to several thousand hours. These coatings have good resistance to
+temperatures between 750 and 900◦C. The biphasic microstructure of the coating with the
+Laves phase [ 239] is the most resistant to oxidation. At higher temperatures (950◦C), a
+strong interdiffusion between coating and substrate material occurs by inducing a less thick
+alumina oxide layer. Once this is broken, the titanium oxide forms rapidly and controls
+the growth rate of the oxide (breakaway oxidation): the oxide scale consists of protective
+alumina (Al 2O3) and fast-growing titania (TiO 2). Moderate Nb addition in Ti-Al-based
+coatings, like Ti-Al-Nb and Ti-Al-Nb-Si on TiAl alloys [ 240], has been found to improve the
+plasticity, oxidation resistance, and wear resistance of the coating.
+
+Materials 2021 ,14, 1656 32 of 47
+Quaternary intermetallic coatings like TiCrAlY and TiCrAlZr have been also inves-
+tigated for oxidation protection of titanium alloys [ 241–243]. TiCrAlY resulted in good
+adhesion to the alloy and oxidation protection thanks to the formation of Al 2O3scale, but
+oxidation degradation was found at increasing temperature due to increasing formation of
+TiO 2and simultaneous decreasing of Al 2O3and Cr 2O3. TiCrAlY and TiCrAlZr coatings
+were tested by N. Laska et al. [ 243] on two different kinds of TiAl alloys, showing good
+oxidation protection of both coatings, but with signiﬁcantly different behavior of the two
+coatings on the different alloys, due to different cracking effects, elemental interdiffusion,
+and depletion.
+MCrAlY Metallic Coating Systems
+In MCrAlY systems, where M represents the presence of one or more additional metal
+elements, several elemental combinations have been reported as effective coatings on
+TiAl-based alloys. The TiCrAlY coating mentioned above is already an example of such
+kind of coatings. Besides this, NiCrAlY and CoCrAlY coatings are widely investigated
+metallic systems acting as thermal barrier coatings for TiAl-based alloys. The MCrAlY type
+coatings are characterized by high reactivity with the TiAl substrate, leading to diffusion
+layers comprising brittle phases such as AlNi 2Ti in the case of NiCrAlY coating or AlCo 2Ti
+in the case of CoCrAlY. Tang et al. [ 244] investigated the effect of MCrAIY overlay coatings
+on oxidation resistance of TiAl intermetallics. They found that at 900 and 1000◦C, TiAl
+alloys exhibited poor oxidation resistance due to the formation of mixed Al 2O3+ TiO 2scale.
+CoCrAlY and NiCrAlY coatings were effective in decreasing the oxidation rate of TiAl
+alloy due to the formation of the protective Al 2O3scale, even though TiO 2appeared on
+both of CoCrAlY and NiCrAlY coatings, which resulted in the acceleration of the oxidation
+rate at 1000◦C.
+MCrAlY systems, however, can present problems related to interdiffusion or formation
+of unfavorable TiO 2which, as already said, has an enhanced attitude to cracking. For this
+reason, NiCoCrAlY coatings have been applied on TiAl alloys together with the insertion of
+diffusion barrier interlayers like Al 2O3/Al and Ni-Re, which are reported to suppress these
+phenomena, thus improving the temperature resistance of the coating [ 245,246]. Diffusion
+barriers of Al 2O3of various thicknesses have been fabricated by ﬁltered arc ion plating
+between the NiCrAlY coating and the O-Ti 2AlNb alloy by Li et al. [ 247]. The authors
+found that, without a diffusion barrier, interdiffusion between the NiCrAlY coating and the
+Ti2AlNb substrate was very serious and resulted in fast coating degradation and serious
+oxidation, while interdiffusion and interfacial reaction were effectively suppressed by using
+an Al 2O3diffusion barrier. Improved oxidation resistance of the multilayer coating was
+observed for thicker diffusion barriers.
+The performance of NiCoCrAlY coatings can be further modiﬁed by the suitable
+addition of refractory metals, such as Ta or Mo [ 248–250]. In particular, in the work by
+X. Gong et al. [ 250], a 2 wt.% Mo addition in a NiCoCrAlY coating resulted beneﬁcial in
+improving the coating adhesion on the TiAl alloy and inhibiting the interdiffusion, but
+slightly decreased the oxidation resistance of the coating due to MoO 3formation. The
+same research group [ 249] reported a similar behavior when the NiCoCrAlY coating was
+modiﬁed with a 4.5 wt.% Ta addition, which increased the coating adhesion and inﬂuenced
+the interdiffusion mechanisms while adversely reducing the oxidation resistance.
+As already discussed in the section about Ni-based alloys coatings, multilayer systems
+can tailor and improve the coating performances. Many coatings, including combination
+of intermetallics and nitrides have been proposed. Additionally, the thermal barrier
+characteristics of the intermetallic MCrAlY materials can be further improved when used as
+bond coats in combination with top coats based on YSZ, as already seen for Ni superalloys.
+Nitrides and Nitride-Based Multilayer Coatings
+Nitride coatings are tested as protective layers on Ti-based alloys, but one of their
+drawbacks is the formation of penetrating cracks in some areas of the coatings during high
+
+Materials 2021 ,14, 1656 33 of 47
+temperature operation, which can act as interdiffusion paths of oxygen and Ti and cause
+severe oxidation. The amount of penetrating cracks increases with the increasing oxidation
+time. This characteristic of nitride coatings limits their practical application as protective
+coatings against long term high temperature oxidation [ 251].
+In ref. [ 252], the authors showed performances of PVD TiN/Ti coatings as multifunc-
+tional erosion and corrosion resistant coatings for compressor blades of aircraft engines in
+harsh environment. The obvious passive ﬁlm appeared after 960 h salt spray corrosion.
+Additionally, Bonu et al. [ 253] investigated solid particle erosion (SPE) resistant ultra-
+thin Ti/TiN multilayer coatings with porous and dense energy absorbing (Ti) layers on
+Ti-6Al-4V substrates. The higher energy absorption property of porous Ti was successfully
+utilized in resisting the SPE. Finite element simulations and experimental data showed
+better performance of the coating with porous Ti layers compared to the coating with dense
+Ti layers at higher erosion speeds (50 to 100 m/s).
+Increased chromium content generally reduces the corrosion rate and provides good
+erosion resistance, improving the chemical stability. Coating hardness decreases with
+the increase in Cr content, while the corrosion resistance is governed by the coating
+thickness [ 254].
+Novel CrAlYN/CrN nanoscale multilayer PVD coatings produced by the combined
+high power impulse magnetron sputtering/unbalanced magnetron sputtering technique
+showed excellent potential for reliable protection of γ-TiAl alloys against wear and aggres-
+sive environmental attack at 750◦C [255].
+In ref. [ 256], the performances of TiBN/AlCrYN multilayer coatings at high tempera-
+ture (≤900◦C) are shown. Resistance to oxidation is linked to the formation of the dense
+layer of aluminum oxide which effectively hinders the diffusion of the underlying elements.
+As the period of the multilayer decreases, the oxidation resistance of the coating increases
+because the diffusion blocking role of the interfaces is emphasized.
+Bilayer SiAlN coatings (1.2 mm thick) with a Mo interlayer (300 nm) (Figure 17) were
+deposited very recently by magnetron sputtering on Ti and Ti-6Al-4V by Gao et al. [ 183].
+The interdiffusion layer between Ti and Mo, and inter-reaction between Ti and Si 3N4from
+the SiAlN coating at the interface during thermal exposure, allowed highly conformable
+coating with high oxidation resistance and resistant to spalling during thermal cycling.
+  
+(a) (b) 
+elevated temperatures. In TBCs on γ – μm), much 
+thicker than the alumina scales (about 7μm) in nickel
+Figure 17. Microstructure and element distribution for cyclic oxidized samples: ( a) Cross-sectional
+STEM image of SiAlN/Mo coating on Ti after oxidation in air at 800◦C for 100 h. ( b) TKD (transmis-
+sion Kikuchi diffraction) phase map of cross-sectional SiAlN/Mo coating on Ti after oxidation in air
+at 800◦C for 100 h. Reprinted from [ 183] under an open access CC BY 4.0 license.
+
+Materials 2021 ,14, 1656 34 of 47
+Often the nitride coatings are able to implement the protection of the components from
+erosion due to the ingestion of particles [ 257]. Aggregated cubic boron nitride grains exhibit
+micro-wear and constant multi-wear properties which are the reason for the improvement
+of the grinding performance of titanium alloy blades for aeronautical applications [ 258].
+YSZ-Based Thermal Barrier Coatings
+Thermal barrier coatings (TBCs) similar to those already described for Ni-based su-
+peralloys are applicable to Ti-based alloys as well. Many of these use YSZ as top coat,
+while different bond coat materials are used, as described later. TBCs are necessary to
+exploit the full potential of gamma titanium aluminides and other Ti-based alloys at moder-
+ately elevated temperatures. In TBCs on γ-TiAl alloys, fairly thick oxide scale (20–30µm),
+much thicker than the alumina scales (about 7 µm) in nickel-based superalloys, can be
+formed without failure [ 259]. However, yet no TBC coating system tested so far has proven
+sufﬁcient performance for a long-term use in automotive and aerospace applications.
+Coatings made of CoNiCrAlY (100 µm) metallic bond coat and ceramic YSZ top
+coat (300 µm) have been studied to improve the high temperature oxidation resistance of
+TiAl-based alloys [ 260,261]. Additionally, Zeng et al. deposited thermal barrier coatings
+with a typical 8YSZ ceramic top coat and CoNiCrAlY bond coat on Ti-6Al-4V by air
+plasma spraying. They found that the thermal shock life of the TBC on the titanium
+alloy strongly depends on thermal shock temperature. Elemental diffusion has great
+effect on acceleration of the samples failure, especially for samples at 1000◦C, because
+of the allotropic transformation of Ti alloys from 900 to 980◦C, making diffusion much
+severe [ 262].
+Similarly, highly adherent TBCs made of a NiCrAlY bond coat and a YSZ top coat,
+together with a thin Ti adhesion layer between the substrate and the bond coat, have
+been tested on the Ti-6Al-4V alloy [ 140]. Titanium aluminide TiAl 3or other intermetallic
+materials like Ti-Al-Cr-Zr [ 263,264] have been also investigated as bond coats for YSZ top
+coats, with the aim to improve the high-temperature oxidation protection of Ti alloys and
+the adhesion of the thermal barrier coatings. However, degradation and formation of
+oxide layers at the interfaces, associated with cracking and delamination effects, have been
+observed at high temperature due to interdiffusion phenomena between the alloy and the
+coatings, thus indicating the need of additional diffusion barrier layers [ 261].
+Freitas et al. [ 265] investigated the creep behavior of a Ti-6Al-4V alloy coated by a
+plasma spray TBC. The top coat was YSZ and the bond coat also in this case was NiCrAlY.
+The authors found an increase of the oxidation resistance due to the coating and from their
+creep rate analysis, they found that the dominant creep mechanism in all cases was the
+dislocation climb.
+In addition, Zhou et al. used 8 wt.% yttria stabilized zirconia air plasma sprayed
+coatings on Ti-6.6Al-3.61Mo-1.69Zr-0.28Si alloys and investigated their microstructures
+and mechanical properties. Although they observed no change in the microstructure of
+the titanium alloy after plasma spraying, nor evident interaction nor atomic diffusion at
+the bond coat/substrate interface, they observed a thin layer of plastic deformation zone
+in the substrate beneath the bond coat/substrate interface. Moreover, they observed that
+the adhesive strength of the TBC decreases with increasing the thickness of as-sprayed
+ceramic coatings, which is attributed to the residual thermal stresses induced due to the
+temperature gradient and the mismatch of thermal expansion coefﬁcient during thermal
+spraying [ 266].
+Braun et al. [ 267] investigated the performance of thermal barrier coatings on Ti-45Al-
+8Nb alloys. The top coat was EB-PVD 7% YSZ, while four types of bond coat layers were
+tested: Al 2O3, TiAl-CrYN, TiAl 3, and TiAl 2. Thermal barrier coatings revealed excellent
+adhesion on oxide scales consisting predominantly of alumina and the failure of the thermal
+barrier coatings was associated with cracking of the oxide scale in the porous titania-rich
+layer. The TiAl 3aluminide coating provided an excellent oxidation protection associated
+with the formation of a continuous alumina surface layer (Figure 18).
+
+Materials 2021 ,14, 1656 35 of 47
+ 
+“
+”
+Figure 18. Scanning electron micrograph of a Ti-45Al-8Nb specimen coated with TiAl 3aluminide
+and TBC, which was oxidized at 900◦C in air for 1000 cycles. Reprinted from [ 267] with permission
+from John Wiley & Sons. Copyright © John Wiley & Sons.
+3.2.3. General considerations
+The different coating materials and structures analyzed above represent various
+solutions that could result in effective protection of Ti alloys for high temperature aircraft
+components but still need to be improved.
+At the same time, it is important to underline how a single surface treatment (like e.g.,
+a coating) could be insufﬁcient to achieve the desired performance in high temperature Ti
+alloys. Indeed, as pointed out in the recent review from Zhang et al. [ 268], “incorporation
+of different surface modiﬁcation technologies with high-performance modiﬁed layers may be the
+mainstream of surface modiﬁcations for Ti and Ti alloys (and other metals as well) ,which is striving
+for high performance and broad applications”.
+We have to consider, in addition, that whatever the surface treatment and/or the
+coating technology, they add an increase in the cost of the product itself. Cost becomes
+signiﬁcantly lower when a mature and industrially available technology is used. However,
+the durability advantage and the allowable increase in service temperature provided by
+the use of environmentally resistant coatings will pay off the cost of the coating quite
+quickly. Long term stability of the coating during surface modiﬁcation of titanium alloys
+and titanium aluminides is the main issue. It is therefore essential to gain information
+about the long-term stability, the high temperature tribological characteristics and the
+fatigue resistance of coated Ti alloys for their practical industrial exploitation.
+Recently, Zhang et al. compared the LCF performance of a selective laser melted
+Ti–6Al-4V alloy with a wrought Ti–6Al-4V one and found a better LCF performance at
+low strain amplitudes but a worse LCF performance at high strain amplitudes [ 269]. The
+high-cycle fatigue (HCF) of a Ti-6Al-2Sn-2Zr-3Mo-1Cr-2Nb-0.1Si alloy was investigated
+recently by Tan et al., who studied the inﬂuence of microstructure on slip irreversibility
+and crack initiation during HCF [ 270].
+The fatigue behavior of coated Ti-6Al-4V and GammaMet PX alloys was recently
+investigated by Zhu et al. In their study, they examined multicomponent TiAlCrTaSiN
+coatings, and found that coating compositions and especially processing improvements
+
+Materials 2021 ,14, 1656 36 of 47
+would be needed for Ti alloys coatings before they could be used in service under highly
+loaded fatigue and oxidation conditions [ 271].
+According to Dai et al. [ 251], future efforts should be concentrated on the deployment
+of more reliable alloys employing REEs as alloying elements and on the development of
+reliable heat resistance coatings which not only will guarantee the oxidation resistance at
+high temperature but will also preserve the high temperature tribological properties of
+the alloys.
+4. Conclusions and Outlooks
+This work provides a survey of Ni-based superalloys, Ti-based alloys, coatings, and
+surface treatments currently used for aerospace engine components. The aim of the
+work is to raise awareness on the critical raw material content in substrate alloys and
+coatings and suggest some possible solutions for CRMs saving. Sustainable alternative
+materials and processes targeted at reducing critical raw element consumption and negative
+environmental impacts (CO 2and NO xemissions, chemicals), while preserving engines’
+fuel efﬁciency are analyzed. A few mentions about the strong revolutionizing potentiality
+of additive manufacturing processes and machine learning methods for aerospace industry
+progress are given.
+The evolution of Ni-based superalloys used for the hottest engine components al-
+lowing them to face the continuous increase of service temperatures has been described.
+In SX 2nd and 3rd generations Ni superalloys, Re is added to enhance the mechanical
+behavior and the creep resistance, while addition of Ru in fourth generation alloys guar-
+antees superior high temperature creep and thermo-mechanical fatigue resistance. A
+reduced resistance against oxidation is observed in fourth and ﬁfth generations due to the
+high content of Ru, Mo, and Re refractory metals. Sixth generation TMS-238 alloys has
+been therefore developed by ﬁnely tuning the alloying elements in order to enhance the
+oxidation-resistance at high temperature and improve the creep strength with respect to
+ﬁfth generation superalloys. Summarizing, in case of Ni-based superalloys components,
+one big threat is the supply risks of many critical or rare elements contained in the new
+generation alloys, and the search for high resistance thermal barrier coatings able to allow
+the substrate to withstand the ever increasing service temperatures of aircraft engines, thus
+preserving it from failure and indirectly saving its CRMs content.
+Recent trends in TBCs development for Ni superalloys consist in replacing YSZ with
+rare earth zirconates with pyrochlore structure, due to their lower thermal conductivity and
+higher resistance to CMAS attack. Some preliminary results on mixed REOs-doped zirconia
+coatings fabricated by EB-PVD by some of the authors of this manuscript in the frame of
+the EU MONAMIX project are also discussed. The mixed rare earth oxides were extracted
+directly from monazite concentrate minerals, therefore avoiding complex puriﬁcation and
+separation steps of individual lanthanides, thus providing a greener route for doping
+zirconium oxide. This novel recipe for ZrO 2-based TBCs, if optimized, may lead to better
+materials with lower costs and lower environmental impact, for application as TBC for
+both Ni-based superalloys and Ti-based alloys.
+Partial replacement of Ni-superalloys by Ti-alloys, intermetallics, CMCs, and HEAs
+for improved performances and weight reduction is discussed.
+One of the most signiﬁcant applications of Ti is in lightweight high-strength alloys for
+aeronautics, space, and defence, where its light weight results in better performance with
+lower fuel consumption.
+Today, the aerospace industry is one of the world’s largest purchasers of titanium and
+titanium alloys, and increasing Ti use in aerospace and other sectors poses it at supply
+risk for the EU industry and motivates its ingress in the CRMs list released in 2020. Like
+Ni-based alloys, also Ti-based alloys contain CRMs as strengthening elements.
+A survey of emerging surface treatments and coatings for Ti-based alloys has been
+given, analyzing their performances in view of a larger potential application of Ti-based
+alloys as Ni-based alloys substitutes in LP turbine blades. Focus on two surface treatments
+
+Materials 2021 ,14, 1656 37 of 47
+of Ti alloys, such as laser shock peening and plasma electrolytic oxidation has been given.
+Additionally, several different coating solutions, tested on Ti-alloys so far, have been re-
+ported together with their advantages and limitations: single, mixed and multi-layered
+oxide coatings; metallic coatings based on aluminide and chromizing layers, Ti-Al-X com-
+pounds, and MCrAlY compounds; nitride-based coatings; YSZ-based coatings. Through
+their use, it is possible to increase the high temperature resistance of Ti-alloys by improving
+the oxidation resistance and preventing interdiffusion effects, which are among the most
+important deleterious phenomena in high temperature operation. To overcome the failure
+of Ti-alloys at high temperature and high loads, further work is still required for assessing
+the long-term stability, the high temperature tribological characteristics, and the fatigue
+resistance of coated Ti-based alloys for their industrial exploitation.
+In both considered cases (Ni-based and Ti-based alloys), YSZ-based coatings and novel
+thermal barrier coating solutions are recognized as a key factor for preserving substrate
+alloys at high temperature for the development of aircraft engines with improved fuel
+efﬁciency, reduced environmental impact, and reduced noise generation. The possibility
+of repairing damaged components is now being developed through new feasible laser
+processing methods such as laser additive manufacturing, providing a further possibility
+of CRMs saving in the substrate alloys.
+Many of the coating solutions presented throughout this paper contain critical raw
+materials as well. However, their proper optimization and continuous recent advances
+allow the effective protection of the underlying bulk alloys, with consequent increased
+lifetime and operational performance of the coated components, thus effectively helping in
+saving CRMs and reducing environmental impact. Most importantly, it appears evident
+how an integrated combination of different aspects together (modelling, evolution of base
+alloy materials, addition of surface coatings, and use of other surface treatments) is the
+key strategy to efﬁciently mitigate the issues related to the use of these alloys under severe
+operating conditions.
+Author Contributions: M.L.G. conceived and organized the work. All authors contributed to the
+writing of the manuscript: M.L.G. and D.V . focused on Introduction, Conclusions, Ni- and Ti-based
+alloys, coating for Ti alloys; A.E.S., R.R.P . focused on TBCs for Ni-based alloys and provided original
+experimental data; B.O.P . focused on multi-layer TBCs for Ni-based alloys; S.B. focused on LSP for
+Ti-alloys; A.R. focused on nitride coatings for Ti-based alloys. Original ﬁgures: A.E.S., B.O.P ., R.R.P .,
+M.L.G. Review and editing: M.L.G., B.O.P ., D.V . All authors have read and agreed to the published
+version of the manuscript.
+Funding: This article is based on work from COST Action 15102 “Solutions for Critical Raw Materials
+under Extreme Conditions” supported by COST (European Cooperation in Science and Technology)—
+www.cost.eu .
+Institutional Review Board Statement: Not applicable.
+Informed Consent Statement: Not applicable.
+Data Availability Statement: The data presented in this study are available on request from the
+corresponding authors.
+Acknowledgments: Support from COST Innovators’ Grant IG15102 “Innovative and sustainable
+TecHnologies for reducing critical raw mAterials dependence for Cleaner transportation Applications”
+is gratefully acknowledged. Part of the work was also supported by H2020 ERAMIN II Programme,
+MONAMIX project ID 87, ﬁnanced in the frame of grant 50/2018 UEFISCDI Romania, Ctr. ANR-
+17-MIN2-0003-03 France and Ctr. MIUR 8361/05 May 2017-CUP n. B86G17000750001 Italy, and by
+Ukrainian state budget via research project number 0120U100475. This work is dedicated to the
+memory of Gaetano Chionchio, M.L.G.’s beloved friend.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+
+Materials 2021 ,14, 1656 38 of 47
+References
+1. European Commission. Communication from the Commission to the European Parliament, the Council, the European Economic and Social
+Committee and the Committee of the Regions “Tackling the Challenges in Commodity Markets and on Raw Materials” ; COM/2011/0025
+ﬁnal; European Commission: Brussels, Belgium, 2011.
+2. European Commission. Communication from the Commission to the European Parliament, the Council, the European Economic and
+Social Committee and the Committee of the Regions “Critical Raw Materials Resilience: Charting a Path towards greater Security and
+Sustainability” ; COM/2020/474 ﬁnal; European Commission: Brussels, Belgium, 2020.
+3. European Commission. Study on the EU’s List of Critical Raw Materials (2020)—Final Report ; European Commission: Brussels,
+Belgium, 2020. [ CrossRef ]
+4. Jin, Y.; Kim, J.; Guillaume, B. Review of critical material studies. Resour. Conserv. Recycl. 2016 ,113, 77–87. [ CrossRef ]
+5. Ku, A.Y.; Hung, S. Manage Raw Material Supply Risks. Chem. Eng. Prog. 2014 ,110, 28–35.
+6. Ferro, P .; Bonollo, F. Materials selection in a critical raw materials perspective. Mater. Des. 2019 ,177, 107848. [ CrossRef ]
+7. Grilli, M.; Bellezze, T.; Gamsjäger, E.; Rinaldi, A.; Novak, P .; Balos, S.; Piticescu, R.; Ruello, M. Solutions for Critical Raw Materials
+under Extreme Conditions: A Review. Materials 2017 ,10, 285. [ CrossRef ]
+8. Rizzo, A.; Goel, S.; Grilli, M.L.; Iglesias, R.; Jaworska, L.; Lapkovskis, V .; Novak, P .; Postolnyi, B.O.; Valerini, D. The Critical Raw
+Materials in Cutting Tools for Machining Applications: A Review. Materials 2020 ,13, 1377. [ CrossRef ]
+9. Grilli, M.L.; Valerini, D.; Piticescu, R.R.; Bellezze, T.; Yilmaz, M.; Rinaldi, A.; Cuesta-L ópez, S.; Rizzo, A. Possible alternatives to
+critical elements in coatings for extreme applications. IOP Conf. Ser. Mater. Sci. Eng. 2018 ,329, 012005. [ CrossRef ]
+10. Popov, V .V .; Grilli, M.L.; Koptyug, A.; Jaworska, L.; Katz-Demyanetz, A.; Klobˇ car, D.; Balos, S.; Postolnyi, B.O.; Goel, S. Powder
+Bed Fusion Additive Manufacturing Using Critical Raw Materials: A Review. Materials 2021 ,14, 909. [ CrossRef ] [PubMed ]
+11. European Commission. Study on the EU’s List of Critical Raw Materials (2020), Factsheets on Non-critical Raw Materials ; European
+Commission: Brussels, Belgium, 2020. [ CrossRef ]
+12. European Commission. Study on the EU’s List of Critical Raw Materials (2020), Factsheets on Critical Raw Materials ; European
+Commission: Brussels, Belgium, 2020. [ CrossRef ]
+13. Motoc, A.M.; Valsan, S.; Slobozeanu, A.E.; Corban, M.; Valerini, D.; Prakasam, M.; Botan, M.; Dragut, V .; St. Vasile, B.; Surdu,
+A.V .; et al. Design, Fabrication, and Characterization of New Materials Based on Zirconia Doped with Mixed Rare Earth Oxides:
+Review and First Experimental Results. Metals 2020 ,10, 746. [ CrossRef ]
+14. Okura, T. Materials for Aircraft Engines. ASEN 5063 Aircraft Propulsion Final Report ; University of Colorado Boulder (CU Boulder):
+Boulder, CO, USA, 2015.
+15. Takekawa, M.; Kurashige, M. Making Lighter Aircraft Engines with Titanium Aluminide Blades. The current state of net shape
+casting. IHI Eng. Rev. 2014 ,47, 10–13.
+16. Dahl, J. Diagram of a Typical Gas Turbine Jet Engine. Wikimedia Commons. Available online: https://commons.m.wikimedia.
+org/wiki/File:Jet_engine.svg (accessed on 17 January 2021).
+17. Essienubong, I.A.; Ikechukwu, O.; Ebunilo, P .O.; Ikpe, E. Material Selection for High Pressure (HP) Turbine Blade of Conventional
+Turbojet Engines. Am. J. Mech. Ind. Eng. 2016 ,1, 1–9. [ CrossRef ]
+18. Liu, L.; Zhang, J.; Ai, C. Nickel-Based Superalloys. In Reference Module in Materials Science and Materials Engineering ; Elsevier:
+Amsterdam, The Nederland, 2020.
+19. Perepezko, J.H. The Hotter the Engine, the Better. Science 2009 ,326, 1068–1069. [ CrossRef ]
+20. Tsakiropoulos, P . Alloys for application at ultra-high temperatures: Nb-silicide in situ composites. Prog. Mater. Sci. 2020 , 100714.
+[CrossRef ]
+21. Sreekireddy, P .; Reddy, K.K.T.; Chandrasekhar, C.; Kamlekar, L. 2-D analytical study of employment of thermal barrier coatings to
+evaluate the performance of actively cooled panels for air breathing engines. Presented at the 10th International Conference on
+Heat Transfer, Fluid Mechanics and Thermodynamics, Orlando, FL, USA, 14–16 July 2014; pp. 1052–1058.
+22. Vermaak, N.; Valdevit, L.; Evans, A.G. Materials Property Proﬁles for Actively Cooled Panels: An Illustration for Scramjet
+Applications. Met. Mater. Trans. A 2009 ,40, 877–890. [ CrossRef ]
+23. Perrut, M.; Caron, P .; Thomas, M.; Couret, A. High temperature materials for aerospace applications: Ni-based superalloys and
+γ-TiAl alloys. Comptes Rendus Phys. 2018 ,19, 657–671. [ CrossRef ]
+24. Maurice, V .; Despert, G.; Zanna, S.; Bacos, M.-P .; Marcus, P . Self-assembling of atomic vacancies at an oxide/intermetallic alloy
+interface. Nat. Mater. 2004 ,3, 687–691. [ CrossRef ]
+25. Fröhlich, M.; Braun, R.; Leyens, C. Oxidation resistant coatings in combination with thermal barrier coatings on γ-TiAl alloys for
+high temperature applications. Surf. Coat. Technol. 2006 ,201, 3911–3917. [ CrossRef ]
+26. Helbig, C.; Bradshaw, A.M.; Thorenz, A.; Tuma, A. Supply Risk Considerations for the Elements in Nickel-Based Superalloys.
+Resources 2020 ,9, 106. [ CrossRef ]
+27. Global Market Forecast 2019–2038—Airbus. Available online: https://www.airbus.com/aircraft/market/global-market-forecast.
+html (accessed on 17 January 2021).
+28. Ma, J.; Su, H.; Zhao, W.; Liu, B. Predicting the Remaining Useful Life of an Aircraft Engine Using a Stacked Sparse Autoencoder
+with Multilayer Self-Learning. Complexity 2018 ,2018 , 3813029. [ CrossRef ]
+
+Materials 2021 ,14, 1656 39 of 47
+29. Mathew, V .; Toby, T.; Singh, V .; Rao, B.M.; Kumar, M.G. Prediction of Remaining Useful Lifetime (RUL) of turbofan engine using
+machine learning. In Proceedings of the 2017 IEEE International Conference on Circuits and Systems (ICCS), Thiruvananthapuram,
+India, 20–21 December 2017; pp. 306–311.
+30. Berghout, T.; Mouss, L.-H.; Kadri, O.; Saïdi, L.; Benbouzid, M. Aircraft Engines Remaining Useful Life Prediction with an
+Improved Online Sequential Extreme Learning Machine. Appl. Sci. 2020 ,10, 1062. [ CrossRef ]
+31. Brunton, S.L.; Kutz, J.N.; Manohar, K.; Aravkin, A.Y.; Morgansen, K.; Klemisch, J.; Goebel, N.; Buttrick, J.; Poskin, J.; Blom-Schieber,
+A.; et al. Data-Driven Aerospace Engineering: Reframing the Industry with Machine Learning. arXiv 2020 , arXiv:2008.10740.
+32. Machine Learning Making Light Work of Additive Manufacturing Aerospace Alloys. Available online: https://intellegens.ai/
+machine-learning-making-light-work-of-additive-manufacturing-aerospace-alloys/ (accessed on 7 March 2021).
+33. Kobryn, P .A.; Ontko, N.R.; Perkins, L.P .; Tiley, J.S. Additive Manufacturing of Aerospace Alloys for Aircraft Structures. In Cost
+Effective Manufacture via Net-Shape Processing ; Meeting Proceedings RTO-MP-AVT-139, Neuilly-sur-Seine, France; 2006; pp. 3-1–3-4.
+Available online: https://apps.dtic.mil/sti/pdfs/ADA521726.pdf (accessed on 24 March 2021).
+34. Satair Provided Metal Printed Flying Spare Part. Available online: https://www.mynewsdesk.com/satair/pressreleases/satair-
+provided-metal-printed-ﬂying-spare-part-3045366 (accessed on 7 March 2021).
+35. Attallah, M.M.; Jennings, R.; Wang, X.; Carter, L.N. Additive manufacturing of Ni-based superalloys: The outstanding issues.
+MRS Bull. 2016 ,41, 758–764. [ CrossRef ]
+36. Superalloys for gas turbine engines. In Introduction to Aerospace Materials ; Mouritz, A.P . (Ed.) Elsevier: Amsterdam, The Nederland,
+2012; pp. 251–267.
+37. Akca, E.; Gürsel, A. A Review on Superalloys and IN718 Nickel-Based INCONEL Superalloy. Period. Eng. Nat. Sci. 2015 ,3.
+[CrossRef ]
+38. Qiu, C.L.; Attallah, M.M.; Wu, X.H.; Andrews, P . Inﬂuence of hot isostatic pressing temperature on microstructure and tensile
+properties of a nickel-based superalloy powder. Mater. Sci. Eng. A 2013 ,564, 176–185. [ CrossRef ]
+39. Tan, L.; He, G.; Liu, F.; Li, Y.; Jiang, L. Effects of Temperature and Pressure of Hot Isostatic Pressing on the Grain Structure of
+Powder Metallurgy Superalloy. Materials 2018 ,11, 328. [ CrossRef ]
+40. Bhadeshia, H.K.D.H. Nickel Based Superalloys. Materials Science & Metallurgy, University of Cambridge. Available online:
+http://www.phase-trans.msm.cam.ac.uk/2003/Superalloys/superalloys.html (accessed on 17 January 2021).
+41. Sowa, R.; Arabasz, S.; Parlinska-Wojtan, M. Classiﬁcation and microstructural stability of high generation single crystal Nickel-
+based superalloys. Zast. Mater. 2016 ,57, 274–281. [ CrossRef ]
+42. Nowotnik, A. Nickel-Based Superalloys. In Reference Module in Materials Science and Materials Engineering ; Elsevier: Amsterdam,
+The Nederland, 2016.
+43. Brunetti, G.; Settefrati, A.; Hazotte, A.; Denis, S.; Fundenberger, J.-J.; Tidu, A.; Bouzy, E. Determination of γ–γ′lattice misﬁt in a
+single-crystal nickel-based superalloy using convergent beam electron diffraction aided by ﬁnite element calculations. Micron
+2012 ,43, 396–406. [ CrossRef ] [PubMed ]
+44. Evangelou, A.; Soady, K.A.; Lockyer, S.; Gao, N.; Reed, P .A.S. Oxidation behaviour of single crystal nickel-based superalloys:
+Intermediate temperature effects at 450–550◦C.Mater. Sci. Technol. 2018 ,34, 1679–1692. [ CrossRef ]
+45. Parsa, A.B.; Wollgramm, P .; Buck, H.; Somsen, C.; Kostka, A.; Povstugar, I.; Choi, P .-P .; Raabe, D.; Dlouhy, A.; Müller, J.; et al.
+Advanced Scale Bridging Microstructure Analysis of Single Crystal Ni-Base Superalloys. Adv. Eng. Mater. 2015 ,17, 216–230.
+[CrossRef ]
+46. Dong, J.; Bi, Z.; Wang, N.; Xie, X.; Wang, Z. Structure Control of a New-Type High-Cr Superalloy. In Superalloys 2008 (Eleventh
+International Symposium) ; Reed, R.C., Green, K.A., Caron, P ., Gabb, T., Fahrmann, M.G., Huron, E.S., Woodard, S.A., Eds.;
+Wiley-TMS: Champion, PA, USA, 2008; pp. 41–50.
+47. Sato, A.; Chiu, Y.-L.; Reed, R.C. Oxidation of nickel-based single-crystal superalloys for industrial gas turbine applications. Acta
+Mater. 2011 ,59, 225–240. [ CrossRef ]
+48. Morad, A.; Shash, Y. Nickel Base Superalloys Used For Aero Engine Turbine Blades. Int. Conf. Appl. Mech. Mech. Eng. 2014 ,16,
+1–22. [ CrossRef ]
+49. Wee, S.; Do, J.; Kim, K.; Lee, C.; Seok, C.; Choi, B.-G.; Choi, Y.; Kim, W. Review on Mechanical Thermal Properties of Superalloys
+and Thermal Barrier Coating Used in Gas Turbines. Appl. Sci. 2020 ,10, 5476. [ CrossRef ]
+50. Li, J.R.; Zhong, Z.G.; Liu, S.Z.; Tang, D.Z.; Wei, P .; Wei, P .Y.; Wu, Z.T.; Huang, D.; Han, M. A Low-Cost Second Generation Single
+Crystal Superalloy DD6. In Superalloys 2000 (Ninth International Symposium) ; Pollock, T.M., Kissinger, R.D., Bowman, R.R., Green,
+K.A., Mclean, M., Olson, S., Schina, J.J., Eds.; TMS (The Minerals, Metals &Materials Societ): Pittsburgh, PA, USA, 2000; pp.
+777–783.
+51. Kawagishi, K.; Yeh, A.-C.; Yokokawa, T.; Kobayashi, T.; Koizumi, Y.; Harada, H. Development of an Oxidation-Resistant High-
+Strength Sixth-Generation Single-Crystal Superalloy TMS-238. In Superalloys 2012 ; Huron, E.S., Reed, R.C., Hardy, M.C., Mills,
+M.J., Montero, R.E., Portella, P .D., Telesman, J., Eds.; John Wiley & Sons, Inc.: Hoboken, NJ, USA, 2012; pp. 189–195.
+52. Sato, A.; Harada, H.; Yeh, A.-C.; Kawagishi, K.; Kobayashi, T.; Koizumi, Y.; Yokokawa, T.; Zhang, J.-X. A 5th Generation SC
+Superalloy with Balanced High Temperature Properties and Processability. In Superalloys 2008 (Eleventh International Symposium) ;
+Reed, R.C., Green, K.A., Caron, P ., Gabb, T., Fahrmann, M.G., Huron, E.S., Woodard, S.A., Eds.; TMS (The Minerals, Metals
+&Materials Societ): Pittsburgh, PA, USA, 2008; pp. 131–138.
+
+Materials 2021 ,14, 1656 40 of 47
+53. Wu, X.; Makineni, S.K.; Liebscher, C.H.; Dehm, G.; Rezaei Mianroodi, J.; Shanthraj, P .; Svendsen, B.; Bürger, D.; Eggeler, G.; Raabe,
+D.; et al. Unveiling the Re effect in Ni-based single crystal superalloys. Nat. Commun. 2020 ,11, 389. [ CrossRef ]
+54. Pollock, T.M. Alloy design for aircraft engines. Nat. Mater. 2016 ,15, 809–815. [ CrossRef ] [PubMed ]
+55. Grifﬁn, G.; Gaustad, G.; Badami, K. A framework for ﬁrm-level critical material supply management and mitigation. Resour.
+Policy 2019 ,60, 262–276. [ CrossRef ]
+56. Yuan, Y.; Kawagishi, K.; Koizumi, Y.; Kobayashi, T.; Yokokawa, T.; Harada, H. Creep deformation of a sixth generation Ni-base
+single crystal superalloy at 800◦C.Mater. Sci. Eng. A 2014 ,608, 95–100. [ CrossRef ]
+57. Chen, C.; Wang, Q.; Dong, C.; Zhang, Y.; Dong, H. Composition rules of Ni-base single crystal superalloys and its inﬂuence on
+creep properties via a cluster formula approach. Sci. Rep. 2020 ,10, 21621. [ CrossRef ] [PubMed ]
+58. Yokokawa, T.; Harada, H.; Kawagishi, K.; Kobayashi, T.; Yuyama, M.; Takata, Y. Advanced Alloy Design Program and Improve-
+ment of Sixth-Generation Ni-Base Single Crystal Superalloy TMS-238. In Superalloys 2020. The Minerals, Metals & Materials Series ;
+Tin, S., Hardy, M., Clews, J., Cormier, J., Feng, Q., Marcin, J., O’Brien, C., Suzuki, A., Eds.; Springer: Cham, Switzerland, 2020; pp.
+122–130.
+59. Steibel, J. Ceramic matrix composites taking ﬂight at GE Aviation. Am. Ceram. Soc. Bull. 2019 ,98, 30–33.
+60. Diao, H.Y.; Feng, R.; Dahmen, K.A.; Liaw, P .K. Fundamental deformation behavior in high-entropy alloys: An overview. Curr.
+Opin. Solid State Mater. Sci. 2017 ,21, 252–266. [ CrossRef ]
+61. Dada, M.; Popoola, P .; Adeosun, S.; Mathe, N. High Entropy Alloys for Aerospace Applications. In Aerodynamics ; IntechOpen:
+London, UK, 2019. [ CrossRef ]
+62. Postolnyi, B.; Buranich, V .; Smyrnova, K.; Ara újo, J.P .; Rebouta, L.; Pogrebnjak, A.; Rogoz, V . Multilayer and high-entropy
+alloy-based protective coatings for solving the issue of critical raw materials in the aerospace industry. IOP Conf. Ser. Mater. Sci.
+Eng. 2021 ,1024 , 012009. [ CrossRef ]
+63. Buranich, V .; Rogoz, V .; Postolnyi, B.; Pogrebnjak, A. Predicting the Properties of the Refractory High-Entropy Alloys for Additive
+Manufacturing-Based Fabrication and Mechatronic Applications. In Proceedings of the 2020 IEEE 10th International Conference
+Nanomaterials: Applications & Properties (NAP), Sumy, Ukraine, 9–13 November 2020; pp. 1–5. [ CrossRef ]
+64. Clean Sky Beneﬁts. Available online: https://www.cleansky.eu/beneﬁts (accessed on 17 January 2021).
+65. Bewlay, B.P .; Nag, S.; Suzuki, A.; Weimer, M.J. TiAl alloys in commercial aircraft engines. Mater. High Temp. 2016 ,33, 549–559.
+[CrossRef ]
+66. Schütze, M. Single-crystal performance boost. Nat. Mater. 2016 ,15, 823–824. [ CrossRef ] [PubMed ]
+67. Antunes, R.A.; Salvador, C.A.F.; Oliveira, M.C.L. de Materials Selection of Optimized Titanium Alloys for Aircraft Applications.
+Mater. Res. 2018 ,21. [CrossRef ]
+68. Whiting, M.J. D is for Duplex Titanium Alloys, Part 2. Available online: https://metalsandalloysblog.wordpress.com/2016/11/
+20/d-is-for-duplex-titanium-alloys-part-2/comment-page-1/ (accessed on 17 January 2021).
+69. Agripa, H.; Botef, I. Modern Production Methods for Titanium Alloys: A Review. In Titanium Alloys—Novel Aspects of Their
+Manufacturing and Processing ; Motyka, M., Ziaja, W., Sieniawsk, J., Eds.; IntechOpen: London, UK, 2019. [ CrossRef ]
+70. Boyer, R.R.; Cotton, J.D.; Mohaghegh, M.; Schafrik, R.E. Materials considerations for aerospace applications. MRS Bull. 2015 ,40,
+1055–1066. [ CrossRef ]
+71. Gloria, A.; Montanari, R.; Richetta, M.; Varone, A. Alloys for Aeronautic Applications: State of the Art and Perspectives. Metals
+2019 ,9, 662. [ CrossRef ]
+72. Leyens, C. Advanced Materials and Coatings for Future Gas Turbine Applications. In Proceedings of the 24th International
+Congress of the Aeronautical Sciences, Yokohama, Japan, 29 August–3 September 2004; pp. 1–10.
+73. Jagadeesh Babu, S.M.; Kashyap, B.P .; Prabhu, N.; Kapoor, R.; Singh, R.N.; Chakravartty, J.K. Effect of hydrogen on high
+temperature ﬂow behavior of near α-Ti alloy. Mater. Sci. Eng. A 2017 ,679, 75–86. [ CrossRef ]
+74. Tabie, V .M.; Li, C.; Saifu, W.; Li, J.; Xu, X. Mechanical properties of near alpha titanium alloys for high-temperature applications—A
+review. Aircr. Eng. Aerosp. Technol. 2020 ,92, 521–540. [ CrossRef ]
+75. Ellyson, B.; Klemm-Toole, J.; Clarke, K.; Field, R.; Kaufman, M.; Clarke, A. Tuning the strength and ductility balance of a TRIP
+titanium alloy. Scr. Mater. 2021 ,194, 113641. [ CrossRef ]
+76. Hryniewicz, T. Plasma Electrolytic Oxidation of Metals and Alloys. Metals 2018 ,8, 1058. [ CrossRef ]
+77. Tang, S.Q.; Qu, S.J.; Feng, A.H.; Feng, C.; Shen, J.; Chen, D.L. Core-multishell globular oxidation in a new TiAlNbCr alloy at high
+temperatures. Sci. Rep. 2017 ,7, 3483. [ CrossRef ]
+78. First GEnx-1B-Powered Boeing 787 Dreamliner Delivered to Japan Airlines. Available online: https://www.ge.com/news/press-
+releases/ﬁrst-genx-1b-powered-boeing-787-dreamliner-delivered-japan-airlines (accessed on 17 January 2021).
+79. Knaislov á, A.; Nov ák, P .; Cabibbo, M.; Pr ˚ uša, F.; Paoletti, C.; Jaworska, L.; Vojtˇ ech, D. Combination of reaction synthesis and
+Spark Plasma Sintering in production of Ti-Al-Si alloys. J. Alloys Compd. 2018 ,752, 317–326. [ CrossRef ]
+80. Knaislov á, A.; Nov ák, P .; Pr ˚ uša, F.; Stoulil, J. Pickling of Ti-Al-Si alloy powders—A method for improving compaction with
+spark-plasma sintering. Mater. Technol. 2018 ,52, 681–686. [ CrossRef ]
+81. Knaislov á, A.; Nov ák, P .; Cygan, S.; Jaworska, L.; Cabibbo, M. High-Pressure Spark Plasma Sintering (HP SPS): A Promising and
+Reliable Method for Preparing Ti–Al–Si Alloys. Materials 2017 ,10, 465. [ CrossRef ]
+82. Chen, G.; Peng, Y.; Zheng, G.; Qi, Z.; Wang, M.; Yu, H.; Dong, C.; Liu, C.T. Polysynthetic twinned TiAl single crystals for
+high-temperature applications. Nat. Mater. 2016 ,15, 876–881. [ CrossRef ]
+
+Materials 2021 ,14, 1656 41 of 47
+83. Nov ák, P .; Pr ˚ uša, F.; Šer ák, J.; Vojtˇ ech, D.; Michalcov á, A. High-temperature behaviour of Ti–Al–Si alloys produced by reactive
+sintering. J. Alloys Compd. 2010 ,504, 320–324. [ CrossRef ]
+84. Knaislov á, A.; Nov ák, P .; Pr ˚ uša, F.; Cabibbo, M.; Jaworska, L.; Vojtˇ ech, D. High-temperature oxidation of Ti–Al–Si alloys prepared
+by powder metallurgy. J. Alloys Compd. 2019 ,810, 151895. [ CrossRef ]
+85. Williams, J.C.; Boyer, R.R. Opportunities and Issues in the Application of Titanium Alloys for Aerospace Components. Metals
+2020 ,10, 705. [ CrossRef ]
+86. Chauhan, A.S.; Jha, J.S.; Telrandhe, S.; V , S.; Gokhale, A.A.; Mishra, S.K. Laser surface treatment of α-βtitanium alloy to develop
+aβ-rich phase with very high hardness. J. Mater. Process. Technol. 2021 ,288, 116873. [ CrossRef ]
+87. Bhardwaj, A.; Gohil, N.; Gupta, A.K.; Kumar, S.S.S. An experimental investigation on the inﬂuence of elevated-temperature
+constrained groove pressing on the microstructure, mechanical properties and hardening behaviour of Ti6Al4V alloy. Mater. Sci.
+Eng. A 2021 ,802, 140651. [ CrossRef ]
+88. Zhang, Y.; Chen, Z.; Qu, S.; Feng, A.; Mi, G.; Shen, J.; Huang, X.; Chen, D. Multiple αsub-variants and anisotropic mechanical
+properties of an additively-manufactured Ti-6Al-4V alloy. J. Mater. Sci. Technol. 2021 ,70, 113–124. [ CrossRef ]
+89. Uhlmann, E.; Kersting, R.; Klein, T.B.; Cruz, M.F.; Borille, A.V . Additive Manufacturing of Titanium Alloy for Aircraft Components.
+Procedia Cirp 2015 ,35, 55–60. [ CrossRef ]
+90. Kahlin, M.; Ansell, H.; Kerwin, A.; Smith, B.; Moverare, J. Variable amplitude loading of additively manufactured Ti6Al4V
+subjected to surface post processes. Int. J. Fatigue 2021 ,142, 105945. [ CrossRef ]
+91. Bonaquist, D.; Feuerstein, A.; Buchakjian, L.; Brooks, P . The Role of Thermal Barrier Coating in Maximizing Gas Turbine Engine Ef
+ciency and Lowering CO 2Emissions ; Praxair Techology, Inc.: Danbury, CT, USA, 2017.
+92. Zhang, X.; Deng, Z.; Li, H.; Mao, J.; Deng, C.; Deng, C.; Niu, S.; Chen, W.; Song, J.; Fan, J.; et al. Al 2O3-modiﬁed PS-PVD 7YSZ
+thermal barrier coatings for advanced gas-turbine engines. NPJ Mater. Degrad. 2020 ,4, 31. [ CrossRef ]
+93. Okazaki, M. High-temperature strength of Ni-base superalloy coatings. Sci. Technol. Adv. Mater. 2001 ,2, 357–366. [ CrossRef ]
+94. Stekovic, S. Low Cycle Fatigue and Thermo-Mechanical Fatigue of Uncoated and Coated Nickel-Base Superalloys. Ph.D. Thesis,
+Institutionen för Ekonomisk Och Industriell Utveckling, Linköping, Sweden, 2007.
+95. Vasseur, E.; R émy, L. High temperature low cycle fatigue and thermal-mechanical fatigue behaviour of an oxide-dispersion-
+strengthened nickel-base superalloy. Mater. Sci. Eng. A 1994 ,184, 1–15. [ CrossRef ]
+96. Šulák, I.; Obrtl ík, K.; ˇCelko, L.; Chr áska, T.; Jech, D.; Gejdoš, P . Low cycle fatigue performance of Ni-based superalloy coated with
+complex thermal barrier coating. Mater. Charact. 2018 ,139, 347–354. [ CrossRef ]
+97. Chateau, E.; R émy, L. Oxidation-assisted creep damage in a wrought nickel-based superalloy: Experiments and modelling. Mater.
+Sci. Eng. A 2010 ,527, 1655–1664. [ CrossRef ]
+98. Rémy, L. Low cycle fatigue of alloys in hot section components: Progress in life assessment. Procedia Struct. Integr. 2019 ,14, 3–10.
+[CrossRef ]
+99. Clarke, D.R.; Phillpot, S.R. Thermal barrier coating materials. Mater. Today 2005 ,8, 22–29. [ CrossRef ]
+100. Wuchina, E.; Opila, E.; Opeka, M.; Fahrenholtz, W.; Talmy, I. UHTCs: Ultra-High Temperature Ceramic Materials for Extreme
+Environment Applications. Electrochem. Soc. Interface 2007 ,16, 30. [ CrossRef ]
+101. Moskal, G.; Jasik, A.; Miku´ skiewicz, M.; Jucha, S. Thermal resistance determination of Sm 2Zr2O7+ 8YSZ composite type of TBC.
+Appl. Surf. Sci. 2020 ,515, 145998. [ CrossRef ]
+102. Feuerstein, A.; Hitchman, N.; Taylor, T.A.; Lemen, D. Process and Equipment for Advanced Thermal Barrier Coatings ; Ceramic
+Engineering and Science Proceedings; Lin, H.-T., Zhu, D., Eds.; John Wiley & Sons, Inc.: Hoboken, NJ, USA, 2009; pp. 105–122.
+103. Martena, M.; Botto, D.; Fino, P .; Sabbadini, S.; Gola, M.M.; Badini, C. Modelling of TBC system failure: Stress distribution as a
+function of TGO thickness and thermal expansion mismatch. Eng. Fail. Anal. 2006 ,13, 409–426. [ CrossRef ]
+104. Ceramic Protective Coatings—Ultramet. Available online: https://ultramet.com/ceramic-protective-coatings/ (accessed on 24
+January 2021).
+105. Tailor, S.; Mohanty, R.M.; Doub, A.V . Development of a new TBC system for more efﬁcient gas turbine engine application. Mater.
+Today Proc. 2016 ,3, 2725–2734. [ CrossRef ]
+106. Harris, A. Cyclic Durability of Thermal Barrier Coatings Subject to CMAS Attack, University of Connecticut. 2018. Available
+online: https://opencommons.uconn.edu/dissertations/1732 (accessed on 27 March 2021).
+107. ˇCelko, L.; Jech, D.; Komarov, P .; Remešov á, M.; Dvoˇ r ák, K.; Šul ák, I.; Smetana, B.; Obrtl ík, K. Failure Mechanism of Yttria
+Stabilized Zirconia Atmospheric Plasma Sprayed Thermal Barrier Coatings Subjected to Calcia-Magnesia-Alumino-Silicate
+Environmental Attack. Solid State Phenom. 2017 ,270, 39–44. [ CrossRef ]
+108. Chen, Z.B.; Wang, Z.G.; Zhu, S.J. Thermomechanical fatigue behavior of an air plasma sprayed thermal barrier coating system.
+Mater. Sci. Eng. A 2011 ,528, 8396–8401. [ CrossRef ]
+109. Lima, R.S. Perspectives on Thermal Gradients in Porous ZrO2-7–8 wt.% Y2O3 (YSZ) Thermal Barrier Coatings (TBCs) Manufac-
+tured by Air Plasma Spray (APS). Coatings 2020 ,10, 812. [ CrossRef ]
+110. Miller, R.A. Thermal barrier coatings for aircraft engines: History and directions. J. Therm. Spray Technol. 1997 ,6, 35–42. [ CrossRef ]
+111. Sakuma, T. Microstructural Aspects on the Cubic-Tetragonal Transformation in Zirconia. Key Eng. Mater. 1998 ,153–154 , 75–96.
+[CrossRef ]
+112. Song, X.; Zhang, J.; Liu, Z.; Jiang, C.; Lin, C.; Zeng, Y. Thermal shock resistance of YSZ, YSZ-Al 2O3and YSZ-Al 2O3/YSZ coatings.
+Vacuum 2019 ,162, 150–155. [ CrossRef ]
+
+Materials 2021 ,14, 1656 42 of 47
+113. Feng, Y.; Dong, T.; Li, G.; Wang, R.; Ma, G.; Zhao, X.; Liu, Q. The roles of stress in the thermal shock failure of YSZ TBCs before
+and after laser remelting. J. Alloys Compd. 2020 ,828, 154417. [ CrossRef ]
+114. Lavasani, H.Q.; Valeﬁ, Z.; Ehsani, N.; Masoule, S.T. Studying the effect of spraying parameters on the sintering of YSZ TBC using
+APS method. Surf. Coat. Technol. 2019 ,360, 238–246. [ CrossRef ]
+115. Shen, Z.; He, L.; Xu, Z.; Mu, R.; Huang, G. LZC/YSZ double layer coatings: EB-PVD, microstructure and thermal cycling life.
+Surf. Coat. Technol. 2019 ,367, 86–90. [ CrossRef ]
+116. Mahade, S.; Curry, N.; Björklund, S.; Markocsan, N.; Nyl én, P .; Vaßen, R. Functional performance of Gd 2Zr2O7/YSZ multi-layered
+thermal barrier coatings deposited by suspension plasma spray. Surf. Coat. Technol. 2017 ,318, 208–216. [ CrossRef ]
+117. Teja Pasupuleti, K.; Manikanta Dunna, U.; Ghosh, S.; Ramaswamy, P .; Murty SVS, N. Synthesis and Studies on Partially
+Stabilized Zirconia and Rare-Earth Zirconate Pyrochlore Structured Multilayered Coatings. Mater. Today Proc. 2020 ,22, 1244–1252.
+[CrossRef ]
+118. Zhang, J.; Guo, X.; Jung, Y.-G.; Li, L.; Knapp, J. Lanthanum zirconate based thermal barrier coatings: A review. Surf. Coat. Technol.
+2017 ,323, 18–29. [ CrossRef ]
+119. Ponnilavan, V .; Aravind, A.; Ezhilan, M.; Kannan, S. Titanium substitution in Gd 2Zr2O7for thermal barrier coating applications.
+Ceram. Int. 2019 ,45, 16450–16457. [ CrossRef ]
+120. Ozgurluk, Y.; Doleker, K.M.; Karaoglanli, A.C. Hot corrosion behavior of YSZ, Gd 2Zr2O7and YSZ/Gd 2Zr2O7thermal barrier
+coatings exposed to molten sulfate and vanadate salt. Appl. Surf. Sci. 2018 ,438, 96–113. [ CrossRef ]
+121. Yang, L.; Zhu, C.; Sheng, Y.; Nian, H.; Li, Q.; Song, P .; Lu, W.; Yang, J.; Liu, B. Investigation of mechanical and thermal properties
+of rare earth pyrochlore oxides by ﬁrst-principles calculations. J. Am. Ceram. Soc. 2018 , jace.16073. [ CrossRef ]
+122. Vaßen, R.; Jarligo, M.O.; Steinke, T.; Mack, D.E.; Stöver, D. Overview on advanced thermal barrier coatings. Surf. Coat. Technol.
+2010 ,205, 938–942. [ CrossRef ]
+123. Vassen, R.; Stuke, A.; Stöver, D. Recent Developments in the Field of Thermal Barrier Coatings. J. Therm. Spray Technol. 2009 ,18,
+181–186. [ CrossRef ]
+124. Vaßen, R.; Traeger, F.; Stöver, D. New Thermal Barrier Coatings Based on Pyrochlore/YSZ Double-Layer Systems. Int. J. Appl.
+Ceram. Technol. 2005 ,1, 351–361. [ CrossRef ]
+125. Sun, X.K.; Wang, Q.S.; Liu, Y.B.; Ning, X.J.; Wang, C. Preparation and Properties of Sm 2Zr2O7Ceramics for Thermal Barrier
+Coatings by APS. Adv. Mater. Res. 2011 ,354–355 , 478–482. [ CrossRef ]
+126. Evans, A.G.; Charles, E.A. Fracture Toughness Determinations by Indentation. J. Am. Ceram. Soc. 1976 ,59, 371–372. [ CrossRef ]
+127. Zhou, C.; Wang, C.; Song, Y. Evaluation of cyclic oxidation of thermal barrier coatings exposed to NaCl vapor by ﬁnite element
+method. Mater. Sci. Eng. A 2008 ,490, 351–358. [ CrossRef ]
+128. Dudnik, E.V .; Lakiza, S.N.; Hrechanyuk, N.I.; Ruban, A.K.; Red’ko, V .P .; Hlabay, M.S.; Myloserdov, A.B. The Gd 2Zr2O7-Based
+Materials for Thermal Barrier Coatings. Powder Met. Met. Ceram. 2018 ,57, 301–315. [ CrossRef ]
+129. Kong, L.; Karatchevtseva, I.; Gregg, D.J.; Blackford, M.G.; Holmes, R.; Triani, G. Gd 2Zr2O7and Nd 2Zr2O7pyrochlore prepared
+by aqueous chemical synthesis. J. Eur. Ceram. Soc. 2013 ,33, 3273–3285. [ CrossRef ]
+130. Wang, L.; Eldridge, J.I.; Guo, S.M. Thermal radiation properties of plasma-sprayed Gd 2Zr2O7thermal barrier coatings. Scr. Mater.
+2013 ,69, 674–677. [ CrossRef ]
+131. Lakiza, S.M.; Grechanyuk, M.I.; Ruban, O.K.; Redko, V .P .; Glabay, M.S.; Myloserdov, O.B.; Dudnik, O.V .; Prokhorenko, S.V .
+Thermal Barrier Coatings: Current Status, Search, and Analysis. Powder Metall. Met. Ceram. 2018 ,57, 82–113. [ CrossRef ]
+132. Urbina, M.; Rinaldi, A.; Cuesta-Lopez, S.; Sobetkii, A.; Slobozeanu, A.E.; Szakalos, P .; Qin, Y.; Prakasam, M.; Piticescu, R.-R.;
+Ducros, C.; et al. The methodologies and strategies for the development of novel material systems and coatings for applications
+in extreme environments—A critical review. Manuf. Rev. 2018 ,5, 9. [ CrossRef ]
+133. Igumenov, I.K.; Aksenov, A.N. Thermal barrier coatings on gas turbine blades: Chemical vapor deposition (Review). Therm. Eng.
+2017 ,64, 865–873. [ CrossRef ]
+134. Kumar, V .; Kandasubramanian, B. Processing and design methodologies for advanced and novel thermal barrier coatings for
+engineering applications. Particuology 2016 ,27, 1–28. [ CrossRef ]
+135. von Niessen, K.; Gindrat, M. Plasma Spray-PVD: A New Thermal Spray Process to Deposit Out of the Vapor Phase. J. Therm.
+Spray Technol. 2011 ,20, 736–743. [ CrossRef ]
+136. Garcia, J.R.V .; Goto, T. Thermal barrier coatings produced by chemical vapor deposition. Sci. Technol. Adv. Mater. 2003 ,4, 397–402.
+[CrossRef ]
+137. Mauer, G.; Vaßen, R. Coatings with Columnar Microstructures for Thermal Barrier Applications. Adv. Eng. Mater. 2020 ,22,
+1900988. [ CrossRef ]
+138. Feuerstein, A.; Knapp, J.; Taylor, T.; Ashary, A.; Bolcavage, A.; Hitchman, N. Technical and Economical Aspects of Current
+Thermal Barrier Coating Systems for Gas Turbine Engines by Thermal Spray and EBPVD: A Review. J. Therm. Spray Technol. 2008 ,
+17, 199–213. [ CrossRef ]
+139. Tao, S.; Yang, J.; Li, W.; Shao, F.; Zhong, X.; Zhao, H.; Zhuang, Y.; Ni, J.; Tao, S.; Yang, K. Thermal Stability of Plasma-Sprayed
+Thick Thermal Barrier Coatings Using Triplex ProTM-200 Torch. Coatings 2020 ,10, 894. [ CrossRef ]
+140. Lin, J.; Stinnett, T.C. Development of thermal barrier coatings using reactive pulsed dc magnetron sputtering for thermal
+protection of titanium alloys. Surf. Coat. Technol. 2020 ,403, 126377. [ CrossRef ]
+
+Materials 2021 ,14, 1656 43 of 47
+141. Goral, M.; Kotowski, S.; Nowotnik, A.; Pytel, M.; Drajewicz, M.; Sieniawski, J. PS-PVD deposition of thermal barrier coatings.
+Surf. Coat. Technol. 2013 ,237, 51–55. [ CrossRef ]
+142. Mao, J.; Liu, M.; Deng, Z.; Wen, K.; Deng, C.; Yang, K.; Chen, Z. Coating deposition regularity depended on orientation difference
+in PS-PVD plasma jet. Chin. J. Aeronaut. 2020 ,33, 3460–3468. [ CrossRef ]
+143. Cheng, Z.; Yang, J.; Shao, F.; Zhong, X.; Zhao, H.; Zhuang, Y.; Sheng, J.; Ni, J.; Tao, S. Thermal Stability of PS-PVD YSZ Coatings
+with Typical Dense Layered and Columnar Structures. Crystals 2020 ,10, 826. [ CrossRef ]
+144. Movchan, B.A.; Yakovchuk, K.Y. High-Temperature Protective Coatings Produced by EB-PVD. J. Coat. Sci. Technol. 2014 ,1,
+96–110.
+145. Sobetkii, A.; Tudor, A.I.; Rusti, C.F.; Piticescu, R.R.; Rinaldi, A.; Valerini, D. Zirconium Perowskite Coatings Obtained by
+Combinatorial EB-PVD Process. In Proceedings of the 2018 IEEE International Conference on Environment and Electrical
+Engineering and 2018 IEEE Industrial and Commercial Power Systems Europe (EEEIC / I&CPS Europe), Palermo, Italy, 12–15
+June 2018; pp. 1–4.
+146. Łatka, L. Thermal Barrier Coatings Manufactured by Suspension Plasma Spraying—A Review. Adv. Mater. Sci. 2018 ,18, 95–117.
+[CrossRef ]
+147. Ghosh, S. Thermal Barrier Ceramic Coatings—A Review. In Advanced Ceramic Processing ; InTech: London, UK, 2015; pp. 111–138.
+148. Dharini, T. Inﬂuence Of Substrate Temperature On The Adhesion Property Of YSZ Coatings On Inconel 718 Prepared By EBPVD.
+Adv. Mater. Lett. 2016 ,7, 826–830. [ CrossRef ]
+149. Kassner, H.; Siegert, R.; Hathiramani, D.; Vassen, R.; Stoever, D. Application of Suspension Plasma Spraying (SPS) for Manufacture
+of Ceramic Coatings. J. Therm. Spray Technol. 2008 ,17, 115–123. [ CrossRef ]
+150. Sorina, I.; Gheorghe, I.; Victor, M.; Radu Robert, P . Nanostructured zirconia layers as thermal barrier coatings. INCAS Bull. 2011 ,
+3, 63–69. [ CrossRef ]
+151. Martin, P .M. (Ed.) Handbook of Deposition Technologies for Films and Coatings , 3rd ed.; Elsevier: Amsterdam, The Nederland, 2010;
+ISBN 978-0-8155-2031-3.
+152. Mutter, M.; Mauer, G.; Mücke, R.; Guillon, O.; Vaßen, R. Correlation of splat morphologies with porosity and residual stress in
+plasma-sprayed YSZ coatings. Surf. Coat. Technol. 2017 ,318, 157–169. [ CrossRef ]
+153. Shinoda, K.; Murakami, H. Splat Morphology of Yttria-Stabilized Zirconia Droplet Deposited Via Hybrid Plasma Spraying. J.
+Therm. Spray Technol. 2010 ,19, 602–610. [ CrossRef ]
+154. Darolia, R. Thermal barrier coatings technology: Critical review, progress update, remaining challenges and prospects. Int. Mater.
+Rev. 2013 ,58, 315–348. [ CrossRef ]
+155. Curry, N.; Leitner, M.; Körner, K. High-Porosity Thermal Barrier Coatings from High-Power Plasma Spray Equipment—
+Processing, Performance and Economics. Coatings 2020 ,10, 957. [ CrossRef ]
+156. Patnaik, P .C.; Huang, X.; Singh, J. State of the Art and Future Trends in the Development of Thermal Barrier Coating Systems. In
+Innovative Missile Systems ; RTO: Neuilly-sur-Seine, France, 2006; pp. 38-1–38-20.
+157. Kelly, M.J.; Wolfe, D.E.; Singh, J.; Eldridge, J.; Zhu, D.-M.; Miller, R. Thermal Barrier Coatings Design with Increased Reﬂectivity
+and Lower Thermal Conductivity for High-Temperature Turbine Applications. Int. J. Appl. Ceram. Technol. 2006 ,3, 81–93.
+[CrossRef ]
+158. Schulz, U.; Saruhan, B.; Fritscher, K.; Leyens, C. Review on Advanced EB-PVD Ceramic Topcoats for TBC Applications. Int. J.
+Appl. Ceram. Technol. 2005 ,1, 302–315. [ CrossRef ]
+159. Döring, F.; Eberl, C.; Schlenkrich, S.; Schlenkrich, F.; Hoffmann, S.; Liese, T.; Krebs, H.U.; Pisana, S.; Santos, T.; Schuhmann,
+H.; et al. Phonon localization in ultrathin layered structures. Appl. Phys. A 2015 ,119, 11–18. [ CrossRef ]
+160. Kovalev, A.I.; Wainstein, D.L.; Vakhrushev, V .O.; Gago, R.; Soldera, F.; Endrino, J.L.; Fox-Rabinovich, G.S.; Veldhuis, S. Features of
+electronic and lattice mechanisms of transboundary heat transfer in multilayer nanolaminate TiAlN/Ag coatings. Sci. Rep. 2017 ,
+7, 17078. [ CrossRef ] [PubMed ]
+161. Ziebert, C.; Stüber, M.; Leiste, H.; Ulrich, S.; Holleck, H. Nanoscale PVD Multilayer Coatings. In Encyclopedia of Materials: Science
+and Technology ; Elsevier: Amsterdam, The Nederland, 2011; pp. 1–8.
+162. Schmitt, M.P .; Rai, A.K.; Bhattacharya, R.; Zhu, D.; Wolfe, D.E. Multilayer thermal barrier coating (TBC) architectures utilizing
+rare earth doped YSZ and rare earth pyrochlores. Surf. Coat. Technol. 2014 ,251, 56–63. [ CrossRef ]
+163. Rai, A.K.; Schmitt, M.P .; Bhattacharya, R.S.; Zhu, D.; Wolfe, D.E. Thermal conductivity and stability of multilayered thermal
+barrier coatings under high temperature annealing conditions. J. Eur. Ceram. Soc. 2015 ,35, 1605–1612. [ CrossRef ]
+164. Josell, D.; Bonevich, J.E.; Nguyen, T.M.; Johnson, R.N. Heat transfer through nanoscale multilayered thermal barrier coatings at
+elevated temperatures. Surf. Coat. Technol. 2015 ,275, 75–83. [ CrossRef ]
+165. An, K.; Ravichandran, K.S.; Dutton, R.E.; Semiatin, S.L. Microstructure, Texture, and Thermal Conductivity of Single-Layer and
+Multilayer Thermal Barrier Coatings of Y 2O3-Stabilized ZrO 2and Al 2O3Made by Physical Vapor Deposition. J. Am. Ceram. Soc.
+2004 ,82, 399–406. [ CrossRef ]
+166. Guven Gok, M.; Goller, G. Production and characterisation of GZ/CYSZ alternative thermal barrier coatings with multilayered
+and functionally graded designs. J. Eur. Ceram. Soc. 2016 ,36, 1755–1764. [ CrossRef ]
+167. Lashmi, P .G.; Ananthapadmanabhan, P .V .; Unnikrishnan, G.; Aruna, S.T. Present status and future prospects of plasma sprayed
+multilayered thermal barrier coating systems. J. Eur. Ceram. Soc. 2020 ,40, 2731–2745. [ CrossRef ]
+
+Materials 2021 ,14, 1656 44 of 47
+168. Bahamirian, M.; Hadavi, S.M.M.; Farvizi, M.; Keyvani, A.; Rahimipour, M.R. Thermal Durability of YSZ/Nanostructured
+Gd2Zr2O7TBC Undergoing Thermal Cycling. Oxid. Met. 2019 ,92, 401–421. [ CrossRef ]
+169. Wang, C.; Wang, Y.; Fan, S.; You, Y.; Wang, L.; Yang, C.; Sun, X.; Li, X. Optimized functionally graded La 2Zr2O7/8YSZ thermal
+barrier coatings fabricated by suspension plasma spraying. J. Alloys Compd. 2015 ,649, 1182–1190. [ CrossRef ]
+170. Vassen, R.; Cao, X.; Tietz, F.; Basu, D.; Stöver, D. Zirconates as New Materials for Thermal Barrier Coatings. J. Am. Ceram. Soc.
+2004 ,83, 2023–2028. [ CrossRef ]
+171. Weber, S.B.; Lein, H.L.; Grande, T.; Einarsrud, M.-A. Thermal and mechanical properties of crack-designed thick lanthanum
+zirconate coatings. J. Eur. Ceram. Soc. 2014 ,34, 975–984. [ CrossRef ]
+172. Doleker, K.M.; Ozgurluk, Y.; Karaoglanli, A.C. Isothermal oxidation and thermal cyclic behaviors of YSZ and double-layered
+YSZ/La 2Zr2O7thermal barrier coatings (TBCs). Surf. Coat. Technol. 2018 ,351, 78–88. [ CrossRef ]
+173. Karaoglanli, A.C.; Doleker, K.M.; Ozgurluk, Y. Interface failure behavior of yttria stabilized zirconia (YSZ), La 2Zr2O7, Gd 2Zr2O7,
+YSZ/La 2Zr2O7and YSZ/Gd 2Zr2O7thermal b. Mater. Charact. 2020 ,159, 110072. [ CrossRef ]
+174. Naga, S.M.; Awaad, M.; El-Maghraby, H.F.; Hassan, A.M.; Elhoriny, M.; Killinger, A.; Gadow, R. Effect of La 2Zr2O7coat on the
+hot corrosion of multi-layer thermal barrier coatings. Mater. Des. 2016 ,102, 1–7. [ CrossRef ]
+175. Minervini, L.; Grimes, R.W.; Sickafus, K.E. Disorder in Pyrochlore Oxides. J. Am. Ceram. Soc. 2004 ,83, 1873–1878. [ CrossRef ]
+176. ˇCelko, L.; Jech, D.; Dvoˇ r ák, K.; Šul ák, I.; Klakurkov á, L.; Obrtl ík, K. Durability of Amorphous and Crystalline BMAS Thermal
+Barrier Coatings Produced by Plasma Spraying. Solid State Phenom. 2016 ,258, 383–386. [ CrossRef ]
+177. Šulák, I.; Obrtl ík, K.; ˇCelko, L.; Gejdoš, P .; Jech, D. High-Temperature Low-Cycle Fatigue Behaviour of MAR-M247 Coated with
+Newly Developed Thermal and Environmental Barrier Coating. Adv. Mater. Sci. Eng. 2018 ,2018 , 9014975. [ CrossRef ]
+178. Yang, X.; Zhang, J.; Lu, Z.; Park, H.-Y.; Jung, Y.-G.; Park, H.; Koo, D.D.; Sinatra, R.; Zhang, J. Removal and repair techniques for
+thermal barrier coatings: A review. Trans. Imf 2020 ,98, 121–128. [ CrossRef ]
+179. Kuba, S.; Kojima, Y.; Suzuki, H. Effect of Thermal Barrier Coating Layer on HIP Treated IN738LC Fatigue Characteristic. Key Eng.
+Mater. 2006 ,306–308 , 109–114. [ CrossRef ]
+180. Obrtl ík, K.; Hutaˇ rov á, S.; ˇCelko, L.; Juliš, M.; Podr ábský, T.; Šul ák, I. Effect of Thermal Barrier Coating on Low Cycle Fatigue
+Behavior of Cast Inconel 713LC at 900◦C.Adv. Mater. Res. 2014 ,891–892 , 848–853. [ CrossRef ]
+181. Ray, A.K.; Dwarakadasa, E.S.; Das, D.K.; Ranganath, V .R.; Goswami, B.; Sahu, J.K.; Whittenberger, J.D. Fatigue behavior of a
+thermal barrier coated superalloy at 800◦C.Mater. Sci. Eng. A 2007 ,448, 294–298. [ CrossRef ]
+182. Keronite What You Need to Know about Titanium Surface Treatments. Available online: https://blog.keronite.com/what-you-
+need-to-know-about-titanium-surface-treatments (accessed on 26 January 2021).
+183. Gao, Z.; Zhang, Z.; Zhang, X.; Kulczyk-Malecka, J.; Liu, H.; Kelly, P .; Withers, P .J.; Xiao, P . A conformable high temperature nitride
+coating for Ti alloys. Acta Mater. 2020 ,189, 274–283. [ CrossRef ]
+184. Pﬂumm, R.; Friedle, S.; Schütze, M. Oxidation protection of γ-TiAl-based alloys—A review. Intermetallics 2015 ,56, 1–14. [ CrossRef ]
+185. Khanmohammadi, H.; Allahkaram, S.R.; Towhidi, N.; Rashidfarokhi, A.M. Preparation of PEO coating on Ti6Al4V in different
+electrolytes and evaluation of its properties. Surf. Eng. 2016 ,32, 448–456. [ CrossRef ]
+186. Morgenstern, R.; Sieber, M.; Grund, T.; Lampke, T.; Wielage, B. Plasma electrolytic oxidation of Titanium Aluminides. IOP Conf.
+Ser. Mater. Sci. Eng. 2016 ,118, 012025. [ CrossRef ]
+187. Mengesha, G.A.; Chu, J.P .; Lou, B.-S.; Lee, J.-W. Effects of Processing Parameters on the Corrosion Performance of Plasma
+Electrolytic Oxidation Grown Oxide on Commercially Pure Aluminum. Metals 2020 ,10, 394. [ CrossRef ]
+188. Curran, J.A. Plasma electrolytic oxidation for surface protection of aluminium, magnesium and titanium alloys. Trans. IMF 2011 ,
+89, 295–297. [ CrossRef ]
+189. Muhaffel, F.; Kaba, M.; Cempura, G.; Derin, B.; Kruk, A.; Atar, E.; Cimenoglu, H. Inﬂuence of alumina and zirconia incorporations
+on the structure and wear resistance of titania-based MAO coatings. Surf. Coat. Technol. 2019 ,377, 124900. [ CrossRef ]
+190. Li, X.; Dong, C.; Zhao, Q.; Pang, Y.; Cheng, F.; Wang, S. Characterization of Microstructure and Wear Resistance of PEO Coatings
+Containing Various Microparticles on Ti6Al4V Alloy. J. Mater. Eng. Perform. 2018 ,27, 1642–1653. [ CrossRef ]
+191. Ding, Z.-Y.; Wang, Y.-H.; Ouyang, J.-H.; Liu, Z.-G.; Wang, Y.-M.; Wang, Y.-J. Inﬂuence of Al 2O3addition in NaAlO 2electrolyte on
+microstructure and high-temperature properties of plasma electrolytic oxidation ceramic coatings on Ti 2AlNb alloy. Surf. Coat.
+Technol. 2019 ,370, 187–195. [ CrossRef ]
+192. Li, H.; Sun, Y.; Zhang, J. Effect of ZrO 2particle on the performance of micro-arc oxidation coatings on Ti6Al4V . Appl. Surf. Sci.
+2015 ,342, 183–190. [ CrossRef ]
+193. Peng, B.Y.; Nie, X.; Chen, Y. Effects of Surface Coating Preparation and Sliding Modes on Titanium Oxide Coated Titanium Alloy
+for Aerospace Applications. Int. J. Aerosp. Eng. 2014 ,2014 , 640364. [ CrossRef ]
+194. Kalentics, N.; Boillat, E.; Peyre, P .; Gorny, C.; Kenel, C.; Leinenbach, C.; Jhabvala, J.; Log é, R.E. 3D Laser Shock Peening—A new
+method for the 3D control of residual stresses in Selective Laser Melting. Mater. Des. 2017 ,130, 350–356. [ CrossRef ]
+195. Mannava, S.; Cowie, W.D. Technique to Prevent or Divert Cracks. U.S. Patent 5569018, 29 October 1996.
+196. Ding, K.; Ye, L. General introduction. In Laser Shock Peening ; Elsevier: Amsterdam, The Nederland, 2006; pp. 1–6.
+197. Dane, C.; Hackel, L.; Daly, J.; Harirson, J. Laser Peening of Metals Enabling Laser Technology. Adv. Mater. Process. 1997 , 13–27.
+198. Mannava, S.; Ferrigno, S.J. Laser Shock Peening for Gas Turbine Engine Vane Repair. U.S. Patent 5584662, 17 December 1996.
+199. Ferrigno, S.J.; Cowie, W.D.; Mannava, S. Laser Shock Peening for Gas Turbine Engine Weld Repair. U.S. Patent 5846057, 8
+December 1998.
+
+Materials 2021 ,14, 1656 45 of 47
+200. Liao, Y.; Ye, C.; Cheng, G.J. A review: Warm laser shock peening and related laser processing technique. Opt. Laser Technol. 2016 ,
+78, 15–24. [ CrossRef ]
+201. Yang, Y.; Zhang, H.; Qiao, H. Microstructure characteristics and formation mechanism of TC17 titanium alloy induced by laser
+shock processing. J. Alloys Compd. 2017 ,722, 509–516. [ CrossRef ]
+202. Zhou, W.; Ren, X.; Liu, F.; Ren, Y.; Li, L. Nanocrystallization in the Duplex Ti-6Al-4V Alloy Processed by Multiple Laser Shock
+Peening. Metals 2016 ,6, 297. [ CrossRef ]
+203. Wu, X.; Tan, Q.; Huang, C. Geometrical scaling law for laser shock processing. J. Appl. Phys. 2013 ,114, 043105. [ CrossRef ]
+204. Le Bras, C.; Rondepierre, A.; Seddik, R.; Scius-Bertrand, M.; Rouchausse, Y.; Videau, L.; Fayolle, B.; Gervais, M.; Morin, L.;
+Valadon, S.; et al. Laser Shock Peening: Toward the Use of Pliable Solid Polymers for Conﬁnement. Metals 2019 ,9, 793. [ CrossRef ]
+205. Zhang, R.; Hou, X.; Zhou, X.; Gao, H.; Mankoci, S.; Qin, H.; Ren, Z.; Doll, G.L.; Martini, A.; Dong, Y.; et al. Effects of Laser Shock
+Peening on the Wear and Degradation Behaviors of Magnesium Alloys. In Proceedings of the ASME 2016 11th International
+Manufacturing Science and Engineering Conference, Blacksburg, VA, USA, 27 June–1 July 2016; pp. 1–6.
+206. Lan, L.; Xin, R.; Jin, X.; Gao, S.; He, B.; Rong, Y.; Min, N. Effects of Laser Shock Peening on Microstructure and Properties of
+Ti–6Al–4V Titanium Alloy Fabricated via Selective Laser Melting. Materials 2020 ,13, 3261. [ CrossRef ]
+207. Yang, Y.; Zhou, W.; Chen, B.; Tong, Z.; Chen, L.; Ren, X. Fatigue behaviors of foreign object damaged Ti-6Al-4V alloys under laser
+shock peening. Int. J. Fatigue 2020 ,136, 105596. [ CrossRef ]
+208. Cao, X.; He, W.; Liao, B.; He, G.; Jiao, Y.; Huang, D.; Wang, S. Effect of TiN/Ti coating combined with laser shock peening
+pre-treatment on the fatigue strength of Ti-6Al-4V titanium alloy. Surf. Coat. Technol. 2020 ,403, 126393. [ CrossRef ]
+209. Zou, S.; Wu, J.; Zhang, Y.; Gong, S.; Sun, G.; Ni, Z.; Cao, Z.; Che, Z.; Feng, A. Surface integrity and fatigue lives of Ti17 compressor
+blades subjected to laser shock peening with square spots. Surf. Coat. Technol. 2018 ,347, 398–406. [ CrossRef ]
+210. Huang, S.; Zhu, Y.; Guo, W.; Peng, P .; Qiao, H.; Diao, X.; Chu, P .K. Effects of Laser Shock Processing on Fatigue Crack Growth in
+Ti-17 Titanium Alloy. J. Mater. Eng. Perform. 2017 ,26, 813–821. [ CrossRef ]
+211. Luo, S.; Zhou, L.; Nie, X.; Li, Y.; He, W. The compound process of laser shock peening and vibratory ﬁnishing and its effect on
+fatigue strength of Ti-3.5Mo-6.5Al-1.5Zr-0.25Si titanium alloy. J. Alloys Compd. 2019 ,783, 828–835. [ CrossRef ]
+212. Fang, Y. Strengthening characteristics in TC17 titanium alloy treated during LSP . Optik 2021 ,226, 165895. [ CrossRef ]
+213. Lu, W.; Chen, C.; Xi, Y.; Guo, C.; Wang, F.; He, L. TEM investigation of the oxide scale of Ti–46.5Al–5Nb at 900◦C for 50h.
+Intermetallics 2007 ,15, 824–831. [ CrossRef ]
+214. Małecka, J. Effect of an Al 2O3coating on the oxidation process of a γ-TiAl phase based alloy. Corros. Sci. 2012 ,63, 287–292.
+[CrossRef ]
+215. Xu, Y.; Liang, W.; Miao, Q.; Jiang, Q.; Ren, B.; Yao, Z.; Zhang, P .; Wei, D. High temperature oxidation behaviour of Al 2O3/Al
+composite coating on γ-TiAl. Surf. Eng. 2015 ,31, 354–360. [ CrossRef ]
+216. Lin, H.; Liang, W.; Miao, Q.; Li, S.; Ding, Z.; Cui, S.; Yi, J.; Qi, Y.; Yang, Z.; Yu, H. Constructing self-supplying Al 2O3-Y2O3coating
+for theγ-TiAl alloy with enhanced oxidation protective ability. Appl. Surf. Sci. 2020 ,522, 146439. [ CrossRef ]
+217. Chen, M.; Li, W.; Shen, M.; Zhu, S.; Wang, F. Glass–ceramic coatings on titanium alloys for high temperature oxidation protection:
+Oxidation kinetics and microstructure. Corros. Sci. 2013 ,74, 178–186. [ CrossRef ]
+218. Tang, Z.; Wang, F.; Wu, W. Effect of Al 2O3and enamel coatings on 900◦C oxidation and hot corrosion behaviors of gamma-TiAl.
+Mater. Sci. Eng. A 2000 ,276, 70–75. [ CrossRef ]
+219. Sarkar, S.; Datta, S.; Das, S.; Basu, D. Oxidation protection of gamma-titanium aluminide using glass–ceramic coatings. Surf. Coat.
+Technol. 2009 ,203, 1797–1805. [ CrossRef ]
+220. Xiong, Y.; Guan, C.; Zhu, S.; Wang, F. Effect of Enamel Coating on Oxidation and Hot Corrosion Behaviors of Ti-24Al-14Nb-3V
+Alloy. J. Mater. Eng. Perform. 2006 ,15, 564–569. [ CrossRef ]
+221. Wu, L.-K.; Wu, J.-J.; Wu, W.-Y.; Cao, F.-H.; Jiang, M.-Y. Sol–gel-based coatings for oxidation protection of TiAl alloys. J. Mater. Sci.
+2020 ,55, 6330–6351. [ CrossRef ]
+222. Alam, M.Z.; Das, D.K. Effect of cracking in diffusion aluminide coatings on their cyclic oxidation performance on Ti-based
+IMI-834 alloy. Corros. Sci. 2009 ,51, 1405–1412. [ CrossRef ]
+223. Fadhli, M. Effect of Temperature Variation Pack Aluminizing on Alloy Phase Intermetallic Dua Against Hot Corrosion Behavior
+in Temperature of 850◦C. Bachelor’s Thesis, Institut Teknologi Bandung, Jawa Barat, Indonesia, 2012.
+224. Wei, D.-B.; Zhang, P .-Z.; Yao, Z.-J.; Liang, W.-P .; Miao, Q.; Xu, Z. Oxidation of double-glow plasma chromising coating on TC4
+titanium alloys. Corros. Sci. 2013 ,66, 43–50. [ CrossRef ]
+225. Nishimoto, T.; Izumi, T.; Hayashi, S.; Narita, T. Two-step Cr and Al diffusion coating on TiAl at high temperatures. Intermetallics
+2003 ,11, 225–235. [ CrossRef ]
+226. Guo, X.; Shen, Y.; Feng, X.; Tian, Y.; Lu, C. High temperature oxidation behaviour of mono-layer and bi-layer coatings. Surf. Eng.
+2021 ,37, 120–128. [ CrossRef ]
+227. Jung, H.G.; Wee, D.M.; Oh, M.H.; Kim, K.Y. An Al+Y Coating Process for Improvement of the High-Temperature Oxidation
+Resistance of a TiAl Alloy. Oxid. Met. 2001 ,55, 189–208. [ CrossRef ]
+228. Nouri, S.; Rastegari, S.; Mirdamadi, S.; Hadavi, M. Microstructure and oxidation resistance of Si modiﬁed aluminide coating on
+TiAl based alloys. Surf. Eng. 2015 ,31, 930–933. [ CrossRef ]
+229. Swad´ zba, R.; Swad´ zba, L.; Mendala, B.; Witala, B.; Tracz, J.; Marugi, K.; Pyclik, Ł. Characterization of Si-aluminide coating and
+oxide scale microstructure formed on γ-TiAl alloy during long-term oxidation at 950◦C.Intermetallics 2017 ,87, 81–89. [ CrossRef ]
+
+Materials 2021 ,14, 1656 46 of 47
+230. Bobzin, K.; Brögelmann, T.; Kalscheuer, C.; Liang, T. Al-Si and Al-Si-Y coatings deposited by HS-PVD for the oxidation protection
+ofγ-TiAl. Surf. Coat. Technol. 2018 ,350, 587–595. [ CrossRef ]
+231. Li, Y.; Xie, F.; Yang, S. Microstructure and hot corrosion resistance of Si-Al-Y coated TiAl alloy. J. Cent. S. Univ. 2020 ,27, 2530–2537.
+[CrossRef ]
+232. Xiang, J.; Xie, F.; Wu, X.; Chen, L.; Dong, M. Aluminization of a Si–Y co-deposition coating to protect a Ti 2AlNb based alloy from
+high temperature oxidation. Vacuum 2020 ,174, 109190. [ CrossRef ]
+233. Gurrappa, I.; Gogia, A.K. High performance coatings for titanium alloys to protect against oxidation. Surf. Coat. Technol. 2001 ,
+139, 216–221. [ CrossRef ]
+234. Ebach-Stahl, A.; Fröhlich, M. Lifetime study of sputtered PtAl coating on γ-TiAl with and without TBC topcoat at high
+temperatures. Surf. Coat. Technol. 2019 ,377, 124907. [ CrossRef ]
+235. Dai, J.; Zhang, F.; Wang, A.; Yu, H.; Chen, C. Microstructure and properties of Ti-Al coating and Ti-Al-Si system coatings on
+Ti-6Al-4V fabricated by laser surface alloying. Surf. Coat. Technol. 2017 ,309, 805–813. [ CrossRef ]
+236. Hu, X.; Li, F.; Shi, D.; Xie, Y.; Li, Z.; Yin, F. A design of self-generated Ti–Al–Si gradient coatings on Ti–6Al–4V alloy based on
+silicon concentration gradient. J. Alloys Compd. 2020 ,830, 154670. [ CrossRef ]
+237. Zhou, C.; Yang, Y.; Gong, S.; Xu, H. Effect of Ti–Al–Cr coatings on the high temperature oxidation behavior of TiAl alloys. Mater.
+Sci. Eng. A 2001 ,307, 182–187. [ CrossRef ]
+238. Leyens, C.; Braun, R.; Peters, M. Environmental and Thermal Protection of Gamma Titanium Aluminides. In Proceedings of the
+10th World Conference on Titanium: Ti-2003: Science and Technology, Center Hamburg, Germany, 13–18 July 2003; Luetjering, G.,
+Albrecht, J., Eds.; Wiley-VCH: Weinheim, Germany, 2003.
+239. Stein, F.; Leineweber, A. Laves phases: A review of their functional and structural applications and an improved fundamental
+understanding of stability and properties. J. Mater. Sci. 2021 ,56, 5321–5427. [ CrossRef ]
+240. Dai, J.; Zhang, N.; Wang, A.; Zhang, H.; Chen, C. Microstructure and high temperature oxidation behavior of Ti-Al-Nb-Si coatings
+on Ti-6Al-4V alloy. J. Alloys Compd. 2018 ,765, 46–57. [ CrossRef ]
+241. Ebach-Stahl, A.; Eilers, C.; Laska, N.; Braun, R. Cyclic oxidation behaviour of the titanium alloys Ti-6242 and Ti-17 with
+Ti–Al–Cr–Y coatings at 600 and 700◦C in air. Surf. Coat. Technol. 2013 ,223, 24–31. [ CrossRef ]
+242. Dudziak, T.; Datta, P .; Du, H.; Ross, I. High temperature air oxidation resistance of TiAlCr-Y coated Ti45Al8Nb between 750◦C
+–950◦C.Open Eng. 2013 ,3, 722–731. [ CrossRef ]
+243. Laska, N.; Braun, R.; Knittel, S. Oxidation behavior of protective Ti-Al-Cr based coatings applied on the γ-TiAl alloys Ti-48-2-2
+and TNM-B1. Surf. Coat. Technol. 2018 ,349, 347–356. [ CrossRef ]
+244. Tang, Z.; Wang, F.; Wu, W. Effect of MCrAIY overlay coatings on oxidation resistance of TiAl intermetallics. Surf. Coat. Technol.
+1998 ,99, 248–252. [ CrossRef ]
+245. Wang, Q.M.; Zhang, K.; Gong, J.; Cui, Y.Y.; Sun, C.; Wen, L.S. NiCoCrAlY coatings with and without an Al 2O3/Al interlayer on
+an orthorhombic Ti 2AlNb-based alloy: Oxidation and interdiffusion behaviors. Acta Mater. 2007 ,55, 1427–1439. [ CrossRef ]
+246. Shi, J.; Li, H.Q.; Wan, M.Q.; Wang, H.L.; Wang, X. High temperature oxidation and inter-diffusion behavior of electroplated Ni–Re
+diffusion barriers between NiCoCrAlY coating and orthorhombic-Ti 2AlNb alloy. Corros. Sci. 2016 ,102, 200–208. [ CrossRef ]
+247. Li, H.Q.; Wang, Q.M.; Jiang, S.M.; Ma, J.; Gong, J.; Sun, C. Oxidation and interfacial fracture behaviour of NiCrAlY/Al 2O3
+coatings on an orthorhombic-Ti 2AlNb alloy. Corros. Sci. 2011 ,53, 1097–1106. [ CrossRef ]
+248. Mazilin, I.; Zaitsev, N.; Artamonov, A.; Baldaev, L.; Zadorozhnyy, V .; Gorshenkov, M.; Stepashkin, A.; Sudarchikov, V .; Kaloshkin,
+S. Investigation of Compatibility Between M-Cr-Al-X Thermal Spray Coatings and Third Generation γ-TiAl Alloys. J. Mater. Eng.
+Perform. 2019 ,28, 5869–5881. [ CrossRef ]
+249. Chen, R.; Gong, X.; Wang, Y.; Qin, G.; Zhang, N.; Su, Y.; Ding, H.; Guo, J.; Fu, H. Microstructure and oxidation behaviour of
+plasma-sprayed NiCoCrAlY coatings with and without Ta on Ti44Al6Nb1Cr alloys. Corros. Sci. 2018 ,136, 244–254. [ CrossRef ]
+250. Gong, X.; Chen, R.R.; Yang, Y.H.; Wang, Y.; Ding, H.S.; Guo, J.J.; Su, Y.Q.; Fu, H.Z. Effect of Mo on microstructure and oxidation of
+NiCoCrAlY coatings on high Nb containing TiAl alloys. Appl. Surf. Sci. 2018 ,431, 81–92. [ CrossRef ]
+251. Dai, J.; Zhu, J.; Chen, C.; Weng, F. High temperature oxidation behavior and research status of modiﬁcations on improving high
+temperature oxidation resistance of titanium alloys and titanium aluminides: A review. J. Alloys Compd. 2016 ,685, 784–798.
+[CrossRef ]
+252. Sun, Z.; He, G.; Meng, Q.; Li, Y.; Tian, X. Corrosion mechanism investigation of TiN/Ti coating and TC4 alloy for aircraft
+compressor application. Chin. J. Aeronaut. 2020 ,33, 1824–1835. [ CrossRef ]
+253. Bonu, V .; Jeevitha, M.; Praveen Kumar, V .; Srinivas, G.; Siju; Barshilia, H.C. Solid particle erosion and corrosion resistance
+performance of nanolayered multilayered Ti/TiN and TiAl/TiAlN coatings deposited on Ti6Al4V substrates. Surf. Coat. Technol.
+2020 ,387, 125531. [ CrossRef ]
+254. Reedy, M.W.; Eden, T.J.; Potter, J.K.; Wolfe, D.E. Erosion performance and characterization of nanolayer (Ti,Cr)N hard coatings for
+gas turbine engine compressor blade applications. Surf. Coat. Technol. 2011 ,206, 464–472. [ CrossRef ]
+255. Hovsepian, P .E.; Ehiasarian, A.P .; Braun, R.; Walker, J.; Du, H. Novel CrAlYN/CrN nanoscale multilayer PVD coatings produced
+by the combined High Power Impulse Magnetron Sputtering/Unbalanced Magnetron Sputtering technique for environmental
+protection of γ-TiAl alloys. Surf. Coat. Technol. 2010 ,204, 2702–2708. [ CrossRef ]
+256. Dai, W.; Liu, F.; Wang, Q. Deposition and Properties of Amorphous TiBN/AlCrYN Multilayer Coatings with Various Modulation
+Periods. Scanning 2020 ,2020 , 3758209. [ CrossRef ]
+
+Materials 2021 ,14, 1656 47 of 47
+257. Alqallaf, J.; Ali, N.; Teixeira, J.A.; Addali, A. Solid Particle Erosion Behaviour and Protective Coatings for Gas Turbine Compressor
+Blades—A Review. Processes 2020 ,8, 984. [ CrossRef ]
+258. Zhao, B.; Jiang, G.; Ding, W.; Xiao, G.; Huan, H.; Wang, Y.; Su, H. Characterisation of the wear properties of a single-aggregated
+cubic boron nitride grain during Ti–6Al–4V alloy grinding. Wear 2020 ,452–453 , 203296. [ CrossRef ]
+259. Leyens, C.; Braun, R.; Fröhlich, M.; Hovsepian, P .E. Recent progress in the coating protection of gamma titanium-aluminides.
+JOM 2006 ,58, 17–21. [ CrossRef ]
+260. Nouri, S.; Sahmani, S.; Asayesh, M.; Aghdam, M.M. Microstructural characterization of YSZ-CoNiCrAlY two-layered thermal
+barrier coating formed on γ-TiAl intermetallic alloy via APS process. Intermetallics 2020 ,118, 106704. [ CrossRef ]
+261. Hasegawa, M.; Hirata, K.; Dlouh ý, I. Microstructural Change and Fracture Behavior under Different Heat Exposure Conditions
+on Thermal Barrier Coatings Deposited on TiAl Intermetallic Compound. Key Eng. Mater. 2019 ,810, 27–33. [ CrossRef ]
+262. Zeng, S.; Liu, Y.; Fan, X.; Huang, W.; Gu, L.; Zou, B.; Chen, X.; Khan, Z.S.; Zhu, L.; Yang, D.; et al. Thermal Shock Resistance of
+APS 8YSZ Thermal Barrier Coatings on Titanium Alloy. J. Therm. Spray Technol. 2012 ,21, 335–343. [ CrossRef ]
+263. Wang, J.; Kong, L.; Li, T.; Xiong, T. Oxidation Behavior of Thermal Barrier Coatings with a TiAl 3Bond Coat on γ-TiAl Alloy. J.
+Therm. Spray Technol. 2015 ,24, 467–475. [ CrossRef ]
+264. Laska, N.; Watermeyer, P .; Koliotassis, L.; Braun, R. Oxidation behaviour of an intermetallic Ti–Al–Cr–Zr bond coat on a γ–TiAl
+based TNB alloy with 7YSZ thermal barrier coating. Mater. High Temp. 2018 ,35, 187–194. [ CrossRef ]
+265. De Freitas, F.E.; dos Reis, A.G.; Reis, D.A.P . Evaluation of creep behavior of Ti-6Al-4V alloy with thermal barrier coating deposited
+by air plasma spray. Tecnol. Em Met. Mater. E Min. 2019 ,16. [CrossRef ]
+266. Zhou, H.; Li, F.; He, B.; Wang, J.; Sun, B. Air plasma sprayed thermal barrier coatings on titanium alloy substrates. Surf. Coat.
+Technol. 2007 ,201, 7360–7367. [ CrossRef ]
+267. Braun, R.; Leyens, C.; Fröhlich, M. Performance of thermal barrier coatings on γ-TiAl. Mater. Corros. 2005 ,56, 930–936. [ CrossRef ]
+268. Zhang, L.-C.; Chen, L.-Y.; Wang, L. Surface Modiﬁcation of Titanium and Titanium Alloys: Technologies, Developments, and
+Future Interests. Adv. Eng. Mater. 2020 ,22, 1901258. [ CrossRef ]
+269. Zhang, P .; He, A.N.; Liu, F.; Zhang, K.; Jiang, J.; Zhang, D.Z. Evaluation of Low Cycle Fatigue Performance of Selective Laser
+Melted Titanium Alloy Ti–6Al–4V . Metals 2019 ,9, 1041. [ CrossRef ]
+270. Tan, C.; Sun, Q.; Zhang, G.; Zhao, Y. High-cycle fatigue of a titanium alloy: The role of microstructure in slip irreversibility and
+crack initiation. J. Mater. Sci. 2020 ,55, 12476–12487. [ CrossRef ]
+271. Zhu, D.; Lerch, B.A.; Kalluri, S. Fatigue Behavior of Coated Titanium Alloys ; NASA Langley Research Center: Hampton, VA, USA;
+Cleveland, OH, USA, 2019.

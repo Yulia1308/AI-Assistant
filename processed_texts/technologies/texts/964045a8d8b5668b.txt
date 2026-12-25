@@ -1,0 +1,551 @@
+Bull. Mater. Sci., V ol. 39, No. 1, February 2016, pp. 321–329. c/circlecopyrtIndian Academy of Sciences.
+High-temperature stability of yttria-stabilized zirconia thermal barrier
+coating on niobium alloy—C-103
+S S PANWAR1,2,∗, T UMASANKAR PATRO2, K BALASUBRAMANIAN2and B VENKATARAMAN3
+1Defence Research and Development Laboratory, Kanchanbagh, Hyderabad 500 058, Telangana, India
+2Department of Materials Engineering, Defence Institute of Advanced Technology (DU), Girinagar,
+Pune 411 025, Maharashtra, India
+3Defence Metallurgical Research Laboratory, Kanchanbagh, Hyderabad 500 058, Telangana, India
+MS received 5 September 2015; accepted 5 October 2015
+Abstract. Thermal barrier coatings (TBCs) of yttria-stabilized zirconia (YSZ) of different thicknesses with an
+intermediate bond coat were deposited on C-103 Nb alloy using the air plasma spraying technique. The coatings were
+subjected to rapid infra-red (IR) heating ( ∼25◦Cs−1)u pt o ∼1250◦C and exposed up to 100 s at this temperature
+with heat ﬂux varying from 55 to 61 W cm−2. The TBCs were found to be stable and intact after the heat treatment.
+In contrast, at the same conditions, the uncoated C-103 alloy specimen showed extensive oxidation followed by
+weight loss due to spallation. A maximum temperature drop of ∼200◦C was observed on the opposite side of the
+coated alloy with 600 µm YSZ coat; as against negligible temperature drop in case of bare alloy specimen. The
+temperature drop was found to increase with the coating thickness of YSZ. The coatings before and after IR heating
+were investigated by scanning electron microscopy, X-ray diffraction, electron probe microanalysis, microhardness
+and residual stress measurements in order to understand the effect of thermal shock on the properties of the TBC.
+On account of these high-temperature properties, YSZ coating along with the bond coat is expected to ﬁnd potential
+thermal barrier coating system on niobium alloys for supersonic vehicles.
+Keywords. Thermal barrier coating; yttria-stabilized zirconia; plasma spraying; thermal conductivity; oxidation
+resistance.
+1. Introduction
+Thermal barrier coatings (TBCs) are applied largely on high-
+temperature components of gas turbine and internal com-
+bustion engines in order to protect metal components from
+oxidation and creep, which remarkably reduce the com-
+ponent’s durability and efﬁciency [1–3]. TBCs have been
+reported to decrease the underlying metal temperature up to
+150◦C and retain thermal, mechanical and chemical proper-
+ties of base metal [4–6]. A typical TBC system consists of
+an oxide ceramic top coat over a metallic bond coat. TBC
+should have a high thermal expansion coefﬁcient, low ther-
+mal conductivity and good chemical and structural stability
+to withstand extreme service conditions. However, most of
+the oxides have low thermal expansion coefﬁcient (TEC);
+hence a bond coat is applied on metal substrate prior to the
+oxide ceramic coating. The bond coat is generally an alloy
+of MCrAlY (where M is either Co and/or Ni), which has a
+TEC in-between that of metal substrate and ceramic top coat
+[7–9]. Therefore, the bond coat provides a suitable thermal
+expansion gradient to the substrate and the ceramic top coat
+[8]. The bond coat also provides a reasonable surface rough-
+ness for better mechanical interlocking with the ceramic coat
+∗Author for correspondence (panwardiat40@gmail.com)[10,11]. Further, the ceramic top coat alone, although pro-
+vides thermal insulation; but cannot prevent the atmospheric
+oxygen to diffuse through the pores present thereby and inter-
+act with substrate at elevated temperatures, which results in
+oxidation of metal substrate. The bond coat protects the sub-
+strate from such oxidation by interacting with diffused oxy-
+gen through the top coat at high temperatures. This causes
+formation of oxide scale, which is termed as thermally grown
+oxide (TGO). Although, the TGO protects the substrate from
+oxidation; but, excess growth of it leads to failure of the
+TBC system. Moreover, oxidation of Al present in the inter-
+mediate bond coat (MCrAlY) was found to be the primary
+degradation mechanism of TBC failure [7–9,12–14].
+Yittria-stabilized zirconia (YSZ) coatings along with
+metallic bond coats; such as CoCrAlY , CoNiCrAlY have
+been extensively used as TBCs on various metallic substrates
+[7,8,14]. However, such a TBC system has not been applied
+on Nb-based alloy. Further, most of the studies focused on
+functionally gradient TBCs [8,9,14–18]. Although such kind
+of TBC is beneﬁcial for the component life; but may make
+the process tedious and time consuming. Traditionally, sili-
+cide coatings have been used on Nb alloys for scramjet com-
+bustor and vehicle acreage applications [19–21]. However,
+silicide coatings are generally used for oxidation protection;
+but not as TBC due to their higher thermal conductivity
+compared with YSZ [21].
+321
+
+322 S S Panwar et al
+In supersonic and hypersonic aircraft components, the heat
+ﬂux is an order of magnitude higher than that of a gas turbine
+or an internal combustion engine. For such kind of appli-
+cations, high heat ﬂux is required for short time duration.
+Since, Nb alloys are being used for these applications, TBC
+with a prior bond coat is essential for better performance of
+components made by these alloys. Further, Nb alloys suffer
+from high temperature oxidation above 600◦C [22]; although
+the melting temperature of these alloys is ∼2350◦C [23].
+Therefore, TBCs are used to provide thermal insulation as
+well as oxidation protection for these alloy systems to sustain
+thermal shock and extreme service conditions.
+In the present work, YSZ as TBC with a prior bond coat of
+NiCrAlY is deposited on Nb base alloy, C-103 by air plasma
+spraying. High-temperature stability of the TBC coating was
+studied by rapid heating of the coating to 1250◦C. High-
+temperature oxidation and thermal conductivity of the coat-
+ings along with the substrate were investigated. As-deposited
+YSZ coatings and coatings after heat treatment were charac-
+terized using X-ray diffraction (XRD) and scanning electron
+microscopy (SEM). Residual stress analysis (RSA) was car-
+ried out on the surface of the coated samples before and after
+heat treatment. The thermal conductivity was estimated using
+heat ﬂux and temperature drop across test specimen during
+rapid IR heating.
+2. Experimental
+2.1 Substrate and coating material
+A 3-mm-thick rolled sheet of niobium-based alloy, C-103
+(Nb-10 Hf-1Ti) was used as substrate. The test coupons of
+size 50 mm ×50 mm were cut from the sheets by wire cut-
+ting. The specimens were then cleaned by grit blasting using
+40 mesh Al 2O3with inlet pressure of 3 kgf cm−2. Surface
+roughness of the specimens was found to be Ra ∼3–4. The
+specimens were cleaned using ultrasonication in acetone in
+order to degrease.
+Prior to the deposition of TBC coating, NiCrAlY
+(AMPERIT, particle size 22–45 µm) bond coat of thickness
+Table 1. Air plasma spraying conditions adopted for the deposi-
+tion of TBC system.
+Coating deposition parameters Bond coat Top coat
+Gun F4MB F4MB
+Argon ﬂow (NLPM) 44 43
+H2ﬂow (NLPM) 10 9.5
+Current, amp (A) 590 550
+Carrier gas (NLPM) 32 32
+V oltage (V) 75 70
+Nozzle size (mm) 6 6
+Distance (mm) 120 120
+Feed rate (g min−1)3 5 35
+Injector diameter (mm) 1.5 1.8
+Injector distance (mm) 6 6∼100µm was applied on the alloy surface. YSZ with a
+composition of 93% ZrO 2–7% Y 2O3(AMPERIT, particle
+size 10–45 µm) was deposited using air plasma spraying at
+100 kV (Miller). Two different thicknesses, i.e., ∼300 and
+∼600µm of YSZ coating were studied in order to understand
+the effect of YSZ coating thickness on TBC performance.
+The spraying conditions adopted for deposition are given in
+table 1.
+2.2 Rapid IR heating test
+The rapid heating test was performed using a 150 kW electric
+infrared (IR) heater of size 300 mm ×300 mm. The uncoated
+and coated test samples were mounted vertically adjacent
+to each other facing towards the IR heater as shown in
+ﬁgure 1. In case of TBC-coated samples, the coating side was
+faced towards the heater. The bare and the alloy with TBC
+were placed at A and B positions, respectively, as shown in
+ﬁgure 1. The bare alloy was used as reference with respect
+to which the temperature difference was measured. The dis-
+tance between the samples and the heater was kept ∼75 mm.
+The heat ﬂux gauge was mounted between the two test spec-
+imens (bare and coated) (ﬁgure 1). R-type thermocouples
+were used to measure the surface temperature of test speci-
+mens with respect to time. In uncoated specimen, two ther-
+mocouples were welded at the two ends on the front surface
+(R1 and R2) (facing towards the heater) and two more (R3
+and R4) were welded on the back surface. The thermocouples
+welded on the back surface acted as controller and redun-
+dant thermocouples, respectively. In coated specimen, only
+two thermocouples (R5 and R6) were welded in the back side
+(ﬁgure 1). The thermal barrier efﬁciency of coating mate-
+rial was measured in terms of the temperature difference
+observed at the back surface of coated specimen with respect
+to that of the uncoated specimen. All test specimens were
+coated with Zynolyte black paint (emissivity 0.94) to ensure
+maximum heat absorption by the surfaces facing towards the
+IR heater.
+The oxidation studies of test specimens were carried out
+at 1250◦C by heating the specimens rapidly at ∼25◦Cs−1
+using IR heater in atmospheric conditions. The IR heater
+was programmed in such a way that the test temperature was
+reached within 45 s and the test coupons were kept at this
+temperature for various time periods, i.e., 30 and 100 s. For
+this, two sets of experiments were conducted. The overall
+weight change of test specimens were measured before and
+after exposure to IR heating using digital physical balance
+(Sartorius).
+2.3 Estimation of thermal conductivity
+The thermal conductivity was estimated using the heat ﬂux
+and the temperature drop across the test specimen data.
+The temperature on the front wall, back wall and heat ﬂux
+with the increase in temperature were recorded as a func-
+tion of time and the thermal conductivities of bare sub-
+strate and coated specimen are estimated using the following
+
+High-temperature stability of YSZ TBC on C-103 Nb alloy 323
+Figure 1. Schematic representation of the experimental set-up for rapid IR heating.
+relationship as given in equation (1). Heat losses due to con-
+vection and radiation are assumed to be negligible
+K=Q
+t×L
+A×/Delta1T, (1)
+where Kis the thermal conductivity, Qthe heat ﬂux, tthe
+time,Lthe thickness, At h ea r e aa n d /Delta1Tthe temperature dif-
+ference. Rule of mixture was applied to determine the ther-
+mal conductivity of TBC (YSZ along with bond coat) coating
+is as given below
+1/Kcm=1/Kb+1/Kc, (2)
+where Kcm,KbandKcare the thermal conductivity values
+of coated substrate, bare alloy and TBC (YSZ +bond coat),
+respectively. Three specimens were tested for each coating
+thickness and the average values of thermal conductivities
+are reported.
+2.4 Structural and mechanical characterization
+The cross-section and microstructure of as-prepared coating
+and after IR heating were investigated using SEM (Quanta
+450, FEI, USA). The phase changes were ascertained by
+XRD (PW1830, Philips) using Cu K αradiation with λ=
+0.154 nm. The specimens were sectioned using ISOMET
+diamond cutter (Buehler). The sectioned samples were ini-
+tially polished using emery papers in increase grit size (800–
+2500), and subsequently lapping carried out with 3 and 1 µmdiamond paste. The elemental composition on the surface was
+investigated using electron probe micro-analysis (EPMA)
+(CAMICA-SX100). Hardness along the cross-section of the
+coating was measured using digital micro-hardness tester
+(MMT-X3, Matsuzawa).
+Residual stresses on the coating surface before and after ex-
+posure of high temperature ( ∼1250◦C) were measured using
+a portable X-ray residual stress analyzer (iXRD) (Proto). The
+changes in the interplanar spacing were monitored using the
+Bragg scattering angle to detect the elastic strain. Stress was
+evaluated from strain using Young’s modulus and Poisson’s
+ratio by taking elastic anisotropy of the material into consid-
+eration. The experimental details for these measurements are
+as follows: YSZ (Cr-K α) (BCC- hkl-331), Bragg’s angle =
+153◦and wavelength =2.29 Å. The measurements were car-
+ried out at ﬁve different locations on 20 ×20 mm2specimen
+surface: four points along the diagonal and ﬁfth at centre of
+the test specimen.
+3. Results and discussion
+3.1 Thermal barrier performance
+The pre-set temperature for IR heating was 1250◦C. The tem-
+perature proﬁle as a function of time is shown in ﬁgure 2.
+The temperature showed a sharp increase and attained
+1250◦C within 45 s and was almost invariant thereafter. The
+small hump in case of bare alloy in ﬁgure 2 around the maxi-
+mum temperature may be due to heat loss. The heat ﬂux
+
+324 S S Panwar et al
+Figure 2. Temperature of back-wall as a function of time of bare
+alloy and the alloy with TBC where the YSZ coating was 300 and
+600µm on top of a ∼100µm NiCrAlY bond coat.
+was found to vary between 55 and 61 W cm−2during the
+tests for various specimens. Initially, a test was conducted by
+placing the bare C-103 at both A and B positions (ﬁgure 1).
+As expected, the temperature drop was found to be negli-
+gible for the bare C-103 alloy. Then, the tests were con-
+ducted by placing the bare C-103 and YSZ-coated C-103 at
+A and B positions, respectively. For all the experiments per-
+formed with bare C-103 alloy, the back-wall temperature was
+reached to a maximum of 1250◦C with a linear increase in
+temperature within 45 s as shown in ﬁgure 2. However, the
+corresponding back-wall temperatures for the YSZ-coated
+C-103 were found to be signiﬁcantly lower as compared to
+that of bare alloy. Further the temperature drop was found to
+increase with the coating thickness. The maximum tempera-
+tures attained for 300 and 600 µm YSZ-coated alloys were
+∼1175 and ∼1050◦C, respectively (ﬁgure 2). The thi ckness
+of bond coat was same in both the cases. The temperature
+drop for bare and coated specimens is presented in ﬁgure 3.
+For bare alloy, the temperature drop was found to be only
+4–10◦C; whereas for the coated ones the values were ∼75
+and∼200◦C for specimens with 300 and 600 µm YSZ coat-
+ings, respectively. The higher temperature drop in case of
+thicker coating is likely due to its higher insulation effect.
+However, the time taken to achieve the maximum tempera-
+ture remained almost same ( ∼45 s) in all the cases (ﬁgure 2).
+The signiﬁcant temperature drops are essentially due to the
+presence of YSZ coating and its lower thermal conductivity
+compared with the base metal. The thermal conductivity val-
+ues of C-103 alloy, YSZ and NiCoAlY bond coat are 41.4,
+1.1 and 16.1 W m−1K−1, respectively [14]. The lower ther-
+mal conductivities of bond coat and YSZ than that of C-103
+are responsible for relatively slow rise in temperature during
+incubation time at the back-wall surface of the coated C-103
+alloy and result in higher temperature drop (ﬁgure 2).
+Figure 3. Temperature drop vs.YSZ coating thickness. The sam-
+ples were exposed to 1250◦C for 100 s. The YSZ-coated samples
+were also coated with ∼100µm NiCrAlY bond coat in prior.
+Figure 4. Heat ﬂux as a function of time during IR rapid heating
+test.
+The heat ﬂux as a function of time is shown in ﬁgure 4.
+The heat ﬂux increased with time till 45 s then showed a
+decrease and became almost independent of time for rest of
+the experiment. The heat ﬂux at which it showed a plateau is
+∼60 W cm−2(ﬁgure 4). Thermal conductivity of TBC (bond
+coat and YSZ coating), determined by rule of mixture and
+the thermal conductivities of bare and coated alloys, mea-
+sured using heat ﬂux and temperature drop as a function of
+temperature are elucidated in ﬁgure 5a. The thermal conduc-
+tivity was found to increase with the increase in temperature
+for the bare alloy; whereas the TBC and the coated alloy did
+not show a signiﬁcant change in thermal conductivity with
+temperature. The thermal conductivity of substrate at 1250◦C
+was found to be ∼44 W m−1K−1, which closely matches
+with the literature (42.4 and 44.7 W m−1K−1at 1200 and
+
+High-temperature stability of YSZ TBC on C-103 Nb alloy 325
+Figure 5. Thermal conductivity of TBC ( Kc), bare alloy ( Kb)
+and TBC-coated alloy ( Kcm) with 600 µmY S Zc o a t i n g( a)a sa
+function of temperature and ( b) thermal conductivity values for var-
+ious samples at 1250◦C. The thermal conductivity values for only
+TBCs (TBC 300 and 600 µm) are obtained by rule of mixture.
+1305◦C, respectively) [23]. The thermal conductivity values
+for the TBC coatings of thicknesses 300 and 600 µma r e
+∼2.5 and ∼2.0 W m−1K−1, respectively, at 1250◦C. How-
+ever, the thermal conductivity values for the coated substrates
+with YSZ coating of 300 and 600 µm are found to be ∼10
+and∼5.0 W m−1K−1at 1250◦C, respectively. The average
+values of thermal conductivities of uncoated, coated Nb C-
+103 alloy and TBC coating are presented in ﬁgure 5b. The
+values showed signiﬁcant decreases in the alloys with TBC.
+3.2 Oxidation resistance studies
+During the IR heating experiments, the bare substrate was
+found to undergo a severe oxidation followed by spallation,
+as shown in ﬁgure 6. It is important to mention that the spal-
+lation of oxide debris occurred spontaneously without anymechanical action after 30 s (after reaching maximum tem-
+perature) of IR heating in the bare alloy. The spallation was
+found to increase with the IR heating time in case of bare
+alloy. Interestingly, such spallation of surface layer was not
+observed in YSZ-coated specimen; except marginal mass
+loss observed because of the spallation on the back-wall sur-
+face, where there was no coating. The mass loss in uncoated
+specimen due to spallation of oxide layer at different time
+periods is presented in ﬁgure 7. It was observed that the mass
+loss of the bare substrate increased progressively with time.
+The total mass loss for bare and coated specimens without
+any mechanical action after 100 s exposure to 1250◦Ci sa l s o
+shown in ﬁgure 7. As seen in the ﬁgure, the YSZ-coated
+alloy exhibited signiﬁcantly lower mass loss compared to the
+uncoated specimen after 100 s of exposure, which indicates
+a higher thermal stability of YSZ-coated alloy than that of
+bare alloy. This further indicates the strong adhesion between
+the YSZ coat and the alloy substrate. Mass loss is marginally
+higher in case of 600 µm coating than 300 µm coating
+(ﬁgure 7). This may be attributed to the higher surface rough-
+ness of 600 µm coating (Ra ∼4.8) as compared to that of
+300µm( R a ∼2.6). The integration of the TBC layer to the
+alloy substrate even after rapid heating to 1250◦C suggests
+that the C-103 alloy with the present coating system (YSZ
+coat with NiCrAlY bond coat) could be a potential candidate
+for aerospace applications.
+3.3 Microhardness properties
+The microhardness values across the cross-section of YSZ-
+coated substrate before and after e xposure to 1250◦C for 100 s
+in atmospheric conditions are plotted in ﬁgure 8. Figure 8a
+and b presents the hardness along the cross-section of the
+coatings of 300 and 600 µm thick on the substrates, respec-
+tively. As expected, the ceramic coating is harder than both
+the bond coat and C-103 alloy. From the hardness values, it is
+evident that upon exposure to elevated temperatures, the sur-
+face hardness of the YSZ coating further increased. This may
+be due to the combined effect of densiﬁcation of the coating
+during IR heating and the phase change occurred in YSZ as
+inferred by XRD and discussed later. However, the hardness
+of the underneath bond coat and substrate layers remained
+unaffected.
+3.4 Microstructure and residual stress analysis
+In order to study the effect of IR heating on the stability of
+the YSZ coating, cross-sectional microstructure was studied
+by SEM. Figure 9 presents the SEM images of YSZ coating
+of 300 and 600- µm-thick as-deposited (ﬁgure 9a and b) and
+after IR heating for 30 s (ﬁgure 9c and d) and 100 s (ﬁgure 9e
+and f). As seen in the images, the thickness of the YSZ coating
+is reasonably uniform with a variation of about 40–50 µm.
+Moreover, the TBC was deposited on a relatively rough sur-
+face (Ra ∼3–4) in order to increase the mechanical inter-
+locking with the substrate and to achieve enhanced interfacial
+
+326 S S Panwar et al
+Figure 6. YSZ coated (600 µm) (left) and uncoated (right) specimens after exposure to 1250◦Cf o r
+30 s in atmospheric conditions.
+Figure 7. Mass loss as a function of time for uncoated and YSZ-
+coated alloys exposed to 1250◦C in atmospheric condition.
+bond strength. Further, the distinct boundary between porous
+ceramic top coat and dense metallic bond coat can clearly be
+seen in these images (ﬁgure 9). Several horizontal (along the
+coating thickness) and vertical (normal to the coating thick-
+ness) cracks can be noticed in the cross-section after IR heat-
+ing and the number of cracks increased with IR heating time
+(ﬁgure 9c–f). These cracks are most likely generated due to
+thermal shock owing to rapid IR heating and thermal mis-
+match between the underlying bond coat and the YSZ coat-
+ing; notwithstanding the bond coat mitigates the thermal mis-
+match between the metal substrate and YSZ coat to an extent.
+Horizontal cracks cause debonding of coating, hence unde-
+sirable. However, vertical cracks in optimum numbers are
+helpful in relieving the surface stresses [3,15]. It was found
+that the size and number of vertical cracks increased with
+coating thickness (ﬁgure 9d and f). This is likely due to lower
+thermal conductivity, better mechanical interlocking at the
+Figure 8. Microhardness across the cross-section of alloy sub-
+strate and TBC with YSZ coating of ( a) 300µmt h i c ka n d( b) 600
+µm thick before and after IR heating. The indentation impressions
+are shown in the inset.
+
+High-temperature stability of YSZ TBC on C-103 Nb alloy 327
+Figure 9. SEM micrographs of YSZ coating ( aandb) as depo-
+sited, ( candd) exposed to 1250◦C for 30 s and ( eandf) for 100 s.
+interface and higher stress relieving ability of thicker coating.
+The SEM images further reveal that more uniform and thin-
+ner bond coat leads to horizontal cracks close to the interface;
+whereas, non-uniform and thicker bond coat leads to stronger
+interface with ceramic top coat which might prevent forma-
+tion of horizontal cracks close to the bond coat (ﬁgure 9).
+The strong interface along with few vertical micro-cracks in
+ceramic coating was likely responsible for enhancement of
+thermal shock resistance, which is supported by the adher-
+ence of TBC layer to the substrate even after rapid heating to
+high temperature.
+Owing to the large differences in elastic modulus, coef-
+ﬁcient of thermal expansion, and hardness between the
+bond coat and YSZ coating layers, thermal and mechanical
+stresses are generated at the interface of two layers or some-
+times within the coating itself during deposition. Maximum
+principal and shear stresses with standard deviation on the
+coating surface before and after IR heating are presented in
+ﬁgure 10. It can be seen that the surface residual stresses
+decreased in both the coating thicknesses (300 and 600 µm)
+after rapid IR heating, which indicates the stress relaxation
+on the surface. However, the principal stresses decreased to
+an higher extent compared with the shear stresses. Notably,
+the average normal stress decreased from ∼73 MPa for as-
+deposited 600 µm coating to ∼47 MPa for the same coating
+after IR heating. Further, the decrease in stresses as a result
+of IR heating is more in thicker coating. This indicates that
+the stress relaxation is more pronounced in thicker coating,which agrees with the earlier report [24]. The stress relax-
+ation is likely due to formation of cracks on the coating sur-
+face as shown in ﬁgure 9c–f. Higher residual stresses require
+formation of higher number of micro-cracks on the surface
+in order to unlock the stresses. This phenomenon could also
+be conﬁrmed by the fact that higher number of micro-cracks
+were seen in 600 µm coating in comparison to 300 µm coat-
+ing (ﬁgure 9c–f). Further, more number of vertical cracks
+and networks of non-directional micro-craks were observed
+near the interface and the top coat in case of thicker coating
+(ﬁgure 9).
+Figure 10. Maximum principle and shear stresses on YSZ coat-
+ing surface before and after IR heating for 100 s.
+Figure 11. XRD patterns of YSZ coating of 300- µm-thick as-
+deposited and after IR heating for 30 and 100s, t and c are denoted
+for tetragonal and cubic phases, respectively.
+
+328 S S Panwar et al
+3.5 Strain relaxation by XRD
+XRD patterns of the as sprayed (300 µm) and IR heated for
+different time periods are presented in ﬁgure 11. The pres-
+ence of tetragonal and cubic phases of ZrO 2is evident by the
+presence of all the peaks of YSZ. Further, transformation of
+tetragonal to cubic phase is likely to undergo by the simulta-
+neous diminishing of the peak at 2 θ∼45◦and appearance
+of a new peak at 2 θ∼75◦as a result of heat treatment. It
+is also observed that several peaks were shifted to lower 2 θ
+values or higher d-spacings upon heat treatment. This indi-
+cates development of homogeneous strain in the YSZ coat-
+ing. For instance, the most intense peak at 2 θ∼31.1◦with a
+corresponding d-spacing of ∼2.87 Å in as coated YSZ spec-
+imen showed a signiﬁcant shift in 2 θto∼30.3◦(d-spacing
+∼2.95 Å) after IR heating for both 30 and 100 s. From the d-
+spacings, a negative strain of ∼3% is estimated on the coat-
+ing after heat treatment. This indicates the strain relaxation
+in the coating after IR heating, which is supported by the
+residual stress relaxation studies as discussed earlier.
+3.6 EPMA studies
+The intermediate NiCrAlY bond coat prevents oxidation of
+alloy substrate at high temperature and enhances adhesion of
+top coat with the substrate. During IR heating, the elements
+present in the bond coat oxidize and form a TGO scale on
+the interface between bond coat and the top coat. The oxi-
+dation of metallic substrate, bond coat and the presence of
+TGO scale at interface was examined by elemental mappingof YSZ coat after exposure of IR heating for 30 s as shown
+in ﬁgure 12. The elemental mapping for Al indicates a par-
+tial oxidation of Al in the bond coat, which was likely owing
+to reaction of atmospheric oxygen with Al during deposi-
+tion. However, distribution of the other elements; such as Ni,
+Cr and Y as shown in ﬁgure 12 was uniform throughout the
+bond coat and did not show any oxidation. Figure 12 also
+reveals no evidence of further growth of TGO due to expo-
+sure to heat for small duration of IR heating. It is also clear
+from ﬁgure 12 that other elements of bond coat and top coat
+remain unaffected. The base alloy also remained unaffected
+by oxidation during coating deposition as well as after rapid
+exposure to high temperature for 30 s.
+4. Conclusions
+TBCs of YSZ with different thicknesses and prior NiCrAlY
+bond coat were deposited on niobium alloy (C-103) sub-
+strates using the air plasma-spraying technique. Based on the
+results, the following conclusions are drawn:
+i. The temperature difference between the back-wall sur-
+faces (the opposite side of the IR heating) of the bare
+alloy and that of the coated alloy was found to be ∼75
+and∼200◦C for 300 and 600 µm thick YSZ coating,
+respectively.
+ii. The TBC provided excellent oxidation resistance to
+the substrate under rapid heating conditions and at
+∼1250◦C with minimal surface damage. The coating
+Figure 12. Elemental distribution of 300- µm-thick YSZ coating on Nb alloy C-103
+exposed to 1250◦C for 30 s.
+
+High-temperature stability of YSZ TBC on C-103 Nb alloy 329
+was found to be stable and intact after the heat treat-
+ment. Further, thicker YSZ coating along with the
+bond coat was found to provide better mechanical
+interlocking with the substrate, higher stress relaxation
+after heat treatment and better thermal insulation in
+terms of temperature drop across thickness.
+iii. A signiﬁcant surface stress and strain relaxation was
+observed on the coatings after IR heating by the gen-
+eration of vertical cracks. Hardness of the coating sur-
+face increased after IR heating. Partial oxidation of
+aluminium present in bond coat was observed.
+Acknowledgement
+We would like to thank Defence Research and Development
+Organization for providing funding and facilities for carrying
+out the work.
+References
+[1] Ruckle D L 1980 Thin Solid Films 73455
+[2] Rhys-Jones T N and Toriz F C 1989 High Temp. Technol. 773
+[3] Dong Z L, Khor K A and Gu Y W 1999 Surf. Coat. Technol.
+114181
+[4] Khor K A and Yang J 1997 Surf. Coat. Technol. 96313
+[5] Ravichandran K S, An K, Dutton R E and Semiatin S L 1999
+J. Am. Ceram. Soc. 82673
+[6] Scardi P, Leoni M and Bertamini L 1995 Surf. Coat. Technol.
+76–77 106
+[7] Ali M Y, Nusier S Q and Nawaz G M 2001 Int. J. Solids
+Struct. 383329[8] Saremi M, Afrasiabi A and Kobayashi A 2008 Surf. Coat.
+Technol. 2023233
+[9] Zhang C, Zhou C, Gong S, Li H and Xu H 2006 Surf. Coat.
+Technol. 201446
+[10] Gurrappa I 2003 J. Mater. Sci. Technol. 19178
+[11] Knight R, Smith R W, Zhangxiong D, Kime-H, Sahoo P
+and Bucci D Proceeding of 15th international thermal spray
+conference , May 1998 (NIC France) V ol II p 1549
+[12] Mumm D R and Evans A G 2001 Durable Surf. 197199
+[13] Vassen R, Kerkhof G and Stover D 2001 Mater. Sci. Eng. A
+Struct. Mater: Prop. Microstruct. Process. 303199
+[14] Gurrappa I and Rao A S 2006 Surf. Coat. Technol. 2013016
+[15] Song Y-S, Lee I-G, Lee D Y, Kim D-J and Kim S 2002 Mater.
+Sci. Eng. A 332129
+[16] Khor K A and Gu Y W 2000 Mater. Sci. Eng. A 27764
+[17] Gu Y M, Khor K A, Fu Y Q and Wang Y 1997 Surf. Coat.
+Technol. 96305
+[18] Keyvani A, Saremi M, Heydazadehsohi M and Valeﬁ Z 2012
+J. Alloys Compd. 541488
+[19] Novak M D and Levi C G 2007 Proceedings of ASME inter-
+national mechanical engineering congress and exposition
+IMECE 2007 , November 11–15, 2007 (Seattle, Washington,
+USA)
+[20] Alam Z, Rao A S and Das D K 2010 Oxid. Met .73513
+[21] Shields Jr J A 1999 Surface engineering, ASM handbook ,
+(revised by J A Shields) V ol 5 p 856
+[22] Panwar S S, Prasad K, Patro T U and Balasubramanian K
+2014 Mater. Sci. Eng. A 620286
+[23] Cverna F (Tech editor), Thermal properties of metals, ASM
+Material Data Series (ASM: Material Park, Ohio) p 514
+[24] Perrin N, Burlet H, Boussuge M and Desplanches G 1993
+Surf. Coat. Technol. 56151

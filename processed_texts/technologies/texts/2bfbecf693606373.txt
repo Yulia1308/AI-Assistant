@@ -1,0 +1,457 @@
+NASA Technica l Memorandu m 8290 5 !'
+ALSO : THI N SOLI D FILMS , 95, 265-27 3 Q982 )
+Failur e Mechanism s of Therma l
+Barrie r Coating s Expose d to
+Elevate d Temperature s
+Rober t A. Mille r and Carl E. Lowel l
+Lewis Researc h Cente r
+Cleveland , Ohio
+Prepare d for the
+Internationa l Conferenc e on Metallurgica l Coating s
+and Proces s Technolog y
+sponsore d by the America n Vacuu m Societ y
+San Diego , California , Apri l 4-9, 1982
+NASA
+https://ntrs.nasa.gov/search.jsp?R=19820024585 2020-06-09T04:35:00+00:00Z
+
+NAS A Technica l Memorandu m 8290 5
+Failur e Mechanism s of Therma l
+Barrie r Coating s Expose d to
+Elevate d Temperature s
+Rober t A. Mille r and Carl E. Lowel l
+Lewi s Researc h Cente r
+Cleveland , Ohi o
+Prepare d for the
+Internationa l Conferenc e on Metallurgica l Coating s
+and Proces s Technolog y
+sponsore d by the America n Vacuu m Societ y
+San Diego , California , Apri l 4-9, 1982
+NASA
+
+FAILURE MECHANISM S OF THERMAL BARRIER COATINGS
+EXPOSED TO ELEVATED TEMPERATURE S
+Robert A. Miller and Carl E. Lowell
+National Aeronautic s and Space Administratio n
+Lewis Research Center
+Cleveland , Ohio 44135
+ABSTRACT
+The failure of a Zr02-8 percent Y203/Ni-1 4 percent Cr-14 percent
+Al-0.1 percent Zr coating system on Rene'41 in Mach 0.3 burner rig tests has
+been characterized . High flame and metal temperature s were employed in or-
+der to accelerat e coating failure. Failure by delaminatio n was shown to
+precede surface cracking or spalling . This type of failure could be dupli-
+cated by cooling down the specimen after a single long duration isotherma l
+high temperatur e cycle in a burner rig or a furnace, but only if the atmos-
+phere was oxidizing . Stresses due to thermal expansio n mismatch on cooling
+coupled with the effects of plastic deformatio n of the bond coat and oxida-
+tion of the irregula r bond coat are the probable life limitin g factors.
+Heat up stresses alone could not fail the coating in the burner rig tests.
+Spalling eventuall y occurs on heat up but only after the coating has already
+failed through delamination .
+INTRODUCTIO N
+Plasma sprayed thermal barrier coatings , consistin g of an insulatin g
+ceramic layer applied over an oxidatio n resistan t metallic bond coat layer",
+are being develope d for gas turbine applications.*» 2 Significan t advances
+in coating durabilit y have been realized through improvement s in coating
+materials and processin g conditions . Future improvement s will be greatly
+facilitate d if coating failure mechanism s are more fully understood .
+Coating failure is expected to result either from stresses develope d
+upon heating to high temperature s or from stresses develope d upon cooling to
+ambient temperatures . Failur e by either mode may be influence d or even con-
+trolled by the initial residual stress state of the coating or by the ef-
+fects of degradatio n due to thermall y activate d processes such as bond coat
+oxidation , oxide and/or bond coat plastic deformation , ceramic sintering ,
+and phase transformations .
+According to recent calculations , a rapidly heated coating is in a
+state of high biaxial compressio n a few seconds after exposure to a burner
+rig flame^ or in an idling engine.4 Due to temperatur e gradient s in the
+radial direction , the higher temperatur e outer "fibers" of the ceramic ex-
+pand but are rigidly constraine d by the cooler inner "fibers". As a result,
+a state of biaxial compressio n and radial tension develops . Also, substrat e
+curvature effects the magnitud e of the tensile stress. This.stres s state
+has been describe d as one which tends to buckle the coating. ^ Therefore ,
+thermal fatigue damage could conceivabl y accummulat e after many heating cy-
+cles until compressiv e failure finally occurs.6 The same type of stress
+state could also develop on cooling due to thermal expansio n mismatch be-
+
+tween the ceramic and metallic layers. In this case, the expansio n mismatch
+creates maximum compressiv e stresses at the interface . Failure on cooling
+is observed on oxide scales which are grown relativel y stress free, at high
+temperatures. ' The more adherent grown oxides fail within the oxide layer
+and failure is independen t of cooling rate.
+Thus, the purpose of the present paper is to describe the results of
+certain experiment s which help to define failure of thermal barrier coatings
+exposed to a high heat flux, Mach 0.3 burner rig test in terms of the possi-
+ble thermal stress and thermally activated process failure modes described
+above.
+EXPERIMENTA L
+Cylindrica l 1.3 cm diameter Rene'41 superallo y test specimen s were
+coated over 7.6 cm of length with 0.01 cm of a Ni-14 percent Cr-14 percent
+Al-0.1 percent Zr bond coat and 0.04 cm of a Zr02-8 percent Y203 ce-
+ramic alloy. (All composition s are expressed in weight percent.) This bond
+coat was the most durable of those evaluate d in reference 8, and this alloy
+was originall y reported in reference 9, The ceramic is taken from the ex-
+perimentall y identifie d optimum range.10 Room temperatur e X-ray diffrac-
+tion analysis of the coating confirmed that it consisted primaril y of a
+quenched tetragona l phase with minor amounts of the monoclini c and cubic
+phases. This phase distributio n is quite stable for the times and tempera-
+tures discusse d in this paper.H Coated specimen s were exposed one at a
+time' to the combustio n gases of a Mach 0.3 burner rig of the type describe d
+in reference 12. The rigs were fired on Jet Al fuel and combustio n air pre-
+heated to 260° C.
+Specimens were exposed, either in the as-spraye d conditio n or after
+various heat treatments , to 30 second, 2 minute, or 1 hour heating cycles.
+The fuel-to-ai r weight ratio (F/A) was usually maintaine d at 0.058 which
+correspond s to a calculate d adiabati c (i.e., theoretica l maximum) flame tem-
+perature of 1965° C. For two of the heat treatments , F/A was 0.062 (2025°
+C). Flame temperatur e downstrea m at the specimen is about 300° C lower (G.
+Santoro, NASA Lewis Research Center, personal communication) .
+For F/A = 0.058, a steady state surface temperatur e of about 1200° C
+was achieved in about 4 minutes (a 55° C optical pyrometer correctio n factor
+was used). Because specimen s were not internall y cooled, metal temperature s
+were high enough to produce accelerate d coating failure rates. After 30
+seconds and 2 minutes, surface temperature s were about 1000° C and 1175° C,
+respectively . When F/A was 0.062, the steady state surface temperatur e was
+about 1250° C. The heating rates and steady state temperature s achieved
+with single specimen are somewhat higher than those achieved when 8 speci-
+mens are heated simultaneousl y as in reference 3. It is importan t to note
+that when exposed to 30 second cycles, maximum heating stresses are achieved
+but thermal degradatio n is minimal.
+Additiona l cylindrica l specimen s were also tested. Specimen s were sub-
+jected to isotherma l heat treatment s in air and argon atmospher e furnaces at
+1250° C. These isotherma l treatment s assured that any thermo-mechanica l
+damage to the coating would occur upon cooling. Damage would have accrued
+after a shorter total time at temperatur e if temperature s had been cycled.
+However, it would not have been possible to separate heating effects from
+
+cooling effects. One of the specimens treated in Argon was subsequentl y
+subjected to 30 second burner rig cycles.
+RESULTS
+In figure 1, the number of heating cycles before spalling is plotted
+against the length of the burner rig heating cycle. As shown in the plot,
+life varies from 1 to over 10 000 cycles demonstratin g that coating life is
+strongly dependen t on cycle duration and prior heat treatment . Test condi- o
+tions were sufficientl y severe that when subjected to 1 hour cycles at 1200°
+C, five assprayed specimen s spalled in an average of only 13.4 cycles with a
+standard deviatio n of 2.2 cycles. Time lapse and high speed motion pictures
+revealed that one or two cycles before a coating spalls, the region which is
+about to spall heats up very rapidly. When tapped with a coin, these loca-
+tions sounded as if they were detached. In figure 2, a cross sectional
+scanning electron microscop e (SEM) micrograp h of one such specimen , which
+has failed (delaminated ) but not yet spalled, is shown. The bond coat of
+this specimen is significantl y oxidized, and from EDS analysis , the oxide
+appeared to be mostly alumina plus some spinel. Oxides formed on the outer
+surfaces of the bond coat and at the splat boundaries , and the coating has
+failed (become detached ) within the ceramic just above the bond coat. Thus,
+it became apparent that failure by detachmen t preceded spalling .
+Spalling is only observed after failure by delaminatio n has already
+occurred.I n figure 3, a frame from a 400 frame per second motion picture of
+a spalling specimen is shown. Spallin g within the detached portion of the.
+coating has begun at 2.4 seconds into cycle 13 which was the second cycle
+after a hot spot was first observed . Several pieces of ceramic are seen
+flying from the substrate and the dark spots in the photograp h are shadows,
+from spalled pieces. The portions of the hot spot which have not yet spall-
+ed are visible, and a large surface crack, more visible in later photo-
+graphs, has appeared.
+On the other hand, when the coating is exposed to 30 second heating
+cycles, no failure is observed after 10 000 cycles as indicate d in figure
+1. The thermal stresses, calculate d for heating rates somewhat less than
+observed here, maximize at about 2 seconds into the heating cycle.3 Thus,
+if heating stresses alone were sufficien t to fail the coating, failure would
+have been observed. However, as shown in figure 4 which is an SEM micro-
+graph of the 30 second cycle specimen , no delaminatio n has occurred. Oxides
+are observed at the splat boundarie s of the bond coat and the ceramic is
+microcracked , but these are both characteristic s of an as-spraye d coating.
+The temperature s reached in the 2 minute exposure cycles were high e-
+nough for oxides to form, and spalling was observed inotwo specimens after
+314 and 361 cycles. Preoxidatio n for 20 hours at 1200° C, which represent s
+greater time at temperatur e than the failed 1 hour cycle specimen received ,
+caused the curve in figure 1 to be lowered significantl y for 2 minute expos-
+ure cycles and a lesser amount for 1 hour exposure cycles. However , even
+after heat treating , failure was still not observed after 10 000 30 second
+cycles.
+Two other specimen s were exposed to more severe aging: 1250° C for 23
+and 50 hours. As shown in the SEM micrograp h in figure b, at room tempera-
+
+ture a large crack has formed in the ceramic near the interface with the
+bond coat. Therefore , this exposure is sufficien t to fail (i.e., cause de-
+laminatio n of) the coating on cooling. As indicate d in figure 1, when sub-
+sequently exposed to a F/A = 0.058 flame, the failed coating spalls on first
+heat up. Delaminatio n was so extensiv e that the heating rate was sufficien -
+tly high for spall ing to occur after only 0.4 seconds of exposure, accordin g
+to high speed photography .
+The condition s leading to coating failure after a single isotherma l
+cycle were further oexplored in furnace tests. Specimen s heated for 5 or
+more hours at 1250° C in air delaminate d after they were slowly cooled to
+room temperature . When given a 20 hour treatment in an inert, argon atmos-
+phere, no failure was observed. Thus, degradatio n through oxidation , super-
+imposed on any damage that may have been due to other thermall y activated
+processes, caused these specimen s to fail. One of the specimens which had
+been annealed in argon at 1250° C did not subsequentl y fail after being sub-
+jected to 5000 30 second burner rig cycles at F/A = 0.058.
+DISCUSSION
+The results of the 30 second exposure tests demonstrat e that the
+stresses develope d as an advanced thermal barrier coating system is heated
+in a Mach 0.3 burner rig flame are not sufficien t to cause failure in an
+as-sprayed coating or a coating previousl y treated in an inert environment .
+Those coatings which eventuall y spall do so early in the heating cycle, but
+only after failure has already occurred through delamination . The mechan-
+isms leading to delaminatio n are what must be addressed .
+. The observatio n in this study that coatings fail near the interface on
+cooling from high temperature , isotherma l exposure in air, even when the
+cooling rate is very slow, suggests that stresses arising from metal/cerami c
+thermal expansio n mismatch and not thermal shock contribut e to failure. In
+furnace and burner rig tests, coating life generall y increases as thermal
+expansion mismatch between differen t coatings or substrate s decreas-
+es. i| Under certain conditions , such as when dense coatings are
+tested.16 stresses develope d on cooling can lead to spalling . The authors
+have also observed spalling on cooling when a coating has been plasma spray-
+ed onto an excessivel y hot substrate . The observatio n that the coatings
+spall or at least crack within the ceramic gear the interface has also been
+reported for furnace tests,10'17 rig tests,8'17 and engine tests.18
+An expressio n for the thermal expansio n mismatch stress, using a balanced
+biaxial stress state approximatio n and assuming a thin coating, is5
+a T AT Aa EA I = *
+-L-U
+where AT is the differenc e between the temperatur e after cooling and the
+stress free reference temperature , Aa is the differenc e in coefficient s of
+thermal expansio n between the metal and the ceramic, E is the elastic modu-
+lus of the ceramic, and u is the Poisson ratio. Initially , the reference
+temperatur e (or stress free temperature ) may be as high as 400° C^*1"
+i.e., approximatel y the bond coattemperatur e when the ceramic is applied.
+The value of Aa14 is about 5xlO~°° C-l and estimates of E and y are
+4.8xlO^MPa and 0.25, respectively.• > Thus, the stresses encountere d at
+the interfac e on cooling to room temperatur e from temperature s greater or
+equal to the stress free temperatur e are approximatel y 0375 = -120 MPa.4
+
+This stress must not be large enough to fail a coating or else failure would
+be observed on cycling to a metal temperatur e of 400° C.
+Subsequent heating stresses tend to counterac t compressiv e residual
+cooling stresses near the interface where failure ultimatel y occurs. Cool-
+ing stresses are most compressiv e at tne interface and diminish toward the
+surface. Heating stresses are most compressiv e at the surface and are ten-
+sile with respect to the assumed residual stress at the interface .
+Cooling stresses will increase if the reference temperatur e increases ,
+which will be the case if stress relief occurs at high temperatures . A
+probable mechanis m for stress relief is flow of the bond coat. The bond
+coat begins to become ductile at temperature s of about 600° C.^.l/ There-
+fore, the bond coat should, after a suitable period of time at high tempera-
+ture, flow to match the stress free length of the ceramic at their common
+interface. This effectivel y raises the stress free temperature . .Stress
+relaxatio n is also expected for single layer NiCoCrAl Y coatings. ^
+Still, it must be remembere d that coatings only failed after the bond
+coats had oxidized . In previousl y reported laborator y tests, which are gen-
+erally conducte d at lower temperatures , coating durabilit y correlate s very
+well with the oxidatio n resistanc e of the bond coat.8'20 Also, in refer-
+ence 17, the authors felt that environmenta l effects includin g oxidatio n
+were life limiting . In an engine test failure correlate d best with regions
+of high temperatur e where oxidatio n as well as other processe s would be ac-
+celerated, and less well with regions experiencin g high heat fluxes result-
+ing in excessive compressiv e heating stresses.4 The fact that coatings
+that failed in 13 1-hour cycles did not fail in one 20 hour isotherma l cycle
+suggests that failure is sensitiv e to both the number of cycles and the time'
+at temperature . Cycle dependenc e has been reported elsewhere. ^ There it
+was discusse d in terms of failure on heating. However, failure on cooling
+would also show a cycle dependence .
+Bond coat oxidatio n may affect coating durabilit y in several ways. The
+oxide that forms on the bond coat may spall. Specks of bond coat oxide gen-
+erally remain attached to the undersid e of spalled ceramic pieces. However ,
+since failure occurs mainly in the ceramic, this probably has only a second-
+ary effect. Oxidatio n could decrease bond coat ductilit y through the forma-
+tion of additiona l oxides at the splat boundarie s or cause it to increase
+through aluminum depletion . This could effect the value of the stress free
+temperature . Nickel oxide growths projectin g into the ceramic from a sever-
+ely oxidized Ni-16 percent Cr-6 percent Al-0.3 percent Y bond coat have been
+reported.2 1 This does not appear to be importan t for better bond coats
+where failure occurs well before any NiO forms.
+Oxidation is known to play a dominant role in the failure of graded
+thermal barrier coatings (T. Strangma n as cited in reference 4). With
+graded coatings , there is an intermediat e layer consistin g of mixed bond
+coat alloy and ceramic. This layer is intended to mitigate the effects of
+thermal expansio n mismatch stresses. However , at high temperatures , the
+metal particle s in the graded zone oxidize significantly . As the particle s
+oxidize, they expand thereby creating buckling stresses in the coating.
+These "growth" residua l stresses add to thermal stresses imposed by cycling,
+
+and this results in the formatio n of cracks paralle l to the surface in the
+graded zone and subsequen t spall ing.
+With the two layer thermal barrier coatings describe d in this paper,
+the surface of the bond coat is verv rough and irregular . That morpholog y
+is required for coating attachment.*4,22,2 3 However, the presence of
+these irregularitie s (or asperities ) may also lead to coating failure. Even
+in the absence of oxidation , they could act as stress concentrators. ^
+When the bond coat oxicMzes , each asperity expands thereby partiall y filling
+in the "basins" between them. The additiona l strains in the ceramic result-
+ing from perhaps an additiona l micron of growth should be considerable .
+Such strains may precipitat e failure, but only if the remainin g metallic
+portion of each asperity does not flow enough to relieve all of this addi-
+tional stress.
+Other propertie s of the ceramic notably fracture toughness , phase sta-
+bility, structure , and density^»2 4 should influenc e the propensit y
+toward cracking in the ceramic. In fact, in reference 13 it was shown that
+zirconia-yttri a compositio n has a greater effect on coating life than that
+which may be accounte d for by changes in the coefficien t of thermal expan-
+sion.
+After failure, the delaminate d region heats up much more rapidly than
+the surroundin g ceramic. Since, the delaminate d region is constrained , a
+stress correspondin g to the AT between the delaminate d region and the sur-
+roundings develogs . Replacin g AO in the stress expression oby a of the cer-
+amic (about lO"^ C~l) and assuming that AT is roughly 700° C gives a
+biaxial compressiv e stress of -450 MPa.
+Additiona l investigation s are required to further characteriz e failure
+in thermal barrier coatings . Further work is expected to continue to show
+that a variety of factors can influenc e thermal barrier coating life. Thus,
+an importan t task is to characteriz e the condition s under which any of the
+various possible modes may contribut e significantl y to failure. Additiona l
+experiment s in higher heat flux burner rigs and engines and testing under
+less accelerate d thermal condition s will be especiall y valuable . Testing of
+air cooled specimen s would also be valuable to determin e whether phase
+transformations , sintering , and creep at the hot outer ceramic surface con-
+tribute to coating failure. Measurement s of ceramic thermal expansio n as a
+function of aging time are also needed. Finally , a detailed finite element
+analysis of the stresses encountere d in thermal cycling is required to build
+on currentl y availabl e analyses and to guide future experimentation . Such a
+study should be designed to determin e the sensitivit y of coating system re-
+sponse to changes in mechanica l and environmenta l parameter s and should also
+include the effects of the irregula r interface .
+CONCLUSION S
+The failure of thermal barrier coatings exposed to relativel y high heat
+flux Mach 0.3 burner rig flames, at gas and metal temperature s high enough
+to accelerat e failure rates, has been characterized . The coatings fail by
+delaminatio n prior to visible surface cracking or spalling . Thermal stress-
+es on heating do not cause this failure. Under certain conditions , cooling
+stresses after only a single isotherma l heat treatmen t in an oxidizin g envi-
+
+ronment can cause failure. The failure mechanism is presumed to involve
+cooling stresses arising from
+thermal expansio n mismatch between the ceramic layer and the bond coat, and it
+appears to be influence d by flow and oxidatio n of the bond coat at the irregula r
+bond coat/cerami c interface . A few cycles after delaminatio n is observed, the
+rapidly heated unattache d portion of the coating spalls on heat up. Also,
+coating life is both time and cycle dependen t in agreement with previous studies.
+
+REFERENCE S
+1. R. A. Miller , S. R. Levin e and P. E. Hodge , Proc . of the 4th Int . Sym . on
+Superalloys , Seve n Springs , PA , Septembe r 21-25 . 1980 . ASM , Metal s Park , OH,
+1980, pp . 473-480 .
+2. R. A. Miller , S. R. Levin e and S. Stecura , A1A A 18th Aerospac e Meeting ,
+Pasadena . CA , Januar y 14-15 , 1980 . A1A A Paper-80-0302 .
+3. b. McDonal d and k. C. Hendricks , Thi n Soli d Films , 73 (1980 ) 491 .
+4. W. R. Sevci k and B. L. Stoner , NAS A Contrac t Rep . CR-135360 , 1978 .
+5. J. K. Tie n and J. M. Davidson , Proc . of the Sym . hel d at the 197 4 TMS-AIM E
+Fall Meetings . Detroit . MI , Octobe r 21-24 , 1974 , AIME , Ne w York , 1975 , pp .
+201-219 .
+6. C. L. Anderson , S. K. Lau , R. J. Bratton , S. Y. Lee , K. L. Rieke , J. Allen ,
+and K. E. Munso n (Westinghous e Electri c Corporation) , NAS A Contracto r Repor t
+• CR-165619 , 1982 .
+7\ C. E. Lowel l and D. L. Deadmore , Oxid . Met. . 14 (1980 ) 325 .
+8. M. A. Gedwill , NAS A Tech . Mem o DOE/NASA/2593-26 , 1981 .
+9: C. A. Barret t and C. E. Lowell , Oxid . Met. , 12 (1978 ) 293 .
+10. S. Stecura , NAS A Tech . Memo . TM-78976 , 1979 .
+11. R. A. Miller , J. L. Smiale k and R. G. Garlick , Advance s Ceram. , 3 (1981 ) 241 .
+12. H. R. Gra y and w. A. Sanders , NAS A Tech . Memo . TM X-3271 , 1975 .
+13. S. Stecura , Ceram . Bull. , 61 (1982 ) 256 .
+14. S. Rangaswamy , h. Herma n and S. Safai , Thi n Soli d Films , 73 (1980 ) 43 .
+15. A. S. Gro t and J. K. Martyn , Ceram . Bull. , 60 (1981 ) 807 .
+16. 1. E. Sumne r and D. Ruckle , AIAA/SAE/ASM E 16t h Join t Propulsio n Conf .
+Hartford , Conn . Jun e 30-Jul y 2, 1980 . Pape r A1AA-80-1193 .
+17. P. A. Siemer s and W. B. Hillig , NAS A Contract . Rep . CR-165351 . 1981 .
+18. C. H. Liebert , R. E. Jacobs , S. Stecura , and C. R. Morse , NAS A Tech . Memo . TM
+X-3410 , 1976 .
+19. T. E. Strangma n and S. W. Hopkins , Ceram . Bull. . 55 (1971 ) 304 .
+20. S. Stecura , NAS A Tech . Memo . TM-79206 , 1979 .
+21. R. D. Maier , C. M. Scheuermann , and C. W. Andrews , Ceram . Bull. , 60 (1981 ) 555 .
+8
+
+22. R. C. Tucker, T. A. Taylor and M. H. Weatherly , Proc. of the 3rd Conf. on Gas
+Turbine Material s in a Marine Environment , Bath, England. September 20-23,
+1976. Session VII, Paper 2.
+23. M. A. Gedwill, NASA Tech. Memo. TM-81S67. DOE/NASA/2593-18 . 1980.
+24. S. Stecura, NASA Tech. Memo. TM-81724, 1981.
+
+1000 0
+1000
+d
+a.1/1
+10\\\ >
+^T. iiiid " i . iiiifl i . i.iiiil
+.1 1  1 0 10 0
+HEATIN G CYCL E LENGTH , min
+Figure 1. - Effec t of heatin g cycle duratio n and
+prior heat treatmen t on cycle s to spall ing of
+Zr0 2 - Y^/NiCrAIZ r therma l barrie r coat -
+ing syste m in Mach 0.3 burne r rig at F/A »
+0.058. Prio r heat treatments : (A) none ,
+(O) 20 hr at 1200° C in rig, (O) 23 hr at
+1250° C in rig, and (V) 20 hr at 1250° C in
+Argon furnace ; also- . (t) did not spall, K)
+spalleda t 0.4 sec.
+
+Figure 2. • SEM photomicrograp h of the cross sectio n of a therma l
+barrie r coatin g syste m after exposur e to 12 one hour rig cycle s
+at F/A= 0.058 . Specime n has failed (delaminated ) but not yet
+spaded .
+Figure 3. • Fram e from a 400 frame per secon d motio n pictur e
+showin g a previousl y failed (delaminated ) specime n as it
+begins to spall at 2.4 second s into heat up.
+
+Figure 4. - SEM photomicrograp h of the cross sectio n of a therma l
+barrie r coatin g syste m after exposur e to 10,00 0 30 secon d
+cycjes in a Mach 0.3 burne r rig at F/A- 0.058 . Feature s are
+equivalen t to an as-spraye d specimen .
+Figure 5. - SEM photomicrograp h of the cross sectio n of a therma l
+barrie r coatin g syste m after 50 hours of isotherma l Mach 0.3
+burne r rig exposur e at F/A = 0.062 . Specime n has failed
+(delaminated ) on cooling . Spallin g would occu r on subsequen t
+heat up.
+
+1. Repor t No.
+NASA TM-8290 52. Governmen t Accessio n No.
+4. Titl e and Subtitl e
+FAILUR E MECHANISM S OF THERMA L BARRIE R COATING S
+EXPOSE D TO ELEVATE D TEMPERATURE S
+7. Author(s )
+Rober t A. Mille r and Carl E. Lowel l
+9. Performin g Organizatio n Nam e and Addres s
+Nationa l Aeronautic s and Spac e
+Lewi s Researc h Cente r
+Cleveland , OH 4413 5Administratio n
+12. Sponsorin g Agenc y Nam e and Addres s
+Nationa l Aeronautic s and Spac e Administratio n
+Washington , D.C . 2054 63. Recipient' s Catalo g No.
+5. Repor t Dat e
+6. Performin g Organizatio n Code
+505-33-1 2
+8. Performin g Organizatio n Repor t No.
+E-128 9 '
+10. Wor k Uni t No.
+11. Contrac t or Gran t No.
+13. Typ e of Repor t and Perio d Covere d
+Technica l Memorandu m
+14. Sponsorin g Agenc y Cod e
+15. Supplementar y Note s
+Prepare d for the Internationa l Conferenc e on Metallurgica l Coating s and Proces s Technolog y
+sponsore d by the America n Vacuu m Society , San Diego , California , Apri l 4-9, 1982 .
+16. Abstrac t
+The failur e of a ZrO 2-8% Y2O3/Ni-14 % Cr-14 % Al-0.1 % Zr coatin g syste m on Rene 41 in
+Mach 0.3 burne r rig tests has been characterized . Hig h flam e and meta l temperature s wer e
+employe d in orde r to accelerat e coatin g failure . Failur e by delaminatio n was show n to preced e
+surfac e crackin g or spalling . Thi s type of failur e coul d be duplicate d by coolin g dow n the
+specime n afte r a singl e long duratio n isotherma l high temperatur e cycl e in a burner  rig or a
+furnace , but only if the atmospher e was oxidizing . Stresse s due to therma l expansio n mismatc h
+on coolin g couple d with the effect s of plasti c deformatio n of the bond coat and oxidatio n of the
+irregula r bond coat are the probabl e life limitin g factors . Hea t up stresse s alon e coul d not
+fail the coatin g in the burne r rig tests . Spallin g eventuall y occur s on heat up but only after the
+coatin g has alread y faile d throug h delamination .
+17. Key Word s (Suggeste d by Author(s) )
+Therma l barrie r coating s
+Failur e mechanism s
+Oxidatio n
+Therma l stres s
+19. Securit y Oassif . (of this report )
+Unclassifie d18. Distributio n Statemen t
+Unclassifie d - unlimite d
+STAR Categor y 26
+20. Securit y Classif . (of this page ) 21 . No. of Page s 22 . Price "
+Unclassifie d
+* For sale by the Nationa l Technica l Informatio n Service , Springfield , Virgini a 2216 1

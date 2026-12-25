@@ -1,0 +1,751 @@
+Chemical aspects of plasma spraying of zirconia-based thermal
+barrier coatings
+Gabriel Maria Ingo*, Tilde de Caro
+Istituto per lo Studio dei Materiali Nanostrutturati—Consiglio Nazionale delle Ricerche, via Salaria km 29.5, 00016 Monterotondo Stazione, Rome, Italy
+Received 21 April 2008; received in revised form 1 July 2008; accepted 2 July 2008
+Available online 11 August 2008
+Abstract
+Zirconia-based thermal barrier coatings (TBCs) of nominal chemical composition 8 wt.% Y 2O3–ZrO 2and 25.5 wt.% CeO 2–2.5 Y 2O3–
+ZrO 2were prepared by atmospheric plasma spray and low-pressure plasma spray by selecting diﬀerent deposition parameters. The sur-
+face chemical composition has been investigated by X-ray photoelectron spectroscopy in order to study the variation of surface chemical
+composition induced by the plasma-spraying process as a function of deposition parameters. The results reveal the occurrence of chem-
+ical–physical reactions such as stabilizing oxide depletion and enrichment, reduction to lower valence states, impurity segregation phe-
+nomena and the formation of new species. The chemical information was conﬁrmed by diﬀerential thermal analysis measurements, which
+indicates that chemical aspects in plasma spraying are relevant and should be considered in designing reliable TBCs for maximum per-
+formance in aerospace applications.
+/C2112008 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.
+Keywords: Plasma spraying; Thermal barrier coatings; Impurity segregation; Yttria; Ceria
+1. Introduction
+Zirconia-based plasma-sprayed coatings are widely used
+in aviation and land-based engines as thermal barriers
+coatings (TBCs) for protecting and insulating gas turbine
+metal components from extreme temperatures, and for
+extending engine life and service performance as well as
+reducing fuel consumption [1–9].
+The current material of choice for producing TBCs is
+yttria-stabilized zirconia (YSZ) in its meta-stable tetrago-
+nal-prime structure [10]. Other oxides have also been pro-
+posed as stabilizing oxides such as CaO and MgO, as
+well as other ﬂuorite-structured refractory materials such
+as HfO 2and CeO 2[11,12] .
+For aerospace applications, TBCs and other protective
+coatings are produced by air plasma spraying (APS) and
+low-pressure plasma spraying (LPPS). Both of these versa-tile manufacturing techniques utilize the energy of a high-
+velocity Ar–H 2or Ar–He hot plasma jet in order to melt,
+accelerate and propel ceramic and metallic particles onto
+a prepared surface on which they form a coating as they
+are spread and solidify. According to plasma-spraying
+techniques, a TBC is produced by successive impingement
+of many thousands of individual particles that are injected
+in the high-velocity hot plasma jet; after a brief chemical–
+physical interaction with the hot plasma, melting occurs
+followed by rapid solidiﬁcation of the particles, which
+adhere and agglomerate onto the surface to be coated with
+a cooling rate in excess of 106/C176Cs/C01[1].
+As pointed out by Berndt et al. [1], the interaction
+between the plasma gas and ceramic particles plays a cru-
+cial role in determining the properties of TBCs because a
+TBC is formed by many thousands of individual solidiﬁed
+particles per mm3that have experienced the hot plasma
+atmosphere.
+Considerable eﬀort has been invested in identifying new
+materials and equipment for producing TBCs with better
+1359-6454/$34.00 /C2112008 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.
+doi:10.1016/j.actamat.2008.07.006*Corresponding author. Tel.: +39 0690672336, +39 0690672678.
+E-mail address: gabriel.ingo@ismn.cnr.it (G.M. Ingo).www.elsevier.com/locate/actamatAvailable online at www.sciencedirect.com
+Acta Materialia 56 (2008) 5177–5187
+
+
+ﬁnal performances, and many studies have been carried out
+dealing with the eﬀect of phase composition, microstruc-
+ture and spraying deposition parameters on TBC thermal
+conductivity, adhesion and thermal cycling resistance [1–
+4,13–15] .
+In spite of these studies, deposition parameters are still
+mainly optimized by semi-empirical methods; furthermore,
+little attention has been paid to identifying the role played
+by the plasma-spraying deposition technique and parame-
+ters on the chemistry of TBCs. In particular, variation in
+the chemical nature induced by the plasma-spraying pro-
+cess on surface particles that individually constitute TBC
+materials has been poorly investigated [16]because chemi-
+cal reactions between the plasma gas and particles, such as
+deviation from nominal stoichiometry and chemical com-
+position, as well as segregation phenomena, have been gen-
+erally assumed not to occur.
+In order to investigate the chemical aspects in plasma
+spraying, the chemistry of 8 wt.% Y 2O3–ZrO 2and
+25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2TBCs has been investi-
+gated as a function of the plasma-spraying technique and
+parameters.
+The chemistry of TBCs has been studied by means of X-
+ray photoelectron spectroscopy (XPS) and the extent of
+valence state variation has also been investigated by diﬀer-
+ential thermal analysis and thermogravimetry (DTA–TG).
+XPS has been selected because it provides detailed infor-
+mation on the chemical composition and state of essen-
+tially the entire periodic table of elements present in the
+ceramic particles which have interacted with the hot
+plasma, melted and solidiﬁed, producing the TBC particle
+by particle.
+XPS has been preferred because it can reveal surface
+and bulk chemical modiﬁcations such as the reduction
+of CeO 2to Ce 2O3, and ZrO 2/C0xand Y 2O3sub-oxide for-
+mation (where xis the deviation from stoichiometry), as
+well as chemical composition variation due to vaporiza-
+tion of stabilizing oxides and bulk impurity segregation
+phenomena.
+Furthermore, XPS is particularly suitable for this study,
+as opposed to other surface analytical or morphological
+techniques, such as scanning electron microscopy com-
+bined with energy dispersive spectrometry (SEM–EDS),
+secondary ion mass spectrometry (SIMS) or Auger electron
+spectroscopy (AES), because material damage is generally
+avoided, chemical shifts and ﬁne bonding structures are
+much easier to disentangle and quantiﬁcation is straight-
+forward and answers speciﬁc questions related to the chem-
+istry of TBCs.2. Materials and methods
+2.1. Materials
+The precise chemical composition of 8 wt.% Y 2O3–ZrO 2
+and 25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2starting powders is
+reported in Table 1 . These ceramic powders came from
+commercial sources.
+TBC samples were deposited onto a substrate of AISI
+316 stainless steel using commercial APS and LPPS equip-
+ment. The selected main plasma-spraying parameters for
+producing TBCs are reported in Table 3 . APS TBCs were
+either air-cooled rapidly below 450 K by employing an
+air-jet blown continuously on the front face of the coating
+(samples 1 and 5) or were sprayed and cooled down to
+room temperature without forced air-cooling (samples 2
+and 6). TBC thickness was about 0.15 mm in samples 3,
+4, 7 and 8, and 0.35 mm in samples 1, 2, 5 and 6.
+2.2. XPS
+The XPS and small-area X-ray-induced AES studies
+were carried out on an Escalab Mk II spectrometer using
+both Al Ka1,2and Mg Ka1,2radiation as excitation sources
+(hm= 1486.6 and 1253.6 eV, respectively). The SiKL 2,3L2,3
+and AlKL 2,3L2,3Auger peaks were excited by the Bremst-
+rahlung continuum above the characteristic Al Ka1,2and
+MgKa1,2radiation. The hemispherical electron analyzer
+was operated in ﬁxed analysis transmission (FAT) mode
+by selecting a constant pass energy of 20 eV; under these
+operating conditions, the measured full width at half max-
+imum (FWHM) of the Ag03d5/2line recorded from the
+argon ion cleaned Ag, was 1.0 eV. The analyzed area was
+about 0.8 cm2.
+All measurements were performed at pressures lower
+than 5 /C210/C010mbar in the analysis chamber. The binding
+energies (BEs) were referenced to the Fermi level of the
+electron analyzer and the conﬁdence in the linearity of
+BE scale was based upon setting the position of Au4f 7/2,
+CuL 3M45M45and Cu2p 3/2peaks at 84.0, 334.9 and
+932.7 eV, respectively. Corrections to the energy shift,
+due to the steady-state charging eﬀect, were accomplished
+by assuming the C1s line, resulting from the ubiquitous
+surface layer of adsorbed hydrocarbons, lies at 284.6 eV,
+and that the Zr3d 5/2line in ZrO 2lies at 182.4 eV. The mean
+value of 182.4 ± 0.1 eV was obtained with reference to the
+Au4f 7/2line from evaporated Au on stoichiometric ZrO 2,
+and this value is in good agreement with literature data
+[2,9–12] . The reproducibility of the results was within
+Table 1
+Chemical composition of 25.5 CeO 2–2.5 Y 2O3–ZrO 2and 8 Y 2O3–ZrO 2starting powders expressed as weight percent (wt.%)
+Material TBC sample CeO 2 Y2O3 ZrO 2 HfO 2 CaO TiO 2 Fe Al (ppm) Na (ppm) Si (ppm)
+25.5 CeO 2–2.5 Y 2O3–ZrO 2 1, 2, 3, 4 25.10 2.54 71.00 0.98 0.08 0.02 0.11 586 986 753
+8Y 2O3–ZrO 2 5, 6, 7, 8 – 7.98 90.34 1.09 0.20 0.17 0.12 655 1067 5485178 G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187
+
+±0.15 eV, which was also the estimated uncertainty in BE
+locations.
+Quantiﬁcation and elemental atomic ratios were deter-
+mined for each sample in terms of the most intense core-
+level peak areas (Ce3d, Zr3d, Y3d, O1s, Si2p, Al2p,
+Na1s) after smoothing (polynomial cubic function), per-
+formed over ﬁve points, subtraction of the X-ray satellite
+structure and ‘‘S ”type integral background proﬁle cor-
+rection for sensitivity factors whose validity had already
+been demonstrated in previous work [2,3]. Due to the
+Si2s and Y3d overlap, the eﬀective area of this latter
+photoemission signal has been extracted from the enve-
+lope of the peaks by curve ﬁtting. The XPS spectra were
+acquired and processed using a computer and a data-han-
+dling system.
+2.3. SEM
+SEM characterization was carried out using a Cam-
+bridge 360 scanning electron microscope equipped with a
+LaB6 ﬁlament and a four-sector back-scattered electron
+detector. The TBC fractured samples were coated with a
+thin layer of carbon in order to observe the samples with-
+out charging eﬀects. The carbon coating was deposited
+by using an Emitech sputter coater K550 unit, a K 250 car-
+bon-coating attachment and a carbon cord at a pressure of
+1/C210/C02mbar in order to produce a carbon ﬁlm with a
+constant thickness of about 3.0 nm.
+2.4. DTA–TG
+DTA–TG simultaneous measurements were carried out
+in air from room temperature to 1000 /C176C using a computer-
+controlled, automated thermal analyzer (Stanton Redcroft
+STA-781). Cylindrical Pt crucibles 4 mm in diameter and
+2 mm deep were used. Approximately 35 mg of sample
+was heated in static air at a heating rate of 20 /C176C min/C01.2.5. Optical microscopy
+The appearance of the samples has been observed using
+a Leica MZ FLIII optical microscope equipped with a
+Leica DFC 480 digital camera.
+3. Results and discussion
+The primary interest in this study is to ascertain the
+changes in the TBC chemical composition and valence
+states induced by the plasma-spraying process and to relate
+this information to the plasma-spraying technique and
+deposition parameters.
+The chemical composition of the powders used to pro-
+duce the TBCs is reported in Tables 1 and 2 , expressed
+as weight percent and atomic percentage, respectively.
+Table 3 shows the chemical composition of the powders
+according to XPS; Table 4 shows the plasma-spraying
+deposition parameters used to produce the TBCs.
+Fig. 1 shows the visual appearance of the 25.5 wt.%
+CeO 2–2.5 Y 2O3–ZrO 2and 8 wt.% Y 2O3–ZrO 2TBCs. The
+images clearly show chemical–physical phenomena occur-
+ring during the plasma-spraying process which have chan-
+ged the TBC colour. Indeed, TBCs are characterized by a
+diﬀerent colour that varies from grey-green to pale-yellow
+or brown for 25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2and from
+white to dark grey for 8 wt.% Y 2O3–ZrO 2.
+XPS and DTA-TG results shown in Figs. 2–6 conﬁrm
+the occurrence of chemical–physical reactions; the surface
+chemical composition and valence states are dramatically
+aﬀected by the plasma-spraying process and parameters.
+Fig. 2 shows the XPS spectra of the Al2p, Fe3s, Si2p
+and Ce4d 5/2–Ce4d 3/2energy region for 25.5 wt.% CeO 2–
+2.5 Y 2O3–ZrO 2TBCs produced via APS (samples 1 and
+2) and LPPS (samples 3 and 4).
+Fig. 3 shows the XPS spectra of the Ce3d 5/2–Ce3d 3/2
+energy region for the same TBCs shown in Fig. 2 . A com-
+Table 2
+Chemical composition expressed as atomic percentage of 25.5 CeO 2–2.5 Y 2O3–ZrO 2and 8 Y 2O3–ZrO 2starting powders
+Material Ce Y Zr Hf Ca O Fe Ti Al Na Si Ce/Zr Y/Zr Si/Zr
+25.5 CeO 2–2.5 Y 2O3–ZrO 2 6.01 0.56 23.76 0.18 0.06 68.35 0.025 0.01 0.26 0.53 0.32 0.26 0.023 0.013
+8Y 2O3–ZrO 2 – 1.94 30.84 0.23 0.19 65.45 0.027 0.09 0.33 0.59 0.26 – 0.063 0.008
+Table 3
+XPS quantitative chemical composition of 25.5 CeO 2–2.5 Y 2O3–ZrO 2and 8 Y 2O3–ZrO 2starting powders in as-received condition (a.r.) and after grinding
+(a.g.)
+Material Ce Y Zr O Al Na Si Ce/Zr Y/Zr Si/Zr
+25.5 CeO 2–2.5 Y 2O3–ZrO 2 a.r. 5.9 0.2 17.6 73.9 – 0.4 1.0 0.34 0.011 –
+25.5 CeO 2–2.5 Y 2O3–ZrO 2 a.g. 5.8 0.4 20.1 70.4 0.1 0.4 60.1 0.29 0.020 0.05
+8Y 2O3–ZrO 2 a.r. – 2.3 28.3 66.7 – 0.2 0.3 – 0.081 0.01
+8Y 2O3–ZrO 2 a.g. – 2.1 29.6 64.2 /C250.1 0.3 60.1 – 0.071 –
+The amounts are expressed as atomic percentage and can be compared with the data reported in Table 2 . Ca and Hf were not detected; the presence of C
+was not considered.G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187 5179
+
+parison between XPS photoemission spectra reported in
+Figs. 2 and 3 , literature results [17–20] , and separate mea-surements (not shown) carried out on the single oxides
+CeO 2and Ce 2O3, indicates that the Ce(IV) oxide of theTable 4
+APS and LPPS deposition parameters
+Sample Equipment Cooling Chamber pressure
+(mbar)Ar ﬂow rate
+(l min–1)H2ﬂow rate
+(l min–1)Spray distance
+(mm)Arc current
+(A)Arc voltage
+(V)
+1, 5 APS HCR*1000 (air) 50 10 140 600 68
+2, 6 APS LCR#1000 (air) 50 10 140 600 68
+3, 7 LPPS – 40 (Ar) 45 10 300 800 68
+4, 8 LPPS – 200 (Ar) 40 8 300 800 61
+*Air-cooled rapidly below 390 K by means of an air-jet blown continuously on the front face of the coating.
+#Cooled down to room temperature without forced air-cooling.
+Fig. 1. TBC colour variation as a function of the plasma-spraying technique and deposition parameters. TBC chemical composition and plasma-spraying
+techniques and deposition parameters are reported in Tables 1, 2 and 4 , respectively.5180 G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187
+
+starting powder used to produce TBCs is either slightly
+unaﬀected, or partially or fully reduced to Ce(III) oxide.
+The XPS assignments are based on XPS photoelectron fea-
+tures of Ce4+and Ce3+species [19]achieved from CeO 2,
+Ce2O3and their mixtures which always show peaks at
+/C24882 and /C24916.5 eV, as well as at /C24885 and /C24903.7 eV,
+which were considered as being ﬁngerprints of Ce4+and
+Ce3+oxides, respectively.
+The origins of these peaks are discussed in the work of
+Kotani et al. [17], where the use of a ﬁlled-band version
+of the impurity Anderson model [17]predicts 4f0,4 f1and
+4f2conﬁgurations, admixed or otherwise, in both the
+Ce3d 5/2and Ce3d 3/2regions. Indeed, the identiﬁcation of
+diﬀerent photoemission components (in terms of 4fnelec-
+tronic conﬁgurations) in a particular Ce core-level region
+requires extensive theoretical work, which is beyond the
+scope of the present paper.
+However, clearly visible in the spectrum of samples 1, 3
+and 4 in Figs. 2 and 3 are features pertaining to Ce3+oxide,200 400 6002040100,2100,8101,4ΔT(µV) // weight (%)
+Sample 1
+HCR APS ZrO2- CeO2- Y2O3
+ weight variation (%)
+ΔT(µV)
+200 400 6000102030100,0100,5101,0ΔT(µV) // weight (%)
+Sample 2
+LCR APS ZrO2- CeO2- Y2O3
+ΔT(µV)
+weight variation (%)
+200 400 600255075100,2100,8101,4
+Sample 4
+200 mbar LPPS ZrO2- CeO2- Y2O3
+weight variation (%) 
+(Δ)T(µV)ΔT(µV) // weight (%)
+Temperature ( °C)Temperature ( °C)Temperature ( °C)
+Fig. 4. DTA–TG thermograms for samples 1, 2 and 4, HCR APS, LCR
+APS and 200 mbar LPPS, respectively (25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2
+TBCs).
+Fig. 2. XPS spectra of the Al2p, Fe3s, Si2p and Ce4d 5/2–Ce4d 3/2energy
+region for 25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2TBC produced via APS
+(samples 1 and 2) and LPPS (samples 3 and 4), respectively.
+880 890 900 910 9204.0x1058.0x105 Ce 3d
+14
+23photo emission intensity (a.u.)
+binding energy (eV)s a m p l e1A P SH C R
+s a m p l e2A P SL C R
+sample 3 LPPS 40 mbar
+sample 4 LPPS 200 mbar
+Fig. 3. XPS spectra of the Ce3d 5/2–Ce 3d 3/2energy region for 25.5 wt.%
+CeO 2–2.5 Y 2O3–ZrO 2TBC produced via APS (samples 1 and 2) and LPPS
+(samples 3 and 4), respectively.G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187 5181
+
+at BEs of 885.3 and 903.7 eV, whose presence is lower in
+sample 2 compared with samples 1, 3 and 4. Due to the
+complexity of the Ce3d and Ce4d spectra, no precise quan-
+tiﬁcation was attempted as to the partitioning of the Ce4+
+and Ce3+species.
+For samples 3 and 4, the nearly complete reduction of
+CeO 2to Ce 2O3occurred on the powder particle surface,
+and the very low amount of CeO 2observed via XPS is
+probably due a partial surface reoxidation induced by the
+exposure of the TBC to the air [19,20] as demonstrated also
+by Barr [21]who reported that bulk Ce 2O3shows a termi-
+nation layer (a few nanometers thick) of CeO 2. This XPS
+information indicates that the plasma-spraying process
+promotes the reduction of CeO 2to Ce 2O3according to
+the following reaction:
+2CeO 2!2Ce 2O3þ1=2O2
+and that Ce 2O3slightly changes the chemical state when
+TBCs are very rapidly cooled down below 450 K (sample
+1, APS) or are maintained in an inert atmosphere (samples
+3 and 4, LPPS) with only a slight partial surface reoxida-
+tion due to exposure to ambient oxygen [21].
+On the contrary, low cooling rates (sample 2, APS)
+imply a longer exposure of Ce 2O3to the ambient oxygen
+at a relatively higher temperature, resulting in an almost
+total reoxidation to CeO 2that DTA measurements have
+indicated occurs in the temperature range between 210
+and 280 /C176C[22]as shown by the thermal curves in Fig. 4 .
+DTA–TG results also indicate that the chemical state
+variation of cerium oxide is not limited to the ﬁrst layersmonitored by XPS but is concerned with the TBC bulk.
+About 10%, 5% and 30% of the Ce (IV) oxide has been
+reduced to Ce(III) oxide by the plasma-spraying process
+in the TBC bulk (samples 1, 2 and 4, respectively). This
+result can be explained by considering that a TBC is pro-
+duced by successive impingement of several thousand indi-
+vidual particles (about 104particles mm/C03) injected in the
+hot plasma jet which have been subjected to a reducing
+atmosphere.
+Fig. 2 also shows clearly the presence of Si, Al and Fe,
+revealing impurity segregation phenomena whose extent
+depends on a deposition process and on selected plasma-
+spraying parameters. These results will be discussed in
+detail later with the XPS results obtained from 8 wt.%
+Y2O3–ZrO 2as shown in Fig. 5 .70 80 90 1001.80x1044.60x1047.40x104photo emission intensity (a.u.)
+binding energy (eV)6
+5sample 5 APS HCR
+sample 6 APS LCR
+sample 7 LPPS 40 mbar
+sample 8 LPPS 200 mbar
+7Si 2p
+Fe 3sAl 2p
+8
+Fig. 5. XPS spectra of the Al2p, Fe3s and Si2p energy region for 8 wt.%
+Y2O3–ZrO 2TBC produced via APS (samples 5 and 6) and LPPS (samples
+7 and 8), respectively.177 180 183 186 1891.0x1059.0x105 Zr 3d
+4
+3
+21sample 1 APS HCR
+sample 2 APS LCR
+sample 3 LPPS 40 mbar
+s a m p l e4L P P S2 0 0m b a rphoto emission intensity (a.u.)
+binding energy (eV)
+177 180 183 186 1891.00x1041.60x1053.10x105 Zr 3d
+binding energy (eV)photo emission intensity (au)
+57
+68sample 5 APS HCR
+sample 6 APS LCR
+sample 7 LPPS 40 mbar
+s a m p l e8L P P S2 0 0m b a r
+Fig. 6. XPS spectra of the Zr3d 5/2–Zr3d 3/2energy region for 25.5 wt.%
+CeO 2–2.5 Y 2O3–ZrO 2TBC produced via APS and LPPS. TBC deposition
+parameters are reported in Table 2 .5182 G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187
+
+Cerium is not the only element whose valence state is
+changed by the plasma-spraying process as shown in
+Fig. 6 by the Zr3d 5/2–Zr3d 3/2XPS spectra for samples
+1–8. These XPS results show that the plasma-spraying pro-
+cess also dramatically aﬀects the chemical state of Zr, and
+that ZrO 2/C0xspecies have been formed during the ceramic
+powder–plasma atmosphere interaction.
+The evidence of Zr sub-oxides can be argued in samples
+1, 3, 4, 5, 7 and 8 from the Zr3d band broadening that is
+indicative of the coexistence of non-equivalent Zr oxides.
+This presence is manifested by an increased intensity in
+the region between the two spin-orbit split components,
+which is absent in pure ZrO 2and disappears completely
+after an air-thermal treatment carried out at 1000 /C176C.
+The changes in the Zr photoemission line-shape (observed
+in samples 1, 3, 4, 5, 7 and 8) are attributable to the crea-
+tion of O vacancies around photoemitting Zr atoms, result-
+ing in the formation of ZrO 2/C0xspecies.
+The existence of Zr sub-oxides [12,16,23] formed during
+the oxidation of Zr or due the reduction of ZrO 2as a con-
+sequence of the high-temperature treatment in a neutral,
+vacuum or reducing atmosphere, in the presence of atomic
+H or resulting both from electron and ion beam stimulated
+desorption of O detected via surface and bulk analytical
+techniques. In particular, Moya et al. [23]have shown by
+electron spin resonance (ESR) and XPS measurements that
+Zr3+is present in yttria–zirconia materials subjected to
+reducing treatments.
+Furthermore, the study of argon ion bombarded Y 2O3–
+ZrO 2surfaces [24]has shown that Zr 2O3is the sub-oxide
+responsible for the peak broadening of Zr3d 5/2–Zr3d 3/2
+XPS spectra.
+Concerning Y, the Si2s and Y3d energy region is shown
+inFig. 7 for samples 1–4. The peak broadening of the
+Y3d 5/2/C03/2doublet suggests the presence of Y 2O3/C0xspe-
+cies, although it is less evident with respect to the results
+shown by the Zr3d 5/2–Zr3d 3/2XPS signals because of the
+poorer sensitivity resulting from the low concentration of
+this element.
+The existence of Y 2O3/C0xspecies has also been demon-
+strated by XPS and extended ﬁne absorption ﬁne structure
+results [16,23,24] in Y 2O3–ZrO 2materials after reducing
+treatments or argon ion sputtering.
+The other relevant feature shown in Fig. 7 is the notice-
+able presence of silicon due to the segregation phenomenon
+of this element which occurred during the interaction at a
+high temperature between the ceramic powder particles
+and the plasma-spraying atmosphere.
+Silicon probably comes from the starting raw material
+(mainly zircon (ZrSiO 4) and baddeleyte (ZrO 2)) used to
+produce ZrO 2, which is not completely removed.
+This information, combined with data from the XPS
+spectra shown in Figs. 2 and 5 , clearly demonstrate the
+occurrence of an impurity (Al, Si, Fe, Na) segregation phe-
+nomenon during the plasma-spraying process whose extent
+is dependent on both the spraying parameters and technol-
+ogies, in a way that is very complex to ascertain, but is cer-tainly related to the Ar/H 2ratio (hence to the plasma gas
+temperature) as well as to the distance between the plasma
+torch and substrate and to the resulting diﬀerent thermal–
+kinetic histories experienced by the ceramic particles.
+In order to better identify the chemical nature of the seg-
+regated phase, we have used the modiﬁed Auger parameter
+(a0) and the two-dimensional chemical state plots proposed
+by Wagner et al. [25,26] for silicon and aluminium. These
+plots, containing detailed chemical state information, show
+the kinetic energy (KE) of the sharpest Auger peak (the
+KL 2,3L2,3peak for the above elements), the binding energy
+of the most intense photoelectron line (i.e. Si2p and Al2p)
+and the modiﬁed Auger parameter ( a0).
+The a0parameter is obtained by combining both the
+photoelectron and the X-ray or Bremstrahlung induced
+Auger line according to
+a0¼KEðAuger peak Þ/C0KEðphotoelectron peak Þþhv
+As derived, a0has the advantage of being independent of
+photon energy, always having positive values and is inde-
+pendent of the charge referencing operation; therefore, a0
+has a higher accuracy than the determination of either line
+energy alone.
+The Si and Al a’values are 1712.4 ± 0.2 and
+1461.2 ± 0.2 eV, respectively. Although they change
+slightly throughout the whole range of TBC samples, the
+variation is within the uncertainty of XPS. These a0values
+for the segregated phase are diﬀerent from values of zircon
+(ZrSiO 4)a n d a-Al2O3orc-Al2O3, and they are quite simi-
+lar to values for sodium–yttrium silicates or for aluminosil-
+Fig. 7. XPS spectra of the Si2s and Y3d 5/2–Y3d 3/2energy region for
+25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2TBC produced via APS (samples 1 and 2)
+and LPPS (samples 3 and 4), respectively.G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187 5183
+
+icate. Indeed, according to the results obtained by Wagner
+et al. [25,26] and Hughes et al. [27,28] , it is possible to
+assign the segregated phase to an inﬁnite-chain silicate of
+Na and Y where Al occupies part-tetrahedral and part-
+octahedral sites and does not apparently change its nature
+for all TBCs.
+Other authors using XPS and TEM combined with EDS
+techniques [27–31] have found a Na–Si–Y-enriched segre-
+gated phase in Y 2O3–ZrO 2materials subjected to high-tem-
+perature thermal treatments up to 1450 /C176C. The thickness
+of the glassy phase was measured in the range 20–30 nm
+and was located in the intergranular region. Furthermore,
+these authors have noted that the segregated phase pro-
+gressively changes from being a uniformly dispersed ﬁlm
+at low ﬁring temperature to large, isolated, quite rounded
+pockets of material along grain boundaries and triple
+points, and remains as a glass upon cooling.
+The presence of a Na–Si–Y-enriched segregated phase is
+detrimental to service performance because this phase
+induces the growth of the zirconia grains. In addition, this
+phase has been observed on the intergranular fracture sur-
+face of TBCs after a high-temperature treatment, demon-
+strating that grain boundaries with a segregated ﬁlm
+provide sites at which fracture can originate. Three reasons
+[27–31] have been suggested to explain the easy fracture of
+the segregated regions: (i) the diﬀerent thermal expansion
+behaviour of the silicate phase and of the yttria–zirconia;
+(ii) the presence of a rounded phase which could act as a
+stress concentrator; (iii) the silicate phase scavenging eﬀect
+which forms a Y 2O3-enriched silicate and decreases the
+amount of the stabilizing Y 2O3specie and lowers the over-
+all concentration of Y 2O3in the ytrria–zirconia grains.
+The depletion of the Y 2O3stabilizing oxide could make
+the grains more susceptible to transformation to the harm-
+ful monoclinic phase. Stabilizing oxides are added to form
+a solid solution with zirconia in the cubic (c) and meta-sta-
+ble tetragonal (t0) phases which produce a very useful
+toughening mechanism. Furthermore, the cubic solid solu-
+tion impedes the harmful martensitic phase transformation
+from monclinic (m) ZrO 2to tetragonal ZrO 2occurring atabout 1443 K, i.e. below the typical service temperature
+of the coated gas turbine components [1]. Therefore, impu-
+rity segregation phenomena could be a strength-limiting
+factor of TBCs during service at high temperatures,
+because they vary the chemical composition of the grain
+boundaries and therefore aﬀect the sintering rate and the
+grain size of these coatings. These phenomena also increase
+the susceptibility to fracture and could contribute to the
+destruction of TBCs that are subjected to thermal shocks.
+To better evaluate the variation of the chemical compo-
+sition induced by the plasma-spraying deposition tech-
+niques and parameters, Table 5 shows quantitative data
+obtained from the XPS investigation. These results
+(expressed also as Ce/Zr, Y/Zr and Si/Zr atomic ratios)
+show the extent of segregation phenomena and the varia-
+tion of surface content of the stabilizing oxides, and evi-
+dence a remarked deviation from the nominal chemical
+composition. In particular, the variation of the surface
+amounts of Y and Ce and the presence of impurity segre-
+gated species reveal that the external surfaces of ceramic
+particles are depleted or enriched in stabilizing oxides,
+and new compounds are formed that probably induce a
+variation in the ﬁnal properties of the TBC.
+These results show that the APS and LPPS deposition
+technologies and parameters dramatically aﬀect the surface
+chemical state of Zr, Ce and Y as well as the surface chem-
+ical composition and structural features. Fig. 8 where
+shows SEM images of a fracture surface of as-sprayed
+25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2TBC produced via APS
+(samples 1 and 2) and LPPS (samples 3 and 4), respectively.
+The SEM micrographs reveal that the plasma-sprayed zir-
+conia-based coatings 1 (APS, HCR) and 4 (LPPS,
+200 mbar) exhibit a typical lamellar structure, and the
+TBCs 2 (APS, LCR) and 3 (LPPS, 40 mbar) are character-
+ized by a poorly deﬁned lamellar structure that induces a
+decrease in cohesive strength. Furthermore, the images
+shown in Fig. 7 reveal that the lamellae are generally
+aligned parallel to the substrate, even though the thickness
+of the lamellae varies from about 100–300 nm for TBC 1 to
+300–400 nm for TBC 4, demonstrating that the melting of
+Table 5
+XPS quantitative chemical composition of 25.5 CeO 2–2.5 Y 2O3–ZrO 2and 8 Y 2O3–ZrO 2TBCs produced by using diﬀerent equipment and selecting the
+diﬀerent deposition parameters reported in Table 4
+Material Sample Ce Y Zr O Al Na Si Ce/Zr Y/Zr Si/Zr
+25.5 CeO 2–2.5 Y 2O3–ZrO 2Surface APS 1 HCR 1 5.8 0.4 21.3 70.3 – – /C250.2 0.27 0.020 –
+25.5 CeO 2–2.5 Y 2O3–ZrO 2Fracture surface APS HCR 1 5.6 0.5 22.5 71.4 – 0.2 60.1 0.25 0.022 –
+25.5 CeO 2–2.5 Y 2O3–ZrO 2Surface APS 2 LCR 2 9.3 0.2 13.2 69.5 /C250.4 0.2 0.9 0.70 0.050 0.02
+25.5 CeO 2–2.5 Y 2O3–ZrO 2Surface LPPS 3 3 3.4 0.2 15.0 70.5 60.1 2.4 2.9 0.23 0.013 0.19
+25.5 CeO 2–2.5 Y 2O3–ZrO 2Surface LPPS 4 4 5.3 0.3 16.7 70.4 /C250.2 1.5 1.4 0.26 0.018 0.08
+8Y 2O3–ZrO 2 Surface APS 5 HCR 5 – 3.9 26.8 66.2 /C250.260.2 0.4 – 0.171 0.02
+8Y 2O3–ZrO 2 Fracture surface APS HCR 5 – 2.3 27.1 68.3 60.160.2 0.6 – 0.085 –
+8Y 2O3–ZrO 2 Surface APS 6 LCR 6 – 2.5 24.2 68.2 0.4 0.4 1.1 – 0.103 0.05
+8Y 2O3–ZrO 2 Surface LPPS 7 7 – 1.6 24.2 66.2 1.4 1.8 2.6 – 0.066 0.10
+8Y 2O3–ZrO 2 Surface LPPS 8 8 – 2.4 24.3 67.4 /C250.4 1.5 2.9 – 0.099 0.12
+The amounts are expressed as atomic percentage. Ca and Hf were not detected. Comparison of the data from Tables 5 and 3 shows the variation in the
+surface chemical composition as afunction of spraying technique and parameters.5184 G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187
+
+the starting powders and the solidiﬁcation occurred in a
+diﬀerent manner as a function of the spraying technique
+and parameters. The lamellar crystal size and morphology
+depends on the nucleation and growth rates of crystals, on
+the cooling rate and on the maximum temperature that
+allows a good deformation (ﬂattening) when the droplets
+impact the substrate and increase the rate of the cohesion.
+Data reported in Table 5 andFigs. 2–8 show the diﬀer-
+ent chemical and structural nature of APS TBCs with
+respect to the LPPS TBCs, a diﬀerence that can be attrib-
+uted to the conditions experienced by the ceramic particles
+during the spraying process. With respect to the APS tech-
+nique, the LPPS process is characterized by a reduced dwell
+time in the hot zone of the plasma due to the higher veloc-
+ity of the plasma jet, but this reduction is compensated by
+the higher energy of the LPPS plasma. Under these condi-
+tions, the particles are melted, as during the APS deposi-
+tion, but are subjected to more severe thermal and
+reduction conditions. Furthermore, the LPPS deposition
+process occurs in an inert atmosphere without any active
+residual gases, such as oxygen, and therefore the high tem-
+perature can induce loss of O.
+Changes in the valence state of Zr, Ce and Y, as well as
+segregation phenomena, cause the presence of defect points
+and chemical diﬀerences in the as-sprayed TBCs thatremarkably aﬀect the phase composition of zirconia–
+ceria–yttria and zirconia–yttria alloys and their mechanical
+properties. For example, when Ce4+cations are reduced to
+Ce3+, the system ZrO 2–CeO 2–Y2O3changes into the sys-
+tem ZrO 2–Ce 2O3–Y2O3, and the phase diagrams of these
+two systems are diﬀerent. In particular, Ce4+rather than
+Ce3+oxide species are capable of stabilizing ZrO 2in the
+tetragonal phase, whereas Ce3+plays a positive role in sta-
+bilizing the cubic phase of zirconia owing to O vacancies.
+Changes in valence states and phase composition also
+induce variations of thermal expansion and electrical con-
+ductivity and introduce compressive surface stresses
+[12,32,33] whose extent depends on the thickness of the
+chemical altered layer of the surface particle. The thickness
+of the altered layer is controlled by the diﬀusion of oxygen
+from the bulk to the surface or vice versa, and this oxygen
+diﬀusion is dependent upon the plasma temperature and
+atmosphere. Therefore, in diﬀerent zones of the solidiﬁed
+particles, a gradient in oxygen content can build up during
+and immediately after the spraying. In these chemically
+altered regions, undesirable chemical changes and phase
+transformations could also occur, inducing local variations
+in the structure and ﬁnal properties.
+The eventual eﬀects of some of the above chemical
+changes may be diluted at the typical temperatures at
+Fig. 8. SEM (secondary electron) images of fracture surface of 25.5 wt.% CeO 2–2.5 Y 2O3–ZrO 2TBC produced via APS (samples 1 and 2) and LPPS
+(samples 3 and 4), respectively.G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187 5185
+
+which TBCs are used, i.e. 800–1400 /C176C. Faber et al. [34]
+and Lughi Vanni and Clarke [5]have already noted that
+in 7 wt.% Y 2O3–ZrO 2TBC has a t0meta-stable tetrago-
+nal-prime zirconia phase with a non-equilibrium enrich-
+ment of Y 2O3stabilizer which is the predominant phase
+in the as-sprayed coatings. Upon heating to 1400 /C176C, Faber
+et al. [34]have shown that the microstructure and phase
+composition of TBCs are dynamic, the local concentration
+of Y 2O3varies as predicted by the Y 2O3–ZrO 2phase dia-
+gram, and the slow diﬀusion of yttria out of the t0meta-sta-
+ble tetragonal-prime zirconia phase results in a tetragonal
+zirconia phase with an equilibrium concentration of about
+4 wt.% Y 2O3. The excess of yttria allows the nucleation and
+growth of grains of cubic zirconia–yttria with an equilib-
+rium concentration of yttria of 14 wt.% [34]. Furthermore,
+data in Fig. 4 show that the Ce(III) oxide is completely
+converted to Ce(IV) oxide upon heating to 300 /C176Ci na n
+oxidizing atmosphere. Reported results [16,24,35] show
+that ZrO 2/C0xsub-oxides are transformed to a ZrO 2species
+at about 1000 /C176C, restoring the nominal chemical state of
+elements even though the role played by these variations
+on the ﬁnal mechanical properties of TBCs has been not
+fully deﬁned.
+On the contrary, the eﬀect induced by the presence of a
+silicon-based enriched ﬁlm could be more detrimental and
+have a deﬁnitive eﬀect on the ﬁnal properties of TBCs
+because the easy fracture zones and hence the areas of
+weakness in ZrO 2–Y2O3and ZrO 2–CeO 2–Y2O3materials
+are the segregated region in which there is a decrease in
+the strength and toughness of ceramic materials [18,27–
+30,35–37] . Grain boundaries with a continuous glassy
+and brittle segregated ﬁlm can provide sites at which a frac-
+ture can originate and sintering can occur more rapidly
+with respect to the unsegregated surfaces.
+4. Conclusions
+Several zirconia-based TBCs of nominal chemical com-
+position 8 wt.% Y 2O3–ZrO 2and 25.5 wt.% CeO 2–2.5
+Y2O3–ZrO 2were prepared by means of APS and LPPS,
+selecting diﬀerent deposition parameters.
+The TBC surface chemical composition has been
+investigated by means of XPS in order to investigate
+the chemical aspects involved during the plasma-spraying
+process as function of the technique used and the param-
+eters selected.
+The results show the amount of variation in stabilizing
+oxides, the occurrence of a reduction to lower valence
+states of Ce, Y and Zr, and impurity segregation phenom-
+enon as a function of the plasma-spraying deposition tech-
+nique and of the selected parameters.
+This information shows that chemical aspects in plasma
+spraying must be known in order to predict relationships
+between: (i) plasma-spraying process parameters and
+TBC features; (ii) TBC features and properties; and (iii)
+properties and performances for better designing reliable
+TBCs for maximum performance.From a manufacturing point of view, the results reveal
+that the best way to improve the performances of TBCs
+for high-risk components such as turbine blades involves
+both the development of more eﬀective technological sys-
+tems to minimize possible local changes of the TBC chem-
+istry and the strict control of the chemical composition of
+the starting materials by avoiding the presence of segregat-
+ing detrimental impurities.
+Finally, the present results suggest that powder parti-
+cle size and shape should be as similar as possible in
+order to avoid diﬀerent thermal-kinetic histories for cera-
+mic particles, producing homogeneous TBCs from a
+chemical and structural point of view. In this way, it is
+possible to develop improved TBCs for long-term reliable
+and very-high-temperature applications in gas turbines of
+the future.
+Acknowledgements
+The authors express their sincere gratitude to Prof. Ro-
+berto Dal Maschio (University of Trento) for helpful dis-
+cussions and continuous encouragement and support.
+The authors gratefully thank Gianni Chiozzini and Eliana
+Figuretti for technical assistance during the SEM investiga-
+tion performed at the SEM laboratory of Universita `Tor
+Vergata-CNR Area della Ricerca 1.
+References
+[1] Berndt CC, Brindley W, Goland AN, Herman H, Houck DL, Jones
+K, et al. J Thermal Spray Technol 1992;1:341.
+[2] Clarke RD, Phillpot RL. Mater Today 2005:22.
+[3] Rishi R. J Am Ceram Soc 1993;76:2147.
+[4] Steﬀens HD, Fisher U. Surf Coat Technol 1987;32:327.
+[5] Lughi Vanni, Clarke DR. Surf Coat Technol 2005;200:1287.
+[6] Winter MR, Clarke DR. Acta Mater 2006;54:5051.
+[7] Chambers MD, Clarke DR. Surf Coat Technol 2006;201:3942.
+[8] Mack DE, Gross SM, Vassen R, Sover D. J Therm Spray Technol
+2006;15:652.
+[9] Lugscheider E, Bobzin K, Nickel R. J Thermal Spray Technol
+2006;15:537.
+[10] Garvie RC, Hammick RH, Pascoe RT. Nature 1975;258:703.
+[11] Meriani S. Mater Sci Eng 1989;A104:121.
+[12] Heussner H, Claussen N. J Am Ceram Soc 1989;72:1044.
+[13] Rhys Jones TN. Corros Sci 1989;29:623.
+[14] El-Kaddah N, McKelliget J, Szekely P. J Metallurgical Trans B
+1984;15B:59.
+[15] Apelian D, Paliwal M, Smith RW, Schilling WF. Int Met Rev
+1983;28:271.
+[16] Ingo GM. J Am Ceram Soc 1991;74:381.
+[17] Kotani A, Jo T, Parbelas JC. Adv Phys 1988;37:37.
+[18] Marshal Stoneham A, Harding JH. Nat Mater 2003;2:77.
+[19] Ingo GM, Parazzo E, Zacchetti N. J Vac Sci Technol A 1991;9:1416.
+[20] Ingo GM, Parazzo E. J Electron Spectrosc Relat Phenom
+1998;95:301.
+[21] Barr T. In: McIntyre NS, editor. Quantitative surface analysis of
+materials, Philadelphia: ASTM STP 643. West Conshohocken, PA:
+American Society for Testing and Materials; 1977. p. 83.
+[22] Dal Maschio R, Scardi P, Luterotti L, Ingo GM. J Mater Sci
+1992;27:5591.
+[23] Moya JS, Moreno R, Requena J, Soria J. J Am Ceram Soc
+1988;71:c–479.5186 G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187
+
+[24] Ingo GM, Marletta G. Nuclear Instrum Methods Phys Res B
+1996;116:440.
+[25] Wagner CD, Joshi A. J Electron Spectrosc Relat Phenom
+1988;47:283.
+[26] Wagner CD, Passoja DE, Hillery HF, Kimsk TG, Six HA, Jansen
+WT, Taylor JA. J Vac Sci Technol 1982;21:933.
+[27] Hughes AE, Sexton BA. J Mater Sci 1989;24:1057.
+[28] Hughes AE, Badwal SPS. Mater Forum 1991;1:261.
+[29] Badwall SPS, Drennan J. J Mater Sci 1987;22:3231.
+[30] Mecartney ML. J Am Ceram Soc 1987;70:54.[31] Lin YL, Angelini P, Mecartney ML. J Am Ceram Soc
+1990;73:2728.
+[32] Meriani S. Mater Sci Eng A 1989;109:121.
+[33] Shackleford JF, Nicholson PS, Smelzer WW. Am Ceram Soc Bull
+1974;53:865.
+[34] Trice RW, Jennifer Su Y, Mawdsley JR, Faber KT, De Arellano-
+Lopez AR, Wang Hsin, Porter WD. J Mat Sci 2002;37:2359.
+[35] Eaton HE, Novack RC. Surf Coat Technol 1987;32:227.
+[36] Ingo GM, Padeletti G. Surf Interface Anal 1994;21:450.
+[37] Ingo GM. Appl Surf Sci 1993;70/71:235.G.M. Ingo, T. de Caro / Acta Materialia 56 (2008) 5177–5187 5187

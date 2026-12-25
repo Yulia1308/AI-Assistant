@@ -1,0 +1,617 @@
+ResearchArticle
+Effect of Plasma Pretreatment on Thermal Durability of
+Thermal Barrier Coatings in Cyclic Thermal Exposure
+Sang-Won Myoung,1Zhe Lu,1Yeon-Gil Jung,1Byung-Koog Jang,2Young-Soo Yoo,3
+Seong-Moon Seo,3Baig-Gyu Choi,3and Chang-Yong Jo3
+1SchoolofMaterialsScienceandEngineering,ChangwonNationalUniversity,No. 20Changwondaehakro,
+Changwon,Gyeongnam641-773,RepublicofKorea
+2HighTemperatureMaterialsUnit,NationalInstituteforMaterialsScien ce,1-2-1Sengen,Tsukuba,Ibaraki305-0047,Japan
+3HighTemperatureMaterialsResearchGroup,KoreaInstituteofMater ialsScience,797Changwondaero,Changwon,
+Gyeongnam641-/eight.fitted31,RepublicofKorea
+CorrespondenceshouldbeaddressedtoYeon-GilJung;jungyg@changwon.ac.kr
+Received5March201/four.fitted;Accepted17April201/four.fitted;Published22May201/four.fitted
+A cademicEditor:GeorgeZ.K yzas
+Copyright © 201/four.fitted Sang-WonMyoungetal. This is an open access article distribut ed under the Creative Commons Attribution
+License, which permits unrestricted use, distribution, and reproduction in any medi um, provided the original work is properly
+cited.
+Plasma pretreatment on the top and bond coats was performed and its influence on the th ermal durability of thermal barrier
+coating (TBC) system was investigated through cyclic thermal exposure. Two types of bond co at were prepared by different
+methods,namely,airplasmaspray(APS)andhigh-velocityoxy-fuel(HVOF),andtwokindsoffeedstockpo wderwereemployed
+for preparing the top coat in APS process. The better thermal durability was achieve d in the vertically cracked TBC with the
+surfacemodifiedbondcoatorwiththebondcoatpreparedbyAPSp rocess.Thehardnessand fracturetoughness values ofTBCs
+increased because of densification of the top coat during cyclic thermal exposure, and the bond coat prepared by HVOF process
+showed higher values than that by APS process. The TBCs with the surface modified bond coat were more e fficient in improving
+adhesive strength than those without plasma pretreatment on the bond coat . The relationship between microstructure evolution
+andthermomechanicalcharacteristicsofTBCswithplasmapretreatmentwasdiscusse dincyclicthermalexposure.
+1. Introduction
+Currently,plasmasprayedcoatings,especiallyzirconia-based
+coatings, are widely used in various industries because of
+theirattractiveproperties,namely,lowthermalconductivity,
+highcoefficientofthermalexpansions(CTEs),andoxidation
+resistance [ 1]. In particular, thermal barrier coatings (TBCs)
+a r eu s e dt op r o t e c ta n di n s u l a t em e t a l l i cs u b s t r a t e si nh o t -
+section components, such as blades, vanes, and combustor
+partsingasturbines[ 2,3].Generally,theTBCsystemconsists
+of a substrate of nickel based superalloy, an intermetallic
+bond coat of MCrAlY (𝑀=n i c k e la n d / o rc o b a l t ) ,a n da
+ceramic top coat. The bond coat plays an important role in
+preventing the substrate from oxidation and in decreasing
+thermal expansion mismatch between the top coat and the
+substrate, and the top coat is prepared either by air-plasmaspray (APS) process or by electron beam-physical vapor
+deposition process using 7-8wt% yttria (Y2O3)-stabilized
+zirconia (ZrO2), which provides a thermal barrier function
+toTBCsystem[ /four.fitted].Also,theTBCsystemcanprovideamajor
+reductioninthesurfacetemperatureofmetalliccomponents
+when combined with the use of internal air cooling on the
+underlying metallic components, indicating that an increase
+inthicknessofthetopcoatreducesthesurfacetemperatureof
+the cooled components in gas turbine engines at the rate /four.fitted–
+9∘Cp e r2 5𝜇m[5]. The microstructure, such as oxide scales
+andporosity,dependsonthecompositionoffeedstockpow-
+der,manufacturingprocess,coatingparameter,andworking
+condition [ 3,6]. The thermal durability of TBCs is closely
+relatedtoitsmicrostructure,andthelifetimeperformanceof
+TBCsdecreasessharplyastheappliedtemperatureincreases.
+Therefore, an improvement in thermal stability throughHindawi Publishing Corporation
+Advances in Materials Science and Engineering
+Volume 2014, Article ID 593891,  8 pages
+http://dx.doi.org/10.1155/2014/593891
+
+2 AdvancesinMaterialsScienceandEngineering
+microstructuredevelopmentinthetopcoatofTBCshasbeen
+the main subject of several studies on the protective coating
+system[7–9].
+In the present study, the bond and top coats have been
+modified using different feedstock powders and coating
+systems.ThenewlydevelopedTBCsthroughthemicrostruc-
+ture design using the APS and HVOF systems could be
+promising for use in TBC application. To adjust TBCs to a
+real application for hot-section components in gas turbines,
+two types of bond coat were prepared using the APS and
+HVOF processes, and then the plasma pretreatment was
+performed on the surfaces of each bond coat to improve
+adhesion between the bond and top coats by removing pol-
+lutants and by controlling surface roughness. The vertically
+crackedtopcoatswiththedenseandporousmicrostructures
+were prepared using the TriplexPro-200 system. In order
+to understand the effects of plasma pretreatment on the
+thermal durability and mechanical properties of TBCs, the
+microstructureevolutioninthebondandtopcoatswasinves-
+tigated through cyclic thermal exposure and the mechanical
+properties with feedstock powder were estimated, including
+thethermalstabilityattheinterfaceofthebondandtopcoats.
+The cyclic thermal exposure tests were performed at 1100∘C
+to observe the thermal durability of the vertically cracked
+top coats with different bond coat species as a function of
+plasmapretreatment.Advantagesofplasmapretreatmenton
+thebondandtopcoatsforenhancingthethermaldurability
+ofTBCsincyclicthermalexposurewerediscussed,basedon
+microstructureevolutionandmechanicalproperties.
+2. Experimental Procedure
+2.1.PreparationofTBCs. Anickel-basedsuperalloywith25./four.fitted
+and5mmindiameterandthickness,respectively,wasusedas
+asubstrate.Thesubstratewassandblastedusinganalumina
+(Al2O3) powder with particle size of 50mesh, and then the
+APS and HVOF processes were conducted within 2h. Two
+kindsoffeedstockpowderwereusedandtwotypesofcoating
+process were employed to coat a bond coat on the sub-
+strate:AMDRY962(SulzerMetcoHoldingAG,Switzerland,
+nominal composition of Ni–22Cr–10Al–1.0Y in wt% and
+particlesizeof56–106𝜇m)forAPSprocessusingTriplexPro-
+200 system (Plasma Technik, Sulzer Metco, Westbury, NY,
+USA)andAMDRY997(SulzerMetcoHoldingAG,nominal
+compositionofNi–23Co–20Cr–8.5Al–/four.fittedTa–0.6Yinwt%and
+particlesizeofapproximately37 𝜇m)forHVOFprocessusing
+Diamond Jet-2600 DJM (Plasma Technik). The thickness of
+the bond coat was approximately 𝑑=200±20𝜇 m. Two
+kindsoffeedstockpowderwereusedasatopcoat,whichwere
+depositedontothebondcoat:METCO20/four.fittedC-NS(hereinafter
+C-NS; Sulzer Metco Holding AG, Switzerland, 8wt% Y2O3
+dopedinZrO2,particlesizeof/four.fitted5–125𝜇m)andMETCO20/four.fitted
+NS (hereinafter NS; Sulzer Metco Holding AG, 8wt% Y2O3
+dopedinZrO2,particlesizeof11 –125𝜇m)[10].Thethickness
+of the top coat was approximately 𝑑=1,200±200𝜇 m. The
+plasma pretreatment on the surfaces of both the bond and
+topcoatswasperformedbyaplasmaflameusingTriplexPro-
+200 equipment without powder feeding. The conditions of
+plasmapretreatmentwerefivepasseswiththeregulatinggun’smoving speed of 250mm/s and with the distances of 150
+a n d5 0 m mf o rt h eb o n da n dt o pc o a t s ,r e s p e c t i v e l y .Th e
+detailed spray parameters for the APS and HVOF processes
+areindicatedin Table 1.Theseparameterswereselectedfrom
+conditions indicated by the manufacturer of the powders
+tryingtoguaranteethebestdepositioncharacteristics.
+2.2.Characterization. TheTBCspecimenswithandwithout
+theplasmapretreatmentwerepreprocessedtoobservecross-
+sectional microstructure and to measure mechanical prop-
+erties.Thecross-sectionalmicrostructureofTBCspecimens
+was observed using a scanning electron microscope (SEM,
+JEOL JSM-5610, Japan). The cyclic thermal exposure tests
+were performed until 381 cycles in a specially designed
+furnace at 1100∘C — t h eu p p e rs u r f a c eo ft h es p e c i m e nw a s
+exposed to high temperature and the bottom surface was
+cooledwithanaturalair,showingthetemperaturedifference
+of150∘Cbetweentheupperandbottomsurfaces.Theholding
+a n dc o o l i n gt i m e sw e r e6 0a n d2 0 m i n ,r e s p e c t i v e l y .Th e
+failure criterion was defined as 25% buckling or spallation
+o ft h et o pc o a ti nt h et e s t s .Th eh a r d n e s sa n df r a c t u r e
+toughness values before and after the tests were measured
+using a microindenter (HM-11/four.fitted, Mitutoyo Corp., Japan) for
+loads of 3 and 30N with a Vickers tip, respectively [ 11].
+Nanoindentation was carried out on the sectional planes of
+eachTBCtodetermineelasticmodulususingananoindenter
+(Nanoinstruments, MTS Systems Corp., Eden Prairie, USA)
+employing a Berkovich tip (radius <100nm). TBC speci-
+mensemployedinthisstudyaresummarizedin Table 2.The
+adhesive strength was measured with the as-prepared TBC
+specimens bonded to the jig fixture by an epoxy adhesive in
+t h eo v e nf o r3ha t2 0 0∘C, according to the ASTM standard
+(ASTM-C-633-01)[ 12].
+3. Results and Discussion
+3.1. As-Prepared Microstructure. The cross-sectional micro-
+structures of TBC specimens at a low magnification, which
+were prepared with different feedstock powders and coating
+processes, are shown in Figure1.Th em i c r o s t r u c t u r eo ft h e
+vertically cracked top coats prepared with C-NS (Figures
+1(a)to1(c)) was relatively porous, compared to that with
+NS (Figures 1(d)to1(f)). The C-NS feedstock powder has a
+disadvantage for powder melting in the plasma flame owing
+t ot h eb i g g e rp a r t i c l es i z er a t h e rt h a nt h eN Sf e e d s t o c k
+powder, showing the porosities of the top coats prepared
+with C-NS and NS in the ranges of 15±3and10±2%,
+respectively. The vertical type cracks were developed by a
+thermal shock after the plasma treatment on the surface of
+the top coat by the plasma flame. The vertical cracks in the
+topcoatsofC-NSandNSweregeneratedintherangesof16–
+20and20–2/four.fittedper 10mm,respectively, showingtherelatively
+large number of vertical cracks in the top coat with NS. The
+top coat with NS was denser than that with C-NS, which is
+am a j o rc a u s el e a d i n gt oal a r g en u m b e ro fv e r t i c a lc r a c k s
+in the top coat with NS. The surface of the top coat with
+C - N Ss h o w e dar e m e l t e dl a y e rb e c a u s eo ft h er e l a t i v e l yl o w
+purity of C-NS [ 13]. The top coats with C-NS and NS were
+
+AdvancesinMaterialsScienceandEngineering 3
+200𝜇 m
+(a)
+200𝜇 m
+(b)
+200𝜇 m
+(c)
+200𝜇 m
+(d)
+200𝜇 m
+(e)
+200μm200𝜇 m
+(f)
+Figure 1: Cross-sectional microstructures of TBCs with and without plasma pretreatment on bond coat: (a) 20/four.fitted C-NS with HVOF bond
+coatwithoutplasmapretreatment(TBC-A),(b)20/four.fittedC-NSwithHVOFbondcoatwit hplasmapretreatment(TBC-B),(c)20/four.fittedC-NSwithAPS
+bondcoatwithoutplasmapretreatment(TBC-C),(d)20/four.fittedNSwithHV OFbondcoatwithoutplasmapretreatment(TBC-D),(e)20/four.fittedNSwith
+HVOFbondcoatwithplasmapretreatment(TBC-E),and(f)20/four.fittedNSwit hAPSbondcoatwithoutplasmapretreatment(TBC-F).
+Table1:Coatingparametersforpreparingthebondandtopcoats.
+ParametersBondcoatTop coat (APS)
+APS HVOF
+Feedstockspecies AMDRY962 AMDRY997 C-NS/NS
+Feedrate(g/min) 90 /four.fitted0 100
+Guntoworkingdistance(mm) 180 250 150
+Gunmovingspeed(mm/s) 500 700 500
+Current(A) /four.fitted50 — 5/four.fitted0
+Voltage (V) 90 — 99
+Primaryandsecondarygas(ℓ/min)(Ar/He)-APS,(Air/O2/H2)-HVOF 30/20 18/four.fitted/98//four.fitted53 15/5
+Stepdistance(mm) 8 8 5
+well deposited with𝑑≫1,000𝜇 ma n ds h o w e dt h et y p i c a l
+microstructure developed in the commercial APS process.
+TheamountofoxidesinthebondcoatbyHVOFprocesswas
+smaller than that by APS process because the Diamond Jet-
+2600 DJM system can produce a higher particle velocity ofabout 850m/s, compared with the TriplexPro-200 system of
+about560m/s[ 1/four.fitted].
+The interface microstructuresbetween the bondand top
+coats of the TBCs designed in this study are shown in
+Figure2. The TBCs prepared with four conditions showed
+
+/four.fitted AdvancesinMaterialsScienceandEngineering
+50𝜇m
+(a)
+Splat boundaryPore
+Unmelted particles
+50𝜇m
+(b)
+50𝜇m
+(c)
+50𝜇m
+(d)
+50𝜇m
+(e)
+50𝜇m
+(f)
+Figure 2: Highly magnified microstructures at the interfaces of the top and bond coats in TB Cs: (a) TBC-A, (b) TBC-B, (c) TBC-C, (d)
+TBC-D,(e)TBC-E,and(f)TBC-F.
+Table2:TBCspecimensusedinthisstudyforevaluatingthermaldurability.
+Specimen Bondcoat Topcoat Plasmatreatment(topcoat/bondcoat)
+TBC-A AMDRY997(HVOF) 20/four.fittedC-NS(APS) Done/None
+TBC-B AMDRY997(HVOF) 20/four.fittedC-NS(APS) Done/Done
+TBC-C AMDRY962(APS) 20/four.fittedC-NS(APS) Done/None
+TBC-D AMDRY997(HVOF) 20/four.fittedNS(APS) Done/None
+TBC-E AMDRY997(HVOF) 20/four.fittedNS(APS) Done/Done
+TBC-F AMDRY962(APS) 20/four.fittedNS(APS) Done/None
+a sound condition without any cracking or delamination at
+theinterface.Theintrinsicdefects,suchasglobalpores,splat
+boundaries, and oxide materials, were uniformly dispersed
+in all of the as-prepared top coats. The relatively dense top
+coat with NS (Figures 2(d)to2(f)) contained the narrower
+andrelativelyuniform“splat”boundaries/cracks,whereasthe
+relatively porous top coat with C-NS (Figures 2(a)to2(c))
+indicated the thicker “splat” boundaries/cracks, large pores,
+andun-meltedparticles.3.2. Cyclic Thermal Exposure. The cross-sectional micro-
+structures at the interfaces of the TBCs which survived after
+cyclicthermalexposurefor381cycles(8,000EOH:equivalent
+operating hour) are shown in Figure3.Th eE O Hc o n c e p ti s
+usuallyusedforestimatingthelifetimeofgasturbinesinthe
+field [3]. The maintenance and inspection interval units are
+performedbasedontheEOHratherthantheactualrunning
+hours. In this study, EOH was estimated as an approximate
+value, multiplying the number of cycles by 21. In the cyclic
+
+AdvancesinMaterialsScienceandEngineering 5
+50𝜇m
+(a)
+50𝜇m
+(b)
+50𝜇mAl2O3(black)
+(c)
+Crack
+50𝜇mAl2O3(Cr, Al)2O3(grey)
+(d)
+Figure 3: Highly magnified microstructures at the interfaces of the top and bond coats in TBCs after cyclic thermal exposure tests for 381
+cycles:(a)TBC-A,(b)TBC-B,(c)TBC-C,and(d)TBC-F.
+thermalexposuretests,theTBCswithC-NSshowedasound
+condition at the interface without delamination up to 381
+cycles (see Figures 3(a)to3(c)), even though the small and
+narrow cracks were generated at the interface. However, the
+TBCswithNSweredelaminatedintherangesof200–2/four.fitted0and
+3/four.fitted0–360 cycles without and with the plasma pretreatment
+on the bond coat prepared with HVOF process, respectively,
+w h i l et h eT B Cw i t hN So nt h eA P Sb o n dc o a tw i t h o u tt h e
+plasma pretreatment survived after 381 cycles, even though
+the relatively thick cracks were observed at the interface
+(Figure3(d) ) .Th u s ,i nt h ec a s eo ft h et o pc o a tw i t had e n s e
+microstructure (e.g., the top coat with NS), the TBC system
+prepared by APS process implies better thermal stability
+than that by HVOF process, indicating that the plasma
+pretreatment can improve the thermal durability. Usually,
+a dense microstructure in top coat promotes heat transfer
+and thermal diffusion, and shows less strain tolerance than
+aporousone.Thesurvivingspecimens( Figure3)showedan
+oxidationphenomenonattheinterfacebetweentopandbond
+coats and inside of the bond coat. The effects of the surfacemodified bond coat and the coating process on the thermal
+stabilitywereverifiedin Figure3.Thesmallhorizontalcracks
+wereintegratedintothelongandthickonesintheTBCwith
+NS, whereas the microstructure of the top coat in the TBC
+withC-NSwasdensifiedaftercyclicthermalexposure.
+After thermal exposure for 381 cycles, the TGO layers of
+both the C-NS and NS TBC systems in the surviving speci-
+mens were developed below 10 𝜇m. If the thickness of TGO
+layer isgreater than10𝜇m, the interface between TGO layer
+and top coat normally starts to be delaminated and a failure
+phenomenon is shown [ 15]. With increasing the surface
+temperature of top coat, the thermal expansion mismatch
+playsamoredominantroleinfailureordelaminationofTBC,
+and the oxidation of bond coat leads to a change in sign of
+stressesduetothesmallerCTEsofTGOlayer.Theformation
+andgrowthoftheTGOresultinthedepletionofAlinbond
+coat. Usually, the duplex oxide scale was formed in TGO
+layer:blackcolorisformedearlyandgrayoneisformedlate.
+Theduplexoxidescaleiscomposedoftheinner(blackcolor;
+Al2O3)a n do u t e r( g r a yc o l o r ;C r2O3,N i A l2O4,a n do t h e r
+
+6 AdvancesinMaterialsScienceandEngineeringHardness (GPa)
+Surface of top coat      Interface0.03.04.05.06.07.08.09.0
+0123
+Tested samples
+Toughness (MPa ·m0.5)
+METCO204NS
+METCO204C-NSAs-prepared
+As-preparedA/f_ter381cycles (8.000EOH)
+A/f_ter381cycles (8.000EOH)
+Figure /four.fitted: Hardness and fracture toughness values of TBCs before
+and after cyclic thermal exposure tests for 381 cycles. Indentation
+wasconductedonthesectionalsurfacewith3and30Nforhardness
+andfracturetoughness,respectively.
+spinel structures) layers [ 16] .I nE D Sa n a l y s i so ft h eT G O
+layer,thegreaterpartoftheTGOareawas 𝛼-Al2O3,andsome
+of them were (Cr, Al)2O3layer. In our study, the TBCs after
+the plasma pretreatment showed better thermal durability
+thanthosewithouttheplasmapretreatment,whenthesame
+conditionwasemployedtopreparethebondcoat,especially
+in the HVOF bond coat. The failure mechanisms of plasma
+sprayed TBCs involve a complex function of defects present
+withinthetopcoatandattheinterfaceregionandarerelated
+tohowthesedefectsrespondtocyclicthermalexposure.The
+observationandfailuremechanismscouldbewellexplained
+with previous works [ 6,17,18]. According to Padture et al.,
+during thermal cycling, progressive roughening of the bond
+coat/TGO/top coat interfaces occurs due to cyclic creep of
+t h eb o n dc o a t[ 17]. According to Rabiei and Evans [ 6]a n d
+Ranjbar-Faretal.[ 18],thepreferenceforcrackgrowthinTBC
+is consistent with the low transverse fracture toughness of
+TBCbyAPSprocess.
+3.3.MechanicalProperties. Thehardnessandfracturetough-
+ness values of the top coats designed in this study were
+measuredusingaVickersindentationmethod.Resultsbefore
+and after the cyclic thermal exposure tests are shown in
+Figure/four.fitted.Inthecaseofas-preparedTBCs,thehardnessvalues
+oftheTBCswithC-NSandNSweredeterminedtobe 6.4±0.1
+to3.2±0.1 and7.2±0.3 to4.3±0.2GPa, respectively. The
+hardness values were decreased linearly as the indentation
+positionwasmovedtotheinterfacebetweenthebondandtop
+coats.Thehardnessvaluesobtainedinthetopcoatswiththe
+plasma pretreatment were higher than those of the top coats
+previously reported with nominal values of 3.2 and /four.fitted./four.fittedGPafor TBCs with C-NS and NS powders, respectively [ 2,3].
+After cyclic thermal exposure, the hardness values of the
+verticallycrackedTBCswithC-NSandNSweredetermined
+to be7.8±0.1 to4.2±0.1 and8.3±0.2 to5.3±0.2 GPa,
+respectively.Thehardnessvalueswereincreasedinbothcases
+after cyclic thermal exposure for 381 cycles. The increase in
+the hardness value is due to the densification of the top coat
+during cyclic thermal exposure. The hardness values were
+muchsimilarwithourpreviousstudies[ 3,19].Itwasverified
+that the hardness value is in a good agreement with the
+microstructure evolution. The fracture toughness values of
+theTBCswithC-NSandNSweredeterminedtobe 0.3±0.1
+and0.9±0.1MPa⋅m1/2, respectively. The fracture toughness
+v a l u eo b t a i n e di nt h eT B Cw i t hN Sw a sh i g h e rt h a nt h a t
+of the top coat previously reported as a nominal value of
+0.25MPa⋅m0.5[3,5]. After cyclic thermal exposure for 381
+cycles, thefracturetoughnessvaluesof theTBCs withC-NS
+andNSwereincreasedto0.7±0.1and1.6±0.5MPa×m0.5,
+respectively, showing a large standard deviation in the TBC
+withNS.
+Theeffectsofmicrostructureandcyclicthermalexposure
+on elastic modulus are shown in Figure5.I nt h ec a s eo fa s -
+prepared TBCs, the modulus values of the top coats in the
+TBCs with C-NS and NS were determined to be 105±7
+and108±9GPa, respectively. APS process showed lower
+value than HVOF process in the bond coat, which were
+determined to be115±7and138±16 GPa for the APS
+andHVOFprocesses,respectively.Themodulusvalueswere
+obtainedinthemiddleofspecimen.Therefore,therewasnot
+any effect of the plasma pretreatment. The modulus values
+measured in this study for the TBCs with C-NS and NS
+wereslightlyhigherthanthepreviouslyreportedvalueswith
+nominalvaluesof90GPa,showingsimilarvaluestothebond
+coat. After cyclic thermal exposure, the modulus values of
+the top coats in the TBCs with C-NS and NS were slightly
+increased,owingtodensificationofthetopcoats,whichwere
+determined to be109±5and113±12 GPa, respectively.
+However, the modulus values in the bond coat were greatly
+increased because of oxidation, being 176±5and161±
+3GPafortheHVOFbondcoatswithandwithouttheplasma
+pretreatment, respectively, and 176±2and145±12 GPa
+for the APS bond coats with C-NS and NS, respectively. The
+modulus variation in the bond coats was similar to those of
+hardness and toughness. The elastic modulus values before
+a n da ft e rc y c l i ct h e r m a le x p o s u r ea n dw i t ha n dw i t h o u tt h e
+plasma pretreatment were in a good agreement with the
+microstructureevolution.
+3.4.AdhesiveStrength. TheadhesivestrengthinTBCsystem
+isstronglydependentonitsmicrostructure,andthefracture
+origin is related to the interface microstructure of the bond
+and top coats. The adhesive strength values of each TBC
+employed in this study are shown in Figure6.Th ea d h e s i v e
+strength values of the TBCs with C-NS on the HVOF
+bond coats without and with the plasma pretreatment were
+determinedtobe5./four.fitted±0.5and6./four.fitted±0.1MPa,respectively,and
+that on the APS bond coat without the plasma pretreatment
+was determined to be3.1±0.2 MPa. The TBC with NS on
+
+AdvancesinMaterialsScienceandEngineering 7
+050100150200Elastic modulus (GPa)
+Tested samplesAs-prepared A/f_ter381cycles (8.000EOH)
+A-1A-2A-3A-4 B-1B-2B-3B-4B-5B-6
+Figure 5: Elastic modulus values of TBCs before and after cyclic
+thermal exposure tests for 381 cycles: (A-1) APS bond coat, (A-
+2) HVOF bond coat, (A-3) C-NS top coat, (A-/four.fitted) NS top coat, (B-
+1 )a n d( B - 2 )A P Sb o n dc o a tw i t ht h eC - N Sa n dN St o pc o a t s ,
+respectively, (B-3) and (B-/four.fitted) HVOF bond coat with and without
+plasma pretreatment, respectively, (B-5) C-NS top coat, and (B-6)
+NStopcoat.AandBseriesindicatetheelasticmodulusbeforeand
+aftercyclicthermalexposuretestsfor381cycles,respectively.
+t h eH V O Fb o n dc o a tw i t ht h ep l a s m ap r e t r e a t m e n ts h o w e d
+the highest strength value of 6.5±0.1 MPa, because of the
+relatively dense microstructure and the modified interface
+with the plasma pretreatment, while those of the TBCs with
+NS on the HVOF and APS bond coats without the plasma
+pretreatmentbeing5.8±0.4and4.7±0.1MPa,respectively.
+The TBCs prepared with the HVOF bond coats showed
+higher adhesive strength values than those with the APS
+bondcoat,independentoftheplasmapretreatment,because
+HVOF process gives a lower interface stresses and a better
+strainisolationinTBCsystem.
+The TBC system with the surface modified HVOF bond
+coat provided better adhesive strength than those with the
+APS bond coat without the plasma pretreatment,because of
+t h er e l a t i v e l yd e n s ei n t e r f a c em i c r o s t r u c t u r ea n dt h es t r u c -
+tural efficiency with the plasma pretreatment. The adhesive
+strength values measured in the study were a little lower
+than those of TBCs previous reported, which were prepared
+withAPSprocess[ 2].However,thethicknessintheprevious
+study was less than 1,000𝜇m and there were no vertical
+type cracks in the top coat. Usually, the adhesive strength
+is dependent on the coating thickness and decreased with
+increasing the thickness because of the thermal shock and
+dimension change during coating process. Delamination in
+theadhesivestrengthtestswascreatedwithinthetopcoat,not
+attheinterface,whichwouldbeoriginatedfromthevertical
+typecracks.Therefore,itcanbesaidthattheinterfacestability
+wasimprovedbytheplasmapretreatment.
+4. Conclusions
+The microstructures of TBCs were well controlled with
+different feedstock powders in the bond and top coats. TheA D CE F BAdhesive strength (MPa)
+Tested samples012345678
+(A)204C-NS with HVOF bond coat without plasma pretreatment
+(B)204C-NS with HVOF bond coat with plasma pretreatment
+(C)204C-NS with APS bond coat without plasma pretreatment
+(D)204NS with HVOF bond coat without plasma pretreatment
+(E)204NS with HVOF bond coat with plasma pretreatment
+(F)204NS with APS bond coat without plasma pretreatment
+Figure6:Adhesivestrengthvaluesofas-preparedTBCs:(A)TBC-
+A,(B)TBC-B,(C)TBC-C,(D)TBC-D,(E)TBC-E,and(F)TBC-F.
+TBCs with C-NS, having a relatively porous microstructure,
+showed a sound condition without delamination at the
+interfacebetweenthebondandtopcoatsaftercyclicthermal
+exposure for 381 cycles, independent of bond coat species.
+Delamination at the interface between the bond and top
+coats readily occurred in the TBCs with a relatively dense
+microstructure.TheTGOlayerwasnotfullydevelopedinthe
+survivingspecimenstested.IntheTBCswiththeHVOFbond
+coat, the plasma pretreatment on the bond coat enhanced
+the thermal durability. The hardness and fracture toughness
+values in all TBC specimens tended to increase with cyclic
+thermalexposurebecauseofthedensificationphenomenon,
+depending on the as-prepared microstructure. However, the
+elastic modulus was not affected by feedstock species and
+cyclic thermal exposure in the top coat, whereas the elastic
+modulusvalueswereincreasedaftercyclicthermalexposure
+in the bond coats, resulting from oxidation. The adhesive
+strengthvaluesweredeterminedtobeabout6.5and6./four.fittedMPa
+for the TBC systems with C-NS and NS on the modified
+HVOF bond coat, respectively, indicating that the plasma
+pretreatmentonthebondcoatprovidedabetteradhesionto
+TBCsystem.Thisevidenceallowsustocontroltheinterface
+stability and thermal durability of TBC and to propose an
+efficient coating in insulating and protecting the substrate
+fromhightemperatureenvironments.
+Conflict of Interests
+The authors declare that there is no conflict of interests
+regardingthepublicationofthispaper.
+
+8 AdvancesinMaterialsScienceandEngineering
+Acknowledgments
+This work was supported by the National Research Founda-
+tionofKorea(NRF)GrantfundedbytheKoreangovernment
+(MSIP) (2011-0030058), by the Human Resources Develop-
+ment program (2013/four.fitted030200220) and the Technology Inno-
+vationProgram(100/four.fitted3795)fundedbytheKoreagovernment
+Ministry of Trade, Industry and Energy, and by the Korea
+InstituteofMaterialsScience(KIMS)in2013.
+References
+[1] F.Cernuschi,S.Ahmaniemi,P.Vuoristo,andT.M ¨antyl¨a,“Mod-
+elling of thermal conductivity of porous materials: application
+to thick thermal barrier coatings,” Journal of the European
+CeramicSociety ,vol.2/four.fitted,no .9 ,pp .2657 –2667 ,200/four.fitted.
+[2] S.-W. Myoung, J.-H. Kim, W.-R. Lee, Y.-G. Jung, K.-S. Lee,
+andU.Paik,“Microstructuredesignandmechanicalproperties
+of thermal barrier coatings with layered top and bond coats,”
+SurfaceandCoatingsTechnology ,vol.205,no .5,p p .1229–1235,
+2010.
+[3] P.-H.Lee,S.-Y.Lee,J.-Y.Kwonetal.,“Thermalcyclingbehavior
+and interfacial stability in thick thermal barrier coatings,”
+SurfaceandCoatingsTechnology ,vol.205,no .5,pp .1250–1255,
+2010.
+[/four.fitted] C. G. Levi, “Emerging materials and processes for thermal
+barrier systems,” Current Opinion in Solid State and Materials
+Science,vol.8,no .1,pp .77 –91,200/four.fitted.
+[ 5 ]A .D .J a d h a v ,N .P .P a d t u r e ,E .H .J o r d a n ,M .G e l l ,P .M i r a n z o ,
+andE.R.FullerJr .,“Low-thermal-conductivityplasma-sprayed
+thermal barrier coatings with engineered microstructures,”
+ActaMaterialia ,vol.5/four.fitted,no .12,pp .33/four.fitted3–33/four.fitted9 ,2006.
+[6] A.RabieiandA.G.Evans,“Failuremechanismsassociatedwith
+the thermally grown oxide in plasma-sprayed thermal barrier
+coatings,” ActaMaterialia ,vol./four.fitted8,no .15,pp .3963–397 6,2000.
+[7] “GEEnergy,”GER-3569G,Schenectady,NY,USA, http://site.ge-
+energy.com/prod serv/products/tech docs/en/downloads/
+ger3569g.pdf .
+[8] D.Zhu,S.R.Choi,andR.A.Miller ,“Developmentandthermal
+fatiguetestingofceramicthermalbarriercoatings,” Surfaceand
+CoatingsTechnology ,vol.188-189,no.1–3,pp.1/four.fitted6–152,200/four.fitted.
+[9] Y.H.Sohn,E.Y.Lee,B.A.Nagaraj,R.R.Biederman,andR.D.
+Sisson Jr., “Microstructural characterization of thermal barrier
+coatingsonhighpressureturbineblades,” SurfaceandCoatings
+Technology ,vol.1/four.fitted6-1/four.fitted7 ,pp .132–139 ,2001.
+[10] “Sulzer-Metco Thermal Spray Materials Guide,” http://www
+.sulzermetco.com .
+[11] B. R. Lawn, Fracture of Brittle Solids , Cambridge University
+Press,Cambridge,UK,2ndedition,1993.
+[12] “ASTM Standards C633-79,” American Society of Testing and
+Materials,Philadelphia,Pa,USA.
+[ 1 3 ]S .P a u l ,A .C i p i t r i a ,I .O .G o l o s n o y ,L .X i e ,M .R .D o r f m a n ,
+and T. W. Clyne, “Effects of impurity content on the sintering
+characteristics of plasma-sprayed zirconia,” Journal of Thermal
+SprayTechnology ,vol.16,no.5-6,pp.798–803,2007.
+[1/four.fitted] “SulzerMetco,” http://www.sulzermetco.com/de/Portaldata/13/
+Resources/documents/equipment/DSE TriTriplex-200 EN5
+web.pdf.
+[15] K.MaandJ.M.Schoenung,“Isothermaloxidationbehavior of
+cryomilled NiCrAlY bond coat: homogeneity and growth rateof TGO,” Surface and Coatings Technology ,v o l .2 0 5 ,n o .2 1 - 2 2 ,
+pp.5178–5185,2011.
+[ 1 6 ]W .R .C h e n ,X .W u ,B .R .M a r p l e ,R .S .L i m a ,a n dP .C .
+Patnaik, “Pre-oxidation and TGO growth behaviour of an air-
+plasma-sprayed thermal barrier coating,” Surface and Coatings
+Technology ,vol.202,no .16,pp .3787 –3796,2008.
+[17] N. P. Padture, M. Gell, and E. H. Jordan, “Thermal barrier
+coatings for gas-turbine engine applications,” Science,v o l .2 9 6 ,
+no .5566,pp .280–28/four.fitted,2002.
+[18] M. Ranjbar-Far, J. Absi, and G. Mariaux, “Finite element
+modeling of the different failure mechanisms of a plasma
+sprayed thermal barrier coatings system,” Journal of Thermal
+SprayTechnology ,vol.21,no .6,pp .123/four.fitted–12/four.fitted/four.fitted,2012.
+[ 1 9 ]Z .L u ,S .W .M y o u n g ,Y .G .J u n g ,G .B a l a k r i s h n a n ,J .L e e ,
+and U. Paik, “Thermal fatigue behavior of air-plasma sprayed
+thermalbarriercoatingwithbondcoatspeciesincyclicthermal
+exposure,” Materials,vol.6,no .8,pp .3387 –3/four.fitted03,2013.
+
+Submit your manuscripts at
+http://www.hindawi.com
+Scientiﬁca
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+CorrosionInternational Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Polymer ScienceInternational Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 201 4CeramicsJournal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 201 4CompositesJournal of
+NanoparticlesJournal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 201 4
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014International Journal of
+Biomaterials
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014NanoscienceJournal of
+Textiles
+Hindawi Publishing Corporation 
+http://www.hindawi.com Volume 2014Journal of
+Nanotechnology
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 201 4Journal of
+CrystallographyJournal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+The Scientific  
+World Journal
+Hindawi Publishing Corporation 
+http://www.hindawi.com Volume 2014
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 201 4CoatingsJournal of
+Advances in 
+Materials Science and Engineering
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+ Smart Materials  
+Research
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 201 4MetallurgyJournal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014BioMed  
+Research International
+MaterialsJournal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+NanomaterialsHindawi Publishing Corporation
+http://www.hindawi.com Volume 2014Journal ofNanomaterials

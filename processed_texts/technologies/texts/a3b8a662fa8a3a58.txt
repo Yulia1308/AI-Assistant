@@ -1,0 +1,243 @@
+ScienceDirect
+Available online at www.sciencedirect.com
+Procedia Structural Integrity 23 (2019) 360–365
+2452-3216  © 2019 The Authors. Published by Elsevier B.V.
+This is an open access article under the CC BY-NC-ND licen se (http://creativecommons.org/licenses/by-nc-nd/4.0/ )
+Peer-review under responsibility of the scientific comm ittee of the ICMSMF organizers
+10.1016/j.prostr.2020.01.113© 2019 The Authors. Published by Elsevier B.V .
+This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by-nc-nd/4.0/ )
+Peer-review under responsibility of the scientific committee of the ICMSMF organizersLadislav Čelko
+Michaela Remešová Karel Slámečka
+Central European Institute of Technology, Brno University of Technology, Purkyňova 123, 612 00 Brno, Czech Republic
+ 
+ 
+* Corresponding author. Tel.: +420 -541-14-9701.  
+E-mail address:  ladislav.celko@ceitec.vutbr.cz  9th International Conference on Materials Structure and Micromechanics of Fracture 
+Failure of Gadolinium Zirconate and Yttria Stabilized Zirconia 
+Thermal Barrier Coatings Subjected to High Temperature Calcia -
+Magnesia- Alumino -Silicate Attack  
+Ladislav Čelkoa,*, David Jecha, Serhii Tkachenkoa, Pavel Komarova,  
+Michaela Remešováa, Karel Slámečkaa, Pavel Ctiborb 
+aCEITEC – Central European Institute of Technology, Brno University of Technology, Purkyňova 123, 612 00 Brno, Czech Republic  
+bIPP – Institute of Plasma Physics, Academy of Sciences of the Czech Rep ublic, Za Slovankou 3, 182 00 Prague, Czech Republic   
+Abstract 
+Nowadays , the contribution of rare -earth oxide compounds is extensively investigated with the aim to improve the service life of 
+gas turbine engine components protected by thermal barrier coatings (TBCs) against the environmental Calcia- Magnesia -Alumino-
+Silicate (CMAS) attack. The refore , the TBCs consist ing of a NiCrAlY bond coat, Yttria Stabilized Zirconia (YSZ) and/or mixture 
+of YSZ and Gadolinium Zirconate (YSZ+GZ) interlayers, and a GZ top coat, which were all d eposited by atmospheric plasma 
+spraying onto the nickel -based superalloy substrates , are introduced in this contribution . The CMAS -attack resistance was evaluated 
+using an indirect method. Firstly, the thin layer of CMAS prepared from colloidal soluti ons was deposited  onto the top coat surface 
+and, after drying , the samples  were heat treated  with the aim to glassified the CMAS . Secondly,  the coated samples containing 
+CMAS glass debris were subjected to rapid heating (up to 1 200 °C) and enforced cooling cycles  at the burner -rig test device and 
+the failure of TBC was investigated. In all cases, t he failure mechanism due to  the CMAS attack was the top coat spallation. T he 
+functional graded TBC was found to be the most resistant system . 
+ Čelko et al. (
+
+ Ladislav Čelko  et al. / Procedia Structural Integrity 23 (2019) 360 –365 361
+Ladislav Čelko
+Michaela Remešová Karel Slámečka
+Central European Institute of Technology, Brno University of Technology, Purkyňova 123, 612 00 Brno, Czech Republic Ladislav Čelko
+Michaela Remešová Karel Slámečka
+Central European Institute of Technology, Brno University of Technology, Purkyňova 123, 612 00 Brno, Czech Republic
+ Keywords:  Atmospheric Plasma Spraying; Thermal Barrier Coatings; Gadolini um Zirconate; Calcia -Magnesia -Alumino -Silicate Glass; High 
+Temperature  
+1. Introduction 
+First thermal barrier coatings (TBCs) appeared in the late 70' and TBCs  are nowadays widely used in aerospace 
+industry and energetics to protect the critical gas turbine engine components, such as comb ustion chambers, blades, 
+vanes and liners, against  surrounding  hot gasses durin g service. The TBCs usually consist of a Ni or Co -based metallic 
+bond coat, alumina and/or spinel thermally grown oxide, and partially 6 -8 wt.% Y 2O3 stabilized ZrO 2 tetragonal phase 
+as a ceramic top coat . The bond coat and the top coat are predominantly manufactured by means  of atmospheric plasma 
+spraying or electron beam physical vapor deposition techniques, as testified by the pub lished works related to the 
+subject : the history , development and manufacturing of TBCs in Bose (2007) , and the working principle and structure 
+of TBCs in Padture et al.  (2002) . In addition to  very high temperatures  (the hottest section  of gas turbine reaches 
+temperatures up to 1200 °C ), the TBC materials need to ensure the safety and reliability of coated components also 
+against many other intrinsic and extrinsic factors, as explained in detail in Darolia (2013) , such as , for example , (i) 
+undesirable sintering resulting in increase in the top coat thermal conductivity, (ii) undesirable high temperature phase 
+transformations arising from the interaction with vapors from incomplete combustion or air pollution , or (iii) foreign 
+object damage caused by impact of non -melted high-speed so lid particles , which may enter through the filtr ation 
+system . After more than forty years of TBCs in service , the eruption of volcano Eyjafjallajökull in Island on 15th April 
+2010 enforced the closure of all the airports in Europe due to the ash cloud which damaged most of  TBCs, thus 
+significantly influenc ing the modern aerospace history . The so called  Calcia-Magnesia- Alumino -Silicate (CMAS) 
+environmental attack, as described in Steinke et al. (2010) , was identified and the related degradation mechanism s 
+were studied for conventional YSZ TBCs in detail at various temperatures in Krause et al. (2016)  and in the molten 
+CMAS phase condition in Drexler et al. (2012) . As a result of these and other studies, see Čelko et al. ( 2017 ), two 
+different failure mechanisms of YSZ TBCs  were identified, depending on the temperature . The f irst, relatively slow  
+mechanism, is observed below the temperature of ~1050 °C  and it is related to the depletion of yttria from stabilized 
+tetragonal zirconi a phase , forming more stable calcia and silica phases and transforming the yttria depleted zirconia 
+into undesirable monoclinic phase  of low thermal cyclic stability . The second  mechanism, which is active above the 
+temperature of ~1050 °C, is related to penetration of molten CMAS into the  porous top coat structure, its solidification 
+during the cooling period, causing loss of YSZ strain tolerance , and rapid failure of YSZ TBC after the next 
+heating /cooling cycle . Therefore, complex multilayer ceramic systems and/or novel mitigation strategies desig ned to 
+reduce or block  the molten CMAS infiltration, as introduced in Poerschke et al. (2017) , aiming to substitute or protect 
+the YSZ ceramic top coat , are extensively investigated. 
+In the last dec ade, the multilayer TBCs concept , utilizing rare earth zirconate top coats produced in the form of 
+pyrochlore X2Zr2O7 structure, where X means the rare earth element, started to be studied due to the beneficial 
+combination of low thermal conductivity and enhanc ed CMAS resistance. As published in Schultz and Braue ( 2013 ), 
+the La 2Zr2O7 provides significant but varying potential for mitigation of TBC damage caused by CMAS deposit. The 
+suspension plasma sprayed multilayer TBCs consist ing of YSZ – GZ or YSZ – GZ and dense GZ, see Mahade et al. 
+(2017) , provided significant improvement of  cyclic oxidation life-time in comparison with the single layer YSZ TBC. 
+Moreover, the thin and dense GZ top layer is expected to further improve the multilayer TBC CMAS resistance . The 
+different concept of periodic variation in ceria -yttria stabilized zirconia and GZ thin layers was introduced  in Gok and 
+Goller (2017)  and such multilayer design was found to prolong the cyclic oxidation life -time in comparison with the 
+single layer GZ TBC.  
+The objective of this study was to introduce the comparative and new  design of multilayer TBCs  consisting of (a) 
+thin and dense GZ top coat, and ( b) the YSZ+GZ interlayer together with the thin and dense GZ top coat, both deposited 
+on YSZ TBC . Both  plasma sprayed multilayer TBCs, were subjected to CMAS environmental attack at the high 
+temperature burner rig cyclic oxidation test. In order to obtain the TBCs response  to CMAS attack and to identify the 
+
+362 Ladislav Čelko  et al. / Procedia Structural Integrity 23 (2019) 360 –365
+ failure mechanism and undergoing phases transformation, the available techniques for materials science studies  were 
+used.  
+2. Materials and Methods  
+2.1. Experimental material 
+Samples of cylind rical shape made from polycrystalline nickel -based superalloy INCONEL® Alloy 718 (Stanford 
+Advanced Materials) , were used as a substrate. Surface of each sample was grit -blasted by fused white alumina F280 
+powder, cleaned by compressed air and washed with acetone in an ultrasonic cleaning bath prior to the deposition of 
+coatings. The NiCrAlY gas atomized powder ( 80.46.8 – GTV GmbH ) with a nominal particle size of 15-38 m was 
+used for the metallic bond coat.  The ZrO 2-7Y 2O3 plasma spherodized HOSP powder (Amperit 831 – H.C. Starck) 
+with a nominal particle size of 45 -125 m and/or a homogeneous powder mixture in 1 : 1 weight -ratio consist ing of 
+ZrO 2-7Y 2O3 and Gd 2Zr2O7 powders were used for ceramic interlayer(s). The Gd 2Zr2O7 agglomerated and sintered 
+powder ( Amperit 835 – H.C. Starck) with a nominal particle size of 45 -125 m was utilized for the top coat.  
+2.2. Deposition of  thermal barrier coatings 
+All coatings were deposited by me ans of an atmosp heric plas ma spray unit MF-P-1000 (GTV GmbH ) equipped 
+with a F4MB- XL plasma gun (Oerlicon Metco) , utilizing Ar + H 2 plasma gas mixture , and recommended  and trend 
+in experimentally developed parameters compare to YSZ that are listed in Table 1 . 
+Two sets of samples  were manufactured , i.e. (i) multilayer TBC consist ing of ~1 00 m thick NiCrAlY metallic 
+bond coat, ~400 m thick YSZ ceramic interlayer, and ~40 m thick GZ ceramic top coat, and (ii)  functional graded  
+TBC consist ing of ~1 00 m thick NiCrAlY metallic bond coat, ~ 200 m thick YSZ  and ~200 m thick YSZ+GZ 
+ceramic interlayer s, and ~40 m thick GZ ceramic top coat . 
+Table 1. Deposition parameters of coatings . 
+Coating  material  Ar 
+(slpm) H2 
+(slpm) Current  
+(A) Spray distance  
+(mm)  
+NiCrAlY  65 14 700 140 
+YSZ  30 3 500 135 
+YSZ+GZ  ↑ ↑ ↑ ↑ 
+GZ ↑ ↑ ↑ ↓ 
+2.3. Deposition of CMAS and testing of CMAS resistance 
+The t op coats of multilayer and functional graded TBCs were brush painted by suspension consisted of deio nized 
+water and ultrafine CMAS test dust. According to the aerospace standard s, the CMAS layer of a certain thickness was 
+deposited onto the top coat , slowly dried , and subsequently glassified at the t emperature above  1250 °C in a laboratory 
+furnace LH 06/13 (LAC).  
+The b urner rig cyclic oxidation test was carried out using  a prototype of propane/oxygen flame apparatus (Central 
+European Institute of Technology) . The TBCs coated samples after glassification with remaining CMAS debris were 
+subjected to five flame/compressed-air rapid heating/ enforced cooling cycles with the maximum temperature of the 
+top coat of 1 200 °C. Each cycle consisted of heating in the flame and  cooling outside the flame. During the heating 
+part of the cycle , backside cooling was applied to create the constant temperature gradient of the substrate. The burner 
+rig cyclic oxidation test was controlled by means of a single wave pyrometer , utilized to measure the outer s urface 
+temperature of coated samples , assuming the constant emissivity of the top coats . The K-type thermocouple welded 
+to the backside of each s ample  was u sed to measure the backside temperature of the uncoated superalloy substrate. 
+
+ Ladislav Čelko  et al. / Procedia Structural Integrity 23 (2019) 360 –365 363
+
+
+
+
+ 
+  
+
+↑ ↑ ↑ ↑
+↑ ↑ ↑ ↓
+ 2.4. Characterization techn iques 
+The weight of the TBCs coated samples was measured using analytical balances Discovery (Ohaus) (i) in the as-
+sprayed state , prior to CMAS deposition, (ii) after CMAS deposition, (i ii) after CMAS glassification, and (i v) after 
+five burner rig test cycles . Samples for microstructur al characterization were cut -out using a deformation free saw  
+Secotom 50 (Struers GmbH ). Metallographic samples for observation were prepared by grind ing on abrasive papers  
+with intensive water cooling and polish ing with di amond pastes. The observation of coating microstructures and 
+acquisition of micrographs were done by using a scanning electron microscope  LYRA3  (Tescan) equipped with EDX 
+microanalyser (Bruker) . X-ray diffraction was performed using SmartLab 3kW (Rigaku) . Diffractometer was set up 
+in Bragg -Bretano geometry using Cu K  radiation (l = 1.54 Å). The Cu lamp was operated at a current of 40 mA and 
+a voltage of 45 kV. The diffraction was measured in the 2 -Theta range from 20° to 90° with step size of 0.01° and 
+speed of 1.5 s/step. Phase s were identified from measured d iffraction patterns utilizing PDF2 and ICSD databases.  
+3. Results and Discussion 
+3.1. As-sprayed thermal barrier coating systems 
+The cross -section images of the as -sprayed thermal barrier coating systems are shown  in Fig. 1. The micrographs 
+reveal a splat -like microstructure typical for atmospheric plasma sprayed coatings. A certain amount of porosity can 
+be observed  within the YSZ and YSZ+GZ interlayer s, but note that the small pores are unimportant due to fa st rate 
+sintering resulting in accelerated deterioration of TBCs properties, as discussed in Lavasani et al. (2019) . To follow 
+the CMAS mitigation strategy , the continuous and thin GZ top coats in both TBCs were manufactured to be as dense 
+as possible, with minimum amount of open porosity.  
+ 
+      
+Fig. 1. SEM micrographs of initial -state of (a) multilayer NiCrAlY – YSZ – GZ thermal barrier coating , and  (b) functional graded NiCrAlY – 
+YSZ – YSZ+GZ – GZ thermal barrier coating . 
+3.2. Thermal barrier coating systems after CMAS attack  
+During cooling from the CMAS glassification temperature  down  to the room temperature , intensive spallation of 
+CMAS glass from  the top coat  surface occurr ed. The t hicker CMAS layer found mostly at the sample edges spall out 
+first a t moderate temperature in a form of larger plates, followed by a local flake -like spallation  from the sample 
+central part during  cooling to the room temperature. The weight of b oth multilayer and functional graded TBCs 
+
+
+364 Ladislav Čelko  et al. / Procedia Structural Integrity 23 (2019) 360 –365
+ decrease d after glassification  (in comparison to the initial as-sprayed  state), the weight  loses being  0.38 g and 0.12 g, 
+respectively . Second significant drop in weight occurred  continuously  via spallation  during five cycles at the burner 
+rig test, the weight loses being 0.27 g for the multilayer TBC and 0.14 g  for the functional graded TBC . Nevertheless, 
+considering t he appearance of the top coat surface , as shown  in Fig. 2 , and the total weight loss (0.65 g and 0.26 g  for 
+multilayer and functional graded systems, respectively ) of samples after the CMAS attack , both systems are better 
+than the conventional YSZ TBC tested at the same condition s, which  was significantly damaged down to the bond 
+coat.  
+ 
+    
+Fig. 2. Macrographs of CMAS environmental attack interaction with  (a) multilayer NiCrAlY – YSZ – GZ; and (b) functional graded  
+NiCrAlY – YSZ – YSZ+GZ – GZ thermal barrier coating system s after burner -rig test . 
+Both as -sprayed TBCs top coat s consisted of a single  Gd 2Zr2O7 pyrochlore phase, as shown in Fig. 3 , without  any 
+other secondary phases  that are often form ed during plasma spraying  due to interactions with surrounding atmosphere. 
+ 
+        
+Fig. 3. XRD patterns of as -sprayed and CMAS attacked (a)  multilayer NiCrAlY – YSZ – GZ; and (b) functional graded  
+NiCrAlY – YSZ – YSZ+GZ – GZ thermal barrier coating system s. 
+Čelko, L., Jech, D., Komarov, P., Remešová, M., Dvořák, K., Šulák, I., Smetana, B., Obrtlík
+, Markocsan, N., Nylén, P., Vaßen, R.,
+, T., Sebold, D., Mack, D.E., Vaßen, R., Stöver, D., 2010. A 
+
+ Ladislav Čelko  et al. / Procedia Structural Integrity 23 (2019) 360 –365 365
+ After CMAS attack , the m ajority of non -spall out  GZ pyrochlore phase was transform ed to zirconium calcium 
+oxide and defect fluorite Gd 8Ca2(SiO 4)6O2 phases . The difference in stoichiometry of zirconium calcium oxide  phases 
+formed  (Zr0.94Ca0.06O1.94 in multilayer TBC and Zr 0.85Ca0.15O1.85 in functional graded TBC ) was also apparent . This 
+could be related to remaining CMAS glass debris on the top coat surface after the glassification step, prior to the 
+burner rig test.  Significantly lower degree  of top coat  spallation was observed in functional graded TBC, which should 
+be associated with higher GZ endurance against CMAS attack in compar ison with  the conventional YSZ TBC . Based 
+on the rare earth oxides mechanism of cation substitution with molten CMAS phase, see Poerschke and Levi (2015) , 
+the presence of GZ in the YSZ interlayer  also plays a substantial role in later formation of slow growing silicates . 
+Moreover, the  contribution of the thin top coat in multilayer systems  at high temperature cyclic oxidation testing, as  
+also concluded without any detailed explanation o f TBCs failure mechanisms in Mahade et al. (2017)  and in Gok and 
+Goller (2017) , cannot be neglected and future work is needed to explain this effect. 
+4. Conclusions 
+Two different thermal barrier coating systems, i.e.  multilayer NiCrAlY –YSZ –GZ and functional graded NiCrAlY –
+YSZ –GZ+YSZ –GZ, were produced  by atmospheric plasma spraying. The continuous, thin and dens e GZ top coats 
+were formed . The CMAS attack resulted in local flake- like top coat spallation beginning at the top coat free surface 
+and continuing down to the TBC interlayer. The major  amount of GZ pyrochlore phase transform ed to the zirconium 
+calcium oxide and defect fluorite gadolinium calcium silicate phases. Significantly lower  weight  loss was observed 
+for functional graded system , in which case  GZ in the YSZ interlayer contribute d to enhance the TBC s endurance.  
+Acknowledgements 
+The research was carried out under the project Research Center of Surface Treatment T E02000011 with financial 
+support from the Technology Agency of the Czech Republic . 
+References 
+Bose, S., 2007. Thermal Barrier Coatings (TBCs), in “High Temperature Coatings”.  In: Jordan Hill , R. (Ed.). Elsevier , Oxford , pp. 299. 
+Čelko, L., Jech, D., Komarov, P., Remešová, M., Dvořák, K., Šulák, I., Smetana, B., Obrtlík , K., 2017. Failure mechanism of yttria stabilized 
+zirconia atmospheric plasma sprayed thermal barrier coatings subj ected to calcia -magnesia- alumino -silicate environmental attack. Solid State 
+Phenomena 270, 39 -44. 
+Darolia, R., (2013). Thermal barrier coati ngs technology: critical review, progress update, remaining chal lenges and prospects. International 
+Materials Reviews 58, 315 -348. 
+Drexler, J.M., Ortiz, A.L., Padture, N.P., 2012. Composition effects of thermal barrier coating ceramics on their i nteraction  with molten Ca -Mg-
+Al-silicate (CMAS) glass. Acta Materialia 60, 5437 -5447.  
+Gok, M.G., Goller, G., 2017. Microstructural characterization of GZ/CYS Z thermal barrier coatings after thermal shock and CMA S+hot corrosion 
+test. Journal of the European Ceramic S ociety 37, 2501 -2508.  
+Krause, A.R., Garces, H.F., Dwivedi, G., Ortiz, A.L., Sampath, S., Padture, N.P., C alcia -magnesia -alumino -silicate (CMAS) -induced degradation 
+and failure of air plasma sprayed yttria stabilized zirconia ther mal barrier coatings. Acta Materialia 105, 355 -366. 
+Lavasani, H.Q., Valefi, Z., Ehsani, N., Masoule, S.T., 2019. Studying th e effect of spraying parameters on the sintering of Y SZ TBC using APS 
+method. Surface and Coatings Technology 360, 238 -246. 
+Mahade, S., Curry, N., Bj öklund, S. , Markocsan, N., Nylén, P., Vaßen, R.,  2017. Functional performance of Gd 2Zr2O7/YSZ multi -layered thermal 
+barrier coatings deposited by suspension plasma spray. Surface and Co atings Technology 318, 208 -216. 
+Padture, N.P., Gell, M., Jordan, E.H., 2002. Thermal barrier coatings for gas -turbine engine applications. Science 296, 280 -284. 
+Poerschke, D.L., Jackson, R.W., Levi, C.G., Silicate deposit deg radation of engineered coatings in gas turbines: progress tow ards models and 
+materials solutions. Annual Rev iew of Materials Research 47, 297 -330. 
+Poerschke, D.L., Levi, C.L., 2015. Effects of cation substitutio n and temperature on the interaction between thermal barrier oxides and molten 
+CMAS . Journal of the European Ceramic Society  35, 681 -691. 
+Schulz, U., Bra ue, W., 2013. Degradation of La 2Zr2O7 and other novel EB -PVD thermal barrier coatings by CMAS (CaO -MgO -Al2O3-SiO 2) and 
+volcanic ash deposits. Surface Coatings and Technology 235, 165 -173. 
+Steinke , T., Sebold, D., Mack, D.E., Vaßen, R., Stöver, D., 2010. A novel test approach for plasma -sprayed coatings tested simultaneously under 
+CMAS and thermal gradient cyclic conditions. Surface and Coatings T echnology 205, 2287 -2295.  
+ 

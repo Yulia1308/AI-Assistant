@@ -1,0 +1,565 @@
+  
+ 
+The Egyptian International Journal of 
+Engineering Sciences and Technology  
+ 
+ Vol. 36 (2021)1 –6 
+   
+https://eijest.journals.ekb.eg/  
+ 
+ 
+________  
+* Corresponding author. Tel.: +02-01011021964 
+E-mail address: khaled.ahmed4294@gmail.com 
+A Review on Thermal Barrier Coatings 
+Khaled A. Omrana*, Mona Sayedb, Mohamed A. El -Meniawia , Hossam E. M. Sallama, 
+Salma M. Nagab 
+a Zagazig university, Faculty of Engineering, Materials En gineering Dept, 44519 - Zagazig, Egypt 
+b National Research Center, Ceramics Dept, El-Bohous St r., 12622 - Cairo, Egypt 
+ARTICLE INFO   ABSTRACT 
+ 
+Keywords:  
+1st coating, 
+2nd TBC materials,   
+3rd Processing techniques.   
+To protect the hot parts of the engine turbines, thermal barrier coatings (TBC s) are 
+exceedingly applied. TBC decreases the temperature of the turbines durin g operation 
+and hence enhances the engine performance. Recently, researchers ha ve 
+concentrated on developing and processing TBCs for turbine parts.   Promoting the 
+thermal barrier coatings will authorize the gas turbines to serve at elevated 
+temperatures. TBCs mostly consists of 2 layers, the bond coat and the topcoat. The 
+topcoat is mainly composed of ceramic materials that possess low thermal 
+conductivity properties, and its main job is to protect the metallic parts f rom high 
+temperatures.Apparent attempts are being carried out to figure new materials h aving 
+beneficial fulfillments. To defeat the yttria partially stabilized zirconia (YSZ) 
+troubles, pyrochlore rare-earth zirconate ceramics (A 2B2O7) have been suggested as 
+most of them are refractory and thermally stable. Hexaaluminates are ano ther 
+suggestion that meets the current requirements of TBCs.The present re view 
+summarizes and reviews the novel advance of the materials suitable for Thermal  
+Barrier Coatings, their selection criteria, and their processing techniques.   
+ 
+1. Thermal Barrier Coatings (TBCs):  
+     Thermal Barrier Coatings (TBCs) are widely 
+applied for producing protection for gas turbine' s 
+metallic components such as combustion chamber, 
+blades, and vanes [1 , 2]. So, the aim of using thermal 
+barrier coatings is to reduce the heat transfer from the 
+high-temperature gas to the metal surface, which leads 
+to enhancement in all of the durability, efficiency, and 
+operating temperature of these engines inside the gas 
+turbines.  The thermal barrier coating system consists 
+of a multilayer structure: a bond coat and a topcoat. 
+The topcoat  is thermally resistant, whereas the bond  
+coat can be oxidation-resistant [3 , 4]. 
+      Some basic requirements restrict the selection of 
+TBC materials: a) low thermal conductivity, b) no phase transition between room and operating 
+temperature s. c) high melting point, d) chemical 
+inertness, e) matching the thermal expansion of the 
+metallic substrate, f) good adherence to the metallic 
+substrate, and g) low porous microstructure sintering 
+rate [5]. So, it is a must to select the materials used for 
+TBCs depending on these requirements. Accordingly, 
+the most selected material acceptable to  these 
+requirements is ceramics due to its excellent 
+properties such as good mechanical properties, low 
+ductility, melting point and thermal expansion, high 
+dimensional stability, and resistance to corrosion and 
+chemical attack, reasonable thermal expansion, and 
+thermal conductivity, etc. [6 , 7]. 
+       Accordingly, looking for materials with eligible 
+properties to be used for high-temperature thermal 
+barrier coatings is necessary [8]. The main problems 
+1
+
+Khaled A. Omran, et. al /  A Review on Thermal Barrier Coatings  
+in developing new thermal barrier coating materials 
+are:  
+ Finding oxide materials, which possess the ability 
+for high thermal resistivity. 
+ Access oxides that are thermodynamically stable 
+with alumina. 
+ To produce and stabilize the internal porosity as 
+the reduction in the heat transfer cro ss-section 
+through the pores leads to an essential decrease in 
+the thermal conductivity from the intrinsic 
+thermal conductivity of the material. 
+2. Material for TBC: 
+2.1.  Zirconia (ZrO 2): 
+       In the engine industry field, zirconia is found to 
+be good to use in many applications such as thermal 
+insulative coating [TBC] or as (Environmental 
+Barrier Coating [EBC]). Accordingly, zirconia-based 
+coatings are considered a practical choice for 
+providing combined protection and increasing the 
+lifetime of the metallic component s [9].  
+ Zirconia is used for coating due to its characteristics, 
+such as the extremely low thermal conductivity, 
+which almost lower than these for the metallic 
+components as it’s approximately about (2 W/m.K) . 
+It is widely available and easy to use for deposition 
+as coatings through various thermal processes. The 
+components with a high lifetime could be produced 
+from these high insulative ceramics with a thickness 
+of approximately 2 mm or less. The lifetime could be 
+enhanced for several orders of magnitude. Although 
+these coatings provide promising solutions for the 
+industry of TBC, many obstacles hinder its spread. 
+One of these barriers is its poor adhesion to the metal 
+substrate, which causes a limiting in the lifetime and 
+durability of the coating [9]. 
+       Finally, the most effective way for producing 
+zirconia coating is through thermal processes such as 
+the thermal spray process, which is considered the 
+most effective way with less engineering issues. Such 
+coatings are characterized by high thermal insulating, 
+high wear, and oxidation and corrosion resistance [9]. 
+2.2. Zirconia-Toughened-Alumina (ZTA): 
+       Although Al2O3 has favorable properties, it did 
+not prove itself as the proper material for TBC 
+application. Alumina has a low thermal expansion 
+coefficient and relatively high thermal conductivity 
+in comparison to YSZ, which is considered as 
+alumina's most drawbacks [ 10]. So, alumina alone 
+isn’t suitable to use as a thermal barrier coating (TBC).  ZrO 2, which has low thermal conductivity 
+and high toughness, was  combined with alumina, 
+which has a high hardness to form zirconia-
+toughened-alumina (ZTA) composites. ZTA 
+possesses promising properties that candidates can 
+use as functionally graded TBC material for so many 
+applications [ 11].  
+        (ZTA) Composites consist of an alumina-rich 
+composition where the matrix microstructure is 
+modified by zirconia as a second phase. The even 
+dispersion of zirconia in the alumina matrix produces 
+a ceramic body with superior strength and toughness, 
+improved chemical stability [ 12], an appropriate 
+thermal conductivity of about 20 W/mK, and a 
+composite body serving at an elevated temperature of 
+about 1650-1700°C [ 13, 14]. At the same time, 
+alumina does not lose its high hardness and stability 
+by preventing crack propagation and abnormal grain 
+growth [ 12]. It was found that the addition of small 
+ZrO 2 grains to the alumina matrix reduced the aging 
+process [ 15, 16]. Mechanical strength, elasticity, 
+hardness, and wear resistance improvement of the 
+ZTA composites are accomplished through the 
+transformation toughening phenomenon, which is 
+responsible for transforming (t-zirconia) into the (m-
+zirconia) under loading. The microstructure of the 
+alumina/zirconia composite has a complicated effect 
+on toughening, such as shape, volume fraction, size, 
+location, and size distribution of ZrO 2 [17]. 
+ 
+2.3. Rare Earth Zirconates: 
+       In the literature, various approaches have been 
+found to overcome the YSZ problems. The tendency 
+for phase transformation at elevated temperatures has 
+been addressed by changing the oxides used for 
+stabilizing the ZrO 2. The A 2B2O7 - type rare-earth 
+zirconate ceramics, such as Sc 2Zr2O7, In 2Zr2O7, 
+La2Zr2O7, Nd 2Zr2O7, Sm 2Zr2O7, and Gd 2Zr2O7, have 
+obtained massive interest from researchers as 
+potential TBC materials in the future. [ 18, 19]. They 
+crystallize into an ordered pyrochlore structure over a 
+range of compositions. Small amounts of impurities, 
+especially SiO 2, are added to decrease the sintering of 
+YSZ coatings [ 20]. CeO 2 is an alternative stabilizer. 
+It has good corrosion resistance, and at high 
+temperatures, the phase stability is excellent [ 21]. 
+CeO 2-stabilized ZrO 2 (CSZ) has a lower thermal 
+conductivity than YSZ. Furthermore, spalling 
+resistance has been reported during thermal cycling 
+[22]. The ZrO 2-CeO 2 system has a narrow range of 
+compositions (> 15 wt% and < 19 wt%). Within the 
+tetragonal field at1400 –1500°C, these compositions 
+are non-transformable and intrinsically phase-stable. 
+2
+
+EIJEST Vol.36 (2021 ) 1–6 
+[23]. At elevated temperatures, disordered fluorite is 
+the stable phase [ 23, 24]. It is also the stable phase 
+outside the composition range [ 23]. Cao et al. [25] 
+showed that lanthanum zirconate (LZ) coatings have 
+good heat stability. And they claimed that 
+enhancement of the thermal cycling life of LZ 
+coatings could be achieved through: (1 ) doping 
+elements into LZ to improve the thermal expansion 
+coefficient , (2) increasing the L 2O3 content by about 
+5%, and (3) using graded coatings with YSZ. 
+       The effect of adding Ta2O5 and Nb 2O5 to bulk 
+Y2O3-stabilized tetragonal ZrO 2 has been studied by 
+many researchers [ 26, 27]. When immersed in the 
+ZrO 2 lattice, pentavalent oxides, unlike trivalent 
+oxides, are positively charged . In the zirconia lattice, 
+they exist as substitutional defects , eliminating the 
+vacancies of oxygen caused by yttria doping. Thus, 
+Because of the mismatch in ionic radius and atomic 
+interaction, it is assumed that defects produced by 
+pentoxides will lower thermal conductivity by 
+dispersing phonons. [ 28, 29]. Lowering therma l 
+conductivity , enhancing mechanical characteristics , 
+and raising the temperature at which t-ZrO2 
+transforms to m-ZrO2 could be obtained through 
+Doping YSZ with pentavalent oxides. [ 30]. The 
+alloying inﬂuence on the tetragonality of t -zirconia is 
+the reason for the increase in phase transition 
+temperature. [ 31]. These systems, on the other hand, 
+have a high tetragonality, showing that pentavalent 
+oxides cause greater tetragonal deformation of the 
+cubic lattice. 
+3. Hexaaluminates : 
+      Lanthanide hexaaluminate has been employed for 
+TBCs applications as a result of its low thermal 
+conductivity , high thermal expansion and melting 
+point, structure stability up to 1800° C, and excellent 
+long-term sintering resistance. The nominal 
+composition is (La, Nd) MAl 11O19, where M = Mg, 
+Mn to Zn, Cr, or Sm [ 32]. The most excitin g 
+composition is LaMgAl 11O19 [33, 34]. Lanthanate 
+species doesn’t have a vital role in The thermal 
+expansion of LnMgAl 11O19 (Ln = La, Gd, Sm or Yb), 
+and co-doping can be used for decreasing its thermal 
+conductivity, which is the same as the behavior of 
+zirconate pyrochlores [ 35, 36]. High fracture 
+toughness and l ow young’s modulus  is the reason for 
+long thermal cyclic life of t hese coatings. The 
+randomness of lanthanum hexaaluminate platelets has 
+a great effect on the coating’s properties, which 
+reduces the thermal conductivity and produces a 
+well-balanced micro-porosity of the product. Th e 
+morphology of these platelets is dependent on th e sampling process as well as its composition [ 37]. The 
+major drawbacks of these materials are: 
+ 
+ The recrystallization phenomenon during plasma 
+spray deposition. 
+  The temperature requirements during 
+calcination of sol-gel or the dipping technique. 
+ The volatilization of magnesium during the EB-
+PVD process [ 38]. 
+ 
+      The segmentation  crack networks formed by 
+plasma-sprayed coatings are remarkable, which are 
+thought to be the result of a stress release mechanism , 
+and also improves the coatings' strain tolerance. A 
+superior lifetime was found during a thermal-gradient 
+burner rig test of a hexaaluminate multilayers TBC 
+system with an intermediate YSZ  layer [ 39]. 
+4. Processing techniques for TBCs: 
+       Figure.1 illustrated the different methods applied 
+for the preparation of the TBC layers [ 40]. Despite 
+the abundant techniques employed for the deposition 
+of the TBCs, the air plasma spray (APS) and electron 
+beam-physical vapor deposition (EB-PVD) remains 
+the most extensively used techniques for the 
+deposition of YSZ coating, which has 7-8 wt% Y 2O3 
+[41, 42].  
+      The following illustrated some techniques used 
+for the deposition of the ceramic coatings on the 
+metallic substrate. 
+Fig.1. classification of coating processing methods 
+[40]. 
+ 
+4.1. Air plasma-sprayed (APS) process: 
+        In this technique, the used TBC powder is 
+inserted into an elevated-temperature plasma plume, 
+where the powder was fused and expedited toward 
+the substrate. The molten droplets are diffused to 
+form splats, which are quickly dampened down. It is 
+possible to deposit several consecutive splats by a 
+3
+
+Khaled A. Omran, et. al /  A Review on Thermal Barrier Coatings  
+single pass, and the thickness of the coating can be 
+boosted by repeating the passes. The ideal cross-
+section of plasma sprayed coating is represented by 
+splats layers having interlamellar pores, cracks, and 
+spherical pores [ 43]. The parameters that governed 
+the coating microstructure rely on the operation status 
+like, 1) the spray parameters (torch flow, the speed of 
+torch traverse, carrier and plasma gas flow rate, and 
+standoff distance and 2) feedstock materials 
+(velocity, temperature, and grain size). The shocking 
+particle impact angle affects the morphologies of 
+splats. [ 43]. Because of the oxidation of the bond 
+coat, a Thermally-Grown Oxide (TGO) coat is 
+formed amidst the top coating and the bond-coating 
+during service at elevated temperatures. The TGO 
+coat is negatively affected the lifetime of the thermal 
+barrier coating. Functionally graded TBC coating was 
+developed in order to decrease the big residual 
+stresses accompanied by the TGO coat formation 
+[44]. 
+ 
+4.2. Electron Beam-Physical Vapor Deposition (EB-
+PVD): 
+ 
+       EB-PVD is one of the most common techniques 
+for TBC top coatings. The coating procedure is 
+carried out by converting the coating material into 
+vapor through its heating by an electron beam. Then 
+the evaporated material is condensed on the metallic 
+substrate to form crystal nuclei, which later grow to 
+develop the particular sideways ZrO2 pillar 
+microstructure [ 43]. The deficiency of this technique 
+is the formation of a thermally growing oxide layer 
+(TGO layer) on the bond coat. The formation of the 
+TGO layer is destructive for the TBC execution as its 
+presence enhanced the residual stresses, which boosts 
+the brittleness of the topcoat and decreasing the 
+adhesion between the bond coat and the topcoat [ 45]. 
+4.3. Electrostatic Spray-Assisted Vapor Deposition 
+method (ESAVD):      
+   The electrostatic spray-assisted vapor deposition 
+(ESAVD) method is a modern low expensive 
+procedure for YSZ coatings deposition. This method 
+is based on splattering Zr and Y alkoxides small 
+drops within an electric field. Such a procedure will 
+evaporate the droplets and led to a chemical reaction 
+between the precursors in the vapor phase very close 
+to the hot substrate, where they will precipitate [ 46].  
+ 4.4.  Solution-Precursor Plasma Spray (SPPS)    
+process:  
+      This technique is based on injecting the starting 
+materials in an aqueous form into the plasma jet. It 
+will subject the starting materials droplets to physical 
+and chemical reactions before coating the substrate. 
+TBCs deposited by the (SPPS) technique display 
+outstanding durability comparing to TBCs applied by 
+the APS and ( EB-PVD) processes [ 47]. They show 
+an average thermal cycling life of 820 cycles  
+comparing to 40 thermal cycles for the conventional 
+air plasma-sprayed coatings [ 48].  
+4.5.  Sol-gel process: 
+       A novel sol-gel method was achieved to prepare 
+and precipitate the TBCs [ 49]. It is possible to form 
+and precipitate either thin or thick non-directed TBC 
+coating by dipping or spraying for the prepared sol-
+gel TBC coat or combining both techniques. It was 
+noticed that the TBCs prepared by such methods 
+started to degrade and to form a network of 
+systematic cracks either during the sintering process 
+of the sol-gel or during the 1st run of oxidation. After 
+that, and because of the compressive heating runs, 
+expansion and cohesion of the cracks occur, which 
+encourage the separation of the TBC layers and, at 
+last, the complete fragmentation of the TBC. There 
+are two ways to overcome such a problem: 1) 
+improving the oxidation process of the precipitated 
+sol-gel, or 2) stabilization of the crack network by 
+stuffing the crack channels by an additional dip or 
+spray-coating [ 50]. 
+5. Conclusions 
+       TBC systems are used for protecting gas turbines 
+and other engine components to serve in high-
+temperature environments and improve these engines' 
+durability and efficiency. To achieve its purpose, 
+TBCs required the design and development of 
+advanced ceramic materials such as yttria partially 
+stabilized zirconia (YSZ), pyrochlore rare-earth 
+zirconates (A 2B2O7), and Hexaaluminates. There are 
+so many coating processing techniques used for the 
+deposition of the ceramic coatings on the metallic 
+substrate that allow good bonding between the metal 
+substrate and the ceramic layers. This study 
+comprehensively reviews the current techniques used 
+for ceramic layer deposition on the surface of the 
+metallic substrate.  
+ 
+4
+
+EIJEST Vol.36 (2021 ) 1–6 
+References  
+[1] B. Gleeson, "Thermal barrier coatings for aeroengi ne 
+applications," Journal of propulsion and power, vol. 22,  pp. 
+375-383, 2006. 
+[2] R. Vassen, A. Stuke, and D. Stöver, "Recent devel opments in 
+the field of thermal barrier coatings," Journal of thermal spray 
+technology, vol. 18, pp. 181-186, 2009. 
+[3] D. R. Clarke, M. Oechsner, and N. P. Padture, "T hermal-
+barrier coatings for more efficient gas-turbine engin es," MRS 
+bulletin, vol. 37, pp. 891-898, 2012. 
+[4] C. U. Hardwicke and Y.-C. Lau, "Advances in ther mal spray 
+coatings for gas turbines and energy generation: a rev iew," 
+Journal of Thermal Spray Technology, vol. 22, pp. 564- 576, 
+2013. 
+[5] P. M. Ajayan, L. S. Schadler, and P. V. Braun, 
+Nanocomposite science and technology: John Wiley & Son s, 
+2006. 
+[6] P. Boch and J.-C. Niepce, Ceramic Materials: Proc esses, 
+Properties, and Applications vol. 98: John Wiley & Sons, 
+2010. 
+[7] M. Bengisu, Engineering ceramics: Springer Scien ce & 
+Business Media, 2013. 
+[8] D. R. Clarke, "Materials selection guidelines for low thermal 
+conductivity thermal barrier coatings," Surface and Co atings 
+Technology, vol. 163, pp. 67-74, 2003. 
+[9] J. J. Swab, "Role of oxide additives in stabilizing z irconia for 
+coating applications," ARMY RESEARCH LAB 
+ABERDEEN PROVING GROUND MD2001. 
+[10] W. Ma and H. Dong, "Ceramic thermal barrier coati ng 
+materials," in Thermal barrier coatings, ed: Elsevier, 2011, 
+pp. 25-52. 
+[11] W. Y. Lee, D. P. Stinton, C. C. Berndt, F. Erdo gan, Y. D. 
+Lee, and Z. Mutasim, "Concept of functionally graded 
+materials for advanced thermal barrier coating applicati ons," 
+Journal of the American Ceramic Society, vol. 79, pp. 3003-
+3012, 1996. 
+[12] P. Palmero, F. Kern, M. Lombardi, and R. Gadow, "Role of 
+immiscible and miscible second phases on the sintering 
+kinetics and microstructural development of nano-crystal line 
+α-Al2O3-based materials," Ceramics International, vol. 37 , 
+pp. 3547-3556, 2011. 
+[13] S. K. Saini, A. K. Dubey, B. N. Upadhyay, and A. Choubey, 
+"Study of hole characteristics in Laser Trepan Drilling  of 
+ZTA," Optics & Laser Technology, vol. 103, pp. 330-339,  
+2018/07/01/ 2018. 
+[14] N. Chuankrerkkul, K. Somton, T. Wonglom, K. Dater aksa, 
+and P. Laoratanakul, "Physical and Mechanical Proper ties of 
+Zirconia Toughened Alumina (ZTA) Composites Fabricated 
+by Powder Injection Moulding," Chiang Mai Journal of  
+Science, vol. 43, pp. 375-380, 01/01 2016. 
+[15] M. Guazzato, M. Albakry, S. P. Ringer, and M. V. Swain, 
+"Strength, fracture toughness and microstructure of a 
+selection of all-ceramic materials. Part I. Pressable and 
+alumina glass-infiltrated ceramics," Dental materials, vol.  20, 
+pp. 441-448, 2004. 
+[16] D. Gutknecht, J. Chevalier, V. Garnier, and G. F antozzi, 
+"Key role of processing to avoid low temperature agein g in 
+alumina zirconia composites for orthopaedic applicatio n," 
+Journal of the European Ceramic Society, vol. 27, pp. 1547-
+1552, 2007. 
+[17] https://www.insaco.com/materials/aluminum-oxides/alu mina-
+zta, ed. 
+[18] J. Wu, X. Wei, N. P. Padture, P. G. Klemens, M. Gel l, E. 
+García, et al., "Low ‐thermal ‐conductivity rare ‐earth 
+zirconates for potential thermal ‐barrier ‐coating 
+applications," Journal of the American Ceramic Society, v ol. 
+85, pp. 3031-3035, 2002. [19] Q. Xu, W. Pan, J. Wang, C. Wan, L. Qi, H. Miao, et al., 
+"Rare ‐earth zirconate ceramics with fluorite structure for 
+thermal barrier coatings," Journal of the American Ceramic 
+Society, vol. 89, pp. 340-342, 2006. 
+[20] X. Q. Cao, R. Vassen, and D. Stöver, "Ceramic mate rials for 
+thermal barrier coatings," Journal of the European Cera mic 
+Society, vol. 24, pp. 1-10, 2004. 
+[21] B. A. Nagaraj, A. F. Maricdcchi, D. J. Wortman, J. S. Patton, 
+and R. L. Clarke, "Hot Corrosion Resistance of Thermal 
+Barrier Coatings," 1992. 
+[22] C. H. Lee, H. K. Kim, H. S. Choi, and H. S. Ahn,  "Phase 
+transformation and bond coat oxidation behavior of pl asma-
+sprayed zirconia thermal barrier coating," Surface and  
+Coatings Technology, vol. 124, pp. 1-12, 2000. 
+[23] E. Y. Lee, Y. h. Sohn, S. K. Jha, J. W. Holmes, and  R. D. 
+Sisson, "Phase Transformations of Plasma ‐Sprayed 
+Zirconia –Ceria Thermal Barrier Coatings," Journal of the 
+American Ceramic Society, vol. 85, pp. 2065-2071, 20 02. 
+[24] J. R. Brandon and R. Taylor, "Phase stability of z irconia-
+based thermal barrier coatings part II. Zirconia-ceria alloys," 
+Surface and coatings technology, vol. 46, pp. 91-101,  1991. 
+[25] X. Q. Cao, R. Vassen, W. Jungen, S. Schwartz, F.  Tietz, and 
+D. Stöver, "Thermal stability of lanthanum zirconate 
+plasma ‐sprayed coating," Journal of the American Ceramic 
+Society, vol. 84, pp. 2086-2090, 2001. 
+[26] D. S. Almeida, C. R. M. Silva, M. C. A. Nono, and C. A. A. 
+Cairo, "Thermal conductivity investigation of zirconia  co-
+doped with yttria and niobia EB-PVD TBCs," Materials 
+Science and Engineering: A, vol. 443, pp. 60-65, 20 07. 
+[27] X. Song, M. Xie, R. Mu, F. Zhou, G. Jia, and S.  An, 
+"Influence of the partial substitution of Y2O3 with Ln2O3 
+(Ln= Nd, Sm, Gd) on the phase structure and thermophysica l 
+properties of ZrO2 –Nb2O5 –Y2O3 ceramics," Acta 
+Materialia, vol. 59, pp. 3895-3902, 2011. 
+[28] F. M. Pitek and C. G. Levi, "Opportunities for TBCs in the 
+ZrO2 –YO1. 5 –TaO2. 5 system," Surface and Coatings 
+Technology, vol. 201, pp. 6044-6050, 2007. 
+[29] M. R. Winter and D. R. Clarke, "Thermal conducti vity of 
+yttria-stabilized zirconia –hafnia solid solutions," Acta 
+materialia, vol. 54, pp. 5051-5059, 2006. 
+[30] S. Raghavan, H. Wang, W. D. Porter, R. B. Dinw iddie, and 
+M. J. Mayo, "Thermal properties of zirconia co-doped wit h 
+trivalent and pentavalent oxides," Acta materialia, vol. 49, pp. 
+169-179, 2001. 
+[31] K. A. Khor and J. Yang, "Transformability of t-ZrO 2 and 
+lattice parameters in plasma sprayed rare-earth oxides 
+stabilized zirconia coatings," Scripta materialia, vol. 3 7, pp. 
+1279-1286, 1997. 
+[32] "R.  Gadow ,  G.W.  Schȁfer :   Patent  99-EP982  9942630,  
+Wo  ( 1999 ).". 
+[33] C. Friedrich, R. Gadow, and T. Schirmer, "Lanth anum 
+hexaaluminate —a new material for atmospheric plasma 
+spraying of advanced thermal barrier coatings," Journal o f 
+thermal spray technology, vol. 10, pp. 592-598, 2001. 
+[34] R. Gadow and M. Lischka, "Lanthanum hexaaluminate —
+novel thermal barrier coatings for gas turbine applicat ions—
+materials and process development," Surface and Coatings 
+Technology, vol. 151, pp. 392-399, 2002. 
+[35] N. P. Bansal and D. Zhu, "Thermal properties of o xides with 
+magnetoplumbite structure for advanced thermal barrier 
+coatings," Surface and Coatings Technology, vol. 202, p p. 
+2698-2703, 2008. 
+[36] J. Zhang, X. Zhong, Y. Cheng, Y. Wang, Z. Xu, X.  Chen, et 
+al., "Thermal-shock resistance of LnMgAl11O19 (Ln= La, 
+Nd, Sm, Gd) with magnetoplumbite structure," Journal o f 
+alloys and compounds, vol. 482, pp. 376-381, 2009. 
+[37] P. Y. Jia, M. Yu, and J. Lin, "Sol –gel deposition and 
+luminescent properties of LaMgAl11O19: Ce3+/Tb3+ 
+5
+
+Khaled A. Omran, et. al /  A Review on Thermal Barrier Coatings  
+phosphor films," Journal of Solid State Chemistry, vol. 1 78, 
+pp. 2734-2740, 2005. 
+[38] H. Inoue, K. Sekizawa, K. Eguchi, and H. Arai, "Thick-film 
+coating of hexaaluminate catalyst on ceramic substrate s for 
+high-temperature combustion," Catalysis today, vol. 47, pp. 
+181-190, 1999. 
+[39] B. R. Lawn, N. P. Padture, H. Cait, and F. Gui berteau, 
+"Making ceramics" ductile"," Science, vol. 263, pp. 1 114-
+1116, 1994. 
+[40] V. Kumar and B. Kandasubramanian, "Processing and de sign 
+methodologies for advanced and novel thermal barrier 
+coatings for engineering applications," Particuology , vol. 27, 
+pp. 1-28, 2016. 
+[41] A. M. Limarga and D. R. Clarke, "Characterization  of 
+Electron Beam Physical Vapor ‐Deposited Thermal Barrier 
+Coatings Using Diffuse Optical Reflectance," Internati onal 
+Journal of Applied Ceramic Technology, vol. 6, pp. 40 0-409, 
+2009. 
+[42] R. Vaßen, M. O. Jarligo, T. Steinke, D. E. Mack, a nd D. 
+Stöver, "Overview on advanced thermal barrier coating s," 
+Surface and Coatings Technology, vol. 205, pp. 938-9 42, 
+2010. 
+[43] A. Kulkarni, A. Vaidya, A. Goland, S. Sampath,  and H. 
+Herman, "Processing effects on porosity-property correlati ons 
+in plasma sprayed yttria-stabilized zirconia coatings," 
+Materials Science and Engineering: A, vol. 359, pp. 100-111, 
+2003. 
+[44] H. B. Guo, S. Kuroda, and H. Murakami, "Segmente d 
+thermal barrier coatings produced by atmospheric plasma 
+spraying hollow powders," Thin Solid Films, vol. 506, pp. 
+136-139, 2006. 
+[45] D. Zhang, S. Gong, H. Xu, and Z. Wu, "Effect of  bond coat 
+surface roughness on the thermal cyclic behavior of ther mal 
+barrier coatings," Surface and Coatings Technology, vol . 201, 
+pp. 649-653, 2006. 
+[46] J. D. Vyas and K. L. Choy, "Structural characteri sation of 
+thermal barrier coatings deposited using electrostatic spr ay 
+assisted vapour deposition method," Materials Science an d 
+Engineering: A, vol. 277, pp. 206-212, 2000. 
+[47] M. Gell, L. Xie, X. Ma, E. H. Jordan, and N. P. Padt ure, 
+"Highly durable thermal barrier coatings made by the solu tion 
+precursor plasma spray process," Surface and Coatings 
+Technology, vol. 177, pp. 97-102, 2004. 
+[48] A. Jadhav, N. P. Padture, F. Wu, E. H. Jordan, and  M. Gell, 
+"Thick ceramic thermal barrier coatings with high dura bility 
+deposited using solution-precursor plasma spray," Material s 
+Science and Engineering: A, vol. 405, pp. 313-320, 2005. 
+[49] J. Sniezewski, Y. LeMaoult, P. Lours, L. Pin, V. M.  Bekale, 
+D. Monceau, et al., "Sol –gel thermal barrier coatings: 
+Optimization of the manufacturing route and durability  under 
+cyclic oxidation," Surface and Coatings Technology, vol. 
+205, pp. 1256-1261, 2010. 
+[50] L. Pin, F. Ansart, J.-P. Bonino, Y. Le Maoult, V. Vidal, and 
+P. Lours, "Processing, repairing and cyclic oxidation 
+behaviour of sol –gel thermal barrier coatings," Surface and 
+Coatings Technology, vol. 206, pp. 1609-1614, 2011. 
+ 
+6

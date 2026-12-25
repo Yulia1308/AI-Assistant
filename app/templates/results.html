@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Результаты расчёта #{{ simulation_id }} — FF Pro{% endblock %}
+{% block content %}
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Результаты расчёта #{{ simulation_id }}</h2>
+        <p class="page-subtitle">{{ simulation_name }}</p>
+    </div>
+    <div class="header-actions">
+        <a href="/simulation" class="btn-secondary">← К списку расчётов</a>
+    </div>
+</div>
+
+<!-- Блок скачивания файлов -->
+<div class="card" style="margin-bottom: 20px;">
+    <div class="card-header">
+        <h3>Файлы результатов</h3>
+    </div>
+    <div id="filesContent" style="padding: 16px; display: flex; gap: 12px; flex-wrap: wrap;">
+        <div class="status-message">Загрузка списка файлов...</div>
+    </div>
+</div>
+
+<!-- Блок графиков -->
+<div style="text-align: center; margin: 20px 0; display: flex; gap: 12px; justify-content: center;">
+    <button class="btn-primary" onclick="location.reload()">Обновить результаты</button>
+    <button class="btn-secondary" onclick="checkCompletionManually()">Проверить завершение</button>
+    <button class="btn-secondary" onclick="openSimulationFolder()">Открыть папку с файлами</button>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h3>Графики расчёта (Python)</h3>
+    </div>
+    <div id="plotsContent" style="padding: 20px;"></div>
+</div>
+
+<div class="card" style="margin-top: 20px;">
+    <div class="card-header" style="display: flex; justify-content: space-between; align-items: center;">
+        <h3>Графики FreeFEM++</h3>
+        <button class="btn-primary" onclick="loadFreeFemPlots()">Просмотреть графики FreeFEM++</button>
+    </div>
+    <div id="freefemPlotsContent" style="padding: 20px; min-height: 200px;">
+        <div class="status-message">Нажмите кнопку для загрузки графиков</div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/results.js') }}"></script>
+<script src="{{ url_for('static', filename='js/freefem_plots.js') }}"></script>
+{% endblock %}

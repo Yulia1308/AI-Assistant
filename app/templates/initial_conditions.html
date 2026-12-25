@@ -1,0 +1,279 @@
+{% extends "base.html" %}
+{% block title %}Начальные условия — FF Pro{% endblock %}
+{% block content %}
+
+<div class="section-header">
+    <div>
+        <h2 class="page-title">Начальные условия</h2>
+        <p class="page-subtitle">Параметры расчёта: временные шаги, граничные условия, материалы, функции упругости</p>
+    </div>
+    <div class="header-actions">
+        <a href="/simulation" class="btn-secondary">← К моделированию</a>
+    </div>
+</div>
+
+<!-- Форма создания/редактирования набора -->
+<div class="card">
+    <div class="card-header">
+        <h3>Новый набор условий</h3>
+        <p class="card-hint">Заполните параметры и сохраните набор для использования в расчётах</p>
+    </div>
+
+    <form id="icForm" onsubmit="createIC(event)">
+        <div style="padding: 20px 24px;">
+
+            <!-- Название набора -->
+            <div class="form-group">
+                <label for="icName">Название набора <span style="color:var(--status-err)">*</span></label>
+                <input type="text" id="icName" name="name" placeholder="Например: Режим 1, ступень РНД" required
+                       style="font-family:var(--font-mono);">
+            </div>
+
+            <!-- Временные параметры -->
+            <details class="form-section" open>
+                <summary>Временные параметры</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>Time, с</label>
+                        <input type="number" step="any" name="time_parameters.time" placeholder="0.0" required>
+                    </div>
+                    <div class="form-group">
+                        <label>dt, с</label>
+                        <input type="number" step="any" name="time_parameters.dt" placeholder="0.001" required>
+                    </div>
+                    <div class="form-group">
+                        <label>nbT (шаги)</label>
+                        <input type="number" step="1" name="time_parameters.nbT" placeholder="1000" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nplot (вывод)</label>
+                        <input type="number" step="1" name="time_parameters.Nplot" placeholder="100">
+                    </div>
+                </div>
+            </details>
+
+            <!-- Потенциальный поток -->
+            <details class="form-section">
+                <summary>Параметры потенциального потока</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>beta, °</label>
+                        <input type="number" step="any" name="potential_flow.beta" placeholder="0.0">
+                    </div>
+                    <div class="form-group">
+                        <label>B</label>
+                        <input type="number" step="any" name="potential_flow.B" placeholder="1.0">
+                    </div>
+                </div>
+            </details>
+
+            <!-- Границы -->
+            <details class="form-section">
+                <summary>Идентификаторы границ</summary>
+                <div id="boundaries-list">
+                    <div class="dynamic-row">
+                        <input type="text" name="boundaries[0].name" placeholder="Имя" value="S1" required>
+                        <input type="number" step="any" name="boundaries[0].value" placeholder="Значение" value="100" required>
+                        <button type="button" class="btn-remove" onclick="removeRow(this)" style="display:none;">✕</button>
+                    </div>
+                </div>
+                <button type="button" class="btn-secondary btn-sm" onclick="addDynamicRow('boundaries-list', ['name', 'value'])" style="margin:8px 0;">+ Добавить границу</button>
+            </details>
+
+            <!-- Параметры сетки -->
+            <details class="form-section">
+                <summary>Параметры построения сетки</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    {% for p in ['NC','NSp','NSm','NSpn','NSpm'] %}
+                    <div class="form-group">
+                        <label>{{ p }}</label>
+                        <input type="number" step="1" name="construction.{{ p }}" placeholder="0">
+                    </div>
+                    {% endfor %}
+                </div>
+            </details>
+
+            <!-- Начальные температуры -->
+            <details class="form-section">
+                <summary>Начальные температуры материалов</summary>
+                <div id="initial-temps-list">
+                    <div class="dynamic-row">
+                        <select name="initial_temps[0].material_id" style="flex:2;">
+                            <option value="">-- Загрузка материалов --</option>
+                        </select>
+                        <input type="number" step="any" name="initial_temps[0].value" placeholder="T, °C" required>
+                        <button type="button" class="btn-remove" onclick="removeRow(this)" style="display:none;">✕</button>
+                    </div>
+                </div>
+                <button type="button" class="btn-secondary btn-sm" onclick="addTempRow()" style="margin:8px 0;">+ Добавить материал</button>
+            </details>
+
+            <!-- Хорды -->
+            <details class="form-section">
+                <summary>Хорда лопасти</summary>
+                <div id="chords-list">
+                    <div class="dynamic-row">
+                        <input type="text" name="chords[0].name" placeholder="Имя" value="Chord1" required>
+                        <input type="number" step="any" name="chords[0].value" placeholder="Значение, м" value="0.1" required>
+                        <button type="button" class="btn-remove" onclick="removeRow(this)" style="display:none;">✕</button>
+                    </div>
+                </div>
+                <button type="button" class="btn-secondary btn-sm" onclick="addDynamicRow('chords-list', ['name', 'value'])" style="margin:8px 0;">+ Добавить хорду</button>
+            </details>
+
+            <!-- Параметры упругости -->
+            <details class="form-section">
+                <summary>Параметры материала и функции упругости</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>b</label>
+                        <input type="number" step="any" name="elasticity.b" placeholder="0.0">
+                    </div>
+                    <div class="form-group">
+                        <label>nu (Пуассон)</label>
+                        <input type="number" step="any" name="elasticity.nu" placeholder="0.3">
+                    </div>
+                    <div class="form-group">
+                        <label>KLT, 10⁻⁶/К</label>
+                        <input type="number" step="any" name="elasticity.KLT" placeholder="0.0">
+                    </div>
+                </div>
+
+                <h4 style="margin:16px 0 10px;">Значения Ei</h4>
+                <div id="ei-values-list">
+                    <!-- Строки добавляются динамически через addEiRow() -->
+                </div>
+                <button type="button" class="btn-secondary btn-sm" onclick="addEiRow()" style="margin:8px 0;">+ Добавить Ei</button>
+            </details>
+
+            <!-- Параметры вывода напряжений -->
+            <details class="form-section">
+                <summary>Параметры вывода данных о напряжениях</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>coef</label>
+                        <input type="number" step="any" name="stress_output.coef" placeholder="1.0">
+                    </div>
+                    <div class="form-group">
+                        <label>delt</label>
+                        <input type="number" step="any" name="stress_output.delt" placeholder="0.1">
+                    </div>
+                    <div class="form-group">
+                        <label>Npt</label>
+                        <input type="number" step="1" name="stress_output.Npt" placeholder="100">
+                    </div>
+                </div>
+            </details>
+
+            <!-- ========== НОВЫЕ СЕКЦИИ ДЛЯ ЗАДАЧИ 4 ========== -->
+
+            <!-- Параметры газового потока -->
+            <details class="form-section">
+                <summary>Параметры газового потока (задача 4)</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>Tgas, °C</label>
+                        <input type="number" step="any" name="gas_flow.Tgas" placeholder="673" value="673">
+                    </div>
+                    <div class="form-group">
+                        <label>Tcool, °C</label>
+                        <input type="number" step="any" name="gas_flow.Tcool" placeholder="1223" value="1223">
+                    </div>
+                    <div class="form-group">
+                        <label>U0, м/с</label>
+                        <input type="number" step="any" name="gas_flow.U0" placeholder="1" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label>beta, °</label>
+                        <input type="number" step="any" name="gas_flow.beta" placeholder="-10" value="-10">
+                    </div>
+                    <div class="form-group">
+                        <label>Press0, Па</label>
+                        <input type="number" step="any" name="gas_flow.Press0" placeholder="1500000" value="1500000">
+                    </div>
+                    <div class="form-group">
+                        <label>houter, Вт/(м²·K)</label>
+                        <input type="number" step="any" name="gas_flow.houter" placeholder="15000" value="15000">
+                    </div>
+                    <div class="form-group">
+                        <label>hinner, Вт/(м²·K)</label>
+                        <input type="number" step="any" name="gas_flow.hinner" placeholder="15" value="15">
+                    </div>
+                </div>
+            </details>
+
+            <!-- Свойства материала лопатки -->
+            <details class="form-section">
+                <summary>Свойства материала лопатки (задача 4)</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>ρ, кг/м³</label>
+                        <input type="number" step="any" name="material_props.rhosteel" placeholder="8200" value="8200">
+                    </div>
+                    <div class="form-group">
+                        <label>cp, Дж/(кг·К)</label>
+                        <input type="number" step="any" name="material_props.cpsteel" placeholder="500" value="500">
+                    </div>
+                    <div class="form-group">
+                        <label>k, Вт/(м·К)</label>
+                        <input type="number" step="any" name="material_props.ksteel" placeholder="90.5" value="90.5">
+                    </div>
+                </div>
+            </details>
+
+            <!-- Свойства газа -->
+            <details class="form-section">
+                <summary>Свойства газа (задача 4)</summary>
+                <div class="form-grid" style="padding:0; background:transparent; margin:0;">
+                    <div class="form-group">
+                        <label>Rgas, Дж/(кг·К)</label>
+                        <input type="number" step="any" name="gas_props.Rgas" placeholder="287" value="287">
+                    </div>
+                    <div class="form-group">
+                        <label>cp, Дж/(кг·К)</label>
+                        <input type="number" step="any" name="gas_props.cpgas" placeholder="1150" value="1150">
+                    </div>
+                    <div class="form-group">
+                        <label>k, Вт/(м·К)</label>
+                        <input type="number" step="any" name="gas_props.kgas" placeholder="0.08" value="0.08">
+                    </div>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-primary btn-lg">Сохранить набор</button>
+        </div>
+    </form>
+</div>
+
+<!-- История наборов -->
+<div class="section-header section-header-top">
+    <h2 class="page-title">Сохранённые наборы</h2>
+    <button class="btn-secondary" onclick="loadICsTable()">Обновить</button>
+</div>
+
+<div class="card">
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th style="width:70px">ID</th>
+                    <th>Название</th>
+                    <th style="width:140px; text-align:right;">Действия</th>
+                </tr>
+            </thead>
+            <tbody id="icTableBody">
+                <tr><td colspan="3" class="status-message">⏳ Загрузка......</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/initial_conditions.js') }}"></script>
+<script src="{{ url_for('static', filename='js/material_marks.js') }}"></script>
+{% endblock %}

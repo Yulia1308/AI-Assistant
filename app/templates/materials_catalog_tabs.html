@@ -1,0 +1,30 @@
+<style>
+.cat-tabs { display:flex; gap:4px; border-bottom:1px solid #d9e0ea; margin:0 0 16px; flex-wrap:wrap; }
+.cat-tab { padding:9px 16px; background:none; border:0; border-bottom:2px solid transparent; cursor:pointer;
+           font-size:0.9375rem; color:#4b5a70; }
+.cat-tab.active { color:#1d4ed8; border-bottom-color:#1d4ed8; font-weight:600; }
+.cat-badge { display:inline-block; font-size:0.75rem; padding:1px 7px; border-radius:9px; background:#e8eef7;
+             color:#334155; margin-left:6px; }
+.cat-unver { background:#fef3c7; color:#92400e; }
+.cat-ok { color:#15803d; }
+.cat-warn { color:#b45309; }
+#catImportStatus { margin:0 0 12px; font-size:0.875rem; }
+#catImportStatus ul { margin:6px 0 0 18px; padding:0; }
+.cat-src { border:0; cursor:pointer; }
+.cat-src:hover { filter:brightness(0.95); }
+.cat-alert { background:#fffbeb; border:1px solid #fcd34d; color:#92400e; padding:8px 12px; border-radius:8px;
+            margin:0 0 12px; font-size:0.875rem; }
+.cat-sec { margin:18px 0 8px; font-weight:600; }
+.cat-row-unver td { background:#fffbeb; }
+.cat-add { display:grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr 1.4fr auto; gap:6px; margin-top:8px; align-items:end; }
+.cat-add label { font-size:0.75rem; color:#64748b; display:block; }
+@media (max-width: 900px) { .cat-add { grid-template-columns: 1fr 1fr; } }
+</style>
+<div class="cat-tabs" id="catTabs">
+    <button class="cat-tab active" data-tab="elements" onclick="catShowTab('elements')">Элементы</button>
+    <button class="cat-tab" data-tab="alloys" onclick="catShowTab('alloys')">Сплавы и порошки</button>
+    <button class="cat-tab" data-tab="coatings" onclick="catShowTab('coatings')">Покрытия</button>
+    <button class="cat-tab" data-tab="prov" onclick="catShowTab('prov')">Источники и проверка</button>
+</div>
+<div id="catImportStatus"></div>
+<input type="file" id="catImportFile" accept=".xlsx" style="display:none" onchange="catImportExcel(this)">

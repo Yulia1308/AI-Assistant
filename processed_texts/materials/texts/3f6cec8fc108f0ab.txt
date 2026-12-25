@@ -1,0 +1,414 @@
+Surface and Coatings Technology 120–121 (1999) 103–111
+www.elsevier.nl/locate/surfcoat
+EVects of deposition temperature and thermal cycling on residual
+stress state in zirconia-based thermal barrier coatings
+V. Teixeiraa,*, M. Andritschky a, W. Fischerb, H.P. Buchkremer b, D. Sto ¨verb
+aUniversity of Minho, IMAT-Institute of Materials — Physics Department, P-4700 Braga-Portugal
+bForschungszentrum Ju ¨lich GmbH, IWV-Institute for Materials and Processes in Energy Systems, D-52425 Ju ¨lich, Germany
+Abstract
+Advanced ceramic multilayered coatings are commonly used as protective coatings for engine metal components to improve
+performance, e.g. thermal barrier coatings (TBCs). Zirconia-based TBCs were produced by plasma spraying process and
+characterized in terms of microstructure, porosity, elastic modulus, adherence and residual stresses. In this contribution the
+residual stresses in multilayered coatings applied on Ni based superalloys for use as thermal barrier coatings were studied both
+by numerical modelling and experimental stress measurement. The thermal residual stresses generated during the spraying process
+of duplex TBCs were simulated by using an heat transfer ﬁnite element program and an elasto-plastic biaxial stress model. The
+TBC system was subjected to di Verent thermal cycling conditions (maximum temperature, heating up and cooling down rates,
+dwell time at maximum temperature, etc.). The stress distribution within the TBC was also modelled after thermal cycling. The
+stress state in the as-deposited and in thermally cycled coatings was veriﬁed using an X-ray di Vraction technique. The measurements
+were in good agreement with the residual stress modelled calculations. It was observed that the residual stresses were dependent
+on the thermal history of the TBC (as-deposited and thermally cycled). It is proposed that thermal cycling allowed the stresses to
+relax by microcracking and creep mechanisms at high temperature such that on cooling down to room temperature, an in-plane
+biaxial compressive stress will arise on the zirconia top coating due to the di Verence on the coe Ycients of thermal expansion
+between the metallic substrate and ceramic coating material. © 1999 Published by Elsevier Science S.A. All rights reserved.
+Keywords: Plasma spraying of zirconia; Residual stress analysis; Stress and failure during thermal cycling; Thermal barrier coatings
+1. Introduction allic bond coat that protects the substrate from both
+oxidation (usually with the development of an alumina
+Ceramic thermal barrier coatings (TBCs) have been protective thin scale) and hot corrosion when operated
+recognized as showing considerable promise for a variety at high temperature. The structure of a TBC systems
+of applications involving high heat ﬂux and /or moder- consists, traditionally, of a thick ceramic top coating
+ately high temperature environments such as gas tur- (stabilized zirconia) deposited by atmospheric plasma
+bines [1,2]. Demands for increased e Yciency and spraying (APS) on Ni superalloys precoated with a
+performance of gas turbine engines are met in part by metallic bond coating (typically MCrAlY where M is
+increasing combustion temperatures and reducing cool- Ni or/and Co) applied by vacuum plasma spraying
+ing systems. Temperature increases within the engine ( VPS). Alternatively, this duplex coating system can be
+approach the service limits of current superalloys. TBC prepared by PVD processes (physical vapour deposition)
+systems on superalloys combine a thermal insulating such as electron beam evaporation (EB-PVD) [1,2].
+zirconia top coat (providing a lower temperature in theAnother coating concept, which is also analysed in
+metallic substrate), which has a relatively low thermalthis contribution, is to substitute the metallic VPS bond
+conductivity and large coe Ycient of thermal expansionlayer with a thinner, dense ceramic coating (ZrO2 compared with other technological ceramic, with a met-coating stabilized by Y2O3or a composite coating
+ZrO2–Y2O3–Al2O3) deposited by d.c. reactive magnetron
+sputtering (PVD bond coating) [3]. The idea of using a* Corresponding author. Tel.: +351-53-604334;thin PVD bond coating resides on the fact that the fax:+351-53-678981.
+E-mail address: vasco@ﬁsica.uminho.pt (V. Teixeira) coating microstructures achieved by PVD processes are
+0257-8972/99/$ – see front matter © 1999 Published by Elsevier Science S.A. All rights reserved.
+PII: S 0257-8972(99)00341-2
+
+104 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+dense and columnar, so these structures may act as an relative fracture strengths of the ceramic–metal interface.
+Two processes can arise: wedging or buckling. Wedging eYcient di Vusion gas barrier and control the oxidation
+of a metallic substrate. The thermal strain tolerance and arises when the strength of the interface is higher than
+the compressive fracture strength of the ceramic layer. thus the thermal shock resistance are improved due to
+the segmented nature of PVD coatings. Furthermore, a By contrast, a relatively weak interface leads to a
+buckling process. compressive coating pre-stress, induced by the sputtering
+process, balances the tensile thermal stress at high The unavoidable interfacial oxidation process when
+TBC is at a high temperature in air will contribute to temperature [3,4].
+Residual stresses in TBCs play an important role in TBC failure. First, new interfaces appear, with a thin
+oxide layer growing together with new associated stress the performance and lifetime of the coated component.
+Residual stresses within the coating system are generated ﬁelds (intrinsic stress induced by growth and thermal
+stresses due to the CTE mismatch). Second, the density by both the coating deposition process and service. One
+source of intrinsic residual stress within the as-deposited of microdefects in oxide layers is another factor to take
+into account, either by the presence of microporosity, TBC is the thermal residual stress of plasma-sprayed
+zirconia coating (PS top coating), which arises from the by the initial growth, or later on, of a mixture of oxides
+such as spinel Ni(Cr,Al )2O4, which are very brittle and nature of the plasma-spraying process associated with
+the rapid cooling of molten droplets, impacting on the have a lower adherence compared to a-Al2O3and can
+induce TBC failure by the combined e Vect of stress and cool substrate. Once rapid solidiﬁcation is complete, the
+constraint of the underlying substrate (or previously the decrease in adherence [3,9–12].
+In this contribution, we analyse the coating residual solidiﬁed material ) restrains any further thermal con-
+traction in the lamella, and a tensile microstress distribu- stress experimentally and numerically in the TBCs for
+the as-deposited coatings and after di Verent thermal tion (‘quenching stress’) is established because the
+temperature of substrate remains relatively constant. cycling conditions. Both residual stress measurement
+and modelling contribute to a better understanding of Stress relaxation by through thickness microcracking in
+the lamellar structure of the splat occurs as the ceramic the failure mechanisms of the plasma-sprayed thermal
+barrier coating system during operation at high material is unable to support high tensile stresses [5].
+The other source of thermal stress occurs during cooling temperature.
+down to room temperature after the coating deposition.
+Due to the di Verent coe Ycients of thermal expansion
+(CTE) and/or temperature gradients, a thermal residual 2. Experimental
+stress develops in the ceramic–metal coating system,
+which can cause delamination at the interface or fracture 2.1. TBC preparation
+of the material [6,7]. Away from the edges, the in-plane
+stresses (parallel to the interface) are typically compres- The TBC consisted of a top coating and a bond
+coating attached to a nickel-based substrate material, sive within the ceramic (since it has a lower CTE) and
+tensile in the metallic substrate. The ﬁnal stress state Inconel 617. As top coating powder material, 7.52 wt %
+yttria partially stabilized zirconia with an agglomerated will be a result of the combined quenching stress and
+cool down stress. and sintered morphology was chosen. The size range
+for the ZrO2–8 wt%Y2O3was 10–45mm. The metallic Cracking in the ceramic coating or interfacial decohe-
+sion will a Vect the thermo-mechanical integrity of the bond coating material was a gas-atomized NiCoCrAlY
+powder. The chemical composition was Ni22Co17 coated component. TBC failure is expected to occur
+either from transient thermal stresses during rapid ther- Cr12.5Al.6Y with a size range of 22.5–45 mm. A 300mm
+ZrO2–8 wt%Y2O3thick top coat was deposited on top mal cycling or from compressive stresses developed on
+cooling after a high-temperature exposure [4,6–9]. In of the bond coat (previously deposited by low-pressure
+plasma spraying) in a Sulzer Metco-F4 plasma spraying the later case, the failure is observed on oxide scales
+that were grown at high temperatures in a stress-free- unit. The deposition of the zirconia overlayers was
+performed, typically at a gun power of about 48 kW, at state. A compressive in-plane stress can cause cracking
+parallel to, or at, the coating /substrate interface, leading atmospheric pressure (APS coatings). The zirconia top
+coating was also deposited using the inert high-presssure to spalling or delamination failures. The mechanisms
+for microcrack propagation at interfaces in coatings plasma spraying mode (IPS coatings) [12]. Table 1
+shows the main deposition parameters for the prepara- with compressive stresses have been analysed previously
+[5,6]. Under compressive stress, spallation may result tion of the TBC systems studied. Fig. 1 schematically
+shows the two types of TBCs studied. The deposition either from the growth of a tensile, wedge crack along
+the interface or from buckling and cracking of the oxide parameters for the zirconia PVD bond layers prepared
+by d.c. reactive magnetron sputtering are listed in coating. The mechanism of spallation of ceramic coat-
+ings under lateral compression is determined by the Table 2. Details on the conditions of deposition of
+
+105 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+Table 1
+Plasma-spraying parameters used to deposit the metallic bond coating and the zirconia top layer
+Parameter APS layera IPS layerb VPS layerc
+Spraying mode Atmospheric Inert gas Vacuum
+Coating type ZrO2–8 wt%Y2O3ZrO2–8 wt%Y2O3NiCoCrAlY
+Gun power (kW ) 48 48 47
+Current (A) 650 590 750
+Plasma gas: Ar/H2/He (l min−1)3 0/15/03 0/15/02 0/8/25
+Carrier gas Ar (l min −1)3 32
+Nozzle diameter (mm) 7 7 7
+Powder flow rate (g min −1) 19.9 19.9 –
+Plasma gun-substrate distance (mm) 150 150 250
+Chamber pressure (mbar) 1000 1990 100
+Substrate temperature d( K) 500 /700/900 500 /700/900 750
+Spraying e Yciency (%)5 4 8 0–
+Coating thickness ( mm) 300 300 150
+aAtmospheric plasma spraying.
+bHigh-pressure inert gas plasma spraying.
+cVacuum plasma spraying.
+dThe substrate temperature during spraying was 500, 700 or 900 K, depending on the experiment.
+zirconia PVD layer, PS top coatings and protective spectroscopy, Micro-Raman spectroscopy and X-ray
+diVraction analysis ( XRD). behaviour during high-temperature exposure of duplex
+TBCs can be found in Refs. [3,10,12].
+2.3. Residual stress analysis — experimental
+2.2. High-temperature tests
+The in-plane surface residual strains /stresses in the
+The TBCs were tested by isothermal cycling in acoatings were determined by X-ray di Vraction using the
+furnace and rapid thermal cycling with a natural gas–sin2ytechnique (see Fig. 2). When a biaxial stress exists
+oxygen torch [8]. The isothermal cycling consists of ain the irradiated layers of the surface coating, the lattice
+10 min heating period from 200 °C to a maximum tem-strains are related to the stress by [13]:
+perature of either 1000 or 1100 °C with a 45 min holding
+time, followed by a cooling period for 10 min with static dwy−d0
+d0=1+n
+Eswsin2y−n
+E(s11+s22), (1)air. The rapid thermal cycling with the natural gas–
+oxygen ﬂame involved heating up to either 1000 or
+1100°C within 1 min and then cooling down to about where d0is the unstressed lattice spacing, dwyis the
+stressed lattice spacing, swis the stress component along 200°C within 1 min by forced air. The temperature was
+measured by a thermocouple clamped into a bore hole the direction wdeﬁned in the plane of the coating, yis
+the tilt angle, Eis Young’s modulus and nis the Poisson within the metallic substrate. After the high-temperature
+tests, the samples were examined by optical microscopy, ratio. Eq. (1) predicts a linear relationship between dwyand sin2y, and the stress can be obtained from a least- scanning electron microscopy, energy dispersive X-ray
+Fig. 1. Schematic of the cross section of an Inconel substrate coated with: (i) a duplex PVD /PS thermal barrier coating and (ii) a traditional
+thermal barrier coating with the VPS metallic bond coating. The typical layer thicknesses are also represented.
+
+106 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+Table 2
+Deposition parameters for the d.c. reactive magnetron sputtering
+Parameter PVD coating
+Area of the Zr target (m 2) 5.4 ×10−3
+Area of the Y (m 2) 1.9 ×10−4
+Y2O3content (wt %)1 1
+ZrO2content (wt %) Bal.
+Ar pressure (Pa) 0.9
+O2pressure (Pa) 0.1
+Sputter current (A) 4.4
+Deposition rate (m s −1) 5.5 ×10−10
+Coating thickness (m) 8.75 ×10−6
+Substrate temperature ( °C) 280
+Substrate bias (V ) −40 (r.f.)
+Fig. 2. Coordinate system used in residual stress determination.
+it was assumed that any changes in the interfacial
+stresses would be reﬂected in the measured surface squares ﬁt of experimentally determined d-spacings,
+residual stress [14–16]. The residual stress was measured measured at a number of ytilts (see Fig. 3). The zirconia
+after removal of the surface roughness typical for the [620] lattice plane was used to obtain the coating surface
+plasma-sprayed coatings. The stress measured by XRD strain. The corresponding di Vraction angle occurred at
+in the as-deposited original rough surface would be about 2h=144.5°. Theyangle was varied from −45 to
+aVected by a local stress relaxation within this rough +45°using 13 steps to determine the corresponding
+surface, which has dimensions comparable to the penet- inter-planar distance dwy.
+ration depth for the X-rays [14,15]. The roughness was A full Pseudo-Voigt proﬁle ﬁt of two reﬂections with
+removed by a careful polishing with a very small load background correction was done as well as a cross-
+using 0.25mm diamond suspension as the last polishing correlation after corrections with respect to absorption,
+step. The e Vect on the residual stress state of this background, Lorentz and polarization [13]. XRD data
+polishing procedure was observed as a small increase were collected for each coating before and after thermal
+towards the compression state when comparing the cycling. It should be mentioned that the XRD
+surface coating stress before and after the polishing strain/stress measurements are limited to the near-sur-
+(generally less than 20 %of the stress value measured face regions of the coating due to the low X-ray penetra-
+on the original rough surface). tion in zirconia (typically limited to several micrometres
+in depth, depending on the porosity). Therefore, the
+2.4. Residual stress analysis — modelling results from the XRD were compared to the stress
+modelled at the surface position of the top coating, and
+The simulation of residual stresses developed during
+the plasma-spraying coating deposition is based on a
+ﬁnite element program to solve the unsteady heat con-
+duction equation. With the computed temperature gradi-
+ents in incremental time steps of the plasma spraying
+process, a biaxial elasto-plastic thermal stress model is
+used to calculate the stress distribution within the
+plasma-sprayed coating, using temperature-dependent
+physical properties. To predict the thermal residual stress
+proﬁle during and after thermal cycling of the TBC
+system, a two-part numerical model was used. First, the
+temperature proﬁle through the multilayered structure
+was numerically calculated from the solution of the one-
+dimensional heat transfer equation with constant bound-
+ary conditions using a ﬁnite di Verence code (an implicit
+approach, the Crank–Nicolson method, was chosen
+because it provides a second-order accuracy in both
+Fig. 3. Typical d-spacing of the tetragonal [620] crystallographic planespace and time). Second, the coating thermal residualas function of di Verenty-tilts of the TBC sample (measurement atstress was computed from the temperature history ofcoating surface). Two measurements are shown: one for an
+the sample using isotropic and temperature-dependent as-deposited TBC and one after thermal cycling. The slopes indicate
+an increase in compressive stress after the thermal cycling process. physical properties (see Table 3) from data reported in
+
+107 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+Table 3
+Physical properties (at room temperature) for the modelled materials
+Physical property Ni alloy NiCoCrAlY Al2O3Cr2O3ZrO2Y2O3
+Density (kg m−3) 8230 8100 3970 5210 5700
+Thermal Conductivity ( W m −1K−1) 13.4 12.5 3.6 1.2 1.8
+Heat Capacity (J kg −1K−1) 419 400 779 815 450
+Emissivity 0.5 0.5 0.7 0.75 0.8
+Young’s modulus (GPa) 214 170 380 265 70
+Poisson ratio 0.31 0.25 0.25 0.29 0.23
+Thermal expansion coefficient (10 −6K−1) 12 12.6 5.4 8.68 8.6
+Yield stress Rp0.2 %(MPa) 360 300 300 300 138
+the literature [17–21]. The stress in each element of the by ten passages of the plasma gun for the spraying of
+the zirconia top coating at 700 K. At the end of the coating/substrate system is obtained by solving the n
+independent equations resulting from the equilibrium coating deposition, the coating system was cooled down
+to room temperature. The simulation using temperature- condition, the strain compatibility at each interface and
+the equilibrium of bending moments [15,22], as repre- dependent physical properties (see Table 3) shows a
+good agreement with the measured temperature proﬁle. sented in the following equations:
+From the temperature measurements and simulations,
+it can be seen that the general trend is the same during ∑
+i=1nFi=0( 2)
+spraying of the metallic bond coating and the ceramic
+top coating, and an increase in substrate temperature ei=ei+1(3)
+occurs during the ﬁrst pre-heat passages of the plasma
+gun. During the spraying process, there is a rapid ∑
+i=1nMi+∑
+i=1nFiA∑
+j=1itj=1
+2tiB=0. (4)
+temperature decrease for the individual powder particles,
+from the melting temperature to the temperature of the
+underlying material. Simultaneously, the temperature of
+the underlying material is increased due to the heat3. Results and discussionconduction. The mean substrate temperature slowly
+decreases as the insulating zirconia layer increases in3.1. Temperature during plasma-spraying depositionthickness (Fig. 4). This is experimentally observed and
+is predicted by our numerical model.Fig. 4 shows the measured substrate temperature and
+the simulated temperature at the same location in the
+3.2. Residual stresses in the as-deposited coatings Inconel substrate (1 mm from the uncoated surface)
+during the spraying of the top coating. The experiment
+The residual stress for the as-deposited coatings was involved pre-heating the substrate to 950 K, followed
+measured by X-ray di Vraction at room temperature,
+and the results show that the level of stress at the top
+coating surface was very low for both the traditional
+and duplex PVD-PS thermal barrier coatings. The stress
+changed from about 40 to −240 MPa with increasing
+substrate temperature during deposition from 500 to
+900 K ), which was in agreement with the results of
+stress modelling (see Fig. 5). Tensile stresses within the
+ceramic coating, deposited on the substrate kept at
+500 K, indicate a greater degree of shrinkage of the
+coating as compared with the substrate. The opposite
+eVect, leading to compressive residual stresses within
+the coating, is observed at 900 K.
+The experimentally determined residual stresses were
+found to be lower than the calculated residual stresses.
+However, from Fig. 5, the correlation is acceptable,
+taking into account several modelling assumptions [8,17]
+and some degreee of uncertainty in the zirconia plasma- Fig. 4. Measured and modelled substrate temperature evolution during
+the deposition of the yttria stabilized zirconia top coating. sprayed coating physical properties, such as the in-plane
+
+108 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+processes, we measured the residual stress in the samples
+after each manufacturing process step. For the duplex
+PVD-PS thermal barrier coatings, the residual stresses
+within the PVD bond coating were measured by XRD,
+micro-Raman spectroscopy and laser microdisplacement
+(substrate curvature). The PVD bond coating has an
+in-plane compressive residual stress after the deposition
+(about−300 MPa), which is mainly due to the atomistic
+deposition process (see discussion below and Table 4).
+3.3. Residual stresses in the thermally cycled coatings
+The residual stresses after thermal cycling were deter-
+mined for the two types of TBCs. In the case of the
+duplex PVD-PS thermal barrier coating, the stress was
+measured for all the layers including the oxide scale
+Fig. 5. Comparison between the measured and the modelled results ongrown during the high-temperature testing.residual stress at the top coating surface for several TBC systems depos-During thermal cycling, it is important to analyse theited at di Verent substrate temperatures. Zirconia APS and zirconia IPS
+coating stress within the three layers: the growing oxide means plasma-sprayed zirconia (by atmospheric and inert gas tech-
+nique, respectively) deposited on Inconel 617 pre-coated with the PVD interlayer, the bond layer and the plasma-sprayed top
+coatings. NiCoCrAlY /zirconia is the conventional TBC deposited onto coat. In the case of duplex PVD-PS coatings, the
+Inconel 617.Cr2O3layer grows between the PVD layer and the
+metallic substrate (Inconel 617 which is a chromia
+forming alloy), by oxygen di Vusion through the PVD Young’s modulus and the thermal conductivity [17,18].
+In fact, modelling of thermal stresses requires knowledge layer [3,12]. We assume that the volume increase due to
+the oxidation of the chromium is relatively low, and of material elastic properties such as stress–strain data
+ranging from room temperature to a very high temper- therefore Cr2O3layer is stress-free at the growth temper-
+ature. During the cooling cycle, a compressive stress ature. The modelling results show that the as-deposited
+coatings have a linear stress gradient with a higher develops within the Cr2O3layer due to the CTE mis-
+match of coating and substrate [15]. The residual stresses compressive stress at the interface, decreasing to very
+low levels at the surface, in agreement with earlier work within the chromia layer obtained ( −1680 MPa by
+Micro-Raman spectroscopy and −2060 MPa by XRD [7,16,23–25]. Since it is important to develop a funda-
+mental understanding of the stress generation during all analysis) are in good agreement with the numerical
+model results (approximately −1800 MPa) [14,15]. For steps of the coating deposition and thermal cycling
+Table 4
+Residual stress in individual layers in the as-deposited and thermally cycled state of Duplex PVD /PS thermal barrier coatings as determined by
+several methods
+State of the layer Layer type a Model calculation X-ray di Vraction Raman spectroscopy Curvature laser
+(MPa) (MPa) (MPa) transducer (MPa)
+As-deposited PVD layer – −280 −320 −270
+As-deposited PVD-P layer – −1200 −1300 −1580b
+After thermal cycling at 1000 °C PVD layer −640 −800 −760 –
+As-deposited APS-5 52 38 – –
+As-deposited APS-7 12 10 – –
+As-deposited APS-9 −5 −17 – –
+As-deposited IPS-9 −5 −25 – –
+After isothermal cycling at 1100 °C APS-5 −280 −240 – –
+After isothermal cycling at 1000 °C IPS-9 −230 −108 – –
+After rapid thermal cycling at 1000 °C APS-7 −120 −71 – –
+After thermal cycling Cr2O3−1800 −2060 −1680 –
+After thermal cycling Cr2O3c –−1100 to−2500 – –
+aThe code PVD-P means that the substrate was polished with SiC-P1200; otherwise, it was grit-blasted APS-5, APS-7. IPS-9, etc. means the
+mode of deposition of the ZrO2–8 wt%Y2O3top coat (e.g. APS-5 is an atmospheric plasma-sprayed zirconia coating deposited at 500 K, IPS-9 is
+a high-pressure plasma spraying coating deposited at 900 K, etc.).
+bThin zirconia PVD coating measured on a thin glass substrate.
+cValues from Refs. [26,27] reported as chromia scales grown on NiCr and Inconel alloys.
+
+109 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+Table 5
+Residual stress in the as-deposited and thermally cycled state of conventional NiCoCrAlY /zirconia plasma-sprayed thermal barrier coatings as
+determined by numerical modelling and the X-ray di Vraction technique
+State of the layer Layer type Model calculation (MPa) X-ray di Vraction (MPa)
+As-deposited APS-5 top coat 52 31
+As-deposited APS-7 top coat 12 10
+As-deposited APS-9 top coat −5 −12
+As-deposited IPS-7 top coat 12 4
+As-deposited NiCoCrAlY 50 80–120 a
+After isothermal cycling at 1100 °C APS-7 top coat −280 −110
+After rapid thermal cycling at 900 °C APS-5 top coat −100 −62
+After rapid thermal cycling at 900 °C IPS-7 top coat −100 −73
+As-deposited TBC-lit.b 10–20 10–35
+As-deposited TBC-lit.c −40 to 40 −10–25
+After thermal cycling TBC-lit. b – −150
+After thermal cycling TBC-lit. d – −290
+After thermal cycling Al2O3scale −2800 −2500 to−3300e
+aResult from Ref. [7] measured by the layer-by-layer removal method.
+bValue from Ref. [16] reported to NiCoCrAlY /ZrO2–7 wt%Y2O3on Al–12 %Si piston heads.
+cValue from Ref. [23] reported to NiCrAlY /ZrO2–7 wt%Y2O3on Ni alloy.
+dValue from Ref. [30] reported to NiCoCrAlY /ZrO2–8 wt%Y2O3on Inconel 600.
+eXRD results from Refs. [28,29] reported as alumina scales grown on NiCr alloys.
+the alumina layer grown on top of the NiCoCrAlY measured values for the as-deposited coatings and not
+as high as for the furnace cycled coatings. Low values bond coat, the numerical model gave a higher stress
+level of about−2800 MPa, which is consistent with the of about −70 to−120 MPa were determined experi-
+mentally for both traditional and duplex PVD /PS TBCs diVerent elastic properties of alumina scales. After ther-
+mal cycling, the PVD bond coating showed an increase subjected to a low number of cycles or short periods at
+high temperature. The surface zirconia stress increased in compressive stress, probably due to stress relaxation
+during the high-temperature exposure (see Tables 4 and after prolonged heat treatments or after a large number
+of thermal cycles at high temperature ( −183 to 5 and Fig. 6).
+When the TBC system is cooled down to room −240 MPa), which is in agreement with the model
+calculations (about −280 MPa, see Fig. 6). temperature after a high-temperature exposure (without
+thermal cycling), the PS zirconia coating develops a Let us consider the stress calculation of the plasma-
+sprayed top coating. The zirconia top coating is in a compressive stress of about −120 MPa, lower than the
+Fig. 6. Residual stress evolution for conventional TBCs and duplex PVD /PS thermal barrier coatings as a function of the thermal treatment.
+
+110 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+tensile stress state at working temperatures of 1100 °C. Thermal cycling allows the stresses to be relaxed at high
+temperatures (this is believed to be due to microcracking During heat treatment, it is assumed that the coating
+relaxes almost immediately, by microcracking, to a of the ceramic coating and creep mechanisms of the
+metallic bond coating) such that on cooling down to tensile stress level of about 140 MPa, and during pro-
+longed heat treatment, the thermal stress is relaxed by room temperature, an in-plane biaxial compressive stress
+will arise due to the di Verence in CTE between the creep within the metallic substrate and eventually within
+the coating [8,10,31]. Stress relief by oxide creep is likely substrate and ceramic coating. The measurements for
+thermally cycled TBCs were in good agreement with the to be much less signiﬁcant because of the relatively low
+rate of oxide creep at these high temperatures as com- residual stresses calculated using a thermal stress model
+for multilayered systems subjected to thermal cycling pared with metal creep rates since both the metallic
+substrate and zirconia coating are held at a maximum processes. No signiﬁcant di Verences were found for the
+residual stress in the zirconia top coating (as-deposited temperature for a short period [31–33].
+A tensile stress in the zirconia coating will cause and after thermal cycling) in either the traditional TBC
+or the duplex PVD-PS TBC. through-thickness cracks [10,34]. The coating stress
+relief mode at high temperature is believed to be cracking
+of the brittle plasma-sprayed zirconia top coating.
+Microcracking for ceramic coatings undergoing thermal
+cycling was detected by acoustic methods by other References
+authors [35]. Due to this stress relaxation at high
+temperature, a compressive thermal stress is then again [1] P. Vincenzini, Industr. Ceram. 10 (1990) 113.
+[2] J.T. DeMasi-Marcin, D.K. Gupta, Surf. Coat. Technol. 68–69 generated within the coating during the cooling pro-
+(1994) 1. cedure (see Fig. 6, Tables 4 and 5). After the heat
+[3] M. Andritschky, V. Teixeira, L. Rebouta, H.P. Buchkremer,treatment, the top coating develops on cooling a higherD. Sto ¨ver, Surf. Coat. Technol. 76–77 (1995) 101.compressive stress due to the relaxation processes at[4] V. Teixeira, M. Andritschky, H. Gruhn, W. Mallener, H.P. Buch-high temperature. The stress model gives −280 MPa kremer, D. Sto ¨ver, in: C. Berndt (Ed.), Proc. 8th National Ther-
+mal Spray Conf., ASM, Houston, TX, 1995, p. 515. within the upper layer of the PS top coating, which
+[5] S. Kuroda, T.W. Clyne, Thin Solid Films 200 (1991) 49. agrees well with the XRD measurement of a TBC tested
+[6] A.G. Evans, J.W. Hutchinson, Int. J. Solids Struct. 20 (1984) 455.for a long period at 1100 °C without any visible damage[7] M.D. Thouless, J. Vac. Sci. Technol. 9 (1991) 2510.(about−240 MPa). As can be seen in Fig. 6, there is a[8] P. Bengtsson, T. Johannesson, J. Thermal Spray Technol. 4 (3)general tendency for an increase in compressive residual (1995) 245–251.
+[9] R.A. Miller, J. Am. Ceram. Soc. 67 (1984) 517. stress after furnace cycling for the duplex PVD /PS TBCs
+[10] V. Teixeira, M. Andritschky, H.P. Buchkremer, D. Sto ¨ver, Failure (and also observed for the conventional TBCs). An
+Mechanisms in Thermal Cycled TBCs, J. Lecomte-Beckers,annealed TBC, generally, presents a higher value ofF. Schubert, P.J. Ennis (Eds.), Materials for Advanced Powerin-plane compressive stress (see Tables 4 and 5) possiblyEngineering 1998, Proc. 6th Lie `ge COST Conf. Vol. 5-III, Publ.
+due to a lower coating damage induced by the thermal Forschungszentrum Ju ¨lich- Central Library, Ju ¨lich, 1998,
+pp. 1601–1610. cycling process (occurrence of microcracking and buck-
+[11] B.C. Wu, E. Chang, C.H. Chao, M.L. Tsai, J. Mater. Sci. 25 ling at the interfaces).
+(1990) 1112–1119.
+[12] V. Teixeira, M. Andritschky, L. Rebouta, H.P. Buchkremer,
+D. Sto ¨ver, in: Proc. 3rd European Congress on Thermal Plasma
+4. Conclusion Processes,-TPP3, Neuschu ¨tz, Aachen, 1995, p. 445. VDI Ber-1166.
+[13] I.C. Noyan, J.B. Cohen, Residual Stress: Measurement by
+DiVraction and Interpretation, Springer, Berlin, 1987. A numerical model predicting the thermal residual
+[14] V. Teixeira, M. Andritschky, W. Fischer, H.P. Buchkremer,stresses within plasma-sprayed TBCs was applied toD. Sto ¨ver, T. Ericsson (Ed.), Proc. 5th Int. Conf. Residualevaluate the residual stresses generated in the zirconiaStresses-ICRS’5, Linko ¨ping, Sweden Vol. 1 (1997) 436–441.top coating after deposition. The model proposes that [15] V. Teixeira, M. Andritschky, W. Fischer, D. Sto ¨ver, Y.M. Haddad
+(Ed.), Advanced Multilayered and Fibre-reinforced Compos- a stress gradient exists through the coating thickness,
+ites — Problems and Prospect Vol. 3 /43 (1998) 415–430. i.e. the stresses change gradually to an in-plane compres-
+[16] P. Scardi, M. Leoni, L. Bertamini, M.M. Marchese, Surf. Coat.sive stress towards the interface. The residual stress inTechnol. 86–87 (1996) 109–115.the as-deposited top coating changed from tensile to[17] H.J. Groß, W. Mallener, D. Sto ¨ver, R. Vaßen, in: Proc. 5thcompressive with increasing substrate temperature. The National Thermal Spray Conf., ASM International, Anaheim,
+USA, 1993, p. 581. correlation between modelled results and XRD measure-
+[18] D. Schneider, T. Schwarz, H.P. Buchkremer, D. Sto ¨ver, Thin ments was found to be acceptable, both revealing the
+Solid Films 224 (1993) 177.same tendency with the variation of substrate temper-[19] Thermophysical Properties of Matter, Y.S. Touloukian (Ed.),ature during deposition and coating thicknesses.TPRC Data SeriesIFI, Plenum, New York, 1970.
+It was shown that the residual stresses are dependent [20] G. Samsonov, The Oxide Handbook, IFI-Plenum Data Company,
+New York, 1982. on the thermal history of the thermal barrier coating.
+
+111 V. Teixeira et al./Surface and Coatings Technology 120–121 (1999) 103–111
+[21] Metals Handbook, 9th edition. Vol. 3 ASM, Metals Park, OH, [30] A.H. Bartlett, R.D. Maschio, J. Am. Ceram. Soc. 78 (4) (1995)
+1980.. 1018.
+[22] V. Teixeira, M. Andritschky, W. Fischer, D. Sto ¨ver, H.P. [31] G. Kerkho V, R. Vaßen, C. Funke, D. Sto ¨ver, Materials
+Buchkremer, in: Proc. 10th National Thermal Spray Conf.for Advanced Power Engineering 1998, J. Lecomte-Beckers,
+NTSC’97, ASM International, Indianapolis, IN, 1997, p. 839.F. Schubert, P.J. Ennis (Eds.), Proc. 6th Lie `ge COST Conf.[23] M. Levit, I. Grimberg, B.Z. Weiss, Mater. Sci. Eng. A206Vol. 5-III, Publ. Forschungszentrum Ju ¨lich, Ju ¨lich, 1998,(1996) 30–38.pp. 1669–1677.[24] F. Kroupa, J. Thermal Spray Technol. 6 (3) (1997) 309–319.[32] J.H. Stout et al., Mater. Sci. Eng. A120 (1989) 193.[25] P. Bengtsson, C. Persson, Surf. Coat. Technol. 92 (1997) 78.[33] A.M. Freborg, B.L. Ferguson, W.J. Brindley, G.J. Petrus, Mater.[26] U. Marewski, Forschungszentrum Ju ¨lich, 52425 Ju ¨lich, Germany,
+Sci. Eng. A245 (1998) 182.Report Ju ¨l-2330, (1989).
+[34] K. Kokini, Y.R. Takeuchi, B. Choules, Surf. Coat. Technol. 82 [27] C. Liu, A.M. Huntz, J. Lebrun, Mater. Sci. Eng. A160 (1993) 113.
+(1996) 77. [28] A.M. Huntz, J.L. Lebrun, A. Boumaza, Oxid. Met. 33 (1990) 321.
+[29] K.L. Luthra, C.L. Briant, Oxid. Met. 26 (1986) 397. [35] C.C. Berndt, J. Mater. Sci. 24 (1989) 3511.

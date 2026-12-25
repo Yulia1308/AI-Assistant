@@ -1,0 +1,434 @@
+Tribology International 37 (2004) 77–84
+www.elsevier.com/locate/triboint
+Improvement in wear resistance of plasma sprayed yttria stabilized
+zirconia coating using nanostructured powder
+J.F.Lia, H.Liaoa,∗, X.Y.Wanga, B.Normanda,V .J ib, C.X.Dingc, C. Coddeta
+aLERMPS, Universite ´de Technologie de Belfort-Montbe ´liard, 90 010 Belfort, France
+bEcole Nationale Supe ´rieure d’arts & me ´tiers de Paris, 75013 Paris, France
+cShanghai Institute of Ceramics, Chinese Academy of Sciences, Shanghai 200050, China
+Received 17 April 2002; received in revised form 23 June 2003; accepted 10 July 2003
+Abstract
+Plasma sprayed yttria stabilized zirconia coatings were prepared using nanostructured and conventional powders with optimized
+process parameters for the highest deposition efﬁciency, the smallest porosity and the highest microhardness. The tribological
+properties of these coatings against 100C6 steel were then tested with a ball-on-disc arrangement. Results showed that although
+the friction coefﬁcients of the coatings sprayed using the nanostructured powder were slightly different from those of the coatings
+sprayed using the conventional powder, the former coatings were more wear resistant than the latter coatings. The wear mechanisms
+of all the coatings were explained in terms of adhesion-induced spallation and micro-fracturing of lamellae. The improvement in
+wear resistance of the coatings sprayed using the nanostructured powder could be mainly ascribed to the decrease of micrometer-
+sized defects such as pores and interlamellar and intralamellar cracks in the coatings.
+2003 Elsevier Ltd. All rights reserved.
+Keywords: Friction and wear; Plasma spraying; Yttria stabilized zirconia; Nanostructured powder
+1. Introduction
+Thermally sprayed coatings conventionally using 10–
+100µm sized starting powders have been widely prac-
+ticed for many years to prepare metallic and ceramic
+coatings applied as wear-resistant surface layers [1].
+Correspondingly, signiﬁcant study has related friction
+and wear behaviour of thermal sprayed coatings to
+operating conditions such as applied load, sliding velo-
+city, temperature and lubricated media [2–6]. This
+research has improved the understanding of the tribolog-
+ical properties of thermal sprayed coatings and conse-
+quently promoted the development and applications of
+these coatings.
+Over the past years, industrial trends have required
+moreand morewear-resistantcoatings.Using nanostruc-
+tured powders as feedstocks for thermal spraying is
+∗Corresponding author. Tel.: +33-3-84-58-32-42; fax: +33-3-84-
+58-32-86.
+E-mail address: hanlin.liao@utbm.fr (H. Liao).
+0301-679X/$ - see front matter 2003 Elsevier Ltd. All rights reserved.
+doi:10.1016/S0301-679X(03)00138-5expected to be an effective approach to deposit more
+wear-resistant coatings. This is because coatings with
+thinner lamellae and improved microstructures may be
+obtained when the nanometer-sized grains or particles
+are reconstituted into micrometer-sized agglomerates
+and used as the starting powders for thermal spraying
+[7–9]. In fact, Wang et al. [10]have conﬁrmed that the
+abrasive wear resistance of the coatings produced using
+nanostructured Al 2O3/TiO2powder was greatly
+improved compared to coatings produced using conven-
+tional Al 2O3/TiO2powder.
+Because of a low density and high hardness, stiffness,
+strengthand refractoriness,zirconia-basedceramicshave
+been regarded as potential candidate materials for tribol-
+ogical applications [11]. Plasma sprayed yttria stabilized
+zirconia coatings have been used in engines and gas tur-
+bines as thermal barrier coatings. The coatings sprayed
+onto cylinder liners could enhance the thermal efﬁciency
+of internal combustion engines and meanwhile increase
+the service life of piston ring/cylinder liner pairs [12].
+In previous work [13],the plasma sprayingof nanostruc-
+tured yttria stabilized zirconia powders was investigated
+
+78 J.F. Li et al./Tribology International 37 (2004) 77–84
+and compared with that of the conventional powder. It
+was found that the nanostructured powder clearly
+improved the deposition efﬁciency, coating microstruc-
+ture and microhardness. In the present work, the coat-
+ings, optimised with respect to deposition efﬁciency,
+porosity and microhardness, were sprayed onto medium
+carbonsteeldiscsusingboth thenanostructuredandcon-
+ventional powders. Subsequently, the friction and wear
+behaviour of these coatings under sliding against 100C6
+steel was studied.
+2. Experimental procedure
+2.1. Coating preparation
+All the coating samples were prepared using a Sulzer-
+Metco F4-MB (Sulzer-Metco, Switzerland) plasma gun
+mounted on an ABB IRB2400 robot (ABB, Sweden).
+They were sprayed onto medium carbon steel discs of
+65 mm in diameter and 5 mm in thickness initially grist-
+blasted by alumina abrasive. Prior to the spraying of the
+yttria stabilized zirconia coatings, an MCrAlY (Sulzer-
+Metco AMDRY 345) layer was applied as bond coating
+to enhance adhesion and reduce thermal expansion mis-
+match between the substrate and the ceramic coatings.
+The thickness of the bond coating was around 100 µm
+on average, and the topyttria stabilized zirconiacoatings
+were in the range of 300 to 450 µm.Table 1lists the
+samplecodes,startingpowdersandplasmasprayprocess
+parameters of the yttria stabilized zirconia coatings and
+the MCrAlY bond coating.
+The nanostructured powder (7%Y 2O3-ZrO2) was syn-
+thesized using the co-precipitation method and then
+reconstituted into micrometer-sized agglomerates by
+spray drying [13]. The conventional powder was the
+commercially available Sulzer-Metco 204NS-G powder
+(8%Y 2O3-ZrO2).Fig. 1illustrates the scanning electron
+microscopy (SEM) micrographs of the two kinds of
+yttriastabilizedzirconiastartingpowders.Themajor dif-
+ference between the two powders was the density.
+Becauseof manyempty spaces, thedensityof thenanos-
+tructured powder was one half that of the conventional
+powder. Based on previous work [13], for the nanostruc-
+Table 1
+The sample codes, starting powders and plasma spray process parameters
+Code Starting powder Current (A) Ar ﬂow rate H 2ﬂow rate Spray distance Powder feed rate
+(l/min) (l/min) (mm) (g/min)
+N1 Nanostructural powder 620 30 8 90 18.4
+N2 Nanostructural powder 620 30 13 90 18.4
+C1 Conventional powder 620 30 8 90 46.0
+C2 Conventional powder 620 30 13 90 46.0
+Bond coating Sulzer Metco AMDRY 345 600 55 8 90 40.0
+Fig. 1. The SEM micrographs of (a) the reconstituted nanostructural
+powder and (b) the conventional Sulzer-Metco 204NS-G powder.
+tured powder, the N1 coating had optimal deposition
+efﬁciency (74.1%), and the N2 coating had the optimal
+porosity and microhardness. For the conventional pow-
+der, the C2 coating had all the optimal deposition
+efﬁciency (about 52%), porosity and microhardness. The
+C1 coating was sprayed to compare with the other
+three coatings.
+
+79 J.F. Li et al./Tribology International 37 (2004) 77–84
+2.2. Coating characterization
+The microstructure, phase composition, porosity and
+microhardness of the yttria stabilized zirconia coatings
+were characterized. The preparation of the cross sections
+ofthe coatingswas thesame asdescribed in theprevious
+paper[13]. The microstructure of the coatings was
+observed with a Nikon optical microscope (OM, Nikon,
+Japan), and their porosity was measured using an image
+analysis method [13]. The microhardness measurement
+was operated by indenting the coating cross sections at a
+load of 2.942 N for 15 s using a Leitz RZD-DO Vickers
+hardnesstester(Leitz,Germany).Thephasecomposition
+of the coatings was determined by X-ray diffraction
+(XRD) employing a Simens D500 diffractometer
+(Simens, Germany) with Co K αradiation, and the aver-
+age grain size of the coatings was estimated basing on
+the XRD peak broadening according to the Scherrer for-
+mula[9]. The phase composition at worn surface was
+examined by a Seifert TS4 high resolution micro beam
+XRD equipment with Cr K αradiation (l=0.227 nm)
+within an irradiated surface 1 mm ×2 mm.
+2.3. Friction and wear tests
+A friction and wear test was carried out using a ball-
+on-disc arrangement on a CSEM tribometer (CSEM,
+Switzerland). The ball samples were 6 mm in diameter
+100C6 steel balls. Prior to the friction and wear tests,
+the coatings were ground using SiC sandpaper and then
+polished using diamond slurries down to an average sur-
+face roughness of 1.6–2.2 µm.
+Fig. 2. The OM micrographs of the cross sections of the four coatings: (a) N1, (b) N2, (c) C1 and (d) C2. From left-to-right, for each micrograph,
+the layers are stabilized zirconia, bond coat, and substrate
+Fig. 3. The XRD patterns of the two starting powders and the four
+coatings.
+The experiments were performed under the following
+conditions: room temperature, air environment, applied
+load of 10 N and sliding velocity 1.0 m/s. During the
+test, the friction force samples were directly measured
+with a sensor and fed into a computer at a frequency of
+12 values per min. The friction force data were simply
+divided by the applied loads to give the friction coef-
+ﬁcients. The wear rates represent the worn volumes per
+unit of the applied load and of the sliding distance. The
+cross-sectional areas of the worn tracks were measured
+using a Taylor Hobson Surtronic 3P proﬁlometer (Rank
+Taylor Hobson Ltd., UK), and then multiplied by the
+length (perimeter) of the worn tracks to give the total
+worn volumes. In addition, the worn surfaces and debris
+
+80 J.F. Li et al./Tribology International 37 (2004) 77–84
+of the frictional pairs were observed with a JEOL JSM-
+5800LV scanning electron microscopy (SEM, JEOL,
+Japan) to investigate the wear mechanisms.
+3. Results and discussion
+3.1. Coating characterization
+Fig. 2shows the microstructure of the four coatings
+as revealed by optical microscopy. It seems the nanos-
+tructured powder improves the microstructure of the
+coatings. Among the four coatings, the N2 coating is the
+densest and exhibits the least pores and interlamellar and
+intralamellar cracks, and the C1 coating is the most
+porous and possesses the most interlamellar and intrala-
+mellar cracks. Although the N1 and C2 coatings contain
+similar porosity, the former coating apparently has fewer
+interlamellar and intralamellar cracks than the latter.
+Fig. 3shows the XRD patterns of the two starting
+powders and the four coatings. Besides the main non-
+transformable tetragonal phase, both powders contained
+some monoclinic phase. The four coatings predomi-
+nately consisted of a non-transformable tetragonal phase,
+but very weak diffraction peaks of monoclinic phase
+could be detected from the N1 and C1 coatings.
+Table2presentstheresultsoftheporosity,microhard-
+ness, and averagegrain size of the coatings.The porosity
+of various coatings was in good agreement with their
+microstructure as shown in Fig. 4. Despite almost ident-
+ical porosity, the N1 coating sprayed using the nanos-
+tructured powder had a higher microhardness than the
+C2 coating sprayed using the conventional powder.
+Althoughtheaveragegrainsizemeasuredbased onXRD
+peak broadening gives only an estimate of the grain size
+[14], the apparent difference among the average grain
+size of N1, N2 and C2 coatings is obvious. The grains
+of the N1 coating should be the smallest overall, those
+of theC2 coatingthelargest, and thoseof theN2 coating
+between those of the N1 and C2 coatings.
+Table 2
+The porosity, microhardness and average grain size of the coatings
+Coating code PorosityaHv0.3aAverage grain Wear rate
+size (nm) 10/H110025mm3N/H110021m/H110021
+Mean Std. Dev. x-95 x +95 Mean Std. Dev. x-95 x +95
+(%) (%) (%) (%) (kg/mm2) (kg/mm2) (kg/mm2) (kg/mm2)
+N1 5.6 0.9 5.0 6.2 842 112 790 895 35.3 10
+N2 3.6 0.6 3.2 4.1 960 84 920 999 48.0 3.3
+C1 8.8 1.6 7.7 10.0 537 88 495 578 … 18.5
+C2 5.7 0.9 5.0 6.3 721 67 689 752 62.0 12.8
+aFor each coating, 10 images of 321 ×246µm and 20 indentations under the indenter load of 300 grams randomly on the metallographic cross
+section were used to measure the porosity and microhardness, respectively.
+Fig. 4. Typical evolutions of the friction coefﬁcient versus the slid-
+ing distance.
+3.2. Friction and wear
+Fig. 4shows two curves representing the evolution of
+the friction coefﬁcient as a function of the sliding dis-
+tance. The friction coefﬁcient data is somewhat variable.
+Therefore, the average friction coefﬁcients, as shown in
+
+81 J.F. Li et al./Tribology International 37 (2004) 77–84
+Fig. 5. Comparison of the average friction coefﬁcients of the four
+frictional pairs.
+Fig. 5, were used to compare friction behaviour. Some
+differences in the friction coefﬁcients can be observed
+between the coatings sprayed using the nanostructured
+powder and the coatings using the conventional powder.
+But still as shown in Fig. 5, a rather high error can be
+found with statistic calculation. That means there is very
+little difference in friction coefﬁcient between these
+coatings.
+Fig. 6presents the wear rates of the four coatings and
+the 100C6 steel balls mated to them. Among the four
+coatings, the coating N2 was the most wear resistant,
+followed by the coating N1, then the coating C2, and
+Fig. 7. The SEM micrographs of the worn surfaces of the four coatings: (a) N1, (b) N2, (c) C1 and (d) C2.
+Fig. 6. Comparison of the wear rates of the four frictional pairs.
+the coating C1 was the least wear resistant. It should be
+emphasized that the wear rate of the coating N2 was less
+than one fourth of that of the coatings C1 and C2. In
+addition, Fig. 6also revealed that the larger the wear
+rate of the coating, the larger the wear rate of the ball
+mated to the coating.
+3.3. Worn surfaces and debris
+Fig. 7shows the SEM micrographs of the worn sur-
+faces ofthefour coatings.There wereinterlamellarinter-
+faces, fracture fragments and relatively smooth patches
+on these worn surfaces. Some cracks also appeared on
+the worn surfaces and were clearer on the smooth
+
+82 J.F. Li et al./Tribology International 37 (2004) 77–84
+patches. The individual area of the smooth patches on
+theworn surfaces of theN1and N2coatings were appar-
+ently larger than that on the worn surfaces of the C1 and
+C2 coatings. The element Fe was more prevalent on
+these smooth patches than on the other regions of the
+worn surfaces ( Fig. 8). Thus it can be considered that
+these smooth patches resulted from the material trans-
+ferred from the mated balls and then plastically
+deformed due to contact stress. From these worn fea-
+tures, it can be seen that the wear mechanisms of the
+four coatings were all adhesion-induced spallation and
+fracturing of lamellae.
+The wear of the 100C6 steel balls mated to the four
+coatings all showed plastic deformation and ploughing.
+Fig. 9presents the SEM micrographs of the worn sur-
+faces of the 100C6 steel balls against the N2 and C2
+coatings. Besides the plastic deformation and ploughing,
+fragments of the coatings also appeared on the worn sur-
+face.
+Fig. 10shows the SEM micrographs of the worn
+debris of the four frictional pairs. The debris consisted
+of granules smaller than 5 µm (most of them smaller
+than 1µm) and ﬂat particles larger than 10 µm. There-
+fore, the morphology of the debris further conﬁrmed the
+wear mechanisms of the four coatings, the adhesion-
+induced spallationand fracturing of lamellae.The granu-
+lar debris resulted from the lamellae fracturing, and the
+ﬂat debris mainly camefrom theadhesion-induced spall-
+ation of the lamellae.
+3.4. Discussion
+Except for the area of the relatively smooth patches,
+there was no substantial difference on the worn surfaces
+of the various coatings. Thus no obvious difference in
+the friction coefﬁcients of the coatings can be found
+(Figs 5 and 7 ).
+The micrometer-sized defects such as the pores, the
+interlamellar and intralamellar cracks in the coatings
+might act as the cracking origins during sliding. The
+more micrometer-sized defects in the coating, the more
+easily the adhesion-induced spallation took place. The
+fracturing of the lamellae was probably related to the
+phase transformation of zirconia around the contact
+locations of the frictional pairs. According to the micro
+beam XRD analysis ( Fig. 11) a little phase transform-
+Fig.8. The X-ray energy disperse spectra of (a): point A and (b): point B on the worn surface of coating C2 (Fig. 7 (d)).
+Fig. 9. The SEM micrographs of the worn surfaces of (a) the 100C6
+steel ball against coating N2 and (b) the 100C6 steel ball against coat-
+ing C2.
+ation was detected in the worn surface: formation of
+monoclinic phase in both cases: in N1 and C1 coatings,
+but it is difﬁcult to quantify it. Although the non-trans-
+formable tetragonal zirconia is rather stable, it can
+slowly decompose into the equilibrium tetragonal and
+cubic phases during high temperature ( /H110221000°C)
+exposures [15]. Such a high temperature might be
+reached around the contact locations of the frictional
+pairs under the friction and wear tests with the friction
+coefﬁcients shown in Fig. 6 [16] . Consequently,
+microcracking resulting from the phase transformation
+
+83 J.F. Li et al./Tribology International 37 (2004) 77–84
+Fig.10. The SEM micrographs of the worn debris of the four frictional pairs: (a) ball/N1, (b) ball/N2, (c) ball/C1 and (d) ball/C2.
+Fig. 11. Spectra of micro beam XRD of as-received coatings and
+worn surfaces.
+of thefriction-induced tetragonal structure to monoclinic
+occurred around these contact locations and resulted in
+the fracturing of the lamellae [12]. The phase transform-
+ation and microcracking may be somewhat suppressed
+by ﬁner grains in the materials [17]. Therefore, the
+improvement in wear resistance of the coatings sprayed
+using the nanostructured powder could be ascribed to
+both the decrease in the micrometer-sized defects and in
+the grain size. However, comparing the wear rate of the
+coating N1 with that of the N2 coating, it can be seen
+that the decrease in micrometer-sized defects played a
+more important role than the decrease in the grain size
+(Fig. 6andTable 2). It was also the adhesion-induced
+spallation of thelamellae related to the micrometer-sized
+defects that led to the fact that the smooth patchesadhered to the worn surfaces of the N1 and N2 coatings
+were larger than those adhered to the worn surfaces of
+the coatings C1 and C2 ( Fig. 7).
+Fewer pores, interlamellar and intralamellar cracks as
+well as smaller grain size would also improve the
+microhardness of the coatings [18]. Thus the wear rates
+of the coatings, as shown in Fig. 12, appeared to be lin-
+early related to their microhardness.
+4. Conclusion
+The tribological properties of plasma sprayed yttria
+stabilized zirconia coatings using nanostructured powder
+andoptimized processparameters weretestedunderslid-
+Fig. 12. The plot of wear rate versus microhardness of the four coat-
+ings.
+
+84 J.F. Li et al./Tribology International 37 (2004) 77–84
+ing against 100C6 steel and compared with those of the
+coatings sprayed using commercially available powder.
+The friction coefﬁcients of the coatings sprayed using
+the nanostructured powder were almost the same as
+those of the coatings sprayed using the conventional
+powder. However, the former coatings were more wear
+resistant. The wear rate of the most wear resistant coat-
+ing sprayed using the nanostructured powder was less
+than one fourth of that of the coatings sprayed using the
+conventional powders.
+The wear mechanisms of all the coatings were
+explained in terms of adhesion-induced spallation and
+fracturing of lamellae. The more the micrometer-sized
+defects in the coating, the more easily the adhesion-
+induced spallation took place. The fracturing of the
+lamellae was probably related to the phase transform-
+ation of zirconia around the contact locations of the fric-
+tional pairs. The improvement in wear resistance of the
+coatings sprayed using the nanostructured powder could
+be mainly ascribed to the decrease in micrometersized
+defects such as pores, interlamellar and intralamellar
+cracks in the coatings.
+Acknowledgements
+The authors would like to thank the Advanced
+Research Program of Franco-Chinese Cooperation (PRA
+MX02-03, C. CODDET & C. DING)
+References
+[1] Smith RW, Novak RA. Advances and applications in US thermal
+spray technology—Technology and Materials. Powder Metal-
+lurgy International 1991;3:147–55.
+[2] Wang Y, Jin Y, Wen S. The friction and wear performance of
+plasma-sprayed ceramic coatings at high temperature. Wear
+1989;129(2):223–34.
+[3] Normand FV, Coddet C, Nikitine V. Tribological properties ofplasma sprayed alumina-titania coatings: role and control of the
+microstructure. Surface and Coating Technology 2000;123:278–
+87.
+[4] Shui Z, Wang B, Levy A. Erosion–corrosion of thermal spray
+coatings. Surface and Coatings Technology 1990;43/44:859–74.
+[5] Barbezat G, Nicoll AR, Sickinger A. Abrasion, erosion and
+scufﬁng resistance of carbide and oxide ceramic thermal sprayed
+coatings for different applications. Wear 1993;162-164:529–37.
+[6] Li J, Zhang Y, Huang J, Ding C. Mechanical and tribological
+properties of plasma sprayed Cr3C2-NiCr, WC-Co, and Cr2O3
+coatings. Journal of Thermal Spray Technology 1998;7(2):242–6.
+[7] Kear BH, Strutt PR. Chemical processing and applications for
+nanostructured materials. NanoStructured Materials
+1995;6:227–36.
+[8] LaverniaEJ,KabacoffL.ThermalsprayprocessingofNanostruc-
+tured materials. Journal of Thermal Spray Technology
+1998;7(3):291.
+[9] Shaw LL, Goberman D, Ren R, Gell M, Jiang S, Wang Y, Xiao
+TD, Strutt PR. The dependency of microstructure and properties
+of nanostructured coatings on plasma conditions. Surface and
+Coatings Technology 2000;130:1–8.
+[10] Wang Y, Jiang S, Wang M, Wang S, Xiao TD, Strutt PR. Abras-
+ive wear characteristics of plasma sprayed nanostructured
+alumina/titania coatings. Wear 2000;237:176–85.
+[11] Liu H, Xue Q. The tribological properties of TZP—graphite self
+lubricating ceramics. Wear 1996;198:143–9.
+[12] Ahn H, Kim J, Lim D. Tribological behaviour of plasma zirconia
+coatings. Wear 1997;203/204:77–87.
+[13] LiJF.Plasmasprayingofnanostructuredpartiallyyttriastabilized
+zirconia powders, Post-doctor report at LERMPS, Universite ´de
+Technologie de Belfort-Montbe ´liard, France, 2001.
+[14] Lima RS, Kucuk A, Berndt CC. Integrity of nanostructured par-
+tially stabilized zirconia after plasma spray processing. Materials
+Science and Engineering A 2001;313:75–82.
+[15] Chaim R, Ruehle M, Heuer A. Microstructural evolution in a
+zirconium oxide (ZrO2)-12 wt% yttrium oxide (Y2O3) ceramic.
+Journal of the American Ceramic Society 1985;68(8):427–31.
+[16] Mendelson MI. Theoretical evaluation of wear in plasma-sprayed
+titanium oxide (TiO2) against grey cast iron. Wear
+1978;50:71–83.
+[17] Hannink RHJ, Kelly PM, Muddle BC. Transformation toughen-
+ing in zirconia ceramic. Journal of the American Ceramic Society
+2000;83:461–87.
+[18] Lin CK, Leigh SH, Berndt CC. Investigation of plasma sprayed
+materials by Vickers indentation test. in: Ohmori A. , editor.
+Thermal spraying: current status and future trends, High Tem-
+perature Society of Japan, Osaka, Japan, 1995, 903–908.

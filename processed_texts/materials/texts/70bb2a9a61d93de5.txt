@@ -1,0 +1,762 @@
+Effect of the Starting Microstructure on the Thermal Properties of
+As-Sprayed and Thermally Exposed Plasma-Sprayed YSZ Coatings
+Yang Tan, *,wJon P. Longtin, and Sanjay Sampath *
+Center for Thermal Spray Research, State University of New York at Stony Brook, Stony Brook, New York 11 794-2275
+Hsin Wang *
+High Temperature Materials Laboratory, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831-6064
+Thermal barrier coatings (TBCs) experience thermal gradients,
+excessive temperature, and high heat ﬂux from hot gases in tur-
+bines during service. These extended thermal effects induce
+sintering and signiﬁcant microstructure changes, which alter
+the resulting thermal conductivity of the TBCs. To study the
+effects of different starting microstructures on the sintering be-
+havior, plasma-sprayed yttria-stabilized zirconia (YSZ) TBCs
+produced from different starting powders and process parame-
+ters were subjected to thermal aging at several temperatures and
+time intervals, after which their thermal conductivity was mea-
+sured at room temperature. The thermal conductivity results
+were analyzed by introducing the Larson–Miller parameter, that
+describes the creep-like behavior of thermal conductivity in-
+crease with annealing temperature and time. One set of coatings
+was also annealed under the same conditions and the thermal
+conductivities were measured at elevated temperatures. The
+temperature-dependent thermal conductivity data were analyzed
+and used to predict the long-term thermal property behavior for
+a general YSZ coating design.
+I. Introduction
+PLASMA -SPRAYED thermal barrier coatings (TBCs) continue to
+provide substantial beneﬁts to propulsion and land-based
+gas turbines through both performance and efﬁciency
+advantages, as well as life extension of expensive superalloy
+thermo-structural components.1–3As engine operating temper-
+atures increase due to everincreasing performance requirements,
+new failure mechanisms are emerging that approach the service
+limits of the yttria-stabilized zirconia (YSZ) system. In particu-
+lar, the dynamic evolution of the porous YSZ microstructure
+through sintering, with a concomitant increase in thermal con-
+ductivity and a reduction in the mechanical compliance of the
+coating,4,5is a vitally important process to understand for life
+prediction models.
+There has been considerable research examining the effects
+of time and temperature on the microstructural evolution and
+thermo-mechanical changes in such TBCs.2,6–14Generally
+speaking, plasma-sprayed TBCs undergo sintering upon ex-
+tended high-temperature exposure and show a correspondingincrease in their thermal conductivity. The thermal conductivity
+of the TBC shows a creep-like behavior, i.e., a faster increase in
+thermal conductivity at early times that slows at later times.15,16
+This increase can be attributed to several different mechanisms
+depending on the annealing temperature. Impurities can also
+accelerate sintering.17Phase changes tend to be signiﬁcant only
+above 1200 1C. For coatings annealed at or below 1200 1C, the
+thermal conductivity increase is mainly due to closure of the
+pore/crack network,18with a minor phase change contribution.
+Similar observations were made by Ilavsky et al.19on annealed
+plasma-sprayed YSZ coatings. Within the pore/crack network,
+microstructural features are distinguished by different defect
+contact topology, spacing between cracks, and interlamellar
+pore dimensions. Kulkarni and colleagues20,21characterized
+the microstructure of plasma-sprayed YSZ coatings using
+small-angle neutron scattering (SANS) to reveal the role of
+interlaminar cracks and ﬁne interfaces as thermal barriers. On
+the quantiﬁcation of sintering, Eaton et al.22and Zhu and
+colleagues15,16introduced the Larson–Miller parameter (LMP)
+to quantify the increase of thermal conductivity of fully or par-
+tially stabilized YSZ, which will be further developed and ad-
+dressed in this investigation.
+Past studies have contributed signiﬁcantly to our understand-
+ing of YSZ coating systems by examining changes in the micro-
+structure and properties of either freestanding YSZ samples6,7
+or ﬁeld-tested coating systems.15,16However, these studies gen-
+eralized the sintering behavior and have not critically examined
+the microstructural sensitivities. Furthermore, many of these
+studies only included a few distinct test conditions and results,
+particularly with respect to high-temperature thermal conduc-
+tivity changes, and, as such, are difﬁcult to extrapolate to a
+broader set of thermal exposure situations.
+This study is motivated by the fact that different thermal
+spray process parameters can produce a variety of starting
+microstructures and thermal conductivities, which in turn can
+have varying sintering rates upon thermal exposure. New capa-
+bilities in process science have allowed tailoring of the TBC
+microstructure and associated properties.23,24Recent research
+activities point to new capabilities for optimizing thermal con-
+ductivity and compliance through both starting feedstock
+control and plasma spray process optimization.
+It has long been appreciated that different starting powder
+morphologies result in different coating microstructures and
+properties, which can be attributed to the degree of melting,
+the temperature, and the velocity of the particles during the
+plasma spray process. Particle size distribution also plays an
+important role in the resulting microstructure and proper-
+ties.25,26The attributes associated with morphology differences
+have been clariﬁed in the literature and are attributed to the
+nature of the intersplat interfaces. However, it has been ob-
+served that process control can be applied to accentuate this
+microstructural difference without signiﬁcantly modifying the
+overall porosity of the coating.27The evolution of the controlledN. Padture—contributing editor
+*Member, the American Ceramic Society.
+This work was ﬁnancially supported by the GOALI-FRG program sponsored by
+National Science Foundation under award CMMI 0605704. The high-temperature ther-
+mal conductivity measurement conducted at Oak Ridge is supported by the Assistant Sec-
+retary for Energy Efﬁciency and Renewable Energy, Ofﬁce of Vehicle Technologies, as part
+of the High Temperature Materials Laboratory User Program at Oak Ridge National Lab-
+oratory managed by the UT-Battelle LLC for the Department of Energy under contract
+DE-AC05000OR22725.
+wAuthor to whom correspondence should be addressed. e-mail: yangtan@gmail.comManuscript No. 25197. Received September 5, 2008; approved December 17, 2008.JournalJ. Am. Ceram. Soc., 92[3] 710–716 (2009)
+DOI: 10.1111/j.1551-2916.2009.02953.x
+r2009 The American Ceramic Society
+710
+
+microstructure during aging is addressed in this work for both
+ambient- and high-temperature thermal conductivity.
+When fabricating coatings, the ideal situation is to have op-
+timized, unchanging spray parameters on large and ﬂat compo-
+nents. This situation will produce the most consistent and
+uniform coating. However, it is often impossible to maintain
+such optimal process conditions with non-ﬂat surfaces, such as
+engineering components with irregular shapes and complicated
+geometries. The parameters that vary in such cases include the
+angle of impact, spraying distance, feed rate, and total coating
+thickness. A variation in these spray parameters can, in turn,
+affect the coating porosity, thermal conductivity, modulus,
+residual stress, etc. The relationship between process parame-
+ters and the resulting coating properties can be studied by spray-
+ing several coatings with different parameters and by
+characterizing the resulting coatings.
+In this paper, we investigate how such varied starting micro-
+structures evolve during sustained thermal exposure at various
+temperatures and durations. To accomplish this, a series of tai-
+lored microstructures were fabricated by varying the starting
+powder feedstock morphology and process conditions, including
+spray distance, angle of impact, feed rate, and coat thickness.
+Details of the processing strategy are reported elsewhere.23A
+secondary ongoing objective of this investigation is to develop a
+relationship between coating thermal conductivity and anneal-
+ing conditions in practical service, and make it possible to:
+(a) predict coating thermal behavior with an arbitrary heat
+treatment history for any coating system; (b) predict sintering
+behavior at high temperatures based on ambient temperature
+data; and (c) enable comparisons of studies by different re-
+searchers for both TBC materials and other porous ceramics.
+II. Experimental Procedure
+(1) Thermal Spray Coatings
+In this study, YSZ (7–8 wt% Y 2O3) powders in two mo-
+rphologies, fused and crushed (F&C) with particle size 10–75
+mm (Saint Gobain, Valley Forge, PA), and plasma-densiﬁed
+hollow spheres (HOSP) with particle size 10–75 mm( S u l z e r
+Metco, Westbury, NY) were plasma sprayed to fabricate the
+thermal spray coatings. For all coatings, a 7MB torch (Sulzer
+Metco) with an 8 mm nozzle was used with the following
+parameters: primary gas N 2, 47.6 slpm; secondary gas H 2,
+5.6 slpm; carrier gas N 2, 4.5–4.9 slpm; current, 550 A, voltage,
+69.5–70.5 V.
+To examine the microstructural sensitivity of annealing, ﬁve
+coatings were made from F&C YSZ powders and one coating
+from HOSP powder. All coatings analyzed in this work are
+listed in Table I. The coatings are referred to by an arbitrary
+designator ranging from 1 to 6. The HOSP (No. 1) and one of
+the F&C coatings (No. 2) are made with standard spraying pa-
+rameters. The other F&C coatings were processed by varying
+only one non-particle-state parameter: decreased angle of im-
+pact at 70 1for No. 3 (standard 90 1), a smaller spray distance at
+100 mm for coating No. 4 (standard 130 mm), doubled coatingthickness for No. 5 (standard 0.44–0.46 mm), and a lower feed
+rate at 10 g/min for No. 6 (standard 30 g/min),
+All coatings were isothermally heat treated in freestanding
+form in an air atmosphere in a commercial tube furnace
+equipped with thermocouples to verify temperature accuracy
+and stability. The heat-treatment temperatures in this work were
+selected to be 1050 1,1 1 0 01, 11501,a n d1 2 0 0 1C. These temper-
+atures were chosen because the working temperatures of most
+YSZ coatings are in or very close to this range, and below
+12001C, the phase change for YSZ is not signiﬁcant.19All heat-
+ing and cooling rates were maintained at 15 1C/min.
+(2) Microstructure Characterization
+YSZ-based TBCs represent a two-phase composite consisting of
+ceramic and air, which results in a heterogeneous and anisotro-
+pic material with many discontinuities and interfaces at the mi-
+cro- and nano-scales. The large number of pores, interlaminar
+cracks, and micro- and nano-sized interfaces provide signiﬁcant
+phonon and photon scattering, which is believed to be the major
+reason for the almost 60% decline in thermal conductivity,
+compared with bulk YSZ.28Porosity and coating microstruc-
+ture can be quantitatively characterized using advanced tech-
+niques such as SANS20or simpler methods including density
+measurements, such as the Archimedes method, mercury intru-
+sion porosimetry (MIP), and image analysis.28–32Image analy-
+sis, in particular, has several advantages, including ease of use
+and sample preparation, as well as the rapid and cost-effective
+obtaining of results. Previously, we developed image analysis
+and ﬁnite element models to explore thermal conduction in a
+two-phase system and related the thermal and mechanical prop-
+erties to the coating microstructure.28,33In this paper, the same
+image analysis techniques were used to measure the porosity of
+each coating in the as-sprayed state.33
+The coatings were cut, polished, and imaged with a scanning
+electron microscopy (SEM). The gray-scaled microstructure
+images were converted into binary images, analyzed using
+Scion Image V1.62, a free image analysis software package
+from National Institutes of Health (NIH),29and their porosity
+was calculated. Porosity measurements were also made using a
+helium pycnometry instrument (Micro-Ultrapycnometer 1000,
+Quantachrome Instruments, Boynton Beach, FL). The instru-
+ment measures volume and density using the Archimedes prin-
+ciple of ﬂuid displacement (helium in this case). The technique
+can detect open pores down to several Angstrom in size; how-
+ever, closed pores or cracks cannot be detected.
+(3) Thermal Property Measurements
+Thermal conductivity, k, can be calculated from the thermal
+diffusivity, a,d e n s i t y , r, and speciﬁc heat Cp:k5arCp. Thermal
+property measurements were made at both ambient and elevated
+temperatures on freestanding as-sprayed coatings and samples
+after thermal exposure. The detailed measurement techniques
+are described elsewhere33but are brieﬂy described here. Ambient-
+and high-temperature thermal diffusivities are experimentally
+measured using the laser ﬂash technique for freestanding coat-
+ings.34,35Freestanding samples were removed from substrates by
+polishing and were formed into 12.7 mm disks. The samples
+were then coated with a 1–2- mm-thick graphite layer (Aerodag
+G, Acheson Colloids Company, Port Huron, MI) to increase the
+absorption of the heating laser energy and maximize the accu-
+racy of the temperature measurement from the infrared detector.
+A HoloMetrix laser ﬂash apparatus (MicroFlash, Netzsch In-
+struments Inc., Burlington, MA) is used to measure coating
+thermal diffusivity, speciﬁc heat, and thermal conductivity at
+room temperature. High-temperature thermal diffusivity mea-
+surements were conducted using a multiple-furnace laser ﬂash
+system (FL-5000, Anter corporation, Pittsburgh, PA).36All
+high temperature thermal diffusivity measurements were con-
+ducted in an argon atmosphere. High temperature speciﬁc heat
+measurements were made on a differential scanning calorim-
+eter (STA-449C, Netzsch Instruments Inc.). Regardless of theTable I. List of Thermal Spray Coatings
+Coating
+(Nos.) PowderControl
+parametersImage analysis
+porosity (%)Pycnometry
+porosity (%)
+1H OSP S tandard 1 5.570.8 13.370.8
+2 F&C Standard 11.5 70.6 10.270.7
+3 F&C Decreased angle
+of impact12.670.5 10.470.5
+4 F&C Smaller spray
+distance10.570.5 9.770.6
+5 F&C Thicker sample 11.7 70.4 11.570.6
+6 F&C Lower feed rate 13.2 70.4 12.770.6
+F&C, fused and crushed; HOSP, hollow spheres.March 2009 Effect of Microstructure on Thermal Properties for Plasma-Sprayed YSZ Coatings 711
+
+time–temperature history, it should be noted that all coating
+thermal conductivities were measured by Holometrix under am-
+bient conditions. In addition, the thermal conductivity at typical
+in-service temperatures was measured at Oak Ridge National
+Laboratory for one coating set (No. 3). At each of the four an-
+nealing temperatures, two specimens from the No. 3 set were
+annealed and then their thermal conductivity was measured at
+that annealing temperature.
+III. Results and Discussion
+The thermal conductivity of a YSZ coating depends on both its
+current temperature, y, as well as its cumulative temperature
+history, Th. Changes in thermal conductivity due to the current
+coating temperature, i.e., d k/dy, arise from traditional temper-
+ature-based mechanisms such as phonon/electron scattering
+from interfaces, impurities, and imperfections,8,37,38and are re-
+versible, meaning that a coating heated to a different tempera-
+ture and then cooled back to its original temperature will exhibit
+the same thermal conductivity both before and after heating. In
+contrast, changes in thermal conductivity due to long-term el-
+evated temperature exposure result from changes in the micro-
+structure of the coating itself, and are not reversible, with the
+conductivity generally increasing monotonically with time until
+saturation. The primary focus of this work is on this latter
+mechanism. In this work, thermal conductivities were tested at
+room temperature for as-sprayed and heat-treated samples.
+The low thermal conductivity of YSZ can result in large
+thermal gradients across the coating, which, due to the temper-
+ature-dependent annealing, can result in depth-dependent
+microstructure properties. The issue of depth-dependent ther-
+mal conductivity is important and will be reported in a separate
+investigation.
+In a previous work, the effects of changing process conditions
+during the thermal spray process on thermal conductivity27were
+studied under a select group of controlled, constant process
+conditions. In practice, however, even though the process con-
+ditions may be constant, the workpiece geometry, deposition
+rates, and ﬁnal coating thickness will be different for a given
+part. Thus, in this work, the effect of the additional process pa-
+rameters that can change the coating microstructure was
+explored.
+(1) Porosity
+SEM microstructures of typical plasma-sprayed YSZ coatings
+made using both F&C and HOSP powders are shown in Fig. 1.
+The porosity values obtained from image analysis of the SEM
+images are listed in Table I. Each result represents an average of
+20 images. Porosity value for each coating by helium pycnome-
+try represents an average of six measurements and is also listed
+in Table I. Coating 1, which was made from HOSP powders, has
+the largest porosity, due to the hollow nature of the feedstockpowder particles. The HOSP coating contains a higher density
+of splat interfaces than F&C ones across scales ranging from
+nanometers to micrometers28; the porosity measurements from
+image analysis have a slightly larger standard deviation. Com-
+paring coatings 2 and 3, a smaller impact angle causes an in-
+crease in coating porosity, which is consistent with previous
+studies.39–41Coating 4 was deposited at a smaller spray distance
+and has a lower porosity, while coating 6, which features a lower
+feed rate, has a larger porosity. Both results can be attributed
+to the impact mechanism in the interaction of particles and
+the substrate.42The change in spray distance and feed rate
+affects the particle temperature and velocity at the time of
+impact, with an increase in the substrate temperature as well.
+All of these effects inﬂuence the splat morphology and coating
+microstructure.
+(2) Thermal Conductivity at Ambient Temperature for
+Annealed Coatings
+The as-sprayed thermal conductivities of each coating are listed
+in Table II. Each entry represents an average of eight samples.
+For reference, the ambient thermal conductivities for coatings
+annealed at 1200 1C for 110 h are also listed.
+Considering the various spray parameters investigated in this
+study, the HOSP coating was found to have lower values of
+thermal conductivity than others for both as-sprayed and an-
+nealed conditions. Because of the hollow nature of the starting
+HOSP powders, these coatings had a larger porosity and in-
+creased number of interfaces among splat layers. This is consis-
+tent with past results.43,44Thicker coatings had similar thermal
+conductivities compared with the standard coatings, suggesting
+that coating thickness does not signiﬁcantly affect thermal con-
+ductivity for the feedstock morphology and spray conditions in
+this study. Although the coating with decreased impact angle
+(No. 3) shows an increase in the total coating porosity, it also
+has a larger as-sprayed and annealed thermal conductivity than
+the standard coating. The explanation is that the smaller angle
+Fig. 1. Scanning electron microscopic images for the yttria-stabilized zirconia coating microstructure.
+Table II. Room-Temperature Coating Thermal Conductivities
+and LMP Constants
+Coating
+(Nos.)As-sprayed thermal
+conductivity W /C1(m/C1K)/C01Thermal conductivity
+annealed at 1200 1Cf o r
+110 h W /C1(m/C1K)/C01b0 b1(10/C05)
+10 .8270.08 1.20 70.04 /C02.0 4.8
+21 .0370.02 1.81 70.06 /C02.0 5.3
+31 .1270.03 1.90 70.07 /C02.1 5.4
+41 .0870.04 1.91 70.08 /C02.1 5.5
+51 .0370.05 1.80 70.04 /C01.8 4.9
+60 .9070.03 1.56 70.03 /C01.3 3.8
+LMP, Larson–Miller parameter.712 Journal of the American Ceramic Society—Tan et al. Vol. 92, No. 3
+
+of impact changes the orientation of the microstructure features,
+especially the interlaminar and vertical cracks.39Depositing
+coatings with a smaller spray distance yields both larger as-
+sprayed and annealed thermal conductivity. This could be due
+to the fact that the smaller spray distance increases the substrate
+temperature. On the other hand, a lower feed rate results in a
+signiﬁcant decline in thermal conductivity, which is likely due to
+the different degree of melting.23
+As previous researchers have noted,6,16,22the ambient ther-
+mal conductivity of YSZ coatings may increase drastically upon
+heat treatment. For example in a long-term heat treatment pro-
+cess (100 1h), over 20% of the total thermal conductivity in-
+crease occurs in the ﬁrst few hours. As an example, for coating 3,
+Fig. 2 illustrates the typical sintering behavior of plasma-
+sprayed YSZ coatings, where a creep-like increase in thermal
+conductivity was observed. In order to describe this behavior,
+the LMP method is used to analyze these results in the section
+below.
+(3) LMP
+The LMP was ﬁrst introduced in 1952 by Larson and Miller45to
+describe the time–temperature relationship for rupture and
+creep stress. The LMP represents an empirical ﬁt of the data
+to time and temperature exposure. Eaton et al.22and Zhu et al.15
+used the LMP to equate time and temperature with a change in
+thermal conductivity for TBCs. As the thermal conductivity in-
+crease of TBCs exhibits a similar creep-like behavior, the LMPmethod is proposed in this work to analyze the experimental
+data.
+The LMP can be expressed as follows, where Tandtare the
+annealing temperature and the time, respectively:
+LMP ¼Tðln tþCÞ (1)
+This expression holds for a constant temperature, T.E x t e n d -
+ing the concept for multiple temperatures is straightforward.
+The LMP constant Cis determined from a ﬁt through the data.
+A value of C520 was determined in this work.
+The as-sprayed thermal conductivity for different locations in
+the same coating can vary by as much as 6%.46To accommo-
+date this variation, a normalized thermal conductivity k/C3is
+used, which is the ratio of the actual thermal conductivity kto
+the as-sprayed thermal conductivity kas.
+k/C3¼k=kas (2)
+The natural logarithm of the normalized thermal conductivity
+is assumed to have a linear relationship with the LMP, where b0
+andb1are constants and can be determined by the experimental
+data.
+lnðk/C3Þ¼b0þb1LMP (3)
+The signiﬁcance of the LMP is that it has a linear relationship
+with the logarithm of the thermal conductivity and avoids ﬁtting
+three or more constants. These advantages make it possible
+to compare different coating systems and even results from
+different researchers and studies. The constant Cdetermines
+how the thermal conductivity data are scattered around the
+linear relationship and does not inﬂuence the other two con-
+stants, b0andb1.
+An intriguing possibility is to use the LMP to allow universal
+comparison of reported results in the literature from different
+studies. According to Eq. (3), the natural logarithm of normal-
+ized thermal conductivity k/C3is plotted in Fig. 3 versus LMP for
+coating 3. The LMPs for all coatings are shown in Fig. 4. It can
+be seen that the F&C, coatings are close to each other in the ln
+k/C3versus LMP ﬁgure, while the HOSP coating notably differs
+from the F&C which could be related to its different micro-
+structure. The LMP constants b0andb1are listed in Table II.
+(4) Thermal Conductivity at In-Service Temperature
+To illustrate the inﬂuence of coating temperature on the thermal
+conductivity, the as-sprayed thermal conductivity of coating 1Annealing Time (s)0 200000 400000 600000k*
+0.91.01.11.21.31.41.51.61.71.81.9
+1200 °C annealed
+1150 °C annealed
+1100 °C annealed
+1050 °C annealed
+Fig. 2. Normalized thermal conductivity ( k/C3) under various annealing
+conditions for coating 3.
+Larson-Miller Parameter (LMP)40000 42000 44000 46000 48000 50000ln (k*)
+0.20.40.60.81.0
+1200 °C annealed
+1150 °C annealed
+1100 °C annealed
+1050 °C annealed
+Linear fit
+Fig. 3. Relationship between thermal conductivity and Larson–Miller
+parameter (LMP) for coating No. 3 under various annealing conditions.Larson-Miller Parameter (LMP)40000 42000 44000 46000 48000 50000ln (k*)
+0.10.20.30.40.50.60.7
+No. 1
+No. 2
+No. 3
+No. 4
+No. 5
+No. 6
+Fig. 4. Relationship between thermal conductivity and Larson–Miller
+parameter (LMP) for all coatings.March 2009 Effect of Microstructure on Thermal Properties for Plasma-Sprayed YSZ Coatings 713
+
+(HOSP) and coating 3 (F&C) was measured at elevated tem-
+peratures. The results are plotted in Fig. 5. It can be seen that
+there is a signiﬁcant difference between the thermal conductivity
+of the HOSP and F&C coatings.
+It is interesting to note that when the samples from coating 3
+were measured a second time, the thermal conductivity notably
+increased. This is likely due to the measurement itself, which
+takes several hours to complete and thus provides additional
+heat treatment to the sample, resulting in an increase in thermal
+conductivity. Therefore, at least for initial times ( o10–20 h), the
+temperature-dependent thermal conductivity data presented
+herein for as-sprayed samples should only be considered qual-
+itatively.
+In addition, coating 3 was subjected to a long-term annealing
+similar to the other coatings discussed above. Coating No. 3 was
+selected to perform temperature-dependent thermal property
+measurements at elevated temperatures increased from 100 1to
+12001Ci n1 0 0 1C increments. Samples annealed at these temper-
+atures were removed from the isothermal furnace at 10, 50, 110,
+and 170 h for high-temperature thermal property measurements.
+All normalized temperature-dependent thermal conductivities
+for the as-sprayed and annealed coatings are shown in Fig. 6.
+During the temperature-dependent thermal conductivity
+measurements, the coatings are exposed to elevated tempera-
+tures for a ﬁnite period (30 min) during the measurement, which
+can cause annealing during the measurement itself. In general,
+annealing becomes signiﬁcant only at temperatures above about
+10001C; thus, each test exposes the coating to a temperature of10001C or higher for roughly 2 h. For coatings that have already
+undergone signiﬁcant annealing ( 450 h), this additional anneal-
+ing during the test is likely insigniﬁcant. For as-sprayed coatings
+or coatings with only several hours of heat treatment, however,
+the annealing during the measurement itself may introduce
+noticeable additional property variation.
+Heat transfer in TBC coatings occurs primarily through con-
+duction andradiation mechanisms (convection within the coat-
+ing is negligible due to the small pore size).47In YSZ coatings,
+there are almost no free electrons; hence, heat conduction occurs
+through phonon transport only. As the temperature is increased,
+phonon scattering becomes stronger, and the thermal conduc-
+tivity of the material decreases. At still higher temperatures
+(above 700 1–8001C), however, radiation becomes important.
+These combined mechanisms account for the initial reduction
+in thermal conductivity to a minimum near 700 1C, and the sub-
+sequent increase in measured conductivity at higher tempera-
+tures. YSZ is also an ionic conductor at high temperatures.48
+The effect of ionic transport on conductance is unknown in our
+case.
+(5) Thermal Conductivity Predictions
+The high-temperature LMP is plotted in Fig. 7, with the con-
+stants b0andb1in Eq. (3) for all relevant temperatures listed in
+Table III. The value of b0ﬁrst increases as the temperature in-
+creases and reaches its maximum at 600 1–7001C, after which it
+decreases. The value of b1has the opposite trend: it decreases
+ﬁrst and then increases, with a minimum around 600 1–7001C.
+These results of b0andb1agree with the trend of temperature-Measurement Temperature ( °C)0 200 400 600 800 1000 1200Thermal Conductivity (W/m.K)
+0.00.20.40.60.81.01.21.4
+F&C 1st Test
+F&C 2nd Test
+HOSP 1st Test
+Fig. 5. Temperature-dependent thermal conductivity data for fused
+and crushed (F&C) and hollow spheres (HOSP) as-sprayed coatings.
+Measurement Temperature ( °C)110 hours
+100 600 110050 hours
+100 600 1100170 hours
+100 600 110010 hours
+100 600 1100k*
+1.01.11.21.31.41.51.61.71.81200 °C annealed
+1150 °C annealed
+1100 °C annealed
+1050 °C annealed
+As-sprayed
+Fig. 6. Normalized temperature-dependent thermal conductivity ( k/C3) for coating No. 3 as-sprayed and annealed for 10, 50, 110, and 170 h.Larson-Miller Parameter (LMP)40000 42000 44000 46000 48000 50000ln (k*)
+0.00.10.20.30.40.50.6 20°C
+200°C
+600°C
+1000 °C
+1100 °C
+1200 °C
+Fig. 7. Relationship between thermal conductivity and Larson–Miller
+parameter (LMP) for coating No. 3 at ambient and high temperatures.714 Journal of the American Ceramic Society—Tan et al. Vol. 92, No. 3
+
+dependent thermal conductivity for YSZ coatings, as measured
+in this work and a previous study.49
+The parameters listed in Table III represent the typical
+relationship between ambient and high-temperature LMP con-
+stants, b0andb1. This relationship allows prediction of high-
+temperature sintering behavior for other coatings according to
+sintering evaluations performed at ambient temperature. To
+illustrate, using the values of b0andb1in Tables II and III,
+the thermal conductivities of coating No. 1 and No. 5 were pre-
+dicted for an annealing condition of 225 h at 1200 1,1 1 5 01,
+11001, and 1050 1C and the values plotted in Fig. 8. Further-
+more, both coating systems were experimentally evaluated fortemperature-dependent thermal conductivity measurements un-
+der the same annealing conditions, and the results are also
+shown in Fig. 8. It can be seen that the experiments and pre-
+dictions are in very close agreement, with mean absolute errors
+below 6%, for both coating No.1, which was made from HOSP
+powders, and coating No. 5, made from F&C powders. This
+suggests that the above approach can be used to predict the
+general time–temperature relationship for a given coating based
+on a small number of straightforward measurements.
+IV. Conclusions
+Thermal spray process parameters play a signiﬁcant role in
+the microstructure of as-deposited YSZ TBC coatings. This mi-
+crosctructure results in different initial thermal conductivities of
+the coatings. Furthermore, the c hange in thermal conductivity
+due to high-temperature exposure will be different for different
+starting microstructures, with the rate of change of thermal con-
+ductivity depending on the starting microstructure, exposure time
+and temperature, and the current temperature of the coatings.
+In this study, different YSZ starting microstructures were
+produced in a controlled fashion through modiﬁcation of de-
+position parameters and powder morphology. All thermal spray
+coatings exhibited a creep-like behavior in the thermal conduc-
+tivity upon heat treatment, with the logarithm of the normalized
+thermal conductivity having a nearly linear relationship with the
+LMP. Different process parameters exhibited a measurable in-
+ﬂuence on the coating starting microstructure and the conse-
+quent thermal conductivity. Among all the parameters explored,
+the starting powder morphology had the largest inﬂuence on
+the thermal conductivity of both as-sprayed and thermally ex-
+posed coatings, with HOSP coatings having a signiﬁcantly lowerTable III. High-Temperature LMP Constants for Coating
+No. 3
+Temperature ( 1C) b0 b1(10/C05)
+100 /C01.9 4.9
+200 /C01.7 4.5
+300 /C01.7 4.3
+400 /C01.7 4.4
+500 /C01.8 4.5
+600 /C01.7 4.2
+700 /C01.7 4.2
+800 /C01.7 4.3
+900 /C01.7 4.4
+1000 /C01.7 4.4
+1100 /C01.8 4.6
+1200 /C01.9 4.8
+LMP, Larson–Miller parameter.
+1200 °C-225hours
+Annealed
+100 600 11001.21.31.41.51.61.71.81.92.0
+Experiment
+Prediction1050 °C-225hours
+Annealed
+100 600 11001150 °C-225hours
+Annealed
+100 600 11001100 °C-225hours
+Annealed
+100 600 1100
+100 600 1100 100 600 1100 100 600 1100 100 600 11001200 °C-225hours
+Annealed
+0.80.91.01.11.21.3
+Experiment
+Prediction1050 °C-225hours
+Annealed1150 °C-225hours
+Annealed
+1100 °C-225hours
+AnnealedThermal Conductivity (W/m.k)
+Measurement Temperature ( °C)Thermal Conductivity (W/m.k)
+Measurement Temperature ( °C)(a)
+(b)
+Fig. 8. Comparison of predicted and experimental temperature-dependent thermal conductivities.March 2009 Effect of Microstructure on Thermal Properties for Plasma-Sprayed YSZ Coatings 715
+
+thermal conductivity than those made from F&C powder. Fab-
+ricating coatings at a lower feed rate yielded lower as-sprayed
+thermal conductivity and a lower sintering rate. Coating thick-
+ness did not signiﬁcantly affect thermal conductivity. Both a
+decreased angle of impact and a smaller spray distance yielded
+higher as-sprayed thermal conductivities and slightly higher
+sintering rates. Thermal conductivity measurements at elevated
+temperatures provided an insight into the relative importance of
+long-term annealing effects versus thermal-transport-dominated
+inﬂuences on coating thermal conductivity. Finally, it is shown
+that temperature-dependent thermal properties during sintering
+can be predicted based on a few basic measurements, with re-
+sults found to be in good agreement with the experiments.
+Acknowledgments
+The support of the industrial consortium for thermal spray technology is
+gratefully acknowledged. The authors thank Prof. Chris Weyant, Dr. Kentaro
+Shinoda at Stony Brook, and Dr. Amit Shyam at Oak Ridge for their valuable
+suggestion and discussion.
+References
+1C. G. Levi, ‘‘Emerging Materials and Processes for Thermal Barrier Systems,’’
+Curr. Opin. Solid State Mater. Sci. ,8[1] 77–91 (2004).
+2R. A. Miller, ‘‘Thermal Barrier Coatings for Aircraft Engines: History and
+Directions,’’ J. Therm. Spray Technol. ,6[1] 35–42 (1997).
+3R. A. Miller, ‘‘Current Status of Thermal Barrier Coatings—an Overview,’’
+Surf. Coat. Technol. ,30[1] 1–11 (1987).
+4R. Taylor, J. R. Brandon, and P. Morrell, ‘‘Microstructure, Composition and
+Property Relationships of Plasma-Sprayed Thermal Barrier Coatings,’’ Surf. Coat.
+Technol. ,50[2] 141–9 (1992).
+5J. Ilavsky, G. G. Long, A. J. Allen, and C. C. Berndt, ‘‘Evolution of the Void
+Structure in Plasma-Sprayed YSZ Deposits During Heating,’’ Mater. Sci. Eng. ,
+A272 [1] 215–21 (1999).
+6R. Dutton, R. Wheeler, K. S. Ravichandran, and K. An, ‘‘Effect of Heat
+Treatment on the Thermal Conductivity of Plasma-Sprayed Thermal Barrier
+Coatings,’’ J. Therm. Spray Technol. ,9[2] 204–9 (2000).
+7J. A. Thompson and T. W. Clyne, ‘‘The Effect of Heat Treatment on the Stiff-
+ness of Zirconia Top Coats in Plasma-Sprayed TBCs,’’ Acta Mater. ,49[9] 1565–75
+(2001).
+8S. R. Choi, D. M. Zhu, and R. A. Miller, ‘‘Effect of Sintering on Mechanical
+Properties of Plasma-Sprayed Zirconia-Based Thermal Barrier Coatings,’’ J. Am.
+Ceram. Soc. ,88[10] 2859–67 (2005).
+9H. C. Chen, E. Pfender, and J. Heberlein, ‘‘Structural Changes in Plasma-
+Sprayed ZrO2 Coatings After Hot Isostatic Pressing,’’ Thin Solid Films ,293[1–2]
+227–35 (1997).
+10B. Z. Janos, E. Lugscheider, and P. Remer, ‘‘Effect of Thermal Aging on the
+Erosion Resistance of Air Plasma Sprayed Zirconia Thermal Barrier Coating,’’
+Surf. Coat. Technol. ,113[3] 278–85 (1999).
+11K. Matsui, N. Ohmichi, M. Ohgai, N. Enomoto, and J. Hojo, ‘‘Sintering
+Kinetics at Constant Rates of Heating: Effect of Al 2O3on the Initial
+Sintering Stage of Fine Zirconia Powder,’’ J. Am. Ceram. Soc. ,88[12] 3346–52
+(2005).
+12B. Siebert, C. Funke, R. Vassen, and D. Stover, ‘‘Changes in Porosity and
+Young’s Modulus Due to Sintering of Plasma Sprayed Thermal Barrier Coat-
+ings,’’ J. Mater. Process. Technol. ,93, 217–23 (1999).
+13S. A. Tsipas, I. O. Golosnoy, R. Damani, and T. W. Clyne, ‘‘The Effect of a
+High Thermal Gradient on Sintering and Stiffening in the Top Coat of a Thermal
+Barrier Coating System,’’ J. Therm. Spray Technol. ,13[3] 370–6 (2004).
+14H. B. Guo, R. Vassen, and D. Stover, ‘‘Atmospheric Plasma Sprayed Thick
+Thermal Barrier Coatings with High Segmentation Crack Density,’’ Surf. Coat.
+Technol. ,186[3] 353–63 (2004).
+15D. M. Zhu and R. A. Miller, ‘‘Thermal Conductivity and Elastic Modulus
+Evolution of Thermal Barrier Coatings under High Heat Flux Conditions,’’
+J. Therm. Spray Technol. ,9[2] 175–80 (2000).
+16D. M. Zhu, R. A. Miller, B. A. Nagaraj, and R. W. Bruce, ‘‘Thermal Con-
+ductivity of EB–PVD Thermal Barrier Coatings Evaluated by a Steady-State Laser
+Heat Flow Technique,’’ Surf. Coat. Technol. ,138[1] 1–8 (2001).
+17R. Vassen, N. Czech, W. Mallener, W. Stamm, and D. Stover, ‘‘Inﬂuence of
+Impurity Content and Porosity of Plasma-Sprayed Yttria-Stabilized Zirconia
+Layers on the Sintering Behaviour,’’ Surf. Coat. Technol. ,141[2–3] 135–40
+(2001).
+18R. W. Trice, Y. J. Su, J. R. Mawdsley, K. T. Faber, A. R. De Arellano-Lopez,
+H. Wang, and W. D. Porter, ‘‘Effect of Heat Treatment on Phase Stability,
+Microstructure, and Thermal Conductivity of Plasma-Sprayed YSZ,’’ J. Mater.
+Sci.,37[11] 2359–65 (2002).
+19J. Ilavsky and J. K. Stalick, ‘‘Phase Composition and Its Changes
+During Annealing of Plasma-Sprayed YSZ,’’ Surf. Coat. Technol. ,127[2–3]
+120–9 (2000).
+20A. Kulkarni, Z. Wang, T. Nakamura, S. Sampath, A. Goland, H. Herman, J.
+Allen, J. Ilavsky, G. Long, J. Frahm, and R. W. Steinbrech, ‘‘ComprehensiveMicrostructural Characterization and Predictive Property Modeling of Plasma-
+Sprayed Zirconia Coatings,’’ Acta Mater. ,51[9] 2457–75 (2003).
+21A. A. Kulkarni, A. Goland, H. Herman, A. J. Allen, J. Ilavsky, G. G. Long,
+and F. De Carlo, ‘‘Advanced Microstructural Characterization of Plasma-Sprayed
+Zirconia Coatings Over Extended Length Scales,’’ J. Therm. Spray Technol. ,14[2]
+239–50 (2005).
+22H. E. Eaton, J. R. Linsey, and R. B. Dinwiddie, ‘‘The Effect of Thermal Aging
+on the Thermal Conductivity of Plasma Sprayed Fully Stabilized Zirconia,’’
+Therm. Conduct .,22, 289–300 (1994).
+23A. Vaidya, V. Srinivasan, S. T. M. Friis, W. Chi, and S. Sampath, ‘‘Process
+Maps for Plasma Spraying of Yttria Stabilized Zirconia: An Integrated Approach
+to Design, Optimization and Reliability,’’ Mater. Sci. Eng. ,A497 , 239–53 (2008).
+24A. Kulkarni, A. Vaidya, A. Goland, S. Sampath, and H. Herman, ‘‘Processing
+Effects on Porosity–Property Correlations in Plasma Sprayed Yttria-Stabilized
+Zirconia Coatings,’’ Mater. Sci. Eng. ,A359 [1–2] 100–11 (2003).
+25H. B. Guo, S. Kuroda, and H. Murakami, ‘‘Microstructures and Properties of
+Plasma-Sprayed Segmented Thermal Barrier Coatings,’’ J. Am. Ceram. Soc. ,89[4]
+1432–9 (2006).
+26H. B. Guo, H. Murakami, and S. Kuroda, ‘‘Effect of Hollow Spherical Pow-
+der Size Distribution on Porosity and Segmentation Cracks in Thermal Barrier
+Coatings,’’ J. Am. Ceram. Soc. ,89[12] 3797–804 (2006).
+27W. Chi, S. Sampath, and H. Wang, ‘‘Microstructure–Thermal Conductivity
+Relationships for Plasma Sprayed Yttria Stabilized Zirconia Coatings,’’ J. Am.
+Ceram. Soc. ,91[8] 2636–45 (2008).
+28Z. Wang, A. Kulkarni, S. Deshpande, T. Nakamura, and H. Herman, ‘‘Effects
+of Pores and Interfaces on Effective Properties of Plasma Sprayed Zirconia Coat-
+ings,’’ Acta Mater. ,51[18] 5319–34 (2003).
+29G. Antou, G. Montavon, F. Hlawka, A. Cornet, C. Coddet, and F. Machi,
+‘‘Evaluation of Modiﬁcations Induced on Pore Network and Structure of Partially
+Stabilized Zirconia Manufactured by Hybrid Plasma Spray Process,’’ Surf. Coat.
+Technol. ,180–81 , 627–32 (2004).
+30F. Cernuschi, S. Ahmaniemi, P. Vuoristo, and T. Mantyla, ‘‘Modelling of
+Thermal Conductivity of Porous Materials: Application to Thick Thermal Barrier
+Coatings,’’ J. Eur. Ceram. Soc. ,24[9] 2657–67 (2004).
+31S. Deshpande, A. Kulkarni, S. Sampath, and H. Herman, ‘‘Application of
+Image Analysis for Characterization of Porosity in Thermal Spray Coatings and
+Correlation with Small Angle Neutron Scattering,’’ Surf. Coat. Technol. ,187[1]
+6–16 (2004).
+32M. Prystay, P. Gougeon, and C. Moreau, ‘‘Structure of Plasma-Sprayed Zir-
+conia Coatings Tailored by Controlling the Temperature and Velocity of the
+Sprayed Particles,’’ J. Therm. Spray Technol. ,10[1] 67–75 (2001).
+33Y. Tan, J. P. Longtin, and S. Sampath, ‘‘Modeling Thermal Conductivity of
+Thermal Spray Coatings: Comparing Predictions to Experiments,’’ J. Therm.
+Spray Technol. ,15[4] 545–52 (2006).
+34ASTM Standard E 1461-01, Standard test method for thermal diffusivity of
+solids by the ﬂash method , American Society for Testing and Materials, ASTM
+International, West Conshohocken, PA.
+35W. J. Parker, R. J. Jenkins, G. L. Abbott, and C. P. Butler, ‘‘Flash Method
+of Determining Thermal Diffusivity, Heat Capacity, and Thermal Conductivity,’’
+J. Appl. Phys. ,32[9] 1679–84 (1961).
+36H. Wang, R. B. Dinwiddie, and P. A. Gaal, ‘‘Multiple Station Thermal Diff-
+usivity Instrument,’’ Therm. Conduct. ,23, 119–27 (1996).
+37S. Paul, A. Cipitria, I. O. Golosnoy, L. Xie, M. R. Dorfman, and T. W. Clyne,
+‘‘Effects of Impurity Content on the Sintering Characteristics of Plasma-Sprayed
+Zirconia,’’ J. Therm. Spray Technol. ,16[5–6] 798–803 (2007).
+38R. Hamacha, P. Fauchais, and F. Nardou, ‘‘Inﬂuence of Dopant on the
+Thermal Properties of Two Plasma-Sprayed Zirconia Coatings. 1. Relationship
+Between Powder Characteristics and Coating Properties,’’ J. Therm. Spray
+Technol. ,5[4] 431–8 (1996).
+39M. Friis, C. Persson, and J. Wigren, ‘‘Inﬂuence of Particle In-Flight Charac-
+teristics on the Microstructure of Atmospheric Plasma Sprayed Yttria Stabilized
+ZrO 2,’’Surf. Coat. Technol. ,141[2–3] 115–27 (2001).
+40J. Ilavsky, A. J. Allen, G. G. Long, S. Krueger, C. C. Berndt, and H. Herman,
+‘‘Inﬂuence of Spray Angle on the Pore and Crack Microstructure of Plasma-
+Sprayed Deposits,’’ J. Am. Ceram. Soc. ,80[3] 733–42 (1997).
+41G. Montavon, S. Sampath, C. C. Berndt, H. Herman, and C. Coddet, ‘‘Effects
+of the Spray Angle on Splat Morphology During Thermal Spraying,’’ Surf. Coat.
+Technol. ,91[1–2] 107–15 (1997).
+42H. Zhang, X. Y. Wang, L. L. Zheng, and S. Sampath, ‘‘Numerical Simulation
+of Nucleation, Solidiﬁcation, and Microstructure Formation in Thermal Spray-
+ing,’’ Int. J. Heat Mass Tranfer. ,47[10–11] 2191–203 (2004).
+43F. Parhami, R. M. McMeeking, A. C. F. Cocks, and Z. Suo, ‘‘A Model for the
+Sintering and Coarsening of Rows of Spherical Particles,’’ Mech. Mater. ,31[1]
+43–61 (1999).
+44R. G. Hutchinson, N. A. Fleck, and A. C. F. Cocks, ‘‘A Sintering Model for
+Thermal Barrier Coatings,’’ Acta Mater. ,54[5] 1297–306 (2006).
+45F. R. Larson and J. Miller, ‘‘A Time–Temperature Relationship for Rupture
+and Creep Stresses,’’ Trans. ASME , July, 765–75 (1952).
+46W. Chi, S. Sampath, and H. Wang, ‘‘Ambient and High-Temperature Ther-
+mal Conductivity of Thermal Sprayed Coatings,’’ J. Therm. Spray Technol. ,15[4]
+773–8 (2006).
+47P. G. Klemens and M. Gell, ‘‘Thermal Conductivity of Thermal Barrier Coat-
+ings,’’ Mater. Sci. Eng. ,A245 [2] 143–9 (1998).
+48T. Norby and M. Hartmanova, ‘‘Electrical-Conductivity and Ionic Transport
+Number of YSZ And Cr-Doped YSZ Single-Crystals at 200–1000-Degrees-C,’’
+Solid State Ionics ,67[1–2] 57–64 (1993).
+49H. Wang and R. B. Dinwiddie, ‘‘Characterization of Thermal Barrier Coat-
+ings Using Thermal Methods,’’ Adv. Eng. Mater. ,3[7] 465–8 (2001). &716 Journal of the American Ceramic Society—Tan et al. Vol. 92, No. 3

@@ -1,0 +1,618 @@
+K. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+315–322
+COMPARISON OF MICROSTRUCTURES AND OXIDATION
+BEHA VIORS OF YTRIA AND MAGNESIA STABILIZED
+ZIRCONIA THERMAL BARRIER COATINGS (TBC)
+PRIMERJA V A MED MIKROSTRUKTURAMI IN OKSIDACIJSKIMI
+OBNA[ANJI Z ITRIJEM IN MAGNEZIJEM STABILIZIRANIH
+CIRKONSKIH PREVLEK ZA TERMI^NO ZA[^ITO (TBC)
+Kadir Mert Doleker1, Yasin Ozgurluk1, Dervis Ozkan2, Nihal Mesekiran1,
+Abdulah Cahit Karaoglanli1
+1Bartin University, Department of Metallurgical and Materials Engineering, 74110 Bartin, Turkey
+2Bartin University, Department of Mechanical Engineering, 74110 Bartin, Turkey
+kmdoleker @bartin.edu.tr
+Prejem rokopisa – received: 2017-09-18; sprejem za objavo – accepted for publication: 2017-11-14
+doi:10.17222/mit.2017.150
+Thermal barrier coatings (TBCs) provide protection to minimize aggressive environmental conditions such as oxidation,
+corrosion and thermal shocks occurring at high temperatures. In this study, a CoNiCrAlY metallic-bond coat was deposited on
+an Inconel 718 superalloy substrate with a thickness about 100 µm using the atmospheric-plasma-spray (APS) method. The
+production of TBCs was accomplished by depositing Y 2O3partially stabilized zirconia (YSZ) and MgO-stabilized zirconia
+(MSZ) as two different ceramic top-coating materials, having the total thickness of 300 µm. The specimens were subjected to a
+metallographic investigation before the oxidation tests; their surface roughness, porosity, hardness and microstructural
+properties were investigated and then compared with the results obtained after the oxidation tests. The TBC systems were
+subjected to isothermal-oxidation tests at 900 °C and 1000 °C for (8, 24, 50 and 100) h. After the oxidation tests, XRD, SEM
+and EDX elemental analyses were carried out and the changes in the thickness and structure of the thermally grown oxide
+(TGO) layer were investigated. A remarkable change occurred between the top and the bond coat in the TBC systems depending
+on the increasing time and temperature. The TGO layer thickness showed an increase. At the interface, Al 2O3and other
+mixed-oxide layers occurred. Before and after the oxidation, XRD analyses showed that YSZ had a tetragonal phase and a bit of
+a monoclinic phase. The MSZ coating included tetragonal, monoclinic and cubic phases at the end of the oxidation. This phase
+transformation causes a large volume increase in an MSZ lattice. Due to this volume increase, MSZ coatings suffer more
+damage than YSZ coatings.
+Keywords: atmospheric plasma spray, thermal barrier coatings, oxidation, ZrO 2-Y2O3, ZrO 2-MgO
+Prevleke kot termi~ne prepreke (TBCs; angl.: Thermal Barrier Coatings) zagotavljajo za{~ito pred agresivnim okoljem in
+zmanj{ajo oksidacijo, korozijo in termi~ni {ok zaradi obratovanja pri visokih temperaturah. V {tudiji avtorji obravnavajo
+kovinsko difuzijsko vezano prevleko na osnovi CoNiCrAlY , nane{eno na podlago iz superzlitine Inconel 718 debeline okoli 100
+µm, ki je izdelana z metodo atmosferskega plazemskega napr{evanja (APS; angl: Atmospheric Plasma Spray). Dve razli~ni
+kerami~ni TBCs, celotnih debelin 300 µm, so izdelali z nana{anjem z Y 2O3delno stabiliziranega cirkonijevega oksida ZrO 2
+(YSZ, angl.: Yttria partially Stabilized Zirconia) in z MgO-stabiliziranega cirkonijevega oksida (MSZ; Magnesia Stabilized
+Zirconia). Na izdelanih vzorcih so izvedli primerjalne metalografske preiskave, pred in po oksidacijskih testih, in sicer:
+hrapavost povr{ine, poroznost, trdoto in mikrostrukturne lastnosti. TBC-sistema sta bila izpostavljena testom izotermalne
+oksidacije pri 900 °C in 1000 °C za (8, 24, 50 in 100) ur. Po oksidacijskih testih so izvedli XRD, SEM, EDX-elementne analize,
+kakor tudi ugotovili spremembe debeline in strukture termi~no zrasle oksidne plasti (TGO; angl.: Thermally Grown Oxide).
+Avtorji so ugotovili znatne spremembe, ki so nastale na vrhu prevlek in v prevlekah glede na nara{~ajo~i ~as in temperaturo
+oksidacijskega testa. Debelina TGO- plasti se je pove~evala na meji med Al 2O3in drugimi med oksidacijo nastalimi me{animi
+oksidi. XRD-analize, pred in po oksidaciji, so pokazale, da vsebuje YSZ prete`no tetragonalno in malo monoklinske faze. MSZ
+pa vsebuje tetragonalno, monoklinsko in na koncu oksidacije kubi~no fazo. Ta fazna transformacija povzro~a velike volumske
+spremembe v MSZ-mre`i. Zaradi pove~anja volumna so po{kodbe pri enakih pogojih oksidacije ve~je pri MSZ-prevlekah kot
+pri YSZ-prevlekah.
+Klju~ne besede: atmosfersko plazemsko napr{evanje, prevleke za termi~no za{~ito, oksidacija, ZrO 2-Y 2O3, ZrO 2-MgO
+1 INTRODUCTION
+Thermal-barrier-coating systems (TBCs) are gene -
+rally used to provide thermal insulation for aircraft
+engines and stationary, hot gas-turbine components.1–3
+The TBC systems used at high temperatures increase the
+efficiency and life time of engines and turbine compo -
+nents.4–7The TBCs consist of a heat-resistant ceramic
+top coating, a metallic bond coat on superalloy substratesand a thermally grown oxide (TGO) layer formed at the
+interface of the metallic bond and ceramic top coating
+during a high-temperature oxidation.3,8–10The bond coat
+generally protects superalloy substrates from excessive
+oxidation and corrosion and also provides an adhesive
+surface for the ceramic top coat in these systems. The
+ceramic top coat is mainly used for thermal insulation
+and some additional corrosion and oxidation resistance
+in TBC systems. For the deposition of TBCs, the APS
+Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322 315UDK 620.1:621.793.7:621.793:620.197 ISSN 1580-2949
+Original scientific article/Izvirni znanstveni ~lanek MTAEC9, 52(3)315(2018)
+
+technique is generally used due to the need for high
+melting temperatures. Since the APS coatings exhibit a
+lamellar microstructure, lower thermal conductivities are
+obtained compared to the other methods.4,11–13
+In the production of TBCs, nickel-based superalloys
+are used as the substrate material, MCrAlY powders are
+chosen as metallic bond coats and stabilized zirconia is
+widely used as the top-coat material.9,14,15ZrO 2has a
+monoclinic phase at room temperature and tetragonal
+and cubic structures at high temperature. The monoclinic
+tetragonal transition occurs with a high volume change.
+Thus, stabilizing oxides such as MgO (15–24 %) and
+Y2O3(7–8 %) are added to zirconia to overcome this
+problem. YSZ is a conventional state-of-the-art material
+for TBC systems due to its high fracture toughness, low
+thermal conductivity and high thermal-expansion
+coefficient compatible with that of the substrate. While
+YSZ with a fully stable tetragonal phase preserves its
+stability in a range from room temperature to about
+1200 °C, MSZ has a partially stable tetragonal phase in a
+range from room temperature to about 950 °C.12,16In
+addittion, at elevated temperatures up to around 1250 °C,
+it will decompose into a monoclinic system and MgO.
+However, MSZ is cheaper than YSZ. In jet engines,
+exhaust-nozzle materials running at low temperatures
+can be coated with MSZ to provide thermal insulation.17
+Regarding the thermal properties of both TBC systems,
+the thermal conductivity of MSZ is relatively lower than
+that of YSZ. On the other hand, the thermal-expansion
+coefficient of MSZ is close to that of YSZ.18
+The aim of this paper is to investigate the oxidation
+behavior and make a comparison between YSZ and MSZ
+coatings. This will enable us to understand the oxidation
+mechanism of TBC systems. A cross-sectional micro-
+structural analysis was carried out to examine the oxi -
+dation-product formation and degradation mechanisms.
+Significant results of our study are presented in this
+paper.
+2 MATERIALS AND METHODS
+2.1 Characterization
+The cross-sectional microstructures of TBCs were
+evaluated using a scanning electron microscope (SEM,
+Tescan, MAIA3 XMU, Czech Republic) equipped with
+energy dispersive spectroscopy (EDS, Oxford Xmax 50,
+UK). TBCs were subjected to an X-ray diffraction
+(Rigaku Dmax 2200 PC, Cu- K/c97radiation, Japan)
+analysis from their top surfaces to observe the phase
+changes indicated by the results obtained before and
+after the oxidation.
+2.2 Preparation of TBC samples
+In this study, the Inconel 718 superalloy with a
+25.4-mm diameter and 4-mm thickness was selected as
+the substrate material for its high strength and creep
+resistance. This material is commonly used for theapplications that require high mechanical capabilities.
+Sample surfaces were completely grit blasted before the
+spraying process. The CoNiCrAlY (Co-32Ni-21Cr-8Al-
+0.5Y , Sulzer Metco, Amdry 9951, 5.5–38 µm) powder
+with a thickness of approximately 100 µm was sprayed
+on Inconel 718 as the bond-coat layer using the APS tech -
+nique. After the deposition of the bond coat, ZrO 2+8%
+Y2O3(GTV , -45+20 µm) and ZrO 2-24 % MgO (Metco
+210, -90+11 µm) powders were sprayed on the
+CoNiCrAlY bond coat as the top coating layer with a
+300-µm thickness using the APS technique.
+2.3 Microstructural characterization of the powder ma -
+terial
+The characterization of the powder materials was
+carried out with SEM using a 600× magnification to
+analyze their shapes and sizes. After the SEM investiga -K. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+316 Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322
+Figure 1: SEM images of coating powders: a) CoNiCrAlY ,
+b) ZrO 2-%8Y 2O3,c )Z r O 2-MgO
+
+tions, powder-particle sizes were observed. Figure 1
+presents SEM images of coating powders. Figure 1a
+shows the metallic bond-coat powder with a large major -
+ity of spheroidal granules.
+InFigure 1b , the YSZ powder is a mixture of
+spheroidal granules and planar-angular particles when
+compared with the CoNiCrAlY bond-coat powder
+particles. The morphology of the MSZ powder particles
+is given in Figure 1c . These particles have a more angu -
+lar structure compared to the YSZ and bond-coat powder
+particles.
+2.4 Chemical composition of the substrate material
+The chemical composition of the commercially avail -
+able Inconel 718 superalloy is given in Table 1 . As seen
+from this table, the high corrosion resistance of this
+material can be attributed to its high Ni and Cr contents.
+Table 1: Chemical composition of Ni-based superalloy Inconel 718
+Inconel 718 superalloy chemical composition, in mass
+fraction ( w/%)
+Ni
+53.55Cr
+18.0Nb
+5.31Mo
+3.03Ti
+0.96Al
+0.56Co
+0.27Si
+0.09
+Cu
+0.06Mn
+0.06C
+0.03Ta
+0.01P
+0.007B
+0.004S
+0.001Fe
+Balance
+2.5 Porosity measurement of bond and top coats
+The structural changes of the as-sprayed specimens
+were examined after the porosity measurements. The
+porosity measurements were conducted using the Image
+J software package through the identification of the
+differences in the matrix and porosity colors. Five
+images of different regions of the coatings were taken at
+a 1000× magnification and the porosity value for each
+image was evaluated. The mean value of all the measure -
+ments was included in the experimental data.
+2.6 Measurements of the surface-roughness values of
+the bond and top coatings
+A SJ-310 Mitutoyo (Japan) test device was used for
+the surface-roughness measurements in accordance with
+DIN EN ISO 3274 standards. Each value was obtained
+after taking measurements in five different regions. The
+average value of these measurements was assumed as the
+surface-roughness value.
+2.7 Measurements of the hardness values of the sub -
+strate material, bond and top coat
+The measurements were conducted at five different
+depths from the coating surface. The hardness values of
+the coatings were measured using the Vickers inden -
+tation test with a Duramin microhardness tester (Qness,
+Q10A, Austria). The hardness measurements were taken
+via an application of a 0.1 N load for a period of 15 s for
+metallic bond coats. For the ceramic top coatings, a0.25 N load was applied for a period of 5 s. Each test
+was repeated five times and the mean values were taken
+as the measurement results.
+2.8 Oxidation tests of TBC samples
+The produced TBC samples were cut into four pieces
+with a cutting tool in a laboratory environment. These
+specimens were subjected to oxidation tests in an open-
+atmosphere furnace at (900 and 1000) °C for (8, 24, 50
+and 100) h.
+3 RESULTS AND DISCUSSION
+3.1 Microstructural analysis of TBCs
+3.1.1 Microstructural analysis of TBC samples before
+the oxidation test
+The average porosity percentages, surface roughness
+and hardness values of the as-sprayed TBCs are given in
+Table 2 .
+Table 2: Porosity, surface roughness and hardness of the coatings
+before the oxidation test
+TBCsPorosity
+(%)Surface
+roughness
+(Ra, µm)Hardness
+value (Hv)
+YSZ 7.1±0.55 6.3±0.40 805±35
+MSZ 5.1±1.30 5.7±0.35 607±30
+According to Table 2 , some physical properties of
+TBCs can be compared with each other. The porosity
+level of the MSZ top coat is lower than that of YSZ,
+which is very important for the diffusion of oxygen over
+the bond coat. The surface-roughness values of TBCs are
+close to each other. The hardness of YSZ TBC is higher
+than that of MSZ TBC although the latter exhibits a
+lower porosity.
+A SEM micrographs of the YSZ coating is given in
+Figure 2 . Structural differences between the bond coat
+and YSZ can be observed. As seen in the figure, the
+metallic coating has a dense and non-porous structure. A
+SEM micrograph of the interface of the CoNiCrAlY
+bond coat and MSZ top coat is given in Figure 3 . BothK. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322 317
+Figure 2: SEM image of the as-sprayed YSZ TBC
+
+ceramic top-coating layers exhibit similar structures in
+terms of porosity and homogeneity.
+3.1.2 Microstructural analysis of TBC samples after
+the oxidation test
+3.1.2.1 Microstructures of TBCs after oxidation tests at
+900 °C for (8, 24, 50 and 100) h
+As seen in the SEM images from Figure 4 , the TGO
+thickness is significantly low for YSZ TBC after an 8-h
+oxidation at 900 °C. At the same temperature, the
+thickness of the TGO layer visibly increases with the
+increasing time. Higher periods of the exposure to
+temperature also increase the oxygen permeability of the
+structure, thus leading to oxidation as a result of a high
+oxygen content.
+A uniform TGO growth occurred after the 8-h and
+24-h oxidation periods, while an increase in the TGO
+thickness was observed after the 50-h oxidation period.
+This is related to the aluminum depletion in the structure
+after 50 h. Following this depletion, a formation of
+mixed oxides occurs. In Figures 4C and4D, the blurredgray areas in the upper regions of the TGO layer repre -
+sent the mixed oxide formations. The elemental-analysis
+micrograph of the TBC system with the YSZ top cera -
+mic coating after the 100-h oxidation at 900 °C is given
+inFigure 5 . In this figure, the Al 2O3formation is visible
+in the region where the TGO layer was formed. Regard -
+ing the elemental distribution, formations of mixed
+oxides and spinels such as (Co, Ni)O, Cr 2O3and (Co, Ni)
+(Cr, Al) 2O4are indicated by the overlapping elemental
+colors. In the upper region of the TGO layer, dark-gray
+regions represent the mixed oxides.
+2500× SEM micrographs of MSZ TBC after (8, 24,
+50 and 100) h of oxidation at 900 °C are given in Fig-
+ure 6 . As indicated by the images, the TGO formation
+occurs in the form of a thin film layer after the 8-h
+oxidation period. After 24 h, the formation of mixed
+oxides is observed in the vicinity of the Al 2O3layer, indi-
+cated by a dark-gray color.
+After 50-h and 100-h oxidation periods, an increased
+TGO thickness is observed in the structure. MSZ TBC
+exhibited a lower oxidation resistance than YSZ TBC.K. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+318 Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322
+Figure 5: Elemental-analysis images of YSZ TBC after a 100-h oxi -
+dation at 900 °C
+Figure 3: SEM image of the as-sprayed MSZ TBC
+Figure 6: SEM images of MSZ TBC after the oxidation test at
+9 0 0° C :a )8h ,b )2 4h ,c )5 0h ,d )1 0 0h
+Figure 4: SEM images of APS-CoNiCrA1Y bond and APS-YSZ
+ceramic top coatings after the oxidation test at 900 °C: a) 8 h, b) 24 h,
+c) 50 h, d) 100 h
+
+Despite having a denser and more planar microstructure,
+it became even denser after the 100-h oxidation period.
+However, there was no significant difference between the
+TGO thicknesses when compared with the YSZ after 50-
+and 100-h oxidation periods. The elemental-analysis
+micrograph of the MSZ TBC after the 100-h oxidation at
+900 °C is given in Figure 7 . In the elemental analysis, a
+large mixed-oxide content is visible in the upper region
+of the TGO structure, impairing the homogeneity of
+TGO. Especially the presence of cobalt and chromium
+with more dominant colors in the structure is an indi-
+cation of the Cr 2O3and (Co) Al 2O4spinel formations.
+The regions with aluminum and oxygen contents are
+clearly visible in this figure.
+3.1.2.2 Microstructures of TBC after oxidation tests at
+1000 °C for (8, 24, 50 and 100) h
+The SEM micrographs of YSZ TBC after (8, 24, 50
+and 100) h oxidation periods at 1000 °C are given in Fig-
+ure 8 . As seen in the micrographs, after 24 h, mixed-
+oxide formations are observed in the upper region ofTGO, indicated by a dark-gray color. An increase in the
+mixed-oxide formations was observed in the TGO layer
+after 50-h and 100-h oxidation periods. The TGO
+thickness increased with the increasing oxidation time.
+Elemental-analysis micrographs of YSZ TBC after
+the 100-h oxidation period at 1000 °C is given in Fig-
+ure 9 . As seen in the elemental analysis, there is a very
+low mixed-oxide formation and the dominant phase at
+the interface is Al 2O3. However, internally oxidized areas
+were increased compared to the other oxidation periods.
+The SEM micrographs of MSZ TBC after (8, 24, 50
+and 100)-h oxidation periods at 1000 °C are given in
+Figure 10 . The YSZ TBC subjected to the 1000 °C
+oxidation test was found to be more durable than the
+MSZ TBC. The presence of porosity and gaps as well as
+crack formations are visible in the microstructures of the
+TBCs. In the SEM images, a TGO formation is observed
+after the 8-h oxidation period. However, in this phase, a
+higher mixed-oxide content is exhibited compared toK. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322 319
+Figure 9: Elemental-analysis images of APS-YSZ ceramic-coating
+top layer after the 100-h oxidation at 1000 °C
+Figure 7: Elemental-analysis images of APS-MSZ ceramic top-coat -
+ing layer after 100-h oxidation at 900 °C
+Figure 10: SEM images of MSZ TBC after the oxidation test at
+1000 °C: a) 8 h, b) 24 h, c) 50 h, d) 100 h
+Figure 8: SEM images of YSZ TBC after the oxidation tests at
+1000 °C: a) 8 h, b) 24 h, c) 50 h, d) 100 h
+
+YSZ. After the 8-h and 24-h oxidation periods, a uni -
+form TGO growth can also be seen, while an increase in
+the TGO thickness is observed after 50 h. After the 50-h
+oxidation period, the MSZ exhibits a higher mixed-oxide
+content as compared to the YSZ top coat. A significant
+increase in the TGO-layer thickness is observed after the
+100-h oxidation period. After the 100-h oxidation period
+at 1000 °C, YSZ TBC outperforms MSZ TBC in terms
+of the TGO growth rate.
+An elemental analysis of the TBC system with the
+MSZ ceramic top coating after the 100-h oxidation at
+1000 °C is given in Figure 11 . Formations of alumina
+and mixed-oxide or spinel phases can be inferred from
+the overlapped colors. The homogeneity of the TGO
+layer decreased as compared to the samples subjected to
+the oxidation tests at 900 °C due to the increase in the
+temperature and internal oxidation. When Figures 9 and
+11are observed, mixed-oxide or spinel-phase formations
+are more visible according to the elemental distributions
+for the TGO layers. Co, Ni and Cr traces can be observed
+above the Al 2O3layer.
+3.1.2.3 TGO growth behaviors of TBCs after isother -
+mal-oxidation tests at 900 and 1000 °C
+The TGO-thickness measurements for the specimens
+subjected to the oxidation tests were carried out usingthe measurement function of the SEM device. SEM
+microstructure images were taken at a 2500× magnifica -
+tion and measurements were conducted along the TGO
+layer at specified intervals.
+In terms of TGO-thickness measurements, the speci -
+mens with two different top coats exhibited almost
+identical TGO-growth behaviors. The TGO-layer thick -
+nesses for the specimens with YSZ and MSZ ceramic top
+coating measured after (8, 24, 50 and 100) h oxidation
+periods at 900 °C and 1000 °C are given in Figures 12
+and13.
+As seen from the results, the TGO-thickness values
+for both TBCs are close to each other at the initial stages
+of oxidation. Afterwards, the TGO-thickness values for
+both coatings increased with the increasing time.
+3.2 XRD analyses of TBCs
+An investigation of the oxide phases present in the
+structures of both YSZ and MSZ coatings before and
+after the oxidation for 100 hours at 900 °C and 1000 °C
+was carried out with the XRD method.
+The XRD results for the specimens with the YSZ and
+MSZ contents were obtained, for both coatings, before
+and after the oxidation tests ( Figures 14 and15). ZrO 2
+was completely stabilized in the tetragonal phase, but it
+included monoclinic and tetragonal phases after the oxi -
+dation tests.K. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+320 Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322
+Figure 13: TGO-growth values for the TBCs with YSZ and MSZ
+ceramic top coatings after (8, 24, 50 and 100) h oxidation periods at
+1000 °C
+Figure 11: Elemental-analysis images of APS-MSZ ceramic top-coat -
+ing layer after the 100-h oxidation at 1000 °C
+Figure 14: XRD results for YSZ top coating before and after the
+oxidation test
+Figure 12: TGO-growth values for the TBCs with YSZ and MSZ
+ceramic top coatings after (8, 24, 50 and 100) h oxidation periods at
+900 °C
+
+For the MSZ TBC, during the 900- and 1000-°C oxi -
+dation tests, a transition from the tetragonal to mono -
+clinic phase occurred in the structure of the top coating,
+which was totally stabilized in the tetragonal phase with
+MgO before the oxidation. The overall results of the
+XRD analysis clearly indicate that a higher rate of phase
+transformation occurred on the MSZ top coating, com -
+pared to YSZ TBC.
+4 DISCUSSION
+In TBC systems, oxidation occurs due to the pene-
+tration of oxygen through the existing cracks and
+porosities in the top coating. The ionic conductivity of
+the top coat also allows progress of oxygen at high tem-
+peratures. The oxygen penetrating through the top coat
+reacts with the metallic bond coat and an oxidation
+occurs.19,20After the oxidation of the bond coat, a TGO
+layer is formed at the interface. The Y and Al elements
+in the CoNiCrAlY bond coat oxidize first due to their
+high affinity to oxygen. Since the Y content is very
+small, only a very small amount of it is observed in the
+TGO layer, while the Al 2O3phase is predominant in the
+first stages of oxidation. Depending on the time, the
+existing Al-rich phases in the bond are consumed, and
+fast-growing mixed oxides and spinels form. As a result,
+the fast-growing oxides cause a high stress at the
+interface and a spallation of the top coat occurs. The
+TGO growth behaviors of the TBC systems with two
+different ceramic top coatings generally result in similar
+TGO-thickness values.5,14,21–27
+Another different characteristic of top coatings is
+their high oxygen permeability. When Zr4+and Mg2+are
+displaced, two oxygen vacancies occur in the stabiliza -
+tion of MgO+ZrO 2. The formation of these vacancies
+accelerates the oxygen penetration from the top coat to
+the bond coat at high temperatures.28However, the dis -
+placement of Zr4+and Y3+ions causes a formation of
+only one oxygen vacancy in YSZ TBC. Besides, YSZ
+exhibits a more porous structure as compared to MSZ
+TBC. The fact that YSZ is more porous causes more oxi -
+dation compared to MSZ. However, due to having a
+lower oxygen permeability as well as a higher phasestability, YSZ TBCs exhibit better resistance against
+high-temperature oxidation.
+When the thermal-cycling behaviors of MSZ TBC at
+1000 °C and 1050 °C were examined, rapid grain
+coarsening was observed. The sintering temperature for
+YSZ TBC was relatively higher than for MSZ. Khan et
+al. investigated the oxidation behavior of MSZ TBCs
+with a NiAl bond coat at different time periods at (750,
+900 and 1000) °C. They found that MSZ TBCs are not
+suitable for 1000 °C and that it is more convenient to use
+them at temperatures of up to 750 °C. Their bond-coat
+oxidation product mainly consists of nickel oxides.16In
+the present study, MSZ TBC with the CoNiCrAlY bond
+coat can be durable up to 900 °C while YSZ TBC still
+preserves its stability at 1000 °C. The most dominant
+phase is Al 2O3in the TGO layer due to the use of the
+CoNiCrAlY bond coat. Baig et al. studied the stress
+distribution in plasma-sprayed MSZ TBCs. Two types of
+the TBC system, a duplex one and a functionally graded
+one, were produced and their stress distributions in a
+range of 100–400 °C were investigate using finite-ele -
+ment modelling.17The functionally graded MSZ TBCs
+exhibit better strength, overcoming the thermal-expan-
+sion mismatch.17There is no other study about the
+oxidation of MSZ TBCs in the literature. However, there
+are many studies about the oxidation of YSZ TBCs
+under different temperatures and times.25–27,30
+5 CONCLUSIONS
+The conducted investigation was focused on the
+isothermal-oxidation behavior of the YSZ and MSZ
+ceramic top-coating systems. The main conclusions are
+listed below.
+Porosity measurements of TBCs were conducted
+before the other experimental studies on the coatings.
+The obtained measurement results indicate that the YSZ
+coating exhibits higher porosity compared to the coatings
+with the MSZ content.
+Based on the conducted analyses, the TGO growth of
+the MSZ coating was found to be higher than that of the
+YSZ ceramic top coating.
+The TGO layer with the Al 2O3content exhibited a
+uniform structure at the initial stages of oxidation. With
+the increasing oxidation period, depletion of Al in the
+coating structure occurred at different temperatures. In
+addition, formation of mixed oxides such as NiO, Cr 2O3
+and CoO was observed due to the presence of Co, Ni and
+Cr in the coating.
+The phase analyses conducted on the ceramic top
+coatings prior to the oxidation indicated that the YSZ
+ceramic top coating included t-ZrO 2and the MSZ
+coating included the t-ZrO 2, m-ZrO 2and c-MgO phase
+structures after 1000 °C and 100-h oxidation, which
+means that the MSZ coating was negatively affected by
+this oxidation condition. Because of the phase transfor -K. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322 321
+Figure 15: XRD results for MSZ top coating before and after the
+oxidation test
+
+mation, volumetric changes in the coating structure
+caused cracks.
+For lower-temperature applications (<900 °C), the
+use of MSZ TBC may be more suitable than YSZ TBC
+due to its lower production cost.
+6 REFERENCES
+1S. R. Dhineshkumar, M. Duraiselvam, S. Natarajan, S. S. Panwar, T.
+Jena, M. A. Khan, Enhancement of strain tolerance of functionally
+graded LaTi2Al9O19 thermal barrier coating through ultra-short
+pulse based laser texturing, Surf. Coat. Tech., 304 ( 2016 ), 263–271,
+doi:10.1016/j.surfcoat.2016.07.018
+2G. Pujol, F. Ansart, J.-P. Bonino, A. Malié, S. Hamadi, Step-by-step
+investigation of degradation mechanisms induced by CMAS attack
+on YSZ materials for TBC applications, Surf. Coat. Tech., 237
+(2013 ), 71–78, doi:10.1016/j.surfcoat.2013.08.055
+3J. J. Tang, Y . Bai, J. C. Zhang, K. Liu, X. Y . Liu, P. Zhang, Y . Wang,
+L. Zhang, G. Y . Liang, Y . Gao, J. F. Yang, Microstructural design and
+oxidation resistance of CoNiCrAlY alloy coatings in thermal barrier
+coating system, J. Alloys Compd., 688 ( 2016 ), 729–741,
+doi:10.1016/j.jallcom.2016.07.018
+4Z. Khan, S. Fida, F. Nisar, N. Alam, Investigation of Intergranular
+Corrosion in 2nd stage gas turbine blades of an aircraft engine, Eng.
+Fail. Anal., 68 ( 2016 ), 197–209, doi:10.1016/j.engfailanal.2016.05.
+033
+5Z. Xu, L. He, Y . Zhao, R. Mu, S. He, X. Cao, Composition, structure
+evolution and cyclic oxidation behavior of La2(Zr0.7Ce0.3)2O7
+EB-PVD TBCs, J. Alloys Compd., 491 ( 2010 ), 729–736,
+doi:10.1016/j.jallcom.2009.11.053
+6Z. Xu, Z. Wang, G. Huang, R. Mu, L. He, Thermal cycling behavior
+of EB-PVD TBCs on CVD platinum modified aluminide coatings, J.
+Alloys Compd., 637 ( 2015 ), 226–233, doi:10.1016/j.jallcom.2015.
+02.177
+7L. Yang, T. T. Yang, Y . C. Zhou, Y . G. Wei, R. T. Wu, N. G. Wang,
+Acoustic emission monitoring and damage mode discrimination of
+APS thermal barrier coatings under high temperature CMAS corro -
+sion, Surf. Coat. Tech., 304 ( 2016 ), 272–282, doi:10.1016/j.surfcoat.
+2016.06.080
+8V . Crespo, I. G. Cano, S. Dosta, J. M. Guilemany, The influence of
+feedstock powders on the CGS deposition efficiency of bond coats
+for TBCs, J. Alloys Compd., 622 ( 2015 ), 394–401, doi:10.1016/
+j.jallcom.2014.09.216
+9W. Fan, Y . Bai, Review of suspension and solution precursor plasma
+sprayed thermal barrier coatings, Ceram. Int., 42 ( 2016 ),
+14299–14312, doi:10.1016/j.ceramint.2016.06.063
+10A. C. Karaoglanli, E. Altuncu, I. Ozdemir, A. Turk, F. Ustel, Struc -
+ture and durability evaluation of YSZ+Al2O3 composite TBCs with
+APS and HVOF bond coats under thermal cycling conditions, Surf.
+Coat. Tech., 205 ( 2011 ), S369–S373, doi:10.1016/j.surfcoat.2011.
+04.081
+11A. Keyvani, M. Saremi, M. Heydarzadeh Sohi, Z. Valefi, M.
+Yeganeh, A. Kobayashi, Microstructural stability of nanostructured
+YSZ–alumina composite TBC compared to conventional YSZ
+coatings by means of oxidation and hot corrosion tests, J. Alloys
+Compd., 600 ( 2014 ), 151–158, doi:10.1016/j.jallcom.2014.02.004
+12A. Keyvani, M. Saremi, M. H. Sohi, Oxidation resistance of
+YSZ-alumina composites compared to normal YSZ TBC coatings at1100 °C, J. Alloys Compd., 509 ( 2011 ), 8370–8377, doi:10.1016/
+j.jallcom.2011.05.029
+13M. J. Lance, K. A. Unocic, J. A. Haynes, B. A. Pint, APS TBC per -
+formance on directionally-solidified superalloy substrates with
+HVOF NiCoCrAlYHfSi bond coats, Surf. Coat. Tech., 284 ( 2015 ),
+9–13, doi:10.1016/j.surfcoat.2015.08.067
+14H. E. Evans, Oxidation failure of TBC systems: An assessment of
+mechanisms, Surf. Coat. Tech., 206 ( 2011 ), 1512–1521,
+doi:10.1016/j.surfcoat.2011.05.053
+15X. Fang, G. Zhang, X. Feng, Performance of TBCs system due to the
+different thicknesses of top ceramic layer, Ceram. Int., 41 ( 2015 ),
+2840–2846, doi:10.1016/j.ceramint.2014.10.105
+16A. N. Khan, I. N. Qureshi, Microstructural evaluation of ZrO2–MgO
+coatings, J. Mater. Process. Tech., 209 ( 2009 ), 488–496, doi:10.1016/
+j.jmatprotec.2008.02.032
+17M. N. Baig, F. A. Khalid, F. N. Khan, K. Rehman, Properties and
+residual stress distribution of plasma sprayed magnesia stabilized
+zirconia thermal barrier coatings, Ceram. Int., 40 ( 2014 ), 4853–4868,
+doi:10.1016/j.ceramint.2013.09.035
+18W. Ma, H. Dong, Ceramic thermal barrier coating materials, Thermal
+Barrier Coatings, Woodhead Publishing, 2011, 25–52
+19A. C. Fox, T. W. Clyne, Oxygen transport by gas permeation through
+the zirconia layer in plasma sprayed thermal barrier coatings, Surf.
+Coat. Tech., 184 ( 2004 ), 311–321, doi:10.1016/j.surfcoat.2003.
+10.018
+20I. O. Golosnoy, S. Paul, T. W. Clyne, Modelling of gas permeation
+through ceramic coatings produced by thermal spraying, Acta Mater,
+56 (2008 ), 874–883, doi:10.1016/j.actamat.2007.09.045
+21R. Kitazawa, M. Tanaka, Y . Kagawa, Y . F. Liu, Damage evolution of
+TBC system under in-phase thermo-mechanical tests, Materials
+Science and Engineering: B, 173 ( 2010 ), 130–134, doi:10.1016/
+j.mseb.2009.12.022
+22W. J. Quadakkers, V . Shemet, D. Sebold, R. Anton, E. Wessel, L.
+Singheiser, Oxidation characteristics of a platinized MCrAlY bond
+coat for TBC systems during cyclic oxidation at 1000 °C, Surf. Coat.
+Tech., 199 ( 2005 ), 77–82, doi:10.1016/j.surfcoat.2004.11.038
+23L. Wang, J. S. Yang, J. X. Ni, C. G. Liu, X. H. Zhong, F. Shao, H. Y .
+Zhao, S. Y . Tao, Y . Wang, Influence of cracks in APS-TBCs on stress
+around TGO during thermal cycling: A numerical simulation study,
+Surf. Coat. Tech., 285 ( 2016 ), 98–112, doi:10.1016/j.surfcoat.2015.
+11.036
+24L. Zhou, S. Mukherjee, K. Huang, Y . W. Park, Y . Sohn, Failure
+characteristics and mechanisms of EB-PVD TBCs with Pt-modified
+NiAl bond coats, Materials Science and Engineering: A, 637 ( 2015 ),
+98–106, doi:10.1016/j.msea.2015.03.120
+25A. C. Karaoglanli, K. M. Doleker, B. Demirel, A. Turk, R. Varol,
+Effect of shot peening on the oxidation behavior of thermal barrier
+coatings, Appl. Surf. Sci., 354 ( 2015 ), 314–322, doi:10.1016/
+j.apsusc.2015.06.113
+26K. M. Doleker, A. C. Karaoglanli, Comparison of oxidation behavior
+of YSZ and Gd2Zr2O7 thermal barrier coatings (TBCs), Surf. Coat.
+Tech., 318 ( 2017 ), 198–207, doi:10.1016/j.surfcoat.2016.12.078
+27K. M. Doleker, A. C. Karaoglanli, Comparison of Oxidation Beha -
+vior of Shot-Peened Plasma Spray Coatings with Cold Gas Dynamic
+Spray Coatings, Oxid. Met., 88 ( 2017 ) 1–2, 121–132,
+doi:10.1007/s1108
+28X. Q. Cao, R. Vassen, D. Stoever, Ceramic materials for thermal
+barrier coatings, J. Eur. Ceram. Soc., 24 ( 2004 ), 1–10, doi:10.1016/
+S0955-2219(03)00129-8K. M. DOLEKER et al.: COMPARISON OF MICROSTRUCTURES AND OXIDATION BEHA VIORS OF Y 2O3- ...
+322 Materiali in tehnologije / Materials and technology 52 (2018) 3, 315–322
